@@ -120,24 +120,19 @@ def cmd_tips(a):
         reply = None
         try:
             claim = tips.extract(req)
+            item = tips.to_item(req, claim)
+            post = rewrite.rewrite(item, tip=True)
+            flags = post.get("_flags", [])
             if not claim.get("is_news"):
-                reply = f"🤔 इसमें कोई ख़बर नहीं मिली। {claim.get('reason', '')}"
-            else:
-                item = tips.to_item(req, claim)
-                post = rewrite.rewrite(item, strict=True)
-                if post.get("unverified"):
-                    reply = ("⚠️ इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हो सकी, इसलिए पोस्ट नहीं बनाई।\n"
-                             f"ख़बर: {item['title']}")
-                elif post.get("sensitive"):
-                    reply = "🚫 यह विषय (राजनीति/अपराध/धर्म/हादसा आदि) पेज की नीति के बाहर है, इसलिए पोस्ट नहीं बनाई।"
-                else:
-                    entry = _build(item, post, tpl, folder, now)
-                    tpl += 1
-                    q.append(entry)
-                    store.save_queue(q)
-                    telegram.send_preview(entry)
-                    telegram.notify_queued(entry)
-                    print(f"  tip {req['id']} -> {entry['headline']}")
+                flags.insert(0, f"🤔 यह ख़बर जैसा नहीं लगता: {claim.get('reason', '')}")
+            entry = _build(item, post, tpl, folder, now)
+            entry["flags"] = flags
+            tpl += 1
+            q.append(entry)
+            store.save_queue(q)
+            telegram.send_preview(entry)
+            telegram.notify_queued(entry)
+            print(f"  tip {req['id']} -> {entry['headline']}  [{' | '.join(flags)}]")
         except Exception as e:
             reply = f"⚠️ पोस्ट बनाने में दिक्कत आई: {str(e)[:200]}"
         if reply:

@@ -33,7 +33,9 @@ Return ONLY a JSON object (no markdown):
   "what_next": "what happens next / date to watch, or empty",
   "sensitive": true/false (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour),
   "confidence": "high/medium/low",
-  "main_source": "name of the most reliable publisher that reported it (e.g. 'Dainik Bhaskar', 'PIB', 'BBC Hindi'), or empty"
+  "main_source": "name of the most reliable publisher that reported it (e.g. 'Dainik Bhaskar', 'PIB', 'BBC Hindi'), or empty",
+  "verdict": "confirmed (reliable reports confirm it) / plausible (no reliable report found, but nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)",
+  "verdict_reason": "one short Hindi sentence explaining the verdict"
 }}
 Write the values in simple Hindi (Devanagari). Do not invent anything not found in reports."""
 
@@ -59,8 +61,22 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 {topics}
 6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो।
 
+{caution}
 केवल JSON लौटाओ:
 {{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": []}}"""
+
+CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
+"दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
+और description में साफ़ बताओ कि आधिकारिक पुष्टि का इंतज़ार है।
+headline में दावे की असली बात ज़रूर रखो (क्या, कितना, कहाँ — जैसे "पेट्रोल ₹30 लीटर होने का दावा, जानिए सच"),
+गोल-मोल headline ("इस ख़बर की क्या है सच्चाई?") मत लिखो। दावे का विवरण claim_from_tip और claim_details में है।
+किसी फ़ैक्ट-चेकर, संस्था या स्रोत का नाम (जैसे PIB Fact Check) तभी लिखो जब वह तथ्यों में दिया गया हो — अपनी तरफ़ से कभी नहीं।"""
+
+VERDICT_LABEL = {
+    "confirmed": "✅ पुष्टि हुई",
+    "plausible": "🟡 संभव — पुष्टि नहीं हुई",
+    "unlikely": "🔴 संभवतः गलत / पुराना",
+}
 
 FIX_PROMPT = """तुम्हारे पिछले जवाब में ये समस्याएँ हैं:
 {problems}
@@ -141,23 +157,34 @@ def _fallback(item):
     }
 
 
-def rewrite(item, strict=False) -> dict:
-    """strict=True (news tips from the user): the story MUST be confirmed by reliable reports."""
+def rewrite(item, tip=False) -> dict:
+    """tip=True: news you sent to the bot. Never skipped — instead flagged with a verification
+    verdict (shown only to you in Telegram) and written cautiously if not confirmed."""
     if not GEMINI_API_KEY:
         return _fallback(item)
 
     facts = research(item)                                   # call 1
-    if strict and (not facts.get("found") or facts.get("confidence") == "low"):
-        return {"unverified": True, "_facts": facts, "_calls": 1}
-    if facts.get("sensitive"):
-        return {"sensitive": True, "_calls": 1}
-    if not item.get("source") and facts.get("main_source"):
-        item["source"] = facts["main_source"]
-    if not facts.get("found", True) and facts.get("confidence") == "low":
-        return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
+    verdict = facts.get("verdict") or ("confirmed" if facts.get("found") else "plausible")
+    if verdict not in VERDICT_LABEL:
+        verdict = "plausible"
+    if not tip:
+        if facts.get("sensitive"):
+            return {"sensitive": True, "_calls": 1}
+        if not facts.get("found", True) and facts.get("confidence") == "low":
+            return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
+    if not item.get("source"):
+        item["source"] = facts.get("main_source") or ("सोशल मीडिया दावा" if tip and verdict != "confirmed" else "")
 
-    facts_json = json.dumps(facts, ensure_ascii=False)
-    post = _json(_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json, topics=prompt_list())))  # call 2
+    writer_facts = facts
+    if tip and verdict != "confirmed":
+        # Search didn't confirm it, so its results may be about something else entirely.
+        # The writer gets ONLY your claim + the verdict, never unrelated search results.
+        writer_facts = {"claim_from_tip": item.get("title", ""), "claim_details": item.get("summary", ""),
+                        "verdict": verdict, "verdict_reason": facts.get("verdict_reason", "")}
+    facts_json = json.dumps(writer_facts, ensure_ascii=False)
+    caution = CAUTION if (tip and verdict != "confirmed") else ""
+    post = _json(_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json,
+                                           topics=prompt_list(), caution=caution)))  # call 2
     calls = 2
     problems = check(post)
     if problems:                                             # call 3 (only when needed)
@@ -170,6 +197,11 @@ def rewrite(item, strict=False) -> dict:
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t for t in tags if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
+    if tip:
+        flags = [f"{VERDICT_LABEL[verdict]}: {facts.get('verdict_reason', '')}".strip(": ")]
+        if facts.get("sensitive"):
+            flags.append("🚫 संवेदनशील विषय (राजनीति/अपराध/धर्म/हादसा) — सोच-समझकर approve करें")
+        post["_flags"] = flags
     return post
 
 

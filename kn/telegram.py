@@ -29,6 +29,8 @@ def send_preview(entry):
         {"text": "❌ Reject", "callback_data": f"r:{entry['id']}"},
     ]]}
     caption = entry["caption"]
+    if entry.get("flags"):  # news tips: verification verdict, visible only to you
+        caption = "📨 आपकी भेजी ख़बर\n" + "\n".join(entry["flags"]) + "\n" + "─" * 12 + "\n\n" + caption
     if entry.get("warnings"):
         caption = "⚠️ जाँचें: " + "; ".join(entry["warnings"]) + "\n\n" + caption
     if len(caption) > 1000:  # Telegram photo caption limit is 1024

@@ -2,7 +2,7 @@
 
 The Worker stores each message as a request; this module fetches them, downloads screenshots
 from Telegram, and asks Gemini (one multimodal call) what the news actually is.
-Verification against reliable reports happens afterwards in rewrite.rewrite(item, strict=True).
+Verification against reliable reports happens afterwards in rewrite.rewrite(item, tip=True), which adds a verdict flag instead of rejecting.
 """
 
 import base64
@@ -20,8 +20,9 @@ Owner's text (may be empty): {text}
 
 Return ONLY JSON:
 {{
-  "is_news": true/false (false if it is a joke, ad, personal message, meme, or has no checkable news claim),
-  "title": "the news claim as a clear Hindi headline-style sentence (Devanagari), facts only",
+  "is_news": true/false (false ONLY if it is a joke, ad, personal message or meme with no news claim at all —
+              do NOT judge whether the claim is true; that is checked later),
+  "title": "ALWAYS fill this: the claim exactly as stated, as a clear Hindi headline-style sentence (Devanagari), even if it looks false",
   "summary": "2-4 sentences in Hindi: every concrete detail visible/stated (who, what, numbers, place, date)",
   "category": one of {cats},
   "reason": "if is_news is false, why (in Hindi)"
@@ -62,6 +63,10 @@ def extract(req: dict) -> dict:
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     out = _json("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", [])))
+    if not out.get("title"):            # never lose the claim
+        out["title"] = (req.get("text") or "भेजी गई तस्वीर में दिखाई गई ख़बर")[:200]
+    if not out.get("summary"):
+        out["summary"] = req.get("text") or ""
     if out.get("category") not in CATEGORIES:
         out["category"] = "india"
     return out
