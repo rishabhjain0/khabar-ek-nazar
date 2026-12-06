@@ -1,0 +1,130 @@
+"""Render post images: HTML/CSS template -> PNG via headless Chrome (correct Hindi shaping)."""
+
+import html
+import os
+import shutil
+import subprocess
+import tempfile
+from pathlib import Path
+
+from .config import FONTS, CATEGORIES, PAGE_NAME
+
+W, H = 1080, 1350  # 4:5 portrait, best size for Facebook/Instagram feed
+
+CHROME_CANDIDATES = [
+    os.environ.get("CHROME_PATH", ""),
+    r"C:\Program Files\Google\Chrome\Application\chrome.exe",
+    r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
+    "google-chrome", "google-chrome-stable", "chromium", "chromium-browser",
+]
+
+
+def _chrome():
+    for c in CHROME_CANDIDATES:
+        if c and (Path(c).exists() or shutil.which(c)):
+            return c
+    raise RuntimeError("Chrome/Edge not found. Set CHROME_PATH.")
+
+
+def _font_css():
+    base = FONTS.resolve().as_uri()
+    return f"""
+@font-face {{ font-family: Mukta; font-weight: 400; src: url('{base}/Mukta-Regular.ttf'); }}
+@font-face {{ font-family: Mukta; font-weight: 600; src: url('{base}/Mukta-SemiBold.ttf'); }}
+@font-face {{ font-family: Mukta; font-weight: 800; src: url('{base}/Mukta-ExtraBold.ttf'); }}
+* {{ margin: 0; padding: 0; box-sizing: border-box; }}
+html, body {{ width: {W}px; height: {H}px; overflow: hidden; }}
+body {{ font-family: Mukta, 'Nirmala UI', sans-serif; }}
+.emoji {{ font-family: 'Noto Color Emoji', 'Segoe UI Emoji', sans-serif; }}
+"""
+
+
+def _headline_size(text: str, big=96, small=62) -> int:
+    n = len(text)
+    if n <= 30:
+        return big
+    if n >= 90:
+        return small
+    return int(big - (big - small) * (n - 30) / 60)
+
+
+# ---------------------------------------------------------------- template
+# One consistent "news card" (the format big Indian news pages use):
+#   photo on top (symbolic stock photo) | bold headline below with yellow-highlighted key words.
+
+PHOTO_H = 760
+
+
+def _highlight(headline_esc: str, phrase: str) -> str:
+    phrase = html.escape(phrase.strip())
+    if phrase and phrase in headline_esc:
+        return headline_esc.replace(phrase, f'<span class="hl">{phrase}</span>', 1)
+    return headline_esc
+
+
+def news_card(v):
+    if v["photo"]:
+        visual = f"""<div class="photo" style="background-image:url('{v['photo']}')"></div>
+<div class="shade"></div><div class="symbolic">प्रतीकात्मक चित्र</div>"""
+    else:  # no photo: category colour + big icon
+        visual = f"""<div class="photo" style="background:radial-gradient(circle at 70% 40%, {v['accent']} 0%, #101010 75%)"></div>
+<div class="bigicon emoji">{v['emoji']}</div>"""
+    css = f"""
+body {{ background: #0b0b0b; color: #fff; }}
+.photo {{ position: absolute; top: 0; left: 0; right: 0; height: {PHOTO_H}px; background-size: cover; background-position: center; }}
+.shade {{ position: absolute; top: {PHOTO_H - 260}px; left: 0; right: 0; height: 260px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
+.symbolic {{ position: absolute; top: {PHOTO_H - 56}px; right: 40px; font-size: 22px; color: rgba(255,255,255,.75); }}
+.bigicon {{ position: absolute; top: 170px; width: 100%; text-align: center; font-size: 300px; opacity: .9; }}
+.logo {{ position: absolute; top: 40px; left: 40px; display: flex; align-items: stretch; border-radius: 10px; overflow: hidden;
+        box-shadow: 0 6px 24px rgba(0,0,0,.35); }}
+.logo .a {{ background: #e11d2a; padding: 10px 20px 6px; font-size: 40px; font-weight: 800; }}
+.logo .b {{ background: #fff; color: #e11d2a; padding: 10px 18px 6px; font-size: 40px; font-weight: 800; }}
+.tag {{ position: absolute; top: 46px; right: 40px; background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.7);
+       padding: 6px 22px 2px; border-radius: 40px; font-size: 30px; font-weight: 600; }}
+.panel {{ position: absolute; top: {PHOTO_H - 40}px; left: 0; right: 0; bottom: 96px; padding: 0 56px; display: flex; flex-direction: column; justify-content: center; }}
+.bar {{ width: 120px; height: 10px; background: #e11d2a; border-radius: 6px; margin-bottom: 26px; }}
+.head {{ font-size: {v['hsize']}px; font-weight: 800; line-height: 1.28; }}
+.hl {{ color: #111; background: #ffd400; padding: 0 10px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
+.sub {{ margin-top: 26px; font-size: 36px; line-height: 1.45; color: #c9c9c9; }}
+.foot {{ position: absolute; left: 0; right: 0; bottom: 0; height: 96px; border-top: 1px solid #262626; display: flex;
+        align-items: center; justify-content: space-between; padding: 0 56px; font-size: 27px; color: #9a9a9a; }}
+.foot b {{ color: #fff; font-weight: 600; }}
+"""
+    body = f"""{visual}
+<div class="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>
+<div class="tag"><span class="emoji">{v['emoji']}</span> {v['label']}</div>
+<div class="panel"><div class="bar"></div><div class="head">{v['headline']}</div>
+{f'<div class="sub">{v["subline"]}</div>' if v['subline'] else ''}</div>
+<div class="foot"><div>स्रोत: <b>{v['source']}</b></div><div>{v['date']}</div><div>Follow करें <span class="emoji">🔔</span></div></div>"""
+    return css, body
+
+
+TEMPLATES = [news_card]
+
+
+def render(item, post, template_index: int, out_path: Path, date_text: str, photo: Path | None = None) -> Path:
+    label, emoji, accent = CATEGORIES.get(item["category"], ("ख़बर", "📰", "#e65100"))
+    esc = html.escape
+    v = {
+        "brand": esc(PAGE_NAME), "date": esc(date_text), "label": esc(label), "emoji": emoji,
+        "accent": accent, "headline": _highlight(esc(post["headline"]), post.get("highlight", "")),
+        "subline": esc(post.get("subline", "")), "source": esc(item["source"]),
+        "hsize": _headline_size(post["headline"], big=82, small=58),
+        "photo": Path(photo).resolve().as_uri() if photo else "",
+    }
+    css, body = TEMPLATES[template_index % len(TEMPLATES)](v)
+    page = f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>{_font_css()}{css}</style></head><body>{body}</body></html>"
+
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.TemporaryDirectory() as tmp:
+        html_file = Path(tmp) / "post.html"
+        html_file.write_text(page, encoding="utf-8")
+        subprocess.run([
+            _chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
+            "--force-device-scale-factor=1", f"--window-size={W},{H}",
+            f"--user-data-dir={Path(tmp) / 'profile'}",
+            f"--screenshot={out_path.resolve()}", html_file.resolve().as_uri(),
+        ], check=True, capture_output=True, timeout=120)
+    if not out_path.exists():
+        raise RuntimeError(f"Screenshot failed for {out_path.name}")
+    return out_path

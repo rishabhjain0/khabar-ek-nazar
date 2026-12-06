@@ -1,0 +1,184 @@
+"""Turn a raw RSS item into a finished post with Gemini (REST, no SDK).
+
+Call 1  research  — Gemini + Google Search grounding reads the full story -> facts (JSON)
+Call 2  write     — facts -> tempting-but-honest headline, highlight, teaser, full description
+Call 3  fix       — only if the code's quality checks fail; Gemini gets the exact problems
+"""
+
+import json
+import os
+import re
+
+import requests
+
+from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES
+from .topics import TOPICS, prompt_list
+
+USE_GROUNDING = os.environ.get("GEMINI_GROUNDING", "1") != "0"
+API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+
+RESEARCH_PROMPT = """You are a careful news researcher for a Hindi news page.
+Find this exact news story using Google Search and collect the facts. Use only what reliable reports say.
+
+Headline: {title}
+RSS summary: {summary}
+Publisher: {source}
+
+Return ONLY a JSON object (no markdown):
+{{
+  "found": true/false (did you find reports of this exact story?),
+  "what_happened": "2-3 sentences, plain facts",
+  "key_facts": ["4-6 short facts: numbers, names of organisations/places, dates, prices"],
+  "why_it_matters": "1-2 sentences: what it means for ordinary Indian families/readers",
+  "what_next": "what happens next / date to watch, or empty",
+  "sensitive": true/false (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour),
+  "confidence": "high/medium/low"
+}}
+Write the values in simple Hindi (Devanagari). Do not invent anything not found in reports."""
+
+WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पेज के मुख्य संपादक हो। पेज आम भारतीय परिवारों के लिए सरल हिंदी में ख़बरें देता है।
+काम: नीचे दिए गए तथ्यों से एक पोस्ट लिखो। केवल इन्हीं तथ्यों का उपयोग करो — कोई नई संख्या, नाम, तारीख़ या दावा मत जोड़ो।
+
+मूल शीर्षक: {title}
+स्रोत: {source}
+तथ्य (JSON): {facts}
+
+नियम:
+1. headline — फोटो पर बड़े अक्षरों में छपेगा।
+   - एक पूरा, अपने आप में समझ आने वाला वाक्य; अधूरा या बीच में कटा हुआ बिल्कुल नहीं।
+   - 35 से 70 अक्षर (characters)।
+   - इतना दिलचस्प कि पाठक रुककर पूरा विवरण पढ़े: सबसे चौंकाने वाली/काम की बात आगे रखो, ठोस संख्या या फ़ायदा/असर बताओ,
+     और जिज्ञासा जगाओ (जैसे "…पर बड़ा फ़ैसला", "…अब इतना सस्ता", "…आप पर क्या असर?")।
+   - झूठा क्लिकबेट नहीं: headline में जो वादा हो वह description में पूरा हो। "शॉकिंग", "होश उड़ जाएंगे" जैसे शब्द नहीं।
+2. highlight — headline में से 1-3 सबसे दमदार शब्द, अक्षरशः वैसे ही जैसे headline में हैं।
+3. subline — 8-16 शब्दों की एक पंक्ति जो उत्सुकता बढ़ाए और विवरण पढ़ने को प्रेरित करे (पूरा जवाब न दे)।
+4. description — Facebook caption, 4-6 छोटे पूरे वाक्य: क्या हुआ → मुख्य तथ्य/संख्या → आम आदमी पर असर → आगे क्या।
+   हर वाक्य पूर्ण विराम (।) से ख़त्म हो। आख़िर में पाठक से एक सवाल पूछो ताकि वे कमेंट करें।
+5. photo_topic — नीचे दी गई सूची में से ख़बर से सबसे मेल खाने वाला एक key (बिल्कुल वैसा ही लिखो):
+{topics}
+6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो।
+
+केवल JSON लौटाओ:
+{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": []}}"""
+
+FIX_PROMPT = """तुम्हारे पिछले जवाब में ये समस्याएँ हैं:
+{problems}
+
+पिछला जवाब: {previous}
+तथ्य: {facts}
+
+सभी नियम दोबारा मानते हुए समस्याएँ ठीक करो और केवल वही JSON फिर से लौटाओ।"""
+
+# Hindi words a sentence can't end on (sign of a cut-off headline)
+_DANGLING = {"की", "के", "और", "व", "या", "कि", "ने", "एवं", "तथा"}
+
+
+class GeminiError(RuntimeError):
+    pass
+
+
+def _call(prompt: str, grounding=False, json_mode=True) -> str:
+    body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
+    if grounding:
+        body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
+    elif json_mode:
+        body["generationConfig"]["responseMimeType"] = "application/json"
+    r = requests.post(API.format(GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
+    if r.status_code != 200:
+        raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
+    parts = r.json()["candidates"][0]["content"].get("parts", [])
+    return "".join(p.get("text", "") for p in parts)
+
+
+def _json(text: str) -> dict:
+    text = re.sub(r"^```(json)?|```$", "", text.strip(), flags=re.M).strip()
+    m = re.search(r"\{.*\}", text, re.S)
+    if not m:
+        raise GeminiError(f"No JSON in reply: {text[:200]}")
+    return json.loads(m.group(0))
+
+
+def research(item) -> dict:
+    prompt = RESEARCH_PROMPT.format(**item)
+    if USE_GROUNDING:
+        try:
+            return _json(_call(prompt, grounding=True))
+        except GeminiError as e:
+            print(f"    grounding unavailable, using RSS text only ({str(e)[:80]})")
+    return _json(_call(prompt + "\n(Search is unavailable: use only the headline and summary above.)"))
+
+
+def check(post: dict) -> list[str]:
+    """Code-side quality checks. Returns a list of problems (empty = good)."""
+    problems = []
+    h = post.get("headline", "").strip()
+    if not 30 <= len(h) <= 80:
+        problems.append(f"headline की लंबाई {len(h)} अक्षर है; 35-70 होनी चाहिए")
+    last = h.split()[-1] if h.split() else ""
+    if h.endswith(("-", ":", ",", "…", "...")) or last in _DANGLING:
+        problems.append("headline अधूरा लगता है (आख़िरी शब्द/चिह्न से वाक्य कटा हुआ है)")
+    hl = post.get("highlight", "").strip()
+    if not hl or hl not in h:
+        problems.append("highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं")
+    d = post.get("description", "").strip()
+    if d.count("।") + d.count("?") < 3:
+        problems.append("description में कम से कम 4 पूरे वाक्य चाहिए, हर वाक्य । या ? पर ख़त्म हो")
+    if not post.get("subline", "").strip():
+        problems.append("subline खाली है")
+    if post.get("photo_topic") not in TOPICS:
+        problems.append(f"photo_topic '{post.get('photo_topic')}' सूची में नहीं है; सूची में से ही एक key चुनो")
+    return problems
+
+
+def _fallback(item):
+    """No Gemini key: use the original headline unchanged (never cut it)."""
+    return {
+        "headline": item["title"], "highlight": "", "subline": "",
+        "description": item["summary"] or item["title"],
+        "photo_topic": "", "hashtags": ["#HindiNews", "#आजकीख़बर"],
+        "sensitive": False, "_fallback": True, "_calls": 0,
+    }
+
+
+def rewrite(item) -> dict:
+    if not GEMINI_API_KEY:
+        return _fallback(item)
+
+    facts = research(item)                                   # call 1
+    if facts.get("sensitive"):
+        return {"sensitive": True, "_calls": 1}
+    if not facts.get("found", True) and facts.get("confidence") == "low":
+        return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
+
+    facts_json = json.dumps(facts, ensure_ascii=False)
+    post = _json(_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json, topics=prompt_list())))  # call 2
+    calls = 2
+    problems = check(post)
+    if problems:                                             # call 3 (only when needed)
+        post = _json(_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in problems),
+                                             previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
+                                  + "\n\nphoto_topic सूची:\n" + prompt_list()))
+        calls = 3
+        problems = check(post)
+
+    tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
+    post["hashtags"] = [t for t in tags if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
+    post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
+    return post
+
+
+def build_caption(item, post) -> str:
+    _, emoji, _ = CATEGORIES.get(item["category"], ("ख़बर", "📰", ""))
+    tags = " ".join(dict.fromkeys(post.get("hashtags", []) + ["#ख़बरएकनज़र"]))
+    parts = [
+        f"{emoji} {post['headline']}",
+        "",
+        post.get("description", "").strip(),
+        "",
+        f"स्रोत: {item['source']}",
+        "",
+        "ऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔",
+        "",
+        tags,
+    ]
+    return "\n".join(parts).strip()

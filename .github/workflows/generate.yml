@@ -1,0 +1,41 @@
+name: Generate news posts
+
+on:
+  schedule:
+    - cron: "30 1 * * *"    # 07:00 IST — morning batch
+    - cron: "30 6 * * *"    # 12:00 IST — midday batch
+    - cron: "30 11 * * *"   # 17:00 IST — evening batch
+  workflow_dispatch: {}     # "Run workflow" button for manual tests
+
+concurrency:
+  group: khabar-state       # never run alongside the post job (both write data/)
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+      - name: Generate and send previews to Telegram
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python run.py generate --count 4
+      - name: Save queue and images
+        run: |
+          git config user.name "khabar-bot"
+          git config user.email "khabar-bot@users.noreply.github.com"
+          git add -A data output
+          git diff --cached --quiet || git commit -m "generate: $(date -u +%F_%H%M)"
+          git push

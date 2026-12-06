@@ -1,0 +1,47 @@
+name: Post to Facebook
+
+on:
+  schedule:
+    - cron: "0 2 * * *"     # 08:00 IST
+    - cron: "30 3 * * *"    # 09:30 IST
+    - cron: "0 5 * * *"     # 11:00 IST
+    - cron: "30 6 * * *"    # 12:30 IST
+    - cron: "0 8 * * *"     # 14:00 IST
+    - cron: "30 9 * * *"    # 15:30 IST
+    - cron: "0 11 * * *"    # 17:00 IST
+    - cron: "30 12 * * *"   # 18:30 IST
+    - cron: "0 14 * * *"    # 20:00 IST
+    - cron: "30 15 * * *"   # 21:30 IST
+  workflow_dispatch: {}
+
+concurrency:
+  group: khabar-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Read approvals and post next approved item
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+        run: python run.py post
+      - name: Save queue
+        run: |
+          git config user.name "khabar-bot"
+          git config user.email "khabar-bot@users.noreply.github.com"
+          git add -A data
+          git diff --cached --quiet || git commit -m "post: $(date -u +%F_%H%M)"
+          git push
