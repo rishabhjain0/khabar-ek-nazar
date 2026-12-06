@@ -25,6 +25,8 @@ GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-lite-latest")
 TELEGRAM_BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
+# Public page link: sent to Wikimedia as contact info in the bot's User-Agent (their bot policy asks for it)
+PAGE_URL = "https://www.facebook.com/1430398736830534"
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 FB_GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "")  # empty = app default version
 # Cloudflare Worker that receives Telegram taps instantly (optional; without it we poll getUpdates)
