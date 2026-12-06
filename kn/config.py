@@ -70,6 +70,7 @@ TOP_STORIES_FEED = "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
 POSTS_PER_BATCH = 2          # previews per run; generate runs every 2 hours (see generate.yml)
 MAX_PER_CATEGORY = 1         # per run, so each batch mixes topics
 MAX_NEWS_AGE_HOURS = 24      # older stories are never picked
+MAX_EVENT_AGE_DAYS = 2       # the event itself (not the article) must be this recent; republished old news is skipped
 REPEAT_WINDOW_HOURS = 48     # don't cover the same story again (other publisher's headline) within this
 EXPIRE_APPROVED_HOURS = 12   # approved auto-news not posted within this is skipped as stale
 

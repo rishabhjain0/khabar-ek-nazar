@@ -8,10 +8,12 @@ Call 3  fix       — only if the code's quality checks fail; Gemini gets the ex
 import json
 import os
 import re
+from datetime import date
 
 import requests
 
-from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES
+from . import store
+from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS
 from .topics import TOPICS, prompt_list
 
 USE_GROUNDING = os.environ.get("GEMINI_GROUNDING", "1") != "0"
@@ -20,6 +22,7 @@ API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateConten
 # Plain text on purpose: when asked for JSON, Gemini 3.x Flash-Lite skips Google Search and answers from memory
 # (measured: 0 of 6 stories searched with JSON, 5 of 5 with this format).
 RESEARCH_PROMPT = """Search Google for this Hindi news story and report the verified facts from reliable news reports.
+Today is {today}.
 
 Headline: {title}
 RSS summary: {summary}
@@ -37,7 +40,14 @@ FOUND: yes / no  (did you find reports of this exact story?)
 SENSITIVE: yes / no  (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour)
 CONFIDENCE: high / medium / low
 VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
-VERDICT_REASON: one short Hindi sentence"""
+VERDICT_REASON: one short Hindi sentence
+FIRST_REPORTED: date (YYYY-MM-DD) when the main development in this headline was FIRST reported/announced, or unknown
+IS_NEW: yes / no  (yes = the main development happened or was announced in the last 2 days; no = it is older news being repeated, recapped or republished, even if this article is new)
+
+For FIRST_REPORTED and IS_NEW, do a SEPARATE search for earlier reports of the same development (same person/company +
+same appointment, deal, record, launch, decision) in the past weeks and months — publishers often republish old news
+with a fresh date. If the same thing was already reported earlier, IS_NEW is no, unless this headline has a genuinely
+new, confirmed fact (a new tournament, a new number, a new decision)."""
 
 WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पेज के मुख्य संपादक हो। पेज आम भारतीय परिवारों के लिए सरल हिंदी में ख़बरें देता है।
 काम: नीचे दिए गए तथ्यों से एक पोस्ट लिखो। केवल इन्हीं तथ्यों का उपयोग करो — कोई नई संख्या, नाम, तारीख़ या दावा मत जोड़ो।
@@ -53,6 +63,10 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    - इतना दिलचस्प कि पाठक रुककर पूरा विवरण पढ़े: सबसे चौंकाने वाली/काम की बात आगे रखो, ठोस संख्या या फ़ायदा/असर बताओ,
      और जिज्ञासा जगाओ (जैसे "…पर बड़ा फ़ैसला", "…अब इतना सस्ता", "…आप पर क्या असर?")।
    - झूठा क्लिकबेट नहीं: headline में जो वादा हो वह description में पूरा हो। "शॉकिंग", "होश उड़ जाएंगे" जैसे शब्द नहीं।
+   - जो बात नई है वह headline में ज़रूर हो (कौन-सा टूर्नामेंट/फ़ॉर्मेट, कौन-सी तारीख़/संख्या), ताकि पुरानी मिलती-जुलती ख़बर
+     जैसी न लगे। जैसे "बिहार की कप्तानी" नहीं, "विजय हजारे ट्रॉफी में बिहार की वनडे कप्तानी"।
+   - अगर तथ्यों में बात सिर्फ़ रिपोर्ट/संभावना है (आधिकारिक घोषणा नहीं), तो headline में "संभालेंगे" जैसी पक्की भाषा नहीं,
+     "संभाल सकते हैं", "रिपोर्ट्स के मुताबिक" जैसी भाषा लिखो।
 2. highlight — headline में से 1-3 सबसे दमदार शब्द, अक्षरशः वैसे ही जैसे headline में हैं।
 3. subline — 8-16 शब्दों की एक पंक्ति जो उत्सुकता बढ़ाए और विवरण पढ़ने को प्रेरित करे (पूरा जवाब न दे)।
 4. description — Facebook caption, 4-6 छोटे पूरे वाक्य: क्या हुआ → मुख्य तथ्य/संख्या → आम आदमी पर असर → आगे क्या।
@@ -140,12 +154,25 @@ def _parse_report(text: str) -> dict:
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
         "sensitive": yes("SENSITIVE"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
+        "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),
     }
+
+
+def news_age_days(facts: dict) -> int | None:
+    """Days since the event was first reported (None if unknown)."""
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", facts.get("first_reported", ""))
+    if not m:
+        return None
+    try:
+        first = date(int(m.group(1)), int(m.group(2)), int(m.group(3)))
+    except ValueError:
+        return None
+    return (store.now_ist().date() - first).days
 
 
 def research(item) -> dict:
     """Call 1: Google-search the story. Retries once if Gemini answered without searching."""
-    prompt = RESEARCH_PROMPT.format(**item)
+    prompt = RESEARCH_PROMPT.format(**item, today=store.now_ist().strftime("%Y-%m-%d (%A)"))
     if USE_GROUNDING:
         try:
             for attempt in range(2):
@@ -212,6 +239,10 @@ def rewrite(item, tip=False) -> dict:
             return {"sensitive": True, "_reason": "Google search not used, facts unverified", "_calls": 1}
         if facts.get("sensitive"):
             return {"sensitive": True, "_calls": 1}
+        age = news_age_days(facts)
+        if not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS):
+            when = f"first reported {facts.get('first_reported')}" if age is not None else "repeat of older news"
+            return {"sensitive": True, "_reason": f"old news ({when})", "_calls": 1}
         if not facts.get("found", True) and facts.get("confidence") == "low":
             return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
     if not item.get("source"):
@@ -246,6 +277,9 @@ def rewrite(item, tip=False) -> dict:
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
     if tip:
         flags = [f"{VERDICT_LABEL[verdict]}: {facts.get('verdict_reason', '')}".strip(": ")]
+        age = news_age_days(facts)
+        if not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS):
+            flags.append(f"🕰️ पुरानी ख़बर — पहली बार {facts.get('first_reported') or 'पहले'} को आई थी")
         if facts.get("sensitive"):
             flags.append("🚫 संवेदनशील विषय (राजनीति/अपराध/धर्म/हादसा) — सोच-समझकर approve करें")
         post["_flags"] = flags
