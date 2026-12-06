@@ -82,7 +82,9 @@ body {{ background: #0b0b0b; color: #fff; }}
 .tag {{ position: absolute; top: 46px; right: 40px; background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.7);
        padding: 6px 22px 2px; border-radius: 40px; font-size: 30px; font-weight: 600; }}
 .panel {{ position: absolute; top: {PHOTO_H - 40}px; left: 0; right: 0; bottom: 96px; padding: 0 56px; display: flex; flex-direction: column; justify-content: center; }}
-.bar {{ width: 120px; height: 10px; background: #e11d2a; border-radius: 6px; margin-bottom: 26px; }}
+.toprow {{ display: flex; align-items: center; gap: 24px; margin-bottom: 26px; }}
+.bar {{ width: 120px; height: 10px; background: #e11d2a; border-radius: 6px; flex: none; }}
+.loc {{ font-size: 32px; font-weight: 600; color: #ffd400; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .head {{ font-size: {v['hsize']}px; font-weight: 800; line-height: 1.28; }}
 .hl {{ color: #111; background: #ffd400; padding: 0 10px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
 .sub {{ margin-top: 26px; font-size: 36px; line-height: 1.45; color: #c9c9c9; }}
@@ -93,7 +95,7 @@ body {{ background: #0b0b0b; color: #fff; }}
     body = f"""{visual}
 <div class="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>
 <div class="tag"><span class="emoji">{v['emoji']}</span> {v['label']}</div>
-<div class="panel"><div class="bar"></div><div class="head">{v['headline']}</div>
+<div class="panel"><div class="toprow"><div class="bar"></div>{f'<div class="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v['location'] else ''}</div><div class="head">{v['headline']}</div>
 {f'<div class="sub">{v["subline"]}</div>' if v['subline'] else ''}</div>
 <div class="foot"><div>स्रोत: <b>{v['source']}</b></div><div>{v['date']}</div><div>Follow करें <span class="emoji">🔔</span></div></div>"""
     return css, body
@@ -109,6 +111,7 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
         "brand": esc(PAGE_NAME), "date": esc(date_text), "label": esc(label), "emoji": emoji,
         "accent": accent, "headline": _highlight(esc(post["headline"]), post.get("highlight", "")),
         "subline": esc(post.get("subline", "")), "source": esc(item["source"]),
+        "location": esc(post.get("location", "")),
         "hsize": _headline_size(post["headline"], big=82, small=58),
         "photo": Path(photo).resolve().as_uri() if photo else "",
     }

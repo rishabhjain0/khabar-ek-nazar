@@ -31,6 +31,7 @@ Return ONLY a JSON object (no markdown):
   "key_facts": ["4-6 short facts: numbers, names of organisations/places, dates, prices"],
   "why_it_matters": "1-2 sentences: what it means for ordinary Indian families/readers",
   "what_next": "what happens next / date to watch, or empty",
+  "location": "where it happened, in Hindi: 'शहर, राज्य' for one Indian place (e.g. 'जयपुर, राजस्थान'), the state for a state-wide story, 'भारत' only for something that applies across India (prices, rules, nationwide weather), the country for abroad (e.g. 'अमेरिका'); EMPTY when the story has no real place (film collections, interviews, opinions, gadgets, apps, records)",
   "sensitive": true/false (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour),
   "confidence": "high/medium/low",
   "main_source": "name of the most reliable publisher that reported it (e.g. 'Dainik Bhaskar', 'PIB', 'BBC Hindi'), or empty",
@@ -59,11 +60,14 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    हर वाक्य पूर्ण विराम (।) से ख़त्म हो। आख़िर में पाठक से एक सवाल पूछो ताकि वे कमेंट करें।
 5. photo_topic — नीचे दी गई सूची में से ख़बर से सबसे मेल खाने वाला एक key (बिल्कुल वैसा ही लिखो):
 {topics}
-6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो।
+6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो। जगह हो तो एक हैशटैग जगह का।
+7. location — ख़बर कहाँ की है, तथ्यों के "location" से (या दावे में लिखी जगह से): "शहर, राज्य" (जैसे "इंदौर, मध्य प्रदेश"),
+   राज्य-भर की ख़बर हो तो राज्य, पूरे देश पर लागू हो (दाम, नियम, मौसम) तो "भारत", विदेश की हो तो देश का नाम। अधिकतम 4 शब्द।
+   ख़बर किसी जगह की न हो (फ़िल्म कमाई, इंटरव्यू, राय, गैजेट, ऐप, रिकॉर्ड) या जगह पता न हो तो "" ।
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": []}}"""
+{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -196,6 +200,8 @@ def rewrite(item, tip=False) -> dict:
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t for t in tags if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
+    loc = str(post.get("location") or "").strip().strip("।.📍 ")
+    post["location"] = loc if 0 < len(loc) <= 40 else ""
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
     if tip:
         flags = [f"{VERDICT_LABEL[verdict]}: {facts.get('verdict_reason', '')}".strip(": ")]
@@ -210,6 +216,7 @@ def build_caption(item, post) -> str:
     tags = " ".join(dict.fromkeys(post.get("hashtags", []) + ["#ख़बरएकनज़र"]))
     parts = [
         f"{emoji} {post['headline']}",
+        *([f"📍 {post['location']}"] if post.get("location") else []),
         "",
         post.get("description", "").strip(),
         "",
