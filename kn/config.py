@@ -27,6 +27,9 @@ TELEGRAM_CHAT_ID = os.environ.get("TELEGRAM_CHAT_ID", "")
 FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 FB_GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "")  # empty = app default version
+# Cloudflare Worker that receives Telegram taps instantly (optional; without it we poll getUpdates)
+WORKER_URL = os.environ.get("WORKER_URL", "").rstrip("/")
+WORKER_API_SECRET = os.environ.get("WORKER_API_SECRET", "")
 
 # --- News sources (Google News Hindi sections + BBC Hindi) -----------------
 _G = "https://news.google.com/rss/headlines/section/topic/{}?hl=hi&gl=IN&ceid=IN:hi"

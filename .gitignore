@@ -4,3 +4,5 @@ __pycache__/
 output/preview/
 output/dry-run/
 assets/_candidates/
+worker/node_modules/
+worker/.wrangler/

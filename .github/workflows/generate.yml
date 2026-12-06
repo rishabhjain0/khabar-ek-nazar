@@ -31,6 +31,8 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WORKER_URL: ${{ vars.WORKER_URL }}
+          WORKER_API_SECRET: ${{ secrets.WORKER_API_SECRET }}
         run: python run.py generate --count 4
       - name: Save queue and images
         run: |

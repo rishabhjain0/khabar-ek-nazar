@@ -5,7 +5,7 @@ import json
 import requests
 
 from . import store
-from .config import TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID
+from .config import TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, WORKER_URL, WORKER_API_SECRET
 
 
 def enabled() -> bool:
@@ -40,8 +40,41 @@ def send_preview(entry):
     return msg["message_id"]
 
 
+def _worker(method, path, **kw):
+    r = requests.request(method, f"{WORKER_URL}{path}", timeout=30,
+                         headers={"Authorization": f"Bearer {WORKER_API_SECRET}"}, **kw)
+    r.raise_for_status()
+    return r.json()
+
+
+def worker_enabled() -> bool:
+    return bool(WORKER_URL and WORKER_API_SECRET)
+
+
+def notify_queued(entry):
+    """Tell the Worker the headline so /status can show it."""
+    if worker_enabled():
+        _worker("POST", "/api/queued", json={"id": entry["id"], "headline": entry["headline"]})
+
+
+def notify_posted(item_id):
+    if worker_enabled():
+        _worker("POST", "/api/posted", json={"id": item_id})
+
+
 def sync_approvals() -> int:
-    """Read button taps since last run and update the queue. Returns number of changes."""
+    """Apply your ✅/❌ taps to the queue. Returns number of changes."""
+    if worker_enabled():
+        decisions = _worker("GET", "/api/decisions")
+        q = store.queue()
+        changed = 0
+        for e in q:
+            d = decisions.get(e["id"])
+            if d and e["status"] in ("pending", "approved", "rejected") and e["status"] != d:
+                e["status"] = d
+                changed += 1
+        store.save_queue(q)
+        return changed
     if not enabled():
         return 0
     state = store.load("state", {})

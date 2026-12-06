@@ -93,6 +93,7 @@ def cmd_generate(a):
         telegram.send_text(f"📰 {len(made)} नई ख़बरें तैयार — approve करें ✅")
         for e in made:
             telegram.send_preview(e)
+            telegram.notify_queued(e)
         print(f"Sent {len(made)} previews to Telegram")
     else:
         print("Telegram not configured — items saved as pending in data/queue.json")
@@ -115,6 +116,7 @@ def cmd_post(a):
     try:
         post_id = facebook.post_photo(OUTPUT.parent / entry["image"], entry["caption"])
         entry.update(status="posted", fb_post_id=post_id, posted=store.now_ist().isoformat())
+        telegram.notify_posted(entry["id"])
         print(f"Posted: {entry['headline']}  -> {post_id}")
         telegram.send_text(f"✅ Posted on Facebook: {entry['headline']}")
     except Exception as e:

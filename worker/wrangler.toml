@@ -1,0 +1,9 @@
+name = "khabar-ek-nazar-bot"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+workers_dev = true
+
+# KV namespace id is filled in by setup (wrangler kv namespace create KV)
+[[kv_namespaces]]
+binding = "KV"
+id = "f1740dbf575945a087e49b45a32b4bd2"
