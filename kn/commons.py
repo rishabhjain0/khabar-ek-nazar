@@ -33,7 +33,9 @@ Photo search used: {query}
 
 Pick the photo that best and truthfully shows the subject of the news (the actual person, place, team, object or
 event type). Reject: logos, maps, charts, documents, screenshots, drawings, collages, blurry or tiny subjects,
-a different person, anything misleading, violent, or embarrassing for the person shown.
+a different person, anything misleading, violent, or embarrassing for the person shown, and museum objects,
+antiques, old paintings or historical photos unless the news is about that exact object or history.
+A reader should look at it and think "yes, that is what this news is about"; if not, return -1.
 Return ONLY JSON: {{"best": index or -1 if none fits, "why": "few words"}}"""
 
 

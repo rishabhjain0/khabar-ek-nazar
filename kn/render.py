@@ -128,8 +128,15 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
             _chrome(), "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
             "--force-device-scale-factor=1", f"--window-size={W},{H}",
             f"--user-data-dir={Path(tmp) / 'profile'}",
-            f"--screenshot={out_path.resolve()}", html_file.resolve().as_uri(),
+            f"--screenshot={(Path(tmp) / 'shot.png').resolve()}", html_file.resolve().as_uri(),
         ], check=True, capture_output=True, timeout=120)
-    if not out_path.exists():
-        raise RuntimeError(f"Screenshot failed for {out_path.name}")
+        shot = Path(tmp) / "shot.png"
+        if not shot.exists():
+            raise RuntimeError(f"Screenshot failed for {out_path.name}")
+        if out_path.suffix.lower() in (".jpg", ".jpeg"):
+            # JPEG keeps the repo small (~5x smaller than PNG); Facebook re-compresses anyway
+            from PIL import Image
+            Image.open(shot).convert("RGB").save(out_path, "JPEG", quality=90, optimize=True, progressive=True)
+        else:
+            shutil.copyfile(shot, out_path)
     return out_path

@@ -54,7 +54,7 @@ def cmd_generate(a):
     state = store.load("state", {})
     tpl = state.get("next_template", 0)
     folder = OUTPUT / ("dry-run" if a.dry_run else now.strftime("%Y-%m-%d_%H%M"))
-    made, tried = [], []
+    made, tried, errors = [], [], []
     for item in candidates:
         if len(made) >= a.count:
             break
@@ -63,6 +63,7 @@ def cmd_generate(a):
             post = rewrite.rewrite(item)
         except Exception as e:  # one bad story shouldn't stop the batch
             print(f"  rewrite failed, skipping: {item['title'][:60]} ({e})")
+            errors.append(str(e)[:200])
             continue
         if post.get("sensitive"):
             print(f"  skipped ({post.get('_reason', 'sensitive topic')}): {item['title'][:60]}")
@@ -74,6 +75,10 @@ def cmd_generate(a):
         hot = "🔥" if item.get("trending") else ""
         print(f"  {hot}[{entry['category']} score {item.get('score')} {item.get('age_h')}h] "
               f"({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}{warn}")
+
+    if errors and not made and not a.dry_run:
+        # e.g. Gemini key/billing problem or a retired model: tell the owner instead of failing silently
+        telegram.send_text("⚠️ इस बार कोई नई ख़बर नहीं बन पाई — Gemini में दिक्कत:\n" + errors[0])
 
     if a.dry_run:
         print(f"\nDry run: {len(made)} images in {folder} (queue and Telegram untouched)")
@@ -99,7 +104,7 @@ def cmd_generate(a):
 
 def _build(item, post, tpl, folder, now, remember=True):
     """Photo + image + queue entry for one written post."""
-    img = folder / f"{item['id']}.png"
+    img = folder / f"{item['id']}.jpg"
     # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
     bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
                                   folder / f"{item['id']}_photo.jpg", remember=remember)
@@ -110,6 +115,8 @@ def _build(item, post, tpl, folder, now, remember=True):
     else:
         bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
+    if bg and found:
+        bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
