@@ -62,16 +62,34 @@ def _highlight(headline_esc: str, phrase: str) -> str:
     return headline_esc
 
 
+def _is_tall(photo) -> bool:
+    """True when cropping to the wide photo area would cut too much (portrait / square photos)."""
+    if not photo:
+        return False
+    try:
+        from PIL import Image
+        with Image.open(photo) as im:
+            w, h = im.size
+        return w / h < 1.2        # the photo area is 1080x760 (1.42 wide)
+    except Exception:
+        return False
+
+
 def news_card(v):
-    if v["photo"]:
-        visual = f"""<div class="photo" style="background-image:url('{v['photo']}')"></div>
-<div class="shade"></div><div class="symbolic">{v['credit'] or 'प्रतीकात्मक चित्र'}</div>"""
+    label = f"""<div class="shade"></div><div class="symbolic">{v['credit'] or 'प्रतीकात्मक चित्र'}</div>"""
+    if v["photo"] and v["fit"]:   # tall/square photo: show it whole on a blurred, darkened copy (no cut-off heads)
+        visual = f"""<div class="photo" style="overflow:hidden"><div class="blur" style="background-image:url('{v['photo']}')"></div></div>
+<div class="photo whole" style="background-image:url('{v['photo']}')"></div>{label}"""
+    elif v["photo"]:
+        visual = f"""<div class="photo" style="background-image:url('{v['photo']}')"></div>{label}"""
     else:  # no photo: category colour + big icon
         visual = f"""<div class="photo" style="background:radial-gradient(circle at 70% 40%, {v['accent']} 0%, #101010 75%)"></div>
 <div class="bigicon emoji">{v['emoji']}</div>"""
     css = f"""
 body {{ background: #0b0b0b; color: #fff; }}
 .photo {{ position: absolute; top: 0; left: 0; right: 0; height: {PHOTO_H}px; background-size: cover; background-position: center; }}
+.blur {{ position: absolute; inset: -80px; background-size: cover; background-position: center; filter: blur(30px) brightness(.5); }}
+.whole {{ background-size: contain; background-repeat: no-repeat; }}
 .shade {{ position: absolute; top: {PHOTO_H - 260}px; left: 0; right: 0; height: 260px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
 .symbolic {{ position: absolute; top: {PHOTO_H - 56}px; right: 40px; max-width: 760px; font-size: 20px; color: rgba(255,255,255,.75);
             white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
@@ -116,6 +134,7 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
         "credit": esc(f"📷 फ़ाइल फोटो · {post['_photo_credit']}") if post.get("_photo_credit") else "",
         "hsize": _headline_size(post["headline"], big=82, small=58),
         "photo": Path(photo).resolve().as_uri() if photo else "",
+        "fit": _is_tall(photo),
     }
     css, body = TEMPLATES[template_index % len(TEMPLATES)](v)
     page = f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>{_font_css()}{css}</style></head><body>{body}</body></html>"

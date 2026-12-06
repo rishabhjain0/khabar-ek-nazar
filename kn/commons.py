@@ -9,6 +9,7 @@ If anything fails or nothing fits, the caller falls back to our own library (pho
 """
 
 import base64
+import difflib
 import html
 import json
 import re
@@ -30,9 +31,12 @@ _TAG = re.compile(r"<[^>]+>")
 CHECK_PROMPT = """These {n} photos (numbered 0 to {last}, in order) are candidates for a Hindi Facebook news post.
 News headline: {headline}
 Photo search used: {query}
+What each file says it shows (from Wikimedia):
+{captions}
 
 Pick the photo that best and truthfully shows the subject of the news (the actual person, place, team, object or
-event type). Reject: logos, maps, charts, documents, screenshots, drawings, collages, blurry or tiny subjects,
+event type). For a person, the file title/description must name THAT person — never pick a photo of someone else
+(e.g. a teammate) even if it looks similar. Reject: logos, maps, charts, documents, screenshots, drawings, collages, blurry or tiny subjects,
 a different person, anything misleading, violent, or embarrassing for the person shown, and museum objects,
 antiques, old paintings or historical photos unless the news is about that exact object or history.
 A reader should look at it and think "yes, that is what this news is about"; if not, return -1.
@@ -71,6 +75,7 @@ def search(query: str, limit=12) -> list[dict]:
         out.append({
             "title": p["title"], "thumb": info.get("thumburl") or info["url"], "page": info.get("descriptionurl", ""),
             "license": lic, "artist": artist[:60],
+            "about": (p["title"][5:].rsplit(".", 1)[0] + " — " + _meta(info, "ImageDescription"))[:300],
             "attribution": _meta(info, "AttributionRequired").lower() != "false",
         })
     return out
@@ -104,7 +109,9 @@ def _pick(cands: list[dict], headline: str, query: str) -> int:
     parts = []
     for c in cands:
         parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(_small(c["thumb"])).decode()}})
-    parts.append({"text": CHECK_PROMPT.format(n=len(cands), last=len(cands) - 1, headline=headline, query=query)})
+    captions = "\n".join(f"{i}: {c['about']}" for i, c in enumerate(cands))
+    parts.append({"text": CHECK_PROMPT.format(n=len(cands), last=len(cands) - 1, headline=headline, query=query,
+                                              captions=captions)})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
@@ -119,13 +126,25 @@ def credit(c: dict) -> str:
     return f"{c['artist']} / Wikimedia Commons ({c['license']})"
 
 
-def photo_for(query: str, headline: str, dest: Path, remember=True) -> tuple[Path | None, dict | None]:
-    """Returns (downloaded photo, candidate info) or (None, None). Never raises."""
+def _names(person: str, text: str) -> bool:
+    """Does the file title/description name this person? Allows spelling variants (Suryavanshi ~ Sooryavanshi)."""
+    words = re.findall(r"[a-z]+", text.lower())
+    parts = [w for w in re.findall(r"[a-z]+", person.lower()) if len(w) > 2]
+    # every name part (first AND last name) must appear, so "Digangana Suryavanshi" never passes for Vaibhav
+    return bool(parts) and all(any(difflib.SequenceMatcher(None, p, w).ratio() >= 0.8 for w in words) for p in parts)
+
+
+def photo_for(query: str, headline: str, dest: Path, remember=True, person: str = "") -> tuple[Path | None, dict | None]:
+    """Returns (downloaded photo, candidate info) or (None, None). Never raises.
+    person: if the photo should show a specific person, only files that name that person are allowed."""
     query = (query or "").strip()
     if not query or not GEMINI_API_KEY:
         return None, None
     try:
-        cands = search(query)[:4]
+        cands = search(query)
+        if person:
+            cands = [c for c in cands if _names(person, c["about"])]
+        cands = cands[:4]
         if not cands:
             return None, None
         best = _pick(cands, headline, query)

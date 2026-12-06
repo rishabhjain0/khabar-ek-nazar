@@ -80,13 +80,14 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 8. photo_search — Wikimedia Commons पर असली फोटो ढूँढने के लिए 1-4 शब्द, ENGLISH में: ख़बर का मुख्य व्यक्ति, जगह,
    टीम, संस्था की इमारत या चीज़ (जैसे "Virat Kohli", "Dal Lake Srinagar snow", "ISRO PSLV launch", "Taj Mahal",
    "Indian Railways Vande Bharat")। आम विषय हो (दाम, नियम, टिप्स) जिसकी कोई ख़ास फोटो नहीं बनती, तो ""।
+   photo_person — अगर फोटो किसी ख़ास व्यक्ति की होनी चाहिए तो उसका पूरा नाम ENGLISH में (जैसे "Vaibhav Suryavanshi"), वरना ""।
 9. first_comment — पोस्ट होते ही पेज ख़ुद पहला कमेंट करेगा: 1-2 छोटी पंक्तियाँ, शुरुआत "📌" से।
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
    एक आसान सवाल। कोई लिंक, हैशटैग या "Follow करें" नहीं। नई बात न हो तो सिर्फ़ एक सवाल।
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "first_comment": ""}}"""
+{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -270,7 +271,7 @@ def rewrite(item, tip=False) -> dict:
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
-        for k in ("photo_search", "location", "first_comment"):                # the fix call sometimes drops extra fields
+        for k in ("photo_search", "photo_person", "location", "first_comment"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]

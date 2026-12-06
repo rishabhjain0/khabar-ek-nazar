@@ -107,7 +107,8 @@ def _build(item, post, tpl, folder, now, remember=True):
     img = folder / f"{item['id']}.jpg"
     # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
     bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
-                                  folder / f"{item['id']}_photo.jpg", remember=remember)
+                                  folder / f"{item['id']}_photo.jpg", remember=remember,
+                                  person=post.get("photo_person", ""))
     if bg:
         post["_photo_credit"] = commons.credit(found)
         post["_calls"] = post.get("_calls", 0) + 1
