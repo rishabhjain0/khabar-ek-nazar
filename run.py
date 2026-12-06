@@ -115,7 +115,8 @@ def _build(item, post, tpl, folder, now, remember=True):
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
             "category": item["category"], "headline": post["headline"],
             "gemini_calls": post.get("_calls", 0), "photo": bg_src,
-            "warnings": post.get("_problems", []), **({"tip": item["tip"]} if item.get("tip") else {})}
+            "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
+            **({"tip": item["tip"]} if item.get("tip") else {})}
 
 
 def cmd_tips(a):
@@ -205,6 +206,12 @@ def _publish(entry, now, dry_run):
         post_id = facebook.post_photo(OUTPUT.parent / entry["image"], entry["caption"])
         store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat())
         telegram.notify_posted(entry["id"], entry["headline"])
+        if entry.get("first_comment"):
+            try:   # a failed comment never undoes the post
+                facebook.comment(post_id, entry["first_comment"])
+                store.log_post(entry["id"], commented=True)
+            except Exception as e:
+                print(f"  first comment failed: {e}")
         telegram.mark_preview(entry, "📤 Facebook पर पोस्ट हो गई")
         print(f"Posted: {entry['headline']}  -> {post_id}")
         telegram.send_text(f"✅ Posted on Facebook: {entry['headline']}")

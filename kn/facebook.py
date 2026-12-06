@@ -30,3 +30,11 @@ def post_photo(image_path, caption) -> str:
         raise RuntimeError(f"Facebook post failed ({r.status_code}): {r.text}")
     data = r.json()
     return data.get("post_id") or data.get("id")
+
+
+def comment(post_id, text) -> str:
+    """The page comments on its own post (needs pages_manage_engagement)."""
+    r = requests.post(f"{_base()}{post_id}/comments", data={"message": text, "access_token": FB_PAGE_TOKEN}, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"Facebook comment failed ({r.status_code}): {r.text[:300]}")
+    return r.json().get("id", "")
