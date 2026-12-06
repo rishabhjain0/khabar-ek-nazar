@@ -65,7 +65,7 @@ def _highlight(headline_esc: str, phrase: str) -> str:
 def news_card(v):
     if v["photo"]:
         visual = f"""<div class="photo" style="background-image:url('{v['photo']}')"></div>
-<div class="shade"></div><div class="symbolic">प्रतीकात्मक चित्र</div>"""
+<div class="shade"></div><div class="symbolic">{v['credit'] or 'प्रतीकात्मक चित्र'}</div>"""
     else:  # no photo: category colour + big icon
         visual = f"""<div class="photo" style="background:radial-gradient(circle at 70% 40%, {v['accent']} 0%, #101010 75%)"></div>
 <div class="bigicon emoji">{v['emoji']}</div>"""
@@ -73,7 +73,8 @@ def news_card(v):
 body {{ background: #0b0b0b; color: #fff; }}
 .photo {{ position: absolute; top: 0; left: 0; right: 0; height: {PHOTO_H}px; background-size: cover; background-position: center; }}
 .shade {{ position: absolute; top: {PHOTO_H - 260}px; left: 0; right: 0; height: 260px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
-.symbolic {{ position: absolute; top: {PHOTO_H - 56}px; right: 40px; font-size: 22px; color: rgba(255,255,255,.75); }}
+.symbolic {{ position: absolute; top: {PHOTO_H - 56}px; right: 40px; max-width: 760px; font-size: 20px; color: rgba(255,255,255,.75);
+            white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .bigicon {{ position: absolute; top: 170px; width: 100%; text-align: center; font-size: 300px; opacity: .9; }}
 .logo {{ position: absolute; top: 40px; left: 40px; display: flex; align-items: stretch; border-radius: 10px; overflow: hidden;
         box-shadow: 0 6px 24px rgba(0,0,0,.35); }}
@@ -112,6 +113,7 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
         "accent": accent, "headline": _highlight(esc(post["headline"]), post.get("highlight", "")),
         "subline": esc(post.get("subline", "")), "source": esc(item["source"]),
         "location": esc(post.get("location", "")),
+        "credit": esc(f"📷 फ़ाइल फोटो · {post['_photo_credit']}") if post.get("_photo_credit") else "",
         "hsize": _headline_size(post["headline"], big=82, small=58),
         "photo": Path(photo).resolve().as_uri() if photo else "",
     }

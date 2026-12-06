@@ -64,10 +64,13 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 7. location — ख़बर कहाँ की है, तथ्यों के "location" से (या दावे में लिखी जगह से): "शहर, राज्य" (जैसे "इंदौर, मध्य प्रदेश"),
    राज्य-भर की ख़बर हो तो राज्य, पूरे देश पर लागू हो (दाम, नियम, मौसम) तो "भारत", विदेश की हो तो देश का नाम। अधिकतम 4 शब्द।
    ख़बर किसी जगह की न हो (फ़िल्म कमाई, इंटरव्यू, राय, गैजेट, ऐप, रिकॉर्ड) या जगह पता न हो तो "" ।
+8. photo_search — Wikimedia Commons पर असली फोटो ढूँढने के लिए 1-4 शब्द, ENGLISH में: ख़बर का मुख्य व्यक्ति, जगह,
+   टीम, संस्था की इमारत या चीज़ (जैसे "Virat Kohli", "Dal Lake Srinagar snow", "ISRO PSLV launch", "Taj Mahal",
+   "Indian Railways Vande Bharat")। आम विषय हो (दाम, नियम, टिप्स) जिसकी कोई ख़ास फोटो नहीं बनती, तो ""।
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": ""}}"""
+{{"headline": "", "highlight": "", "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -191,12 +194,15 @@ def rewrite(item, tip=False) -> dict:
                                            topics=prompt_list(), caution=caution)))  # call 2
     calls = 2
     problems = check(post)
+    first = post
     if problems:                                             # call 3 (only when needed)
         post = _json(_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in problems),
                                              previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
+        for k in ("photo_search", "location"):                # the fix call sometimes drops extra fields
+            post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t for t in tags if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
@@ -221,6 +227,7 @@ def build_caption(item, post) -> str:
         post.get("description", "").strip(),
         "",
         f"स्रोत: {item['source']}",
+        *([f"📷 फ़ाइल फोटो: {post['_photo_credit']}"] if post.get("_photo_credit") else []),
         "",
         "ऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔",
         "",

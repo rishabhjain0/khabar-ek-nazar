@@ -14,7 +14,7 @@ import argparse
 import sys
 from datetime import datetime, timedelta
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons
 from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -100,7 +100,15 @@ def cmd_generate(a):
 def _build(item, post, tpl, folder, now, remember=True):
     """Photo + image + queue entry for one written post."""
     img = folder / f"{item['id']}.png"
-    bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
+    # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
+    bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
+                                  folder / f"{item['id']}_photo.jpg", remember=remember)
+    if bg:
+        post["_photo_credit"] = commons.credit(found)
+        post["_calls"] = post.get("_calls", 0) + 1
+        bg_src = f"commons: {found['title'][5:60]}"
+    else:
+        bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
