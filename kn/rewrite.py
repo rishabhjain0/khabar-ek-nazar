@@ -17,28 +17,27 @@ from .topics import TOPICS, prompt_list
 USE_GROUNDING = os.environ.get("GEMINI_GROUNDING", "1") != "0"
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
-RESEARCH_PROMPT = """You are a careful news researcher for a Hindi news page.
-Find this exact news story using Google Search and collect the facts. Use only what reliable reports say.
+# Plain text on purpose: when asked for JSON, Gemini 3.x Flash-Lite skips Google Search and answers from memory
+# (measured: 0 of 6 stories searched with JSON, 5 of 5 with this format).
+RESEARCH_PROMPT = """Search Google for this Hindi news story and report the verified facts from reliable news reports.
 
 Headline: {title}
 RSS summary: {summary}
 Publisher: {source}
 
-Return ONLY a JSON object (no markdown):
-{{
-  "found": true/false (did you find reports of this exact story?),
-  "what_happened": "2-3 sentences, plain facts",
-  "key_facts": ["4-6 short facts: numbers, names of organisations/places, dates, prices"],
-  "why_it_matters": "1-2 sentences: what it means for ordinary Indian families/readers",
-  "what_next": "what happens next / date to watch, or empty",
-  "location": "where it happened, in Hindi: 'शहर, राज्य' for one Indian place (e.g. 'जयपुर, राजस्थान'), the state for a state-wide story, 'भारत' only for something that applies across India (prices, rules, nationwide weather), the country for abroad (e.g. 'अमेरिका'); EMPTY when the story has no real place (film collections, interviews, opinions, gadgets, apps, records)",
-  "sensitive": true/false (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour),
-  "confidence": "high/medium/low",
-  "main_source": "name of the most reliable publisher that reported it (e.g. 'Dainik Bhaskar', 'PIB', 'BBC Hindi'), or empty",
-  "verdict": "confirmed (reliable reports confirm it) / plausible (no reliable report found, but nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)",
-  "verdict_reason": "one short Hindi sentence explaining the verdict"
-}}
-Write the values in simple Hindi (Devanagari). Do not invent anything not found in reports."""
+Write the report in simple Hindi (Devanagari), using only what the reports say (never from memory —
+numbers and prices change daily). Use exactly these labels, one per line:
+WHAT_HAPPENED: 2-3 sentences
+KEY_FACTS: 4-6 short facts separated by " | " (numbers, names of organisations/places, dates, prices)
+WHY_IT_MATTERS: 1-2 sentences for ordinary Indian families
+WHAT_NEXT: what happens next / date to watch, or -
+LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
+MAIN_SOURCE: the most reliable publisher that reported it, or -
+FOUND: yes / no  (did you find reports of this exact story?)
+SENSITIVE: yes / no  (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour)
+CONFIDENCE: high / medium / low
+VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
+VERDICT_REASON: one short Hindi sentence"""
 
 WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पेज के मुख्य संपादक हो। पेज आम भारतीय परिवारों के लिए सरल हिंदी में ख़बरें देता है।
 काम: नीचे दिए गए तथ्यों से एक पोस्ट लिखो। केवल इन्हीं तथ्यों का उपयोग करो — कोई नई संख्या, नाम, तारीख़ या दावा मत जोड़ो।
@@ -101,7 +100,7 @@ class GeminiError(RuntimeError):
     pass
 
 
-def _call(prompt: str, grounding=False, json_mode=True) -> str:
+def _call(prompt: str, grounding=False, json_mode=True, meta=None) -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
     if grounding:
         body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
@@ -110,7 +109,10 @@ def _call(prompt: str, grounding=False, json_mode=True) -> str:
     r = requests.post(API.format(GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
-    parts = r.json()["candidates"][0]["content"].get("parts", [])
+    j = r.json()
+    if meta is not None:   # how many Google searches Gemini actually ran
+        meta["searches"] = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or [])
+    parts = j["candidates"][0]["content"].get("parts", [])
     return "".join(p.get("text", "") for p in parts)
 
 
@@ -122,14 +124,43 @@ def _json(text: str) -> dict:
     return json.loads(m.group(0))
 
 
+def _parse_report(text: str) -> dict:
+    """LABEL: value lines -> the facts dict the writer uses."""
+    f = {}
+    for m in re.finditer(r"^[\s*#-]*([A-Z_]{3,})[\s*]*:[\s*]*(.+?)[\s*]*$", text, re.M):
+        f.setdefault(m.group(1), m.group(2).strip())
+    val = lambda k: "" if f.get(k, "-").strip() in ("-", "") else f[k].strip()
+    yes = lambda k: f.get(k, "").lower().startswith(("yes", "हाँ", "हां"))
+    verdict = f.get("VERDICT", "").lower().split()[0] if f.get("VERDICT") else ""
+    return {
+        "found": yes("FOUND") if "FOUND" in f else True,
+        "what_happened": val("WHAT_HAPPENED"),
+        "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
+        "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
+        "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
+        "sensitive": yes("SENSITIVE"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
+        "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
+    }
+
+
 def research(item) -> dict:
+    """Call 1: Google-search the story. Retries once if Gemini answered without searching."""
     prompt = RESEARCH_PROMPT.format(**item)
     if USE_GROUNDING:
         try:
-            return _json(_call(prompt, grounding=True))
+            for attempt in range(2):
+                meta = {}
+                text = _call(prompt if attempt == 0 else
+                             "You did not search last time. Use the Google Search tool first.\n\n" + prompt,
+                             grounding=True, meta=meta)
+                if meta["searches"]:
+                    return {**_parse_report(text), "_searched": meta["searches"]}
+                print("    Gemini answered without searching — asking again")
+            return {**_parse_report(text), "_searched": 0}
         except GeminiError as e:
             print(f"    grounding unavailable, using RSS text only ({str(e)[:80]})")
-    return _json(_call(prompt + "\n(Search is unavailable: use only the headline and summary above.)"))
+    text = _call(prompt + "\n(Search is unavailable: use only the headline and summary above.)", json_mode=False)
+    return {**_parse_report(text), "_searched": 0}
 
 
 def check(post: dict) -> list[str]:
@@ -174,7 +205,11 @@ def rewrite(item, tip=False) -> dict:
     verdict = facts.get("verdict") or ("confirmed" if facts.get("found") else "plausible")
     if verdict not in VERDICT_LABEL:
         verdict = "plausible"
+    if not facts.get("_searched") and verdict == "confirmed":
+        verdict = "plausible"            # nothing was checked against news reports
     if not tip:
+        if USE_GROUNDING and not facts.get("_searched"):
+            return {"sensitive": True, "_reason": "Google search not used, facts unverified", "_calls": 1}
         if facts.get("sensitive"):
             return {"sensitive": True, "_calls": 1}
         if not facts.get("found", True) and facts.get("confidence") == "low":
