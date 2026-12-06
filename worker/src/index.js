@@ -86,12 +86,14 @@ async function snapshot(env) {
   const stale = Date.now() - EXPIRE_HOURS * 3600 * 1000;
   const all = await Promise.all(Object.keys(dec)
     .filter((id) => dec[id].decision === "approved" && !doneIds.has(id))
-    .map(async (id) => ({ id, headline: await headline(id), now: !!dec[id].now,
+    .map(async (id) => ({ id, headline: await headline(id), now: !!dec[id].now, pri: dec[id].pri || 0,
                           created: items[id]?.created || dec[id].at || 0 })));
-  // same order as run.py: 🚀 items go immediately; then freshest approved first; stale auto-news is skipped
+  // same order as run.py: 🚀 items go immediately; then ⏫ "first" items (last tapped first);
+  // then freshest approved first; stale auto-news (not ⏫) is skipped
+  const keep = (r) => isTip(r.id) || r.pri || r.created > stale;
   const postingNow = all.filter((r) => r.now);
-  const approved = all.filter((r) => !r.now && (isTip(r.id) || r.created > stale)).sort((a, b) => b.created - a.created);
-  const expiring = all.filter((r) => !r.now && !isTip(r.id) && r.created <= stale);
+  const approved = all.filter((r) => !r.now && keep(r)).sort((a, b) => (b.pri - a.pri) || (b.created - a.created));
+  const expiring = all.filter((r) => !r.now && !keep(r));
   const pending = Object.keys(items).filter((id) => !dec[id] && !doneIds.has(id))
     .map((id) => ({ id, headline: items[id].headline, created: items[id].created || 0 })).sort(byCreated);
   const rejected = Object.keys(dec).filter((id) => dec[id].decision === "rejected" && items[id])
@@ -175,6 +177,7 @@ const HELP = [
   "• कोई भी ख़बर text या screenshot में भेजें — मैं जाँच कर पोस्ट बनाऊँगा",
   "• कुछ भी पूछें, जैसे: \"अगली पोस्ट कब है?\" \"आज कितनी पोस्ट गईं?\"",
   "",
+  "/queue — सारी ख़बरें क्रम में: 🚀 अभी पोस्ट, ⏫ सबसे पहले, ✅/❌",
   "/next — अगली पोस्ट कब और कौन-सी",
   "/schedule — पूरा दिन का schedule",
   "/status — गिनती + approved लाइन",
@@ -198,7 +201,7 @@ from its own library), sending previews here. The owner taps ✅/❌ or 🚀 Pos
 10 times a day (post slots) the FRESHEST approved post goes to Facebook; if none is approved the slot is skipped.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
-the owner approves it, it is posted immediately. GitHub may start scheduled jobs 5-20 minutes late. Commands: /next /schedule /status /pending /today.
+the owner approves it, it is posted immediately. GitHub may start scheduled jobs 5-20 minutes late. Commands: /queue (list in posting order with 🚀 post now / ⏫ move to front / ✅ / ❌ buttons) /next /schedule /status /today.
 
 Live data (IST):
 {data}
@@ -272,45 +275,107 @@ function keyboard(id, decision, now) {
   if (now) return { inline_keyboard: [[{ text: "🚀 Posting now — ~1-2 min", callback_data: "x" }]] };
   if (decision === "approved") {
     return { inline_keyboard: [[{ text: LABEL.approved, callback_data: "x" }],
-      [{ text: "🚀 Post now", callback_data: `p:${id}` }, { text: "↩️ Change to ❌", callback_data: `r:${id}` }]] };
+      [{ text: "🚀 Post now", callback_data: `p:${id}` }, { text: "⏫ सबसे पहले", callback_data: `u:${id}` },
+       { text: "↩️ ❌", callback_data: `r:${id}` }]] };
   }
   return { inline_keyboard: [[{ text: LABEL.rejected, callback_data: "x" }],
     [{ text: "↩️ Change to ✅", callback_data: `a:${id}` }]] };
+}
+
+// /queue: one message with everything waiting, in posting order, with buttons per item.
+// Button data "q:<action>:<id>" so the list re-draws itself after each tap.
+const short = (t, n = 60) => (t && t.length > n ? t.slice(0, n - 1) + "…" : t || "");
+
+function queueView(s) {
+  const lines = [];
+  const kb = [];
+  let n = 0;
+  if (s.postingNow.length) {
+    lines.push("🚀 अभी पोस्ट हो रही:", ...s.postingNow.map((r) => `• ${short(r.headline)}`), "");
+  }
+  if (s.approved.length) {
+    lines.push(`📋 Approved — इसी क्रम में जाएँगी (अगली: ${nextSlot(POST_SLOTS)}):`);
+    for (const r of s.approved.slice(0, 10)) {
+      n++;
+      lines.push(`${n}. ${r.pri ? "⏫ " : ""}${short(r.headline)}`);
+      kb.push([{ text: `🚀 ${n} अभी`, callback_data: `q:p:${r.id}` },
+               { text: `⏫ ${n} सबसे पहले`, callback_data: `q:u:${r.id}` },
+               { text: `❌ ${n}`, callback_data: `q:r:${r.id}` }]);
+    }
+  } else {
+    lines.push("📋 कोई approved पोस्ट नहीं — अगला slot खाली जाएगा।");
+  }
+  if (s.pending.length) {
+    lines.push("", "⏳ आपके फ़ैसले का इंतज़ार:");
+    for (const r of s.pending.slice(-8).reverse()) {   // newest first
+      n++;
+      lines.push(`${n}. ${short(r.headline)}`);
+      kb.push([{ text: `✅ ${n}`, callback_data: `q:a:${r.id}` },
+               { text: `🚀 ${n} अभी`, callback_data: `q:p:${r.id}` },
+               { text: `❌ ${n}`, callback_data: `q:r:${r.id}` }]);
+    }
+  }
+  if (s.expiring.length) {
+    lines.push("", `⌛ ${EXPIRE_HOURS} घंटे से पुरानी — skip होंगी (⏫ या 🚀 से बचाएँ):`);
+    for (const r of s.expiring.slice(0, 5)) {
+      n++;
+      lines.push(`${n}. ${short(r.headline)}`);
+      kb.push([{ text: `🚀 ${n} अभी`, callback_data: `q:p:${r.id}` },
+               { text: `⏫ ${n} सबसे पहले`, callback_data: `q:u:${r.id}` },
+               { text: `❌ ${n}`, callback_data: `q:r:${r.id}` }]);
+    }
+  }
+  lines.push("", "🚀 = 1-2 मिनट में पोस्ट · ⏫ = अगले slot में सबसे पहले");
+  kb.push([{ text: "🔄 Refresh", callback_data: "q:x:0" }]);
+  return { text: lines.join("\n"), reply_markup: { inline_keyboard: kb } };
 }
 
 async function onCallback(env, cb) {
   if (String(cb.from.id) !== String(env.TELEGRAM_CHAT_ID)) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Not allowed" });
   }
-  const [action, id] = (cb.data || "").split(":");
-  if (!id || !["a", "r", "p"].includes(action)) {
+  const parts = (cb.data || "").split(":");
+  const fromList = parts[0] === "q";
+  const [action, id] = fromList ? parts.slice(1) : parts;
+  const redraw = async () => {
+    const v = queueView(await snapshot(env));
+    return tg(env, "editMessageText", { chat_id: cb.message.chat.id, message_id: cb.message.message_id, ...v });
+  };
+  if (fromList && action === "x") {
+    await redraw();
+    return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "🔄 Updated" });
+  }
+  if (!id || !["a", "r", "p", "u"].includes(action)) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
   }
   const prev = await env.KV.getWithMetadata(`posted:${id}`);
   let retry = false;
   if (prev.value) {
     if ((prev.metadata?.status || "posted") === "posted") {
-      return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Already posted on Facebook" });
+      await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Already posted on Facebook" });
+      return fromList ? redraw() : null;
     }
     await env.KV.delete(`posted:${id}`);   // failed / expired: tapping again retries
     retry = true;
   }
+  const old = JSON.parse((await env.KV.get(`decision:${id}`)) || "{}");
   const decision = action === "r" ? "rejected" : "approved";
   // 🚀, your own news (tips) and retries post immediately; normal news waits for its slot
-  const now = decision === "approved" && (action === "p" || isTip(id) || retry);
-  const meta = { decision, at: Date.now(), now };
+  const now = decision === "approved" && (action === "p" || (action === "a" && (isTip(id) || retry)));
+  // ⏫ puts it first in line (the latest ⏫ wins); an earlier ⏫ is kept when re-approving
+  const pri = decision === "approved" ? (action === "u" ? Date.now() : old.pri || 0) : 0;
+  const meta = { decision, at: Date.now(), now, pri };
   await env.KV.put(`decision:${id}`, JSON.stringify(meta), { expirationTtl: DAY * 14, metadata: meta });
-  let note = LABEL[decision];
+  let note = action === "u" ? "⏫ अगले slot में सबसे पहले जाएगी" : LABEL[decision];
   if (now) {
     const started = await startWorkflow(env, "post.yml", { mode: "now" });
     note = started ? "🚀 Posting now — ~1-2 min" : "✅ Approved — will post at next slot (instant start failed)";
   }
-  await Promise.all([
-    tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note }),
-    tg(env, "editMessageReplyMarkup", {
-      chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: keyboard(id, decision, now),
-    }),
-  ]);
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note });
+  if (fromList) return redraw();
+  return tg(env, "editMessageReplyMarkup", {
+    chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: keyboard(id, decision, now),
+  });
 }
 
 // ---------- news tips ----------
@@ -357,16 +422,12 @@ async function onMessage(env, msg) {
     const rest = text.slice(text.split(/\s/)[0].length).trim();
     if (cmd === "/ask") return rest ? onQuestion(env, msg, rest, false) : say(env, chat, "/ask के बाद सवाल लिखें");
     if (cmd === "/news") return onNewsTip(env, msg, rest);
-    if (["/next", "/schedule", "/status", "/pending", "/today"].includes(cmd)) {
+    if (["/next", "/schedule", "/status", "/pending", "/today", "/queue"].includes(cmd)) {
       const s = await snapshot(env);
       if (cmd === "/next") return say(env, chat, nextText(s));
       if (cmd === "/schedule") return say(env, chat, scheduleText(s));
       if (cmd === "/status") return say(env, chat, statusText(s));
-      if (cmd === "/pending") {
-        return say(env, chat, s.pending.length
-          ? `⏳ ${s.pending.length} previews पर आपका ✅/❌ बाकी:\n${numbered(s.pending, 15)}\n\n(ऊपर chat में preview ढूँढकर दबाएँ)`
-          : "✅ सब previews पर फ़ैसला हो चुका है।");
-      }
+      if (cmd === "/queue" || cmd === "/pending") return tg(env, "sendMessage", { chat_id: chat, ...queueView(s) });
       return say(env, chat, s.postedToday.length
         ? `📤 आज ${s.postedToday.length} पोस्ट गईं:\n` + s.postedToday.slice().reverse()
           .map((p) => `${istTime(p.at)} — ${p.headline || p.id}`).join("\n")
@@ -440,5 +501,22 @@ export default {
       }
     }
     return new Response("Khabar Ek Nazar bot", { status: 200 });
+  },
+
+  // the clock (wrangler.toml [triggers]): start whichever GitHub job is due at this IST time
+  async scheduled(event, env, ctx) {
+    // cron fires at :00/:30 UTC (= :30/:00 IST); round to the nearest half hour in case it is a few seconds off
+    const half = 30 * 60 * 1000;
+    const t = istTime(Math.round(event.scheduledTime / half) * half);   // "HH:MM" IST
+    const jobs = [];
+    if (POST_SLOTS.includes(t)) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
+    if (NEWS_SLOTS.includes(t)) jobs.push(startWorkflow(env, "generate.yml"));
+    // safety net: a news tip still waiting 10+ minutes (its instant start failed)
+    const waiting = await env.KV.list({ prefix: "request:" });
+    if (waiting.keys.length) {
+      const reqs = await Promise.all(waiting.keys.map((k) => env.KV.get(k.name, "json")));
+      if (reqs.some((r) => r && Date.now() - r.at > 10 * 60 * 1000)) jobs.push(startWorkflow(env, "custom.yml"));
+    }
+    ctx.waitUntil(Promise.all(jobs));
   },
 };

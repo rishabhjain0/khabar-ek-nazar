@@ -7,3 +7,8 @@ workers_dev = true
 [[kv_namespaces]]
 binding = "KV"
 id = "f1740dbf575945a087e49b45a32b4bd2"
+
+# The clock: every 30 minutes the Worker starts the GitHub jobs that are due (post slots, news batches,
+# leftover tips). Cloudflare cron fires on time; GitHub's own schedule is often late or skipped.
+[triggers]
+crons = ["0,30 * * * *"]

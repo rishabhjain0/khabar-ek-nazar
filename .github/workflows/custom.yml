@@ -1,11 +1,9 @@
 name: News tips from Telegram
 
 # Started instantly by the Cloudflare Worker when you send news to the bot.
-# Also runs every 2 hours as a safety net in case a start was missed.
+# The Worker clock also restarts it if a tip waits more than 10 minutes.
 on:
   workflow_dispatch: {}
-  schedule:
-    - cron: "45 */2 * * *"
 
 concurrency:
   group: khabar-state

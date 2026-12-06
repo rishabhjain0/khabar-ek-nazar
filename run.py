@@ -161,7 +161,7 @@ def cmd_post(a):
     now = store.now_ist()
     approved = [e for e in q if e["status"] == "approved"]
 
-    stale = [e for e in approved if e["id"] not in now_ids and not e.get("tip")
+    stale = [e for e in approved if e["id"] not in now_ids and not e.get("tip") and not e.get("_pri")
              and _age_hours(e, now) > EXPIRE_APPROVED_HOURS]
     for e in stale:
         if a.dry_run:
@@ -179,7 +179,8 @@ def cmd_post(a):
     todo = list(urgent)
     if not urgent and not a.now_only:
         regular = [e for e in approved if e not in stale]
-        regular.sort(key=lambda e: e["created"], reverse=True)   # freshest first
+        # ⏫ "post first" items (latest tap first), then freshest first — same order as the bot's /queue
+        regular.sort(key=lambda e: (e.get("_pri", 0), e["created"]), reverse=True)
         todo = regular[:1]
     if not todo:
         print("Nothing to post.")

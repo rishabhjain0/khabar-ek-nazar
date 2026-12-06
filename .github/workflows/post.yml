@@ -1,17 +1,7 @@
 name: Post to Facebook
 
+# Started by the Cloudflare Worker: at each post slot (mode=slot) and on 🚀 / approved tips (mode=now).
 on:
-  schedule:
-    - cron: "0 2 * * *"     # 08:00 IST
-    - cron: "30 3 * * *"    # 09:30 IST
-    - cron: "0 5 * * *"     # 11:00 IST
-    - cron: "30 6 * * *"    # 12:30 IST
-    - cron: "0 8 * * *"     # 14:00 IST
-    - cron: "30 9 * * *"    # 15:30 IST
-    - cron: "0 11 * * *"    # 17:00 IST
-    - cron: "30 12 * * *"   # 18:30 IST
-    - cron: "0 14 * * *"    # 20:00 IST
-    - cron: "30 15 * * *"   # 21:30 IST
   workflow_dispatch:
     inputs:
       mode:

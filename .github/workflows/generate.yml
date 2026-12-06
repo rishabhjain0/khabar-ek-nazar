@@ -1,8 +1,7 @@
 name: Generate news posts
 
+# Started by the Cloudflare Worker clock every 2 hours, 06:30-20:30 IST (2 most trending stories each run).
 on:
-  schedule:
-    - cron: "0 1-15/2 * * *"  # every 2 hours, 06:30-20:30 IST — 2 most trending stories each run
   workflow_dispatch: {}     # "Run workflow" button for manual tests
 
 concurrency:
