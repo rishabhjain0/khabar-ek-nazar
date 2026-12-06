@@ -32,7 +32,8 @@ Return ONLY a JSON object (no markdown):
   "why_it_matters": "1-2 sentences: what it means for ordinary Indian families/readers",
   "what_next": "what happens next / date to watch, or empty",
   "sensitive": true/false (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour),
-  "confidence": "high/medium/low"
+  "confidence": "high/medium/low",
+  "main_source": "name of the most reliable publisher that reported it (e.g. 'Dainik Bhaskar', 'PIB', 'BBC Hindi'), or empty"
 }}
 Write the values in simple Hindi (Devanagari). Do not invent anything not found in reports."""
 
@@ -140,13 +141,18 @@ def _fallback(item):
     }
 
 
-def rewrite(item) -> dict:
+def rewrite(item, strict=False) -> dict:
+    """strict=True (news tips from the user): the story MUST be confirmed by reliable reports."""
     if not GEMINI_API_KEY:
         return _fallback(item)
 
     facts = research(item)                                   # call 1
+    if strict and (not facts.get("found") or facts.get("confidence") == "low"):
+        return {"unverified": True, "_facts": facts, "_calls": 1}
     if facts.get("sensitive"):
         return {"sensitive": True, "_calls": 1}
+    if not item.get("source") and facts.get("main_source"):
+        item["source"] = facts["main_source"]
     if not facts.get("found", True) and facts.get("confidence") == "low":
         return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
 

@@ -5,6 +5,7 @@ Commands:
   python run.py generate --dry-run   Fetch news + make images into output/, don't send/post anything
   python run.py generate             Same, then add to queue and send previews to Telegram for approval
   python run.py post                 Read Telegram approvals, post the oldest approved item to Facebook
+  python run.py tips                 Turn news you sent to the bot (text/screenshot) into verified previews
   python run.py status               Show the queue
   python run.py check                Check that Gemini / Telegram / Facebook keys work (free calls)
 """
@@ -13,7 +14,7 @@ import argparse
 import sys
 from datetime import timedelta
 
-from kn import store, news, rewrite, render, telegram, facebook, photos
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips
 from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL
 
 sys.stdout.reconfigure(encoding="utf-8")
@@ -63,20 +64,11 @@ def cmd_generate(a):
         if post.get("sensitive"):
             print(f"  skipped ({post.get('_reason', 'sensitive topic')}): {item['title'][:60]}")
             continue
-        img = folder / f"{item['id']}.png"
-        bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"],
-                                      remember=not a.dry_run)
-        render.render(item, post, tpl, img, date_hi(now), photo=bg)
-        entry = {"id": item["id"], "status": "pending", "created": now.isoformat(),
-                 "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
-                 "caption": rewrite.build_caption(item, post), "source_link": item["link"],
-                 "category": item["category"], "headline": post["headline"],
-                 "gemini_calls": post.get("_calls", 0), "photo": bg_src,
-                 "warnings": post.get("_problems", [])}
+        entry = _build(item, post, tpl, folder, now, remember=not a.dry_run)
         tpl += 1
         made.append(entry)
         warn = f"  ⚠ {'; '.join(entry['warnings'])}" if entry["warnings"] else ""
-        print(f"  [{entry['category']}] ({entry['gemini_calls']} calls, photo: {bg_src})  {post['headline']}{warn}")
+        print(f"  [{entry['category']}] ({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}{warn}")
 
     if a.dry_run:
         print(f"\nDry run: {len(made)} images in {folder} (queue and Telegram untouched)")
@@ -98,6 +90,62 @@ def cmd_generate(a):
     else:
         print("Telegram not configured — items saved as pending in data/queue.json")
     _cleanup()
+
+
+def _build(item, post, tpl, folder, now, remember=True):
+    """Photo + image + queue entry for one written post."""
+    img = folder / f"{item['id']}.png"
+    bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
+    render.render(item, post, tpl, img, date_hi(now), photo=bg)
+    return {"id": item["id"], "status": "pending", "created": now.isoformat(),
+            "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
+            "caption": rewrite.build_caption(item, post), "source_link": item["link"],
+            "category": item["category"], "headline": post["headline"],
+            "gemini_calls": post.get("_calls", 0), "photo": bg_src,
+            "warnings": post.get("_problems", []), **({"tip": item["tip"]} if item.get("tip") else {})}
+
+
+def cmd_tips(a):
+    """News you sent to the bot (text/screenshot): verify -> post -> preview for approval."""
+    reqs = tips.fetch_requests()
+    print(f"{len(reqs)} news tip(s) waiting")
+    if not reqs:
+        return
+    now = store.now_ist()
+    state = store.load("state", {})
+    tpl = state.get("next_template", 0)
+    folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+    q = store.queue()
+    for req in sorted(reqs, key=lambda r: r["at"]):
+        reply = None
+        try:
+            claim = tips.extract(req)
+            if not claim.get("is_news"):
+                reply = f"🤔 इसमें कोई ख़बर नहीं मिली। {claim.get('reason', '')}"
+            else:
+                item = tips.to_item(req, claim)
+                post = rewrite.rewrite(item, strict=True)
+                if post.get("unverified"):
+                    reply = ("⚠️ इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हो सकी, इसलिए पोस्ट नहीं बनाई।\n"
+                             f"ख़बर: {item['title']}")
+                elif post.get("sensitive"):
+                    reply = "🚫 यह विषय (राजनीति/अपराध/धर्म/हादसा आदि) पेज की नीति के बाहर है, इसलिए पोस्ट नहीं बनाई।"
+                else:
+                    entry = _build(item, post, tpl, folder, now)
+                    tpl += 1
+                    q.append(entry)
+                    store.save_queue(q)
+                    telegram.send_preview(entry)
+                    telegram.notify_queued(entry)
+                    print(f"  tip {req['id']} -> {entry['headline']}")
+        except Exception as e:
+            reply = f"⚠️ पोस्ट बनाने में दिक्कत आई: {str(e)[:200]}"
+        if reply:
+            print(f"  tip {req['id']}: {reply}")
+            telegram.send_text(reply)
+        tips.done(req["id"])
+    state["next_template"] = tpl
+    store.save("state", state)
 
 
 def cmd_post(a):
@@ -170,10 +218,11 @@ def main():
     g.add_argument("--verbose", action="store_true", help="show skipped stories")
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
+    sub.add_parser("tips")
     sub.add_parser("status")
     sub.add_parser("check")
     a = ap.parse_args()
-    {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post,
+    {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
      "status": cmd_status, "check": cmd_check}[a.cmd](a)
 
 

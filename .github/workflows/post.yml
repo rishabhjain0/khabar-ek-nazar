@@ -46,4 +46,5 @@ jobs:
           git config user.email "khabar-bot@users.noreply.github.com"
           git add -A data
           git diff --cached --quiet || git commit -m "post: $(date -u +%F_%H%M)"
+          git pull --rebase -q || true
           git push
