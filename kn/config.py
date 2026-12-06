@@ -62,8 +62,14 @@ TRUSTED_SOURCES = [
     "moneycontrol", "business standard", "economic times", "isro", "pib",
 ]
 
-POSTS_PER_BATCH = 4
-MAX_PER_CATEGORY = 2
+# Google News "Top stories" (Hindi): a story in here is trending right now
+TOP_STORIES_FEED = "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
+
+POSTS_PER_BATCH = 2          # previews per run; generate runs every 2 hours (see generate.yml)
+MAX_PER_CATEGORY = 1         # per run, so each batch mixes topics
+MAX_NEWS_AGE_HOURS = 24      # older stories are never picked
+REPEAT_WINDOW_HOURS = 48     # don't cover the same story again (other publisher's headline) within this
+EXPIRE_APPROVED_HOURS = 12   # approved auto-news not posted within this is skipped as stale
 
 # Topics the page never covers (checked in headline + summary, case-insensitive).
 # Gemini also flags sensitive stories; this list is the cheap first filter.
@@ -72,6 +78,7 @@ BLOCKED_KEYWORDS = [
     "भाजपा", "बीजेपी", "कांग्रेस", "चुनाव", "विधायक", "सांसद", "मोदी", "राहुल गांधी", "केजरीवाल",
     "ममता", "योगी", "विपक्ष", "रैली", "मंत्री", "बयान", "bjp", "congress", "election",
     "राजनीत", "सियासत", "परिसीमन", "संसद", "विधानसभा", "गठबंधन", "पार्टी", "नेता",
+    "सीएम", "tmc", "गद्दार", "पवार", "फडणवीस", "शिंदे", "ठाकरे", "नीतीश", "तेजस्वी",
     # controversy / outrage
     "विवाद", "भड़के", "भड़कीं", "अपमान", "निशाना", "आरोप", "माफी",
     # crime / violence / accidents

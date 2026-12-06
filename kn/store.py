@@ -28,9 +28,22 @@ def save(name, value):
     _path(name).write_text(json.dumps(value, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
-# queue item statuses: pending -> approved / rejected -> posted / failed
+# queue item statuses: pending -> approved / rejected -> posted / failed / expired
+# The post job only writes posts_log.json (never queue.json), so it can run at the same time as the
+# generate/tips jobs without git conflicts. Its results are overlaid on the queue here.
 def queue():
-    return load("queue", [])
+    q = load("queue", [])
+    log = load("posts_log", {})
+    for e in q:
+        if e["id"] in log:
+            e.update(log[e["id"]])
+    return q
+
+
+def log_post(item_id, **fields):
+    log = load("posts_log", {})
+    log.setdefault(item_id, {}).update(fields)
+    save("posts_log", log)
 
 
 def save_queue(q):

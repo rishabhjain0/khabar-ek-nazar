@@ -12,10 +12,10 @@ Commands:
 
 import argparse
 import sys
-from datetime import timedelta
+from datetime import datetime, timedelta
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips
-from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL
+from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -47,15 +47,18 @@ def cmd_generate(a):
     now = store.now_ist()
     print(f"Fetching news ... (Gemini: {'ON, ' + GEMINI_MODEL if GEMINI_API_KEY else 'OFF — using raw headlines'})")
     items = news.fetch_all(verbose=a.verbose)
-    batch = news.pick_batch(items, a.count)
-    print(f"{len(items)} usable stories after filters; picked {len(batch)}")
+    candidates = news.pick_batch(items, a.count * 3)   # extras in case Gemini skips a sensitive one
+    print(f"{len(items)} usable stories after filters; top candidates: {len(candidates)}")
 
     q = store.queue()
     state = store.load("state", {})
     tpl = state.get("next_template", 0)
     folder = OUTPUT / ("dry-run" if a.dry_run else now.strftime("%Y-%m-%d_%H%M"))
-    made = []
-    for item in batch:
+    made, tried = [], []
+    for item in candidates:
+        if len(made) >= a.count:
+            break
+        tried.append(item["id"])
         try:
             post = rewrite.rewrite(item)
         except Exception as e:  # one bad story shouldn't stop the batch
@@ -68,7 +71,9 @@ def cmd_generate(a):
         tpl += 1
         made.append(entry)
         warn = f"  ⚠ {'; '.join(entry['warnings'])}" if entry["warnings"] else ""
-        print(f"  [{entry['category']}] ({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}{warn}")
+        hot = "🔥" if item.get("trending") else ""
+        print(f"  {hot}[{entry['category']} score {item.get('score')} {item.get('age_h')}h] "
+              f"({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}{warn}")
 
     if a.dry_run:
         print(f"\nDry run: {len(made)} images in {folder} (queue and Telegram untouched)")
@@ -76,19 +81,19 @@ def cmd_generate(a):
             print("-" * 60 + "\n" + e["caption"])
         return
 
-    news.mark_seen([i["id"] for i in batch])
+    news.mark_seen(tried)
+    news.remember_titles([i["title"] for i in candidates if i["id"] in {e["id"] for e in made}])
     state["next_template"] = tpl
     store.save("state", state)
-    q.extend(made)
-    store.save_queue(q)
     if telegram.enabled():
-        telegram.send_text(f"📰 {len(made)} नई ख़बरें तैयार — approve करें ✅")
         for e in made:
-            telegram.send_preview(e)
+            e["tg_msg"] = telegram.send_preview(e)
             telegram.notify_queued(e)
         print(f"Sent {len(made)} previews to Telegram")
     else:
         print("Telegram not configured — items saved as pending in data/queue.json")
+    q.extend(made)
+    store.save_queue(q)
     _cleanup()
 
 
@@ -128,9 +133,9 @@ def cmd_tips(a):
             entry = _build(item, post, tpl, folder, now)
             entry["flags"] = flags
             tpl += 1
+            entry["tg_msg"] = telegram.send_preview(entry)
             q.append(entry)
             store.save_queue(q)
-            telegram.send_preview(entry)
             telegram.notify_queued(entry)
             print(f"  tip {req['id']} -> {entry['headline']}  [{' | '.join(flags)}]")
         except Exception as e:
@@ -143,35 +148,69 @@ def cmd_tips(a):
     store.save("state", state)
 
 
+def _age_hours(entry, now):
+    return (now - datetime.fromisoformat(entry["created"])).total_seconds() / 3600
+
+
 def cmd_post(a):
-    changed = telegram.sync_approvals()
-    if changed:
-        print(f"{changed} approval change(s) read from Telegram")
+    """Post 🚀 'post now' items (and approved news tips) right away; on a scheduled slot also post the
+    freshest approved news. Approved auto-news older than EXPIRE_APPROVED_HOURS is skipped as stale.
+    Writes only data/posts_log.json (see store.queue)."""
     q = store.queue()
-    ready = [e for e in q if e["status"] == "approved"]
-    if not ready:
-        print("Nothing approved to post.")
+    now_ids = telegram.sync_approvals(q)
+    now = store.now_ist()
+    approved = [e for e in q if e["status"] == "approved"]
+
+    stale = [e for e in approved if e["id"] not in now_ids and not e.get("tip")
+             and _age_hours(e, now) > EXPIRE_APPROVED_HOURS]
+    for e in stale:
+        if a.dry_run:
+            continue
+        store.log_post(e["id"], status="expired")
+        telegram.notify_posted(e["id"], e["headline"], "expired")
+        telegram.mark_preview(e, "⌛ पुरानी हो गई — पोस्ट नहीं हुई")
+    if stale:
+        print(f"{len(stale)} stale approved item(s) expired")
+        if not a.dry_run:
+            telegram.send_text(f"⌛ {len(stale)} approved ख़बर(ें) {EXPIRE_APPROVED_HOURS} घंटे से पुरानी हो गईं, "
+                               "पोस्ट नहीं कीं:\n" + "\n".join(f"• {e['headline']}" for e in stale))
+
+    urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
+    todo = list(urgent)
+    if not urgent and not a.now_only:
+        regular = [e for e in approved if e not in stale]
+        regular.sort(key=lambda e: e["created"], reverse=True)   # freshest first
+        todo = regular[:1]
+    if not todo:
+        print("Nothing to post.")
         return
-    entry = ready[0]
-    if a.dry_run or not facebook.enabled():
+    for entry in todo:
+        _publish(entry, now, a.dry_run)
+
+
+def _publish(entry, now, dry_run):
+    if dry_run or not facebook.enabled():
         print(f"[dry-run] would post: {entry['headline']}  ({entry['image']})")
         return
     try:
         post_id = facebook.post_photo(OUTPUT.parent / entry["image"], entry["caption"])
-        entry.update(status="posted", fb_post_id=post_id, posted=store.now_ist().isoformat())
+        store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat())
         telegram.notify_posted(entry["id"], entry["headline"])
+        telegram.mark_preview(entry, "📤 Facebook पर पोस्ट हो गई")
         print(f"Posted: {entry['headline']}  -> {post_id}")
         telegram.send_text(f"✅ Posted on Facebook: {entry['headline']}")
     except Exception as e:
-        entry.update(status="failed", error=str(e)[:500])
+        store.log_post(entry["id"], status="failed", error=str(e)[:500])
+        telegram.notify_posted(entry["id"], entry["headline"], "failed")
+        telegram.mark_preview(entry, "⚠️ पोस्ट नहीं हो पाई — दोबारा ✅ दबाएँ")
         print(f"FAILED: {e}")
-        telegram.send_text(f"⚠️ Facebook post failed: {entry['headline']}\n{str(e)[:300]}")
-    store.save_queue(q)
+        telegram.send_text(f"⚠️ Facebook post failed: {entry['headline']}\n{str(e)[:300]}\n"
+                           "ऊपर preview पर दोबारा ✅ दबाकर फिर कोशिश करें।")
 
 
 def cmd_status(_):
     q = store.queue()
-    for s in ("pending", "approved", "posted", "rejected", "failed"):
+    for s in ("pending", "approved", "posted", "rejected", "failed", "expired"):
         rows = [e for e in q if e["status"] == s]
         print(f"{s.upper()} ({len(rows)})")
         for e in rows[-8:]:
@@ -209,10 +248,11 @@ def main():
     sub.add_parser("preview")
     g = sub.add_parser("generate")
     g.add_argument("--dry-run", action="store_true")
-    g.add_argument("--count", type=int, default=5)
+    g.add_argument("--count", type=int, default=2)
     g.add_argument("--verbose", action="store_true", help="show skipped stories")
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--now-only", action="store_true", help="only post 🚀 post-now items (Worker trigger)")
     sub.add_parser("tips")
     sub.add_parser("status")
     sub.add_parser("check")

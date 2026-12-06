@@ -2,9 +2,7 @@ name: Generate news posts
 
 on:
   schedule:
-    - cron: "30 1 * * *"    # 07:00 IST — morning batch
-    - cron: "30 6 * * *"    # 12:00 IST — midday batch
-    - cron: "30 11 * * *"   # 17:00 IST — evening batch
+    - cron: "0 1-15/2 * * *"  # every 2 hours, 06:30-20:30 IST — 2 most trending stories each run
   workflow_dispatch: {}     # "Run workflow" button for manual tests
 
 concurrency:
@@ -33,12 +31,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WORKER_URL: ${{ vars.WORKER_URL }}
           WORKER_API_SECRET: ${{ secrets.WORKER_API_SECRET }}
-        run: python run.py generate --count 4
+        run: python run.py generate --count 2
       - name: Save queue and images
         run: |
           git config user.name "khabar-bot"
           git config user.email "khabar-bot@users.noreply.github.com"
           git add -A data output
           git diff --cached --quiet || git commit -m "generate: $(date -u +%F_%H%M)"
-          git pull --rebase -q || true
-          git push
+          for i in 1 2 3 4; do
+            git pull --rebase -q && git push -q && break
+            sleep $((i * 5))
+          done

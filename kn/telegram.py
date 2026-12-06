@@ -28,6 +28,8 @@ def send_preview(entry):
     keyboard = {"inline_keyboard": [[
         {"text": "✅ Approve", "callback_data": f"a:{entry['id']}"},
         {"text": "❌ Reject", "callback_data": f"r:{entry['id']}"},
+    ], [
+        {"text": "🚀 Post now", "callback_data": f"p:{entry['id']}"},
     ]]}
     caption = entry["caption"]
     if entry.get("flags"):  # news tips: verification verdict, visible only to you
@@ -62,32 +64,44 @@ def notify_queued(entry):
                                             "category": entry.get("category", ""), "created": created})
 
 
-def notify_posted(item_id, headline=""):
+def notify_posted(item_id, headline="", status="posted"):
+    """status: posted | failed | expired"""
     if worker_enabled():
-        _worker("POST", "/api/posted", json={"id": item_id, "headline": headline})
+        _worker("POST", "/api/posted", json={"id": item_id, "headline": headline, "status": status})
 
 
-def sync_approvals() -> int:
-    """Apply your ✅/❌ taps to the queue. Returns number of changes."""
+def mark_preview(entry, text):
+    """Replace the buttons under a preview with a final label (e.g. posted on Facebook)."""
+    if not (enabled() and entry.get("tg_msg")):
+        return
+    try:
+        _api("editMessageReplyMarkup", data={
+            "chat_id": TELEGRAM_CHAT_ID, "message_id": entry["tg_msg"],
+            "reply_markup": json.dumps({"inline_keyboard": [[{"text": text, "callback_data": "x"}]]})})
+    except requests.HTTPError:
+        pass
+
+
+def sync_approvals(q) -> set:
+    """Apply your ✅/❌/🚀 taps to the queue (in memory). Returns ids you asked to post now."""
     if worker_enabled():
-        decisions = _worker("GET", "/api/decisions")
-        q = store.queue()
-        changed = 0
+        data = _worker("GET", "/api/decisions", params={"full": "1"})
         for e in q:
-            d = decisions.get(e["id"])
-            if d and e["status"] in ("pending", "approved", "rejected") and e["status"] != d:
-                e["status"] = d
-                changed += 1
-        store.save_queue(q)
-        return changed
+            if data["posted"].get(e["id"]) == "posted":
+                e["status"] = "posted"
+                continue
+            d = data["decisions"].get(e["id"])
+            if d and e["status"] in ("pending", "approved", "rejected", "failed", "expired"):
+                e["status"] = d["decision"]
+        return {k for k, d in data["decisions"].items() if d.get("now") and d["decision"] == "approved"}
     if not enabled():
-        return 0
+        return set()
+    # no Worker: read taps with getUpdates (only when the post job runs)
     state = store.load("state", {})
     updates = _api("getUpdates", data={"offset": state.get("tg_offset", 0), "timeout": 0,
                                        "allowed_updates": '["callback_query"]'})
-    q = store.queue()
     by_id = {e["id"]: e for e in q}
-    changed = 0
+    now_ids = set()
     for u in updates:
         state["tg_offset"] = u["update_id"] + 1
         cb = u.get("callback_query")
@@ -95,21 +109,9 @@ def sync_approvals() -> int:
             continue  # ignore anyone except you
         action, _, item_id = cb.get("data", "").partition(":")
         entry = by_id.get(item_id)
-        note = "Not found"
         if entry and entry["status"] in ("pending", "approved", "rejected"):
-            entry["status"] = "approved" if action == "a" else "rejected"
-            note = "✅ Approved — will post at next slot" if action == "a" else "❌ Rejected"
-            changed += 1
-        elif entry:
-            note = f"Already {entry['status']}"
-        try:
-            _api("answerCallbackQuery", data={"callback_query_id": cb["id"], "text": note})
-            if entry:
-                _api("editMessageReplyMarkup", data={
-                    "chat_id": cb["message"]["chat"]["id"], "message_id": cb["message"]["message_id"],
-                    "reply_markup": json.dumps({"inline_keyboard": [[{"text": note, "callback_data": "x"}]]})})
-        except requests.HTTPError:
-            pass  # old callbacks can't be answered; status is still saved
-    store.save_queue(q)
+            entry["status"] = "rejected" if action == "r" else "approved"
+            if action == "p":
+                now_ids.add(item_id)
     store.save("state", state)
-    return changed
+    return now_ids
