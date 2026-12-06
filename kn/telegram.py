@@ -1,6 +1,7 @@
 """Telegram approval bot: send previews with ✅/❌ buttons, then read your taps (polling, no server)."""
 
 import json
+from datetime import datetime
 
 import requests
 
@@ -54,14 +55,16 @@ def worker_enabled() -> bool:
 
 
 def notify_queued(entry):
-    """Tell the Worker the headline so /status can show it."""
+    """Tell the Worker about a new preview so the bot can answer /pending, /next and questions."""
     if worker_enabled():
-        _worker("POST", "/api/queued", json={"id": entry["id"], "headline": entry["headline"]})
+        created = int(datetime.fromisoformat(entry["created"]).timestamp() * 1000)
+        _worker("POST", "/api/queued", json={"id": entry["id"], "headline": entry["headline"],
+                                            "category": entry.get("category", ""), "created": created})
 
 
-def notify_posted(item_id):
+def notify_posted(item_id, headline=""):
     if worker_enabled():
-        _worker("POST", "/api/posted", json={"id": item_id})
+        _worker("POST", "/api/posted", json={"id": item_id, "headline": headline})
 
 
 def sync_approvals() -> int:

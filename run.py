@@ -159,7 +159,7 @@ def cmd_post(a):
     try:
         post_id = facebook.post_photo(OUTPUT.parent / entry["image"], entry["caption"])
         entry.update(status="posted", fb_post_id=post_id, posted=store.now_ist().isoformat())
-        telegram.notify_posted(entry["id"])
+        telegram.notify_posted(entry["id"], entry["headline"])
         print(f"Posted: {entry['headline']}  -> {post_id}")
         telegram.send_text(f"✅ Posted on Facebook: {entry['headline']}")
     except Exception as e:
