@@ -130,7 +130,7 @@ body {{ background: #0b0b0b; color: #fff; }}
 <div class="tag"><span class="emoji">{v['emoji']}</span> {v['label']}</div>
 <div class="panel"><div class="toprow"><div class="bar"></div>{f'<div class="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v['location'] else ''}</div><div class="head">{v['headline']}</div>
 {v['summary']}
-<div class="cta"><span class="emoji">👇</span> पूरी ख़बर नीचे कैप्शन में पढ़ें</div></div>
+<div class="cta"><span class="emoji">👆</span> पूरी ख़बर ऊपर कैप्शन में पढ़ें</div></div>
 <div class="foot"><div>स्रोत: <b>{v['source']}</b></div><div>{v['date']}</div><div>Follow करें <span class="emoji">🔔</span></div></div>"""
     return css, body
 
