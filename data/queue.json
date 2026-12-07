@@ -457,7 +457,7 @@
   },
   {
     "id": "4f975df3675a",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-07T17:30:59.218477+05:30",
     "image": "output/2026-12-07_1730/4f975df3675a.jpg",
     "caption": "🗞️ UPPSC परीक्षाओं पर हाईकोर्ट की रोक, क्या टला असमंजस?\n📍 प्रयागराज, उत्तर प्रदेश\n\nइलाहाबाद हाईकोर्ट की डबल बेंच ने उत्तर प्रदेश लोक सेवा आयोग की परीक्षाओं से जुड़े मामलों में सिंगल जज के आदेश पर अंतरिम रोक लगा दी है। इस अदालत की कार्रवाई से उत्तर प्रदेश सरकार और आयोग को बड़ी राहत मिली है। एपीओ 2025, यूपीपीसीएस 2024 और यूपीपीसीएस 2025 के परिणामों को रद्द किए जाने के मामले में यह रोक आई है। इस अंतरिम रोक से हजारों प्रतियोगी छात्रों और उनके परिवारों को कुछ राहत मिली है, क्योंकि इससे रुकी हुई भर्ती प्रक्रिया और परिणामों पर असमंजस की स्थिति फिलहाल टल गई है। मामले की अगली सुनवाई 15 दिसंबर 2026 को तय की गई है। क्या आपको लगता है कि इससे छात्रों को फायदा होगा?\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: Vroomtrapit at English Wikipedia / Wikimedia Commons (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UPPSC #Prayagraj #ख़बरएकनज़र",
@@ -473,7 +473,9 @@
     "flags": [
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
-    "tg_msg": 122
+    "tg_msg": 122,
+    "fb_post_id": "1430398736830534_122109055719563196",
+    "posted": "2026-12-07T18:30:45.775945+05:30"
   },
   {
     "id": "5d9f2266c439",
@@ -527,5 +529,39 @@
     "first_comment": "📌 यह वीडियो सोशल मीडिया पर काफी पसंद किया जा रहा है। क्या आपने यह डांस वीडियो देखा?",
     "cost_usd": 0.002545,
     "tg_msg": 128
+  },
+  {
+    "id": "ae03b219c1b9",
+    "status": "pending",
+    "created": "2026-12-07T19:30:56.119698+05:30",
+    "image": "output/2026-12-07_1930/ae03b219c1b9.jpg",
+    "caption": "📋 पीएम किसान की अगली किस्त से पहले स्टेटस चेक करें\n📍 भारत\n\nप्रधानमंत्री किसान सम्मान निधि योजना की अगली किस्त जारी होने से पहले किसानों को अपना स्टेटस और ई-केवाईसी जांचने की सलाह दी गई है। आधिकारिक पोर्टल पर जाकर भुगतान की स्थिति देखने से यह सुनिश्चित होता है कि किस्त का पैसा न अटके। पिछली 24वीं किस्त 30 अक्टूबर 2026 को जारी हुई थी जिसमें 9.34 करोड़ से अधिक किसानों को लाभ मिला था। किसान आधिकारिक वेबसाइट पर 'Know Your Status' विकल्प के जरिए अपना विवरण अपडेट कर सकते हैं। क्या आपने अपना स्टेटस चेक किया?\n\nस्रोत: Prabhat Khabar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PMKisan #किसान #ख़बरएकनज़र",
+    "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOem5qTF90MEI0TUVrZXcxR052MW5aTV9GbEhUWjJwN3RDYmdDejJTME9EU2JtUkRzSVhEVWJmbnhXMElIVWctdzVCLW9sT2FHOWRIQWUwMHYzRTdwc1VZY0NVNEZXRjUwdmFEdW5QY2ZTMDAzMmJGUHFTR3AwU24zTldWUUJCUHNDU0ZkeklFalhoSUVLWTBFQWxzNW82UFlWaGh4MmlNQ3RXeEZ2SXBWVW9oUUo0djVXSGM4bnlDQUNySktfdEJIT9IBzgFBVV95cUxQRXNENklkZ2tYRDd5RF9XUDVwVjBnWDhaNnh0TGVnZWJFUzRQM2IyM3V6ekIxeFZwZllFUWtvMEhNZGI1TzVlRl9PQnQ3Unh5U192NW9uYzNaTV9nUHJyVGVsLVBacU12TklBbHFFOEJnc0ZtOWx6ZDQ1b2phV0VDeGxYeVpoSi1KM3poSDVfMUVkZklHeE80M2g2enA1N3dUOFVxOXZrcGNISVU0RjVrZVNNN3ZtNGYtMVQ2ekJCRmlPV2RjMlBoZnc1bGtYQQ?oc=5",
+    "category": "yojana",
+    "headline": "पीएम किसान की अगली किस्त से पहले स्टेटस चेक करें",
+    "score": 15,
+    "gemini_calls": 2,
+    "photo": "farming_agriculture",
+    "warnings": [],
+    "first_comment": "📌 योजना के तहत सालाना ₹6,000 की आर्थिक मदद ₹2,000 की तीन किस्तों में दी जाती है। क्या आपको पिछली किस्त समय पर मिल गई थी?",
+    "cost_usd": 0.002927,
+    "tg_msg": 132
+  },
+  {
+    "id": "e0a81b772387",
+    "status": "pending",
+    "created": "2026-12-07T19:30:56.119698+05:30",
+    "image": "output/2026-12-07_1930/e0a81b772387.jpg",
+    "caption": "🌟 अयोध्या की 250 से अधिक महिलाएं तेजस्विनी सम्मान से सम्मानित!\n📍 अयोध्या, उत्तर प्रदेश\n\nउत्तर प्रदेश सरकार और दैनिक भास्कर की पहल तेजस्विनी के तहत अयोध्या मंडल में एक भव्य सम्मान समारोह आयोजित किया गया। डॉ. राममनोहर लोहिया अवध विश्वविद्यालय के संत कबीर सभागार में हुए इस आयोजन में शिक्षा, स्वास्थ्य, उद्यमिता और समाजसेवा में योगदान देने वाली अयोध्या मंडल की 250 से अधिक महिलाओं को सम्मानित किया गया। इस कार्यक्रम में 400 से अधिक लोग शामिल हुए। यह पहल महिलाओं के संघर्ष और सफलता की कहानियों को सामने लाती है, जिससे आम परिवारों की महिलाओं को आत्मनिर्भर बनने और आगे बढ़ने की प्रेरणा मिलती है। क्या आपके परिवार में भी किसी महिला ने ऐसा मुकाम हासिल किया है?\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Ayodhya #TejaswiniSamman #ख़बरएकनज़र",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHJqMll3TXp4cDZTekRyV0VPVGF5M1VFZEdZVk9ObDhuQXBsOFNjSHNJeG9uVlczbmIwaFJScnRKYnJjSmRmd3RYYTBPUVV4VTA1Nm4wS0lvUEg4UlA2MG93Uml2ZE0zTV9WQUljeWtJS1lUTWZDUkVhSW5yRjZnSVAwd0JUekJLMG9CV1FCZVdMbUd6Y1kyV2t1MmFqWlY0MnRLal9TRUdTTkdSeVRmaGNPaDh3RURKS3RVQWxtY9IBxAFBVV95cUxQLWFBT2Y4Tk5aOFJMeEVYSVItMks1dXY3TlhfMmhrU2hhUHVFWmV2MVB2cTFpVlpyT1N2UF9xOXBQeWxyN2daUERkQTBKOFpRZzNpc2kzSjRkVm9kSF92R2ltb00tc1ZaQWxOVVJqNHJtRjcxcFJ2bTlwS2xHWHV4WGJRVUxKMExkX1FtRGtxc3ZSLW5CWTJYZHlPc093SExIM0IyRFE1dGVfeURDUmZlallNYUphWHVRNmd6T2FiRzFXcU5N?oc=5",
+    "category": "inspiring",
+    "headline": "अयोध्या की 250 से अधिक महिलाएं तेजस्विनी सम्मान से सम्मानित!",
+    "score": 14,
+    "gemini_calls": 2,
+    "photo": "success_inspiration",
+    "warnings": [],
+    "first_comment": "📌 यह कार्यक्रम 5 दिसंबर 2026 को आयोजित किया गया था। आपके अनुसार महिलाओं को आगे बढ़ाने के लिए और क्या प्रयास होने चाहिए?",
+    "cost_usd": 0.003202,
+    "tg_msg": 133
   }
 ]
