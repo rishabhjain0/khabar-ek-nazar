@@ -97,7 +97,10 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    Emoji ज़्यादा से ज़्यादा 1, कोई लिंक नहीं।
 5. photo_topic — नीचे दी गई सूची में से ख़बर से सबसे मेल खाने वाला एक key (बिल्कुल वैसा ही लिखो):
 {topics}
-6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो। जगह हो तो एक हैशटैग जगह का।
+6. hashtags — 6-8, हिंदी और अंग्रेज़ी दोनों, # के साथ, बिना space, सब ख़बर से जुड़े हुए:
+   मुख्य व्यक्ति/संस्था/योजना का नाम (जैसे #ViratKohli #विराटकोहली), विषय (#Cricket #क्रिकेट #SarkariNaukri),
+   जगह हो तो जगह (#Lucknow #लखनऊ), और 1-2 आम पर जुड़े हुए (#HindiNews #TeamIndia)। ख़बर से असंबंधित टैग नहीं।
+   पेज का नाम हैशटैग में मत डालो।
 7. location — ख़बर कहाँ की है, तथ्यों के "location" से (या दावे में लिखी जगह से): "शहर, राज्य" (जैसे "इंदौर, मध्य प्रदेश"),
    राज्य-भर की ख़बर हो तो राज्य, पूरे देश पर लागू हो (दाम, नियम, मौसम) तो "भारत", विदेश की हो तो देश का नाम। अधिकतम 4 शब्द।
    ख़बर किसी जगह की न हो (फ़िल्म कमाई, इंटरव्यू, राय, गैजेट, ऐप, रिकॉर्ड) या जगह पता न हो तो "" ।
@@ -307,7 +310,7 @@ def rewrite(item, tip=False) -> dict:
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t.replace(" ", "") for t in tags
-                        if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
+                        if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:8]
     loc = str(post.get("location") or "").strip().strip("।.📍 ")
     post["location"] = loc if 0 < len(loc) <= 40 else ""
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
