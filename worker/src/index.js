@@ -439,6 +439,34 @@ async function onMessage(env, msg) {
   return onQuestion(env, msg, text, true);   // question about the bot, or a news tip? Gemini decides
 }
 
+function infoPage(path) {
+  const privacy = `<h1>Privacy Policy — ख़बर एक नज़र</h1>
+<p>Last updated: 7 December 2026</p>
+<p>"ख़बर एक नज़र" is a Hindi news Facebook Page. Its app ("khabar ek Nazar poster") is used only by the Page's own
+administrator to publish news posts to that Page.</p>
+<h2>What we collect</h2>
+<p>Nothing from the public. The app does not log in visitors, does not read anyone's profile, messages, friends or
+comments, and does not use cookies or tracking. It only publishes posts to our own Page.</p>
+<h2>Data we store</h2>
+<p>Only our own content: post text, images and posting times, kept to run the Page. No personal data of users.</p>
+<h2>Sharing</h2>
+<p>We do not sell or share any data.</p>
+<h2>Photos</h2>
+<p>Photos are from our own library or freely licensed Wikimedia Commons images, credited in each post.</p>
+<h2>Contact</h2>
+<p>Message the Page on Facebook: <a href="https://www.facebook.com/1430398736830534">ख़बर एक नज़र</a>.</p>`;
+  const deletion = `<h1>Data deletion — ख़बर एक नज़र</h1>
+<p>This app stores no personal data about Facebook users; it only publishes posts to our own Page.</p>
+<p>If you still want something removed (for example a comment you think we stored), message the Page on Facebook:
+<a href="https://www.facebook.com/1430398736830534">ख़बर एक नज़र</a>, and we will delete it within 7 days.</p>
+<p>You can also remove the app at any time: Facebook → Settings &amp; privacy → Settings → Business integrations.</p>`;
+  const body = path === "/privacy" ? privacy : deletion;
+  return new Response(`<!doctype html><html lang="hi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>ख़बर एक नज़र</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}</style>
+</head><body>${body}</body></html>`, { headers: { "content-type": "text/html; charset=utf-8" } });
+}
+
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), { status, headers: { "content-type": "application/json" } });
 }
@@ -500,6 +528,8 @@ export default {
         return json({ ok: true });
       }
     }
+    // public pages Meta requires before the app can go Live (Privacy Policy + data deletion instructions)
+    if (url.pathname === "/privacy" || url.pathname === "/data-deletion") return infoPage(url.pathname);
     return new Response("Khabar Ek Nazar bot", { status: 200 });
   },
 
