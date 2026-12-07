@@ -29,8 +29,9 @@ def date_hi(d):
 
 def cmd_preview(_):
     sample_item = {"id": "sample", "category": "business", "source": "उदाहरण स्रोत", "title": "", "summary": ""}
-    sample_post = {"headline": "1 जनवरी से UPI पेमेंट के नियम बदले, जानिए आप पर क्या असर होगा",
-                   "highlight": "UPI पेमेंट के नियम बदले",
+    sample_post = {"headline": "UPI के नियम बदले, आप पर क्या असर?",
+                   "highlight": "UPI के नियम बदले", "location": "भारत",
+                   "points": ["1 जनवरी से नए नियम लागू", "₹2,000 तक कोई शुल्क नहीं", "बड़े भुगतान पर नई सीमा"],
                    "subline": "छोटे लेन-देन पर कोई अतिरिक्त शुल्क नहीं, बड़े भुगतान में नई सीमा लागू"}
     today = date_hi(store.now_ist())
     sample_photo = OUTPUT / "preview" / "sample_photo.jpg"

@@ -52,7 +52,7 @@ def _headline_size(text: str, big=96, small=62) -> int:
 # One consistent "news card" (the format big Indian news pages use):
 #   photo on top (symbolic stock photo) | bold headline below with yellow-highlighted key words.
 
-PHOTO_H = 760
+PHOTO_H = 600
 
 
 def _highlight(headline_esc: str, phrase: str) -> str:
@@ -73,6 +73,15 @@ def _is_tall(photo) -> bool:
         return w / h < 1.2        # the photo area is 1080x760 (1.42 wide)
     except Exception:
         return False
+
+
+def _summary(post) -> str:
+    """3 short summary points on the image (older posts without points fall back to the subline)."""
+    pts = [str(p).strip().rstrip("।.") for p in (post.get("points") or []) if str(p).strip()][:3]
+    if pts:
+        return '<ul class="pts">' + "".join(f"<li>{html.escape(p)}</li>" for p in pts) + "</ul>"
+    sub = post.get("subline", "")
+    return f'<div class="sub">{html.escape(sub)}</div>' if sub else ""
 
 
 def news_card(v):
@@ -101,12 +110,17 @@ body {{ background: #0b0b0b; color: #fff; }}
 .tag {{ position: absolute; top: 46px; right: 40px; background: rgba(0,0,0,.55); border: 2px solid rgba(255,255,255,.7);
        padding: 6px 22px 2px; border-radius: 40px; font-size: 30px; font-weight: 600; }}
 .panel {{ position: absolute; top: {PHOTO_H - 40}px; left: 0; right: 0; bottom: 96px; padding: 0 56px; display: flex; flex-direction: column; justify-content: center; }}
-.toprow {{ display: flex; align-items: center; gap: 24px; margin-bottom: 26px; }}
+.toprow {{ display: flex; align-items: center; gap: 24px; margin-bottom: 18px; }}
 .bar {{ width: 120px; height: 10px; background: #e11d2a; border-radius: 6px; flex: none; }}
 .loc {{ font-size: 32px; font-weight: 600; color: #ffd400; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }}
 .head {{ font-size: {v['hsize']}px; font-weight: 800; line-height: 1.28; }}
 .hl {{ color: #111; background: #ffd400; padding: 0 10px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
-.sub {{ margin-top: 26px; font-size: 36px; line-height: 1.45; color: #c9c9c9; }}
+.sub {{ margin-top: 22px; font-size: 34px; line-height: 1.4; color: #c9c9c9; }}
+.pts {{ margin-top: 24px; list-style: none; }}
+.pts li {{ font-size: 35px; line-height: 1.32; color: #e6e6e6; padding-left: 40px; position: relative; margin-bottom: 10px; }}
+.pts li::before {{ content: ""; position: absolute; left: 4px; top: 17px; width: 16px; height: 16px; background: #ffd400; border-radius: 4px; }}
+.cta {{ margin-top: 20px; align-self: flex-start; background: #e11d2a; color: #fff; font-size: 31px; font-weight: 600;
+       padding: 8px 26px 4px; border-radius: 40px; }}
 .foot {{ position: absolute; left: 0; right: 0; bottom: 0; height: 96px; border-top: 1px solid #262626; display: flex;
         align-items: center; justify-content: space-between; padding: 0 56px; font-size: 27px; color: #9a9a9a; }}
 .foot b {{ color: #fff; font-weight: 600; }}
@@ -115,7 +129,8 @@ body {{ background: #0b0b0b; color: #fff; }}
 <div class="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>
 <div class="tag"><span class="emoji">{v['emoji']}</span> {v['label']}</div>
 <div class="panel"><div class="toprow"><div class="bar"></div>{f'<div class="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v['location'] else ''}</div><div class="head">{v['headline']}</div>
-{f'<div class="sub">{v["subline"]}</div>' if v['subline'] else ''}</div>
+{v['summary']}
+<div class="cta"><span class="emoji">👇</span> पूरी ख़बर नीचे कैप्शन में पढ़ें</div></div>
 <div class="foot"><div>स्रोत: <b>{v['source']}</b></div><div>{v['date']}</div><div>Follow करें <span class="emoji">🔔</span></div></div>"""
     return css, body
 
@@ -132,7 +147,8 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
         "subline": esc(post.get("subline", "")), "source": esc(item["source"]),
         "location": esc(post.get("location", "")),
         "credit": esc(f"📷 फ़ाइल फोटो · {post['_photo_credit']}") if post.get("_photo_credit") else "",
-        "hsize": _headline_size(post["headline"], big=82, small=58),
+        "hsize": _headline_size(post["headline"], big=80, small=60),
+        "summary": _summary(post),
         "photo": Path(photo).resolve().as_uri() if photo else "",
         "fit": _is_tall(photo),
     }
