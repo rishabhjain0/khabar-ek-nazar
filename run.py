@@ -69,6 +69,8 @@ def cmd_generate(a):
             print(f"  skipped ({post.get('_reason', 'sensitive topic')}): {item['title'][:60]}")
             continue
         entry = _build(item, post, tpl, folder, now, remember=not a.dry_run)
+        if post.get("_flags"):
+            entry["flags"] = post["_flags"]
         tpl += 1
         made.append(entry)
         warn = f"  ⚠ {'; '.join(entry['warnings'])}" if entry["warnings"] else ""

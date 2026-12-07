@@ -37,7 +37,8 @@ WHAT_NEXT: what happens next / date to watch, or -
 LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
 MAIN_SOURCE: the most reliable publisher that reported it, or -
 FOUND: yes / no  (did you find reports of this exact story?)
-SENSITIVE: yes / no  (politics, elections, crime, violence, death, accident, religion/communal, war, unverified rumour)
+SENSITIVE: yes / no  (crime, violence, death, accident, religion/communal, war, unverified rumour; politics alone is NOT sensitive)
+POLITICS: yes / no  (about parties, politicians, elections, government vs opposition)
 CONFIDENCE: high / medium / low
 VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
 VERDICT_REASON: one short Hindi sentence
@@ -57,6 +58,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 तथ्य (JSON): {facts}
 
 नियम:
+0. राजनीतिक ख़बर हो तो पूरी तरह निष्पक्ष रहो: सिर्फ़ तथ्य (क्या फ़ैसला/नतीजा/घोषणा हुई), किसी पार्टी या नेता की तारीफ़ या बुराई नहीं,
+   आरोप-प्रत्यारोप या तीखे बयान नहीं, "करारा जवाब", "घेरा", "पलटवार" जैसे शब्द नहीं। सवाल भी तटस्थ हो।
 1. headline — फोटो पर बड़े अक्षरों में छपेगा।
    - एक पूरा, अपने आप में समझ आने वाला वाक्य; अधूरा या बीच में कटा हुआ बिल्कुल नहीं।
    - 35 से 70 अक्षर (characters)।
@@ -156,7 +159,7 @@ def _parse_report(text: str) -> dict:
         "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
         "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
-        "sensitive": yes("SENSITIVE"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
+        "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
         "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),
     }
@@ -279,13 +282,17 @@ def rewrite(item, tip=False) -> dict:
     loc = str(post.get("location") or "").strip().strip("।.📍 ")
     post["location"] = loc if 0 < len(loc) <= 40 else ""
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
+    if facts.get("politics") and not tip:
+        post["_flags"] = ["🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"]
     if tip:
         flags = [f"{VERDICT_LABEL[verdict]}: {facts.get('verdict_reason', '')}".strip(": ")]
         age = news_age_days(facts)
         if not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS):
             flags.append(f"🕰️ पुरानी ख़बर — पहली बार {facts.get('first_reported') or 'पहले'} को आई थी")
+        if facts.get("politics"):
+            flags.append("🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें")
         if facts.get("sensitive"):
-            flags.append("🚫 संवेदनशील विषय (राजनीति/अपराध/धर्म/हादसा) — सोच-समझकर approve करें")
+            flags.append("🚫 संवेदनशील विषय (अपराध/धर्म/हादसा) — सोच-समझकर approve करें")
         post["_flags"] = flags
     return post
 

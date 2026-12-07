@@ -77,13 +77,9 @@ EXPIRE_APPROVED_HOURS = 12   # approved auto-news not posted within this is skip
 # Topics the page never covers (checked in headline + summary, case-insensitive).
 # Gemini also flags sensitive stories; this list is the cheap first filter.
 BLOCKED_KEYWORDS = [
-    # politics / elections
-    "भाजपा", "बीजेपी", "कांग्रेस", "चुनाव", "विधायक", "सांसद", "मोदी", "राहुल गांधी", "केजरीवाल",
-    "ममता", "योगी", "विपक्ष", "रैली", "मंत्री", "बयान", "bjp", "congress", "election",
-    "राजनीत", "सियासत", "परिसीमन", "संसद", "विधानसभा", "गठबंधन", "पार्टी", "नेता",
-    "सीएम", "tmc", "गद्दार", "पवार", "फडणवीस", "शिंदे", "ठाकरे", "नीतीश", "तेजस्वी",
+    # politics is ALLOWED (every post is approved by hand); only mud-slinging / outrage stays blocked
     # controversy / outrage
-    "विवाद", "भड़के", "भड़कीं", "अपमान", "निशाना", "आरोप", "माफी",
+    "गद्दार", "विवाद", "भड़के", "भड़कीं", "अपमान", "निशाना", "आरोप", "माफी",
     # crime / violence / accidents
     "हत्या", "मर्डर", "रेप", "बलात्कार", "दुष्कर्म", "गिरफ्तार", "हमला", "हमले", "आतंक", "धमाका",
     "मौत", "मारे गए", "शव", "लाश", "अपराध", "पुलिस", "हादसा", "दुर्घटना", "गोली मार", "गोलीबारी", "चाकू", "घूस", "करप्शन",

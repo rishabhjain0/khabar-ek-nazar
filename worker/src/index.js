@@ -195,7 +195,7 @@ Only the page owner talks to you. Their message:
 {mode}
 
 How the system works: every 2 hours (06:30-20:30 IST) it fetches Hindi news from trusted publishers, skips
-politics/crime/religion/war/controversy, ranks stories by how trending they are (Google News top stories, how many
+crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
 publishers cover it, freshness) and writes the 2 most trending as posts with Gemini (headline + description + photo
 from its own library), sending previews here. The owner taps ✅/❌ or 🚀 Post now (posts within ~1-2 minutes).
 10 times a day (post slots) the FRESHEST approved post goes to Facebook; if none is approved the slot is skipped.

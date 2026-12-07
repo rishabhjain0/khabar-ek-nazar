@@ -10,7 +10,7 @@ fetch news → filter → Gemini Hindi rewrite → ✅ / ❌ on each preview →
 
 ## Safety rules built in
 - Only trusted publishers (`TRUSTED_SOURCES` in `kn/config.py`).
-- Skips politics, crime, accidents, religion, war, controversy (`BLOCKED_KEYWORDS`) and anything Gemini flags as sensitive.
+- Allows politics (neutral wording, flagged 🏛️ in the preview). Skips crime, accidents, religion, war, controversy (`BLOCKED_KEYWORDS`) and anything Gemini flags as sensitive.
 - Gemini is told to use only facts from the source text; every caption names the source.
 - Nothing is posted without your ✅.
 - Images are text-on-design templates only — no news photos (copyright).
