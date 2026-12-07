@@ -127,6 +127,8 @@ BLOCKED_KEYWORDS = [
 ]
 
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
-POST_SLOTS_IST = [f"{h:02d}:00" for h in range(8, 23)]   # every hour 08:00-22:00; news batches at :30 06:30-21:30
+# Facebook: at most 10 posts a day, the BEST approved one at each slot (news batches still every hour, 06:30-21:30)
+POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"]
+DAILY_POST_LIMIT = 10        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
 
 KEEP_OUTPUT_DAYS = 7

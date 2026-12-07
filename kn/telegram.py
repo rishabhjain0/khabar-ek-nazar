@@ -61,7 +61,8 @@ def notify_queued(entry):
     if worker_enabled():
         created = int(datetime.fromisoformat(entry["created"]).timestamp() * 1000)
         _worker("POST", "/api/queued", json={"id": entry["id"], "headline": entry["headline"],
-                                            "category": entry.get("category", ""), "created": created})
+                                            "category": entry.get("category", ""), "created": created,
+                                            "score": entry.get("score") or (25 if entry.get("tip") else 10)})
 
 
 def send_usage(day, totals, posted_by_day):

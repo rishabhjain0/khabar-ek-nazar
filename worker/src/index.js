@@ -21,8 +21,9 @@ const LABEL = { approved: "✅ Approved — will post at next slot", rejected: "
 const DAY = 60 * 60 * 24;
 const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
-// every hour: news batch at :30 (06:30-21:30, 2 previews each), Facebook post on the hour (08:00-22:00)
-const POST_SLOTS = Array.from({ length: 15 }, (_, i) => `${String(8 + i).padStart(2, "0")}:00`);
+// news batch every hour at :30 (06:30-21:30, 2 previews each); Facebook: 10 slots, the BEST approved post each
+const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"];
+const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 const NEWS_SLOTS = Array.from({ length: 16 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
@@ -89,12 +90,14 @@ async function snapshot(env) {
   const all = await Promise.all(Object.keys(dec)
     .filter((id) => dec[id].decision === "approved" && !doneIds.has(id))
     .map(async (id) => ({ id, headline: await headline(id), now: !!dec[id].now, pri: dec[id].pri || 0,
-                          created: items[id]?.created || dec[id].at || 0 })));
+                          created: items[id]?.created || dec[id].at || 0,
+                          score: items[id]?.score || (isTip(id) ? 25 : 10) })));
   // same order as run.py: 🚀 items go immediately; then ⏫ "first" items (last tapped first);
-  // then freshest approved first; stale auto-news (not ⏫) is skipped
+  // then the best (trending score, -1/hour waiting); stale auto-news (not ⏫) is skipped
   const keep = (r) => isTip(r.id) || r.pri || r.created > stale;
   const postingNow = all.filter((r) => r.now);
-  const approved = all.filter((r) => !r.now && keep(r)).sort((a, b) => (b.pri - a.pri) || (b.created - a.created));
+  const rank = (r) => (r.score || 10) - (Date.now() - r.created) / 3600000;   // same as run.py best_rank
+  const approved = all.filter((r) => !r.now && keep(r)).sort((a, b) => (b.pri - a.pri) || (rank(b) - rank(a)));
   const expiring = all.filter((r) => !r.now && !keep(r));
   const pending = Object.keys(items).filter((id) => !dec[id] && !doneIds.has(id))
     .map((id) => ({ id, headline: items[id].headline, created: items[id].created || 0 })).sort(byCreated);
@@ -121,7 +124,9 @@ function nextText(s) {
   const lines = [];
   if (s.postingNow.length) lines.push(`🚀 अभी पोस्ट हो रही: ${s.postingNow.map((r) => r.headline).join(" · ")}`);
   lines.push(`⏰ अगली पोस्ट: ${nextSlot(POST_SLOTS)} ${DELAY_NOTE}`);
-  if (s.approved.length) {
+  if (s.postedToday.length >= DAILY_POST_LIMIT) {
+    lines.push(`🛑 आज की ${DAILY_POST_LIMIT} पोस्ट पूरी — बाकी slots खाली जाएँगे (🚀 Post now फिर भी चलेगा)`);
+  } else if (s.approved.length) {
     lines.push(`📰 जाएगी: ${s.approved[0].headline}`);
     if (s.approved.length > 1) lines.push(`(उसके बाद ${s.approved.length - 1} और लाइन में)`);
   } else {
@@ -141,7 +146,7 @@ function scheduleText(s) {
   return [
     "🗓 रोज़ का schedule (IST)",
     "",
-    "📤 Facebook पोस्ट (हर slot में 1 approved पोस्ट):",
+    `📤 Facebook पोस्ट (हर slot में सबसे बढ़िया 1 approved पोस्ट, दिन में max ${DAILY_POST_LIMIT}):`,
     POST_SLOTS.map((x) => `${mark(x, nextP)} ${x}`).join("   "),
     "",
     "🆕 सबसे trending नई ख़बरें — 2 previews आपके पास:",
@@ -202,7 +207,8 @@ How the system works: every hour (06:30-21:30 IST) it fetches Hindi news from tr
 crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
 publishers cover it, freshness) and writes the 2 most trending as posts with Gemini (headline + description + photo
 from its own library), sending previews here. The owner taps ✅/❌ or 🚀 Post now (posts within ~1-2 minutes).
-Every hour 08:00-22:00 (15 post slots) the next approved post goes to Facebook; if none is approved the slot is skipped.
+At 10 post slots a day (max 10 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
+waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
@@ -667,10 +673,11 @@ export default {
         return json({ ok: true });
       }
       if (url.pathname === "/api/queued" && request.method === "POST") {
-        const { id, headline, category, created } = await request.json();
+        const { id, headline, category, created, score } = await request.json();
         await env.KV.put(`item:${id}`, "1", {
           expirationTtl: DAY * 14,
-          metadata: { headline: (headline || "").slice(0, 150), category: category || "", created: created || Date.now() },
+          metadata: { headline: (headline || "").slice(0, 150), category: category || "", created: created || Date.now(),
+            score: score || 10 },
         });
         return json({ ok: true });
       }

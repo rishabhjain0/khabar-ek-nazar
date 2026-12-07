@@ -15,7 +15,8 @@ import sys
 from datetime import datetime, timedelta
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage
-from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR
+from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
+                       DAILY_POST_LIMIT)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -131,7 +132,7 @@ def _build(item, post, tpl, folder, now, remember=True):
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
-            "category": item["category"], "headline": post["headline"],
+            "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"tip": item["tip"]} if item.get("tip") else {})}
@@ -179,6 +180,12 @@ def cmd_tips(a):
     usage.save()
 
 
+def best_rank(entry, now):
+    """Trending score when fetched, minus 1 per hour it has waited (news gets stale). Own tips count as top."""
+    score = entry.get("score") or (25 if entry.get("tip") else 10)
+    return score - _age_hours(entry, now)
+
+
 def _age_hours(entry, now):
     return (now - datetime.fromisoformat(entry["created"])).total_seconds() / 3600
 
@@ -209,9 +216,16 @@ def cmd_post(a):
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
     todo = list(urgent)
     if not urgent and not a.now_only:
+        today = now.strftime("%Y-%m-%d")
+        done_today = sum(1 for v in store.load("posts_log", {}).values()
+                         if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
+        if done_today >= DAILY_POST_LIMIT:
+            print(f"Daily limit reached ({done_today}/{DAILY_POST_LIMIT} posts today) — slot skipped.")
+            return
         regular = [e for e in approved if e not in stale]
-        # ⏫ "post first" items (latest tap first), then freshest first — same order as the bot's /queue
-        regular.sort(key=lambda e: (e.get("_pri", 0), e["created"]), reverse=True)
+        # ⏫ "post first" items (latest tap first), then the BEST: trending score minus 1 point per hour waited
+        # — same order as the bot's /queue
+        regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now)), reverse=True)
         todo = regular[:1]
     if not todo:
         print("Nothing to post.")
