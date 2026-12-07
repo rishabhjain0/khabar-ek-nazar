@@ -1,0 +1,33 @@
+{
+  "2026-12-07": {
+    "research": {
+      "calls": 4,
+      "in": 2385,
+      "out": 1549,
+      "searches": 7,
+      "usd": 0.004588
+    },
+    "write": {
+      "calls": 2,
+      "in": 5523,
+      "out": 609,
+      "searches": 0,
+      "usd": 0.003179
+    },
+    "photo_check": {
+      "calls": 2,
+      "in": 9444,
+      "out": 89,
+      "searches": 0,
+      "usd": 0.003056
+    },
+    "_previews": {
+      "n": 2,
+      "usd": 0.008725
+    },
+    "_skipped": {
+      "n": 2,
+      "usd": 0.002098
+    }
+  }
+}
