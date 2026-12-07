@@ -11,7 +11,7 @@ import json
 
 import requests
 
-from . import telegram
+from . import telegram, usage
 from .config import TELEGRAM_BOT_TOKEN, GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES
 from .rewrite import API, _json, GeminiError
 
@@ -62,6 +62,7 @@ def extract(req: dict) -> dict:
     r = requests.post(API.format(GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
+    usage.add("tip_read", r.json())
     out = _json("".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", [])))
     if not out.get("title"):            # never lose the claim
         out["title"] = (req.get("text") or "भेजी गई तस्वीर में दिखाई गई ख़बर")[:200]

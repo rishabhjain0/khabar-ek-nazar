@@ -64,6 +64,12 @@ def notify_queued(entry):
                                             "category": entry.get("category", ""), "created": created})
 
 
+def send_usage(day, totals, posted_by_day):
+    """Our own Gemini cost totals for one day + Facebook posts per day -> Worker (for /cost). Idempotent."""
+    if worker_enabled():
+        _worker("POST", "/api/usage", json={"day": day, "totals": totals, "posted_by_day": posted_by_day})
+
+
 def notify_posted(item_id, headline="", status="posted"):
     """status: posted | failed | expired"""
     if worker_enabled():

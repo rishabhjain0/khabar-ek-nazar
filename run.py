@@ -14,8 +14,8 @@ import argparse
 import sys
 from datetime import datetime, timedelta
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons
-from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage
+from kn.config import OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -60,6 +60,7 @@ def cmd_generate(a):
         if len(made) >= a.count:
             break
         tried.append(item["id"])
+        usage.start_item()
         try:
             post = rewrite.rewrite(item)
         except Exception as e:  # one bad story shouldn't stop the batch
@@ -68,8 +69,11 @@ def cmd_generate(a):
             continue
         if post.get("sensitive"):
             print(f"  skipped ({post.get('_reason', 'sensitive topic')}): {item['title'][:60]}")
+            usage.count("skipped", usd=usage.item_cost())
             continue
         entry = _build(item, post, tpl, folder, now, remember=not a.dry_run)
+        entry["cost_usd"] = usage.item_cost()
+        usage.count("previews", usd=entry["cost_usd"])
         if post.get("_flags"):
             entry["flags"] = post["_flags"]
         tpl += 1
@@ -87,8 +91,11 @@ def cmd_generate(a):
         print(f"\nDry run: {len(made)} images in {folder} (queue and Telegram untouched)")
         for e in made:
             print("-" * 60 + "\n" + e["caption"])
+        cost = sum(e["cost_usd"] for e in made)
+        print(f"Gemini cost of these previews: ${cost:.4f} (₹{cost * USD_INR:.2f}) — not saved (dry run)")
         return
 
+    usage.save()
     news.mark_seen(tried)
     news.remember_titles([i["title"] for i in candidates if i["id"] in {e["id"] for e in made}])
     state["next_template"] = tpl
@@ -144,6 +151,7 @@ def cmd_tips(a):
     for req in sorted(reqs, key=lambda r: r["at"]):
         reply = None
         try:
+            usage.start_item()
             claim = tips.extract(req)
             item = tips.to_item(req, claim)
             post = rewrite.rewrite(item, tip=True)
@@ -152,6 +160,8 @@ def cmd_tips(a):
                 flags.insert(0, f"🤔 यह ख़बर जैसा नहीं लगता: {claim.get('reason', '')}")
             entry = _build(item, post, tpl, folder, now)
             entry["flags"] = flags
+            entry["cost_usd"] = usage.item_cost()
+            usage.count("tips", usd=entry["cost_usd"])
             tpl += 1
             entry["tg_msg"] = telegram.send_preview(entry)
             q.append(entry)
@@ -166,6 +176,7 @@ def cmd_tips(a):
         tips.done(req["id"])
     state["next_template"] = tpl
     store.save("state", state)
+    usage.save()
 
 
 def _age_hours(entry, now):

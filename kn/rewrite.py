@@ -13,6 +13,7 @@ from datetime import date
 import requests
 
 from . import store
+from . import usage
 from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS
 from .topics import TOPICS, prompt_list
 
@@ -67,6 +68,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    - छोटा और करारा (crispy): 25 से 55 अक्षर (characters), ज़्यादा से ज़्यादा 9-10 शब्द। एक नज़र में समझ आए।
    - सबसे दमदार बात सबसे पहले: ठोस संख्या, नाम या असर से शुरू करो (जैसे "₹500 सस्ता हुआ सोना", "15 साल का कप्तान!",
      "UPI पर अब नया नियम")। सक्रिय क्रिया लिखो (बदला, गिरा, जीता, लॉन्च, बैन, मंज़ूर)।
+   - ख़बर का मुख्य नाम (व्यक्ति, जगह, टीम, योजना, परीक्षा, कंपनी) headline में ज़रूर हो — Facebook इसी से ख़बर का विषय
+     समझता है और लोग इसी से पहचानते हैं। "BREAKING", पूरे CAPITAL शब्द, "!!", "यकीन नहीं होगा" जैसे शब्द कभी नहीं।
    - बेकार भराव वाले शब्द नहीं: "बड़ी ख़बर", "जानिए", "आपको बता दें", "ख़ास बात", "के बारे में", "को लेकर", "मामले में"।
    - जिज्ञासा जगाओ ताकि पाठक रुके (जैसे "…आप पर क्या असर?", "…इतने दिन बंद रहेंगे बैंक")।
    - सूखी सूचना नहीं, "हुक" चाहिए: पहचान (कौन है — "प्रियंका गांधी के बेटे"), हैरानी, फ़ायदा या नुकसान। "!" सिर्फ़ सच में चौंकाने वाली ख़बर पर (हर headline पर नहीं), सवाल हो तो "?"।
@@ -88,10 +91,16 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 4. description — Facebook caption, 4-6 छोटे पूरे वाक्य: क्या हुआ → मुख्य तथ्य/संख्या → आम आदमी पर असर → आगे क्या।
    पहला वाक्य सबसे दिलचस्प हो (Facebook "See more" से पहले बस वही दिखता है)। फोटो के points से ज़्यादा जानकारी दो।
    अगर आम आदमी पर कोई असर नहीं है तो "कोई असर नहीं" जैसा वाक्य मत लिखो, बस वह हिस्सा छोड़ दो।
-   हर वाक्य पूर्ण विराम (।) से ख़त्म हो। आख़िर में पाठक से एक सवाल पूछो ताकि वे कमेंट करें।
+   हर वाक्य पूर्ण विराम (।) से ख़त्म हो। पहले वाक्य में मुख्य नाम + सबसे अहम तथ्य हो (जवाब छुपाकर पहेली नहीं)।
+   आख़िर में एक सच्चा राय वाला सवाल पूछो (जैसे "आपकी क्या राय है?", "आपके शहर में क्या हाल है?")।
+   "कमेंट करें", "लाइक/शेयर करें", "YES लिखें", "टैग करें" जैसी माँग कभी नहीं — Facebook ऐसी पोस्ट की पहुँच घटा देता है।
+   Emoji ज़्यादा से ज़्यादा 1, कोई लिंक नहीं।
 5. photo_topic — नीचे दी गई सूची में से ख़बर से सबसे मेल खाने वाला एक key (बिल्कुल वैसा ही लिखो):
 {topics}
-6. hashtags — 3-5, हिंदी/अंग्रेज़ी, # के साथ। पेज का नाम हैशटैग में मत डालो। जगह हो तो एक हैशटैग जगह का।
+6. hashtags — ठीक 2, # के साथ (पेज का अपना हैशटैग हम ख़ुद जोड़ते हैं):
+   (1) ख़बर का मुख्य नाम, English अक्षरों में बिना space (जैसे #VaibhavSuryavanshi, #PMKisan, #UPPGT2026, #ISRO);
+   (2) विषय या जगह (जैसे #क्रिकेट, #सरकारीनौकरी, #Lucknow)।
+   आम/बेकार हैशटैग कभी नहीं: #News #India #Viral #Trending #HindiNews #Breaking #आजकीख़बर। पेज का नाम मत डालो।
 7. location — ख़बर कहाँ की है, तथ्यों के "location" से (या दावे में लिखी जगह से): "शहर, राज्य" (जैसे "इंदौर, मध्य प्रदेश"),
    राज्य-भर की ख़बर हो तो राज्य, पूरे देश पर लागू हो (दाम, नियम, मौसम) तो "भारत", विदेश की हो तो देश का नाम। अधिकतम 4 शब्द।
    ख़बर किसी जगह की न हो (फ़िल्म कमाई, इंटरव्यू, राय, गैजेट, ऐप, रिकॉर्ड) या जगह पता न हो तो "" ।
@@ -136,7 +145,7 @@ class GeminiError(RuntimeError):
     pass
 
 
-def _call(prompt: str, grounding=False, json_mode=True, meta=None) -> str:
+def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write") -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
     if grounding:
         body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
@@ -146,8 +155,10 @@ def _call(prompt: str, grounding=False, json_mode=True, meta=None) -> str:
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()
+    searches = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or []) if grounding else 0
+    usage.add(kind, j, searches)
     if meta is not None:   # how many Google searches Gemini actually ran
-        meta["searches"] = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or [])
+        meta["searches"] = searches
     parts = j["candidates"][0]["content"].get("parts", [])
     return "".join(p.get("text", "") for p in parts)
 
@@ -201,14 +212,15 @@ def research(item) -> dict:
                 meta = {}
                 text = _call(prompt if attempt == 0 else
                              "You did not search last time. Use the Google Search tool first.\n\n" + prompt,
-                             grounding=True, meta=meta)
+                             grounding=True, meta=meta, kind="research")
                 if meta["searches"]:
                     return {**_parse_report(text), "_searched": meta["searches"]}
                 print("    Gemini answered without searching — asking again")
             return {**_parse_report(text), "_searched": 0}
         except GeminiError as e:
             print(f"    grounding unavailable, using RSS text only ({str(e)[:80]})")
-    text = _call(prompt + "\n(Search is unavailable: use only the headline and summary above.)", json_mode=False)
+    text = _call(prompt + "\n(Search is unavailable: use only the headline and summary above.)", json_mode=False,
+                 kind="research")
     return {**_parse_report(text), "_searched": 0}
 
 
@@ -242,7 +254,7 @@ def _fallback(item):
     return {
         "headline": item["title"], "highlight": "", "subline": "",
         "description": item["summary"] or item["title"],
-        "photo_topic": "", "hashtags": ["#HindiNews", "#आजकीख़बर"],
+        "photo_topic": "", "hashtags": [],
         "sensitive": False, "_fallback": True, "_calls": 0,
     }
 
@@ -297,7 +309,10 @@ def rewrite(item, tip=False) -> dict:
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
-    post["hashtags"] = [t for t in tags if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:5]
+    generic = {"#news", "#india", "#viral", "#trending", "#hindinews", "#breaking", "#breakingnews", "#latestnews",
+               "#आजकीख़बर", "#आजकीखबर", "#ख़बर", "#खबर", "#न्यूज़", "#न्यूज"}
+    post["hashtags"] = [t.replace(" ", "") for t in tags if t.lower().replace(" ", "") not in generic
+                        and "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:2]
     loc = str(post.get("location") or "").strip().strip("।.📍 ")
     post["location"] = loc if 0 < len(loc) <= 40 else ""
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)

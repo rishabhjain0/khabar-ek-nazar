@@ -1,6 +1,6 @@
 name: Generate news posts
 
-# Started by the Cloudflare Worker clock every 2 hours, 06:30-20:30 IST (2 most trending stories each run).
+# Started by the Cloudflare Worker clock every hour 06:30-21:30 IST, and by the 🔍 button in Telegram.
 on:
   workflow_dispatch: {}     # "Run workflow" button for manual tests
 

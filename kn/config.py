@@ -92,6 +92,14 @@ TRUSTED_SOURCES = [
     "republic bharat", "zee business", "jagran josh", "the better india",
 ]
 
+# --- Gemini prices (USD) for OUR cost log (kn/usage.py). gemini-flash-lite-latest = Gemini 3.5 Flash-Lite.
+# Check https://ai.google.dev/gemini-api/docs/pricing if you change model.
+GEMINI_PRICE_IN = 0.30 / 1_000_000      # per input token (text + image + search results)
+GEMINI_PRICE_OUT = 2.50 / 1_000_000     # per output token (incl. thinking)
+SEARCH_FREE_PER_MONTH = 5000            # Google Search grounding: free per month PER KEY (shared with other apps!)
+SEARCH_PRICE = 14 / 1000                # per search after the free quota
+USD_INR = 88
+
 # Google News "Top stories" (Hindi): a story in here is trending right now
 TOP_STORIES_FEED = "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi"
 
@@ -119,6 +127,6 @@ BLOCKED_KEYWORDS = [
 ]
 
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
-POST_SLOTS_IST = ["08:00", "09:30", "11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00", "21:30"]
+POST_SLOTS_IST = [f"{h:02d}:00" for h in range(8, 23)]   # every hour 08:00-22:00; news batches at :30 06:30-21:30
 
 KEEP_OUTPUT_DAYS = 7

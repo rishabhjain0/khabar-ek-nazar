@@ -18,7 +18,7 @@ from pathlib import Path
 
 import requests
 
-from . import store
+from . import store, usage
 from .config import GEMINI_API_KEY, GEMINI_MODEL, PAGE_URL
 
 API = "https://commons.wikimedia.org/w/api.php"
@@ -117,6 +117,7 @@ def _pick(cands: list[dict], headline: str, query: str) -> int:
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
                       params={"key": GEMINI_API_KEY}, json=body, timeout=90)
     r.raise_for_status()
+    usage.add("photo_check", r.json())
     text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", []))
     best = json.loads(text.strip().strip("`").removeprefix("json")).get("best", -1)
     return best if isinstance(best, int) and 0 <= best < len(cands) else -1

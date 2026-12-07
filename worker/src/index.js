@@ -4,13 +4,14 @@
 //    - ✅/❌ taps are saved instantly (KV) and the button updates within a second
 //    - screenshot / news text -> saved as a tip, GitHub "custom" workflow started
 //    - questions ("कल कितनी पोस्ट गईं?", "next post kab hai?") -> answered by Gemini from the bot's own data
-//    - commands: /next /schedule /status /pending /today /ask /news /help
+//    - commands: /next /schedule /status /pending /today /ask /news /fetch /cost /help (+ menu buttons)
 // 2. API for the GitHub jobs (Authorization: Bearer API_SECRET):
 //      GET  /api/decisions                -> {"<id>": "approved" | "rejected", ...}  (not yet posted)
 //      GET  /api/decisions?full=1          -> {"decisions": {id: {decision, at, now}}, "posted": {id: status}}
 //      POST /api/posted  {"id","headline","status"} -> posted | failed | expired
 //      POST /api/queued  {"id","headline","category","created"} -> remembers a preview for /pending, /next
 //      GET  /api/requests, POST /api/request_done {"id"} -> news tips
+//      POST /api/usage {"day","totals","posted_by_day"} -> our own Gemini cost log for /cost
 //
 // Secrets (wrangler secret put): TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, API_SECRET, TG_WEBHOOK_SECRET,
 //   GH_TOKEN (Actions write on this repo), GH_REPO (owner/name), GEMINI_API_KEY (optional: questions)
@@ -20,8 +21,9 @@ const LABEL = { approved: "✅ Approved — will post at next slot", rejected: "
 const DAY = 60 * 60 * 24;
 const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
-const POST_SLOTS = ["08:00", "09:30", "11:00", "12:30", "14:00", "15:30", "17:00", "18:30", "20:00", "21:30"];
-const NEWS_SLOTS = ["06:30", "08:30", "10:30", "12:30", "14:30", "16:30", "18:30", "20:30"];
+// every hour: news batch at :30 (06:30-21:30, 2 previews each), Facebook post on the hour (08:00-22:00)
+const POST_SLOTS = Array.from({ length: 15 }, (_, i) => `${String(8 + i).padStart(2, "0")}:00`);
+const NEWS_SLOTS = Array.from({ length: 16 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
 const DELAY_NOTE = "(GitHub कभी-कभी 5–20 मिनट देर से चलाता है)";
@@ -185,6 +187,8 @@ const HELP = [
   "/today — आज पोस्ट हुई ख़बरें",
   "/ask <सवाल> — ज़रूर सवाल समझा जाए",
   "/news <ख़बर> — ज़रूर ख़बर समझी जाए",
+  "/fetch (🔍) — अभी नई ख़बरें खोजो, 2 previews",
+  "/cost (💰) — Gemini ख़र्च: आज, महीना, प्रति post",
 ].join("\n");
 
 // ---------- Gemini: is it a question or a news tip? answer questions ----------
@@ -194,14 +198,15 @@ Only the page owner talks to you. Their message:
 
 {mode}
 
-How the system works: every 2 hours (06:30-20:30 IST) it fetches Hindi news from trusted publishers, skips
+How the system works: every hour (06:30-21:30 IST) it fetches Hindi news from trusted publishers, skips
 crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
 publishers cover it, freshness) and writes the 2 most trending as posts with Gemini (headline + description + photo
 from its own library), sending previews here. The owner taps ✅/❌ or 🚀 Post now (posts within ~1-2 minutes).
-10 times a day (post slots) the FRESHEST approved post goes to Facebook; if none is approved the slot is skipped.
+Every hour 08:00-22:00 (15 post slots) the next approved post goes to Facebook; if none is approved the slot is skipped.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
-the owner approves it, it is posted immediately. GitHub may start scheduled jobs 5-20 minutes late. Commands: /queue (list in posting order with 🚀 post now / ⏫ move to front / ✅ / ❌ buttons) /next /schedule /status /today.
+the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
+for the page's own Gemini cost report (data below in gemini_cost). GitHub may start scheduled jobs 5-20 minutes late. Commands: /queue (list in posting order with 🚀 post now / ⏫ move to front / ✅ / ❌ buttons) /next /schedule /status /today.
 
 Live data (IST):
 {data}
@@ -231,6 +236,7 @@ async function askGemini(env, q, s, decide) {
     approved_but_too_old_will_be_skipped: s.expiring.map((r) => r.headline),
     posted_last_7_days: s.postedWeek,
     owner_tips_being_processed: s.tipsWaiting,
+    gemini_cost: await costSummary(env),
   };
   const prompt = ASK_PROMPT.replace("{q}", q).replace("{mode}", decide ? MODE_DECIDE : MODE_QUESTION)
     .replace("{data}", JSON.stringify(data, null, 1));
@@ -246,6 +252,7 @@ async function askGemini(env, q, s, decide) {
   });
   if (!r.ok) throw new Error(`Gemini ${r.status}`);
   const j = await r.json();
+  await recordBotUsage(env, j).catch(() => {});
   const text = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
   return JSON.parse(text.replace(/^```(json)?|```$/g, "").trim());
 }
@@ -267,6 +274,132 @@ async function onQuestion(env, msg, q, decide) {
   if (decide && out.type !== "question") return onNewsTip(env, msg);
   return say(env, chat, (out.answer || "🤔 समझ नहीं पाया, दोबारा पूछें।") +
     (decide ? "\n\n(अगर यह ख़बर थी: /news के साथ भेजें)" : ""), msg.message_id);
+}
+
+// ---------- our own Gemini cost log (the key is shared with other apps, so Google's bill can't tell) ----------
+// keep in sync with kn/config.py
+const PRICE_IN = 0.30 / 1e6, PRICE_OUT = 2.50 / 1e6, SEARCH_FREE = 5000, SEARCH_PRICE = 14 / 1000, USD_INR = 88;
+const KIND_LABEL = {
+  research: "🔎 ख़बर की जाँच (Google search)", write: "✍️ पोस्ट लिखना", photo_check: "🖼️ फोटो चुनना",
+  tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", bot: "💬 bot के जवाब",
+};
+const inr = (usd) => `₹${(usd * USD_INR).toFixed(usd * USD_INR < 10 ? 2 : 0)}`;
+
+async function recordBotUsage(env, j) {
+  const u = j.usageMetadata || {};
+  const tin = (u.promptTokenCount || 0) + (u.toolUsePromptTokenCount || 0);
+  const tout = (u.candidatesTokenCount || 0) + (u.thoughtsTokenCount || 0);
+  const key = `usage:bot:${istDay()}`;
+  const t = (await env.KV.get(key, "json")) || { calls: 0, in: 0, out: 0, searches: 0, usd: 0 };
+  t.calls += 1; t.in += tin; t.out += tout; t.usd += tin * PRICE_IN + tout * PRICE_OUT;
+  await env.KV.put(key, JSON.stringify(t), { expirationTtl: DAY * 400 });
+}
+
+async function usageDays(env, month) {   // {"2026-12-07": {research: {...}, _previews: {...}, bot: {...}}}
+  const days = {};
+  for (const src of ["py", "bot"]) {
+    for (const k of await listAll(env, `usage:${src}:${month}`)) {
+      const day = k.name.split(":")[2];
+      const v = await env.KV.get(k.name, "json");
+      days[day] = days[day] || {};
+      if (src === "bot") days[day].bot = v; else Object.assign(days[day], v);
+    }
+  }
+  return days;
+}
+
+// only: list of days to include (default: every day in `days`); posts counted for the same days / month
+function aggregate(days, posted, only, month) {
+  const a = { usd: 0, kinds: {}, previews: 0, previewsUsd: 0, skipped: 0, skippedUsd: 0, tips: 0, tipsUsd: 0,
+    searches: 0, tin: 0, tout: 0, calls: 0, posts: 0, days: 0 };
+  for (const [day, d] of Object.entries(days)) {
+    if (only && !only.includes(day)) continue;
+    a.days += 1;
+    for (const [k, v] of Object.entries(d)) {
+      if (!v) continue;
+      if (k === "_previews") { a.previews += v.n; a.previewsUsd += v.usd; continue; }
+      if (k === "_skipped") { a.skipped += v.n; a.skippedUsd += v.usd; continue; }
+      if (k === "_tips") { a.tips += v.n; a.tipsUsd += v.usd; continue; }
+      if (k.startsWith("_")) continue;
+      const t = (a.kinds[k] = a.kinds[k] || { usd: 0, calls: 0 });
+      t.usd += v.usd; t.calls += v.calls;
+      a.usd += v.usd; a.calls += v.calls; a.searches += v.searches || 0; a.tin += v.in; a.tout += v.out;
+    }
+  }
+  for (const [day, n] of Object.entries(posted)) {
+    if (only ? only.includes(day) : day.slice(0, 7) === month) a.posts += n;
+  }
+  return a;
+}
+
+const monthOf = (offset) => {
+  const n = istDate();
+  return new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth() + offset, 1)).toISOString().slice(0, 7);
+};
+
+async function costSummary(env) {
+  const posted = (await env.KV.get("stat:posted_by_day", "json")) || {};
+  const m = aggregate(await usageDays(env, monthOf(0)), posted, null, monthOf(0));
+  return { this_month_inr: +(m.usd * USD_INR).toFixed(2), previews: m.previews, facebook_posts: m.posts,
+    per_post_inr: m.posts ? +((m.usd * USD_INR) / m.posts).toFixed(2) : null, google_searches: m.searches,
+    note: "page's own Gemini cost, tracked by us (key shared with other apps); full report: /cost" };
+}
+
+async function costText(env) {
+  const posted = (await env.KV.get("stat:posted_by_day", "json")) || {};
+  const cur = await usageDays(env, monthOf(0));
+  const prev = await usageDays(env, monthOf(-1));
+  const today = istDay(), yday = istDay(Date.now() - DAY * 1000);
+  const t = aggregate(cur, posted, [today]);
+  const y = aggregate({ ...prev, ...cur }, posted, [yday]);
+  const m = aggregate(cur, posted, null, monthOf(0));
+  const p = aggregate(prev, posted, null, monthOf(-1));
+  const n = istDate();
+  const daysInMonth = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth() + 1, 0)).getUTCDate();
+  const first = Object.keys(cur).sort()[0];
+  const tracked = first ? Number(today.slice(8)) - Number(first.slice(8)) + 1 : 0;
+  const L = ["💰 Gemini ख़र्च — सिर्फ़ इस पेज का (हमारा अपना हिसाब)", ""];
+  const dayLine = (label, a) => `${label}: ${inr(a.usd)}  •  ${a.previews} previews  •  ${a.posts} posts`;
+  L.push(dayLine("📅 आज", t), dayLine("📅 कल", y), "");
+  if (!m.days) L.push("इस महीने का अभी कोई हिसाब नहीं (अगले news batch के बाद दिखेगा)।");
+  else {
+    L.push(`🗓️ इस महीने: ${inr(m.usd)} ($${m.usd.toFixed(3)})` +
+      (first > `${monthOf(0)}-01` ? `  — हिसाब ${Number(first.slice(8))} तारीख़ से` : ""));
+    L.push(`   • रोज़ का औसत: ${inr(m.usd / tracked)}   • पूरे महीने का अनुमान: ${inr((m.usd / tracked) * daysInMonth)}`);
+    L.push(`   • प्रति preview: ${m.previews ? inr(m.previewsUsd / m.previews) : "-"}  (${m.previews} previews)`);
+    L.push(`   • प्रति Facebook post: ${m.posts ? inr(m.usd / m.posts) : "-"}  (${m.posts} posts; रिजेक्ट/skip हुई ख़बरों का ख़र्च भी शामिल)`);
+    if (m.skipped) L.push(`   • skip हुई ख़बरें: ${m.skipped} (${inr(m.skippedUsd)} — जाँच में पुरानी/संवेदनशील निकलीं)`);
+    if (m.tips) L.push(`   • आपकी भेजी ख़बरें: ${m.tips} (प्रति ख़बर ${inr(m.tipsUsd / m.tips)})`);
+    L.push("", "🧾 किस काम में (इस महीने):");
+    for (const [k, v] of Object.entries(m.kinds).sort((a, b) => b[1].usd - a[1].usd)) {
+      L.push(`   ${KIND_LABEL[k] || k}: ${inr(v.usd)}  (${v.calls} calls, ${m.usd ? Math.round((v.usd / m.usd) * 100) : 0}%)`);
+    }
+    const over = Math.max(0, m.searches - SEARCH_FREE);
+    L.push("", `🔍 Google search: इस महीने ${m.searches} (key पर ${SEARCH_FREE.toLocaleString("en-IN")}/महीना free; दूसरे apps के searches भी इसी में गिने जाते हैं)`);
+    L.push(over ? `   ⚠️ हमारे ही ${over} searches free से ऊपर: +${inr(over * SEARCH_PRICE)}`
+      : `   free quota ख़त्म हो जाए तो इनका ख़र्च: +${inr(m.searches * SEARCH_PRICE)}`);
+    L.push(`🔢 Tokens: input ${(m.tin / 1e6).toFixed(2)}M, output ${(m.tout / 1e6).toFixed(2)}M, ${m.calls} calls`);
+  }
+  if (p.days) L.push("", `⏮️ पिछला महीना: ${inr(p.usd)}  •  ${p.posts} posts  •  प्रति post ${p.posts ? inr(p.usd / p.posts) : "-"}`);
+  L.push("", `Rate: Gemini 3.5 Flash-Lite $0.30 in / $2.50 out per 1M tokens, $1 = ₹${USD_INR}`);
+  return L.join("\n");
+}
+
+// ---------- menu buttons (always visible under the chat box) ----------
+const BTN = { fetch: "🔍 नई ख़बरें खोजो", cost: "💰 ख़र्च", queue: "📋 Queue", next: "⏰ अगली पोस्ट" };
+const MENU = { keyboard: [[{ text: BTN.fetch }, { text: BTN.cost }], [{ text: BTN.queue }, { text: BTN.next }]],
+  resize_keyboard: true, is_persistent: true };
+
+async function onFetch(env, chat) {
+  const last = Number((await env.KV.get("fetch:last")) || 0);
+  if (Date.now() - last < 3 * 60 * 1000) {
+    return say(env, chat, "⏳ अभी-अभी खोज शुरू की है — 2-3 मिनट में previews आ जाएँगे।");
+  }
+  await env.KV.put("fetch:last", String(Date.now()), { expirationTtl: 600 });
+  const ok = await startWorkflow(env, "generate.yml");
+  return say(env, chat, ok
+    ? "🔍 नई ख़बरें खोज रहा हूँ — सबसे trending 2 ख़बरों के previews ~2-4 मिनट में यहाँ आएँगे।"
+    : "⚠️ खोज शुरू नहीं हो पाई (GitHub). थोड़ी देर बाद फिर दबाएँ।");
 }
 
 // ---------- approvals ----------
@@ -422,6 +555,8 @@ async function onMessage(env, msg) {
     const rest = text.slice(text.split(/\s/)[0].length).trim();
     if (cmd === "/ask") return rest ? onQuestion(env, msg, rest, false) : say(env, chat, "/ask के बाद सवाल लिखें");
     if (cmd === "/news") return onNewsTip(env, msg, rest);
+    if (cmd === "/fetch") return onFetch(env, chat);
+    if (cmd === "/cost") return say(env, chat, await costText(env));
     if (["/next", "/schedule", "/status", "/pending", "/today", "/queue"].includes(cmd)) {
       const s = await snapshot(env);
       if (cmd === "/next") return say(env, chat, nextText(s));
@@ -433,7 +568,13 @@ async function onMessage(env, msg) {
           .map((p) => `${istTime(p.at)} — ${p.headline || p.id}`).join("\n")
         : "आज अभी तक कोई पोस्ट नहीं गई।\n" + nextText(s));
     }
-    return say(env, chat, HELP);
+    return tg(env, "sendMessage", { chat_id: chat, text: HELP, reply_markup: MENU });   // /start /menu /help
+  }
+  if (text === BTN.fetch) return onFetch(env, chat);
+  if (text === BTN.cost) return say(env, chat, await costText(env));
+  if (text === BTN.queue || text === BTN.next) {
+    const s = await snapshot(env);
+    return text === BTN.next ? say(env, chat, nextText(s)) : tg(env, "sendMessage", { chat_id: chat, ...queueView(s) });
   }
   if (text.startsWith("?")) return onQuestion(env, msg, text.slice(1).trim(), false);
   return onQuestion(env, msg, text, true);   // question about the bot, or a news tip? Gemini decides
@@ -517,6 +658,12 @@ export default {
       if (url.pathname === "/api/request_done" && request.method === "POST") {
         const { id } = await request.json();
         await env.KV.delete(`request:${id}`);
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/usage" && request.method === "POST") {
+        const { day, totals, posted_by_day } = await request.json();
+        if (day && totals) await env.KV.put(`usage:py:${day}`, JSON.stringify(totals), { expirationTtl: DAY * 400 });
+        if (posted_by_day) await env.KV.put("stat:posted_by_day", JSON.stringify(posted_by_day));
         return json({ ok: true });
       }
       if (url.pathname === "/api/queued" && request.method === "POST") {
