@@ -384,7 +384,7 @@
   },
   {
     "id": "dbc12198194c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-07T15:30:51.125363+05:30",
     "image": "output/2026-12-07_1530/dbc12198194c.jpg",
     "caption": "🗞️ बिहार और असम के बाद मध्य प्रदेश ने दी परिसीमन बिल को मंजूरी\n📍 बिहार, असम और मध्य प्रदेश\n\nमध्य प्रदेश विधानसभा ने संविधान (132वां संशोधन) विधेयक, 2026 को ध्वनिमत से अनुमोदित कर दिया है। इससे पहले बिहार और असम की विधानसभाओं ने भी इस परिसीमन और महिला आरक्षण से जुड़े बिल को अपनी मंजूरी दे दी है। इस विधेयक के कानून बनने से देश की विधायी संस्थाओं में महिलाओं की भागीदारी बढ़ने का रास्ता साफ होगा। संसद के दोनों सदनों से पारित होने के बाद इस बिल को देश के राज्यों से मंजूरी दिलाई जा रही है। आगे अन्य राज्यों की विधानसभाओं में इस संशोधन विधेयक पर चर्चा और अनुमोदन की प्रक्रिया बढ़ाई जाएगी। आपकी इस पर क्या राय है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelimitationBill #MadhyaPradesh #ख़बरएकनज़र",
@@ -400,7 +400,9 @@
     "flags": [
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
-    "tg_msg": 115
+    "tg_msg": 115,
+    "fb_post_id": "1430398736830534_122109013257563196",
+    "posted": "2026-12-07T17:00:44.287386+05:30"
   },
   {
     "id": "930203252cf6",
@@ -452,5 +454,42 @@
     "first_comment": "📌 अक्षय ठाकुर ने 5 दिसंबर 2026 को लेफ्टिनेंट का पद संभाला। क्या आपके परिवार में भी कोई सेना में है?",
     "cost_usd": 0.002755,
     "tg_msg": 120
+  },
+  {
+    "id": "4f975df3675a",
+    "status": "pending",
+    "created": "2026-12-07T17:30:59.218477+05:30",
+    "image": "output/2026-12-07_1730/4f975df3675a.jpg",
+    "caption": "🗞️ UPPSC परीक्षाओं पर हाईकोर्ट की रोक, क्या टला असमंजस?\n📍 प्रयागराज, उत्तर प्रदेश\n\nइलाहाबाद हाईकोर्ट की डबल बेंच ने उत्तर प्रदेश लोक सेवा आयोग की परीक्षाओं से जुड़े मामलों में सिंगल जज के आदेश पर अंतरिम रोक लगा दी है। इस अदालत की कार्रवाई से उत्तर प्रदेश सरकार और आयोग को बड़ी राहत मिली है। एपीओ 2025, यूपीपीसीएस 2024 और यूपीपीसीएस 2025 के परिणामों को रद्द किए जाने के मामले में यह रोक आई है। इस अंतरिम रोक से हजारों प्रतियोगी छात्रों और उनके परिवारों को कुछ राहत मिली है, क्योंकि इससे रुकी हुई भर्ती प्रक्रिया और परिणामों पर असमंजस की स्थिति फिलहाल टल गई है। मामले की अगली सुनवाई 15 दिसंबर 2026 को तय की गई है। क्या आपको लगता है कि इससे छात्रों को फायदा होगा?\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: Vroomtrapit at English Wikipedia / Wikimedia Commons (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UPPSC #Prayagraj #ख़बरएकनज़र",
+    "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaDZJMkpKR0ZyVndYSURoenlQVE4wTy11RnNBMnVwNS1hUjdfY0UwNG1FVDhDTnVUcTZLd1ZmeEw0YmMyeVZoSHpRbl92cDhCUzBweG1XemhRbWZFSmx0YTk2MXBncHdVY3hld3l0MHg5YkdsQ0otb3R4WDBqemdGMGUwYnNnaWR1Q0FHVXM0dXhqT3paZzE3X0x2UTZJWUZQSWFpanRfQ2YzZURQM0FUeEFNSWgzZ1dsbk9CR1RMQXJDUnR4eG1kcA?oc=5",
+    "category": "india",
+    "headline": "UPPSC परीक्षाओं पर हाईकोर्ट की रोक, क्या टला असमंजस?",
+    "score": 19,
+    "gemini_calls": 3,
+    "photo": "commons: Allahabad high court.jpg",
+    "warnings": [],
+    "first_comment": "📌 इस मामले की अगली सुनवाई 15 दिसंबर 2026 को होगी। क्या आपकी कोई परीक्षा इस प्रक्रिया से जुड़ी है?",
+    "cost_usd": 0.004583,
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_msg": 122
+  },
+  {
+    "id": "5d9f2266c439",
+    "status": "pending",
+    "created": "2026-12-07T17:30:59.218477+05:30",
+    "image": "output/2026-12-07_1730/5d9f2266c439.jpg",
+    "caption": "📱 OnePlus Pad Go 2r टैबलेट 9 दिसंबर को होगा लॉन्च\n📍 भारत\n\nवनप्लस ने अपने नए टैबलेट OnePlus Pad Go 2r की लॉन्च डेट का आधिकारिक ऐलान कर दिया है। यह टैबलेट 9 दिसंबर 2026 को भारत में लॉन्च किया जाएगा और इसकी पहली ओपन सेल 16 दिसंबर को होगी। इसमें 12.61 इंच की 2.4K डिस्प्ले दी गई है, जो छात्रों और कामकाजी लोगों के लिए पढ़ाई और ऑनलाइन क्लास का एक बेहतरीन विकल्प है। क्या आप नया टैबलेट खरीदने की सोच रहे हैं?\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#OnePlusPadGo2r #भारत #ख़बरएकनज़र",
+    "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbXZFaGxWQVUxTzhDck1sNGhKd0EyVWtmX1VuU2V6TmRSTEstdkl4T1hmMUUyUnVtUXBpS3pLTUJhZll3ZXN1X240TFlmeVJZSm1hRGhvdjN1QTFaT2ZpRFFpaGJETm1fMl9mWlZSdHloU2NlN2RFd2ZYbzdwX3BxbHUwSmtIOU5GRWR6dTdNQWp5cDlPQ3lYZXYxVW9fRVVGQXRNdG5nU1AtQ2NmM3hsQW5jc1pDQ2FIbkE1dGprUlVpVmVVal9lMXdtWlF6eVnSAdQBQVVfeXFMUGxKT0U3SjVndEc5ZTVPa21mTDJFelZZQXRSLUszSHdOdGZ3UjM5WkRRN0FlMWEwOU9mZVNOUVhPRFl4WHNidVZ1eC1GeEhuWG9EUS1GOE5kUjh3c2t3c3R4czNyT2piaExzM05tQXZMWUVWMi1McjBlZlJJMDh4M0ppbjU5NFh4TUZwMlhIV25Zd1JHZkQ5SHAxYlp2LVlQeTluRTNTMlZaMHNoMkNuSnQ1eWxmQjJ2WElBN0pZQjg0QXdxQlVRbHhTYm9nd29sS0hiaWE?oc=5",
+    "category": "tech",
+    "headline": "OnePlus Pad Go 2r टैबलेट 9 दिसंबर को होगा लॉन्च",
+    "score": 15,
+    "gemini_calls": 3,
+    "photo": "smartphone",
+    "warnings": [],
+    "first_comment": "📌 इस टैबलेट में MediaTek Helio G200 Ultra प्रोसेसर दिया गया है। क्या आप पढ़ाई के लिए टैबलेट इस्तेमाल करते हैं?",
+    "cost_usd": 0.006457,
+    "tg_msg": 123
   }
 ]
