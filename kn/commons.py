@@ -24,7 +24,7 @@ from .config import GEMINI_API_KEY, GEMINI_MODEL, PAGE_URL
 API = "https://commons.wikimedia.org/w/api.php"
 # Wikimedia bot policy: identify the bot and give a contact link, otherwise downloads get rate-limited (429)
 HEADERS = {"User-Agent": f"KhabarEkNazarBot/1.0 ({PAGE_URL}; Hindi news page, photos credited) python-requests"}
-FREE = ("cc0", "public domain", "pd", "cc by", "cc-by")          # CC BY and CC BY-SA (Commons hosts no NC/ND)
+FREE = ("cc0", "public domain", "pd", "cc by", "cc-by", "godl")          # CC BY and CC BY-SA (Commons hosts no NC/ND)
 REUSE_DAYS = 5
 _TAG = re.compile(r"<[^>]+>")
 

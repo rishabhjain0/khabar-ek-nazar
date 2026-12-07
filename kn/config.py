@@ -35,6 +35,8 @@ WORKER_API_SECRET = os.environ.get("WORKER_API_SECRET", "")
 
 # --- News sources (Google News Hindi sections + BBC Hindi) -----------------
 _G = "https://news.google.com/rss/headlines/section/topic/{}?hl=hi&gl=IN&ceid=IN:hi"
+# Google News search (last 24h) for topics that have no section of their own
+_S = "https://news.google.com/rss/search?q={}+when:1d&hl=hi&gl=IN&ceid=IN:hi"
 FEEDS = [
     # (category key, url)
     ("business", _G.format("BUSINESS")),
@@ -44,7 +46,27 @@ FEEDS = [
     ("india", _G.format("NATION")),
     ("entertainment", _G.format("ENTERTAINMENT")),
     ("india", "https://feeds.bbci.co.uk/hindi/rss.xml"),
+    ("sports", _S.format("क्रिकेट+टीम+इंडिया")),
+    ("jobs", _S.format("सरकारी+नौकरी+भर्ती")),
+    ("jobs", _S.format("रिजल्ट+जारी")),
+    ("jobs", _S.format("एडमिट+कार्ड+परीक्षा")),
+    ("yojana", _S.format("योजना+किस्त")),
+    ("yojana", _S.format("सरकारी+योजना+लाभ")),
+    ("yojana", _S.format("नियम+बदले+पैसा")),
+    ("defence", _S.format("भारतीय+सेना")),
+    ("defence", _S.format("DRDO+मिसाइल+परीक्षण")),
+    ("defence", _S.format("वायुसेना+नौसेना")),
+    ("inspiring", _S.format("प्रेरणादायक+कहानी")),
+    ("inspiring", _S.format("संघर्ष+सफलता+कहानी")),
+    ("politics", _S.format("पीएम+मोदी")),
+    ("politics", _S.format("राहुल+गांधी")),
+    ("politics", _S.format("अमित+शाह+OR+योगी+आदित्यनाथ")),
+    ("politics", _S.format("केजरीवाल+OR+ममता+बनर्जी+OR+अखिलेश+यादव")),
+    ("politics", _S.format("कैबिनेट+फैसला")),
 ]
+
+# These don't trend on Google News Top stories as often but get lots of shares; small score bonus so they show up
+CATEGORY_BOOST = {"jobs": 4, "yojana": 4, "defence": 3, "inspiring": 3, "politics": 2}
 
 CATEGORIES = {
     #  key:            (Hindi label,   emoji, accent colour)
@@ -54,6 +76,11 @@ CATEGORIES = {
     "tech":          ("टेक",          "📱", "#00838f"),
     "india":         ("देश",          "🗞️", "#e65100"),
     "entertainment": ("मनोरंजन",      "🎬", "#c2185b"),
+    "jobs":          ("नौकरी-परीक्षा", "🎓", "#3949ab"),
+    "yojana":        ("योजना-पैसा",   "📋", "#00897b"),
+    "defence":       ("सेना",          "🪖", "#556b2f"),
+    "inspiring":     ("प्रेरणा",        "🌟", "#f9a825"),
+    "politics":      ("राजनीति",       "🏛️", "#6d4c41"),
 }
 
 # Only stories from these publishers are used (substring match, case-insensitive)
@@ -61,7 +88,8 @@ TRUSTED_SOURCES = [
     "aajtak", "abp", "dainik bhaskar", "jagran", "india tv", "navbharat", "bbc", "prabhat khabar",
     "etv bharat", "amar ujala", "jansatta", "nai dunia", "live hindustan", "hindustan", "ndtv",
     "news18", "zee", "tv9", "patrika", "lallantop", "cricinfo", "olympic", "91mobiles",
-    "moneycontrol", "business standard", "economic times", "isro", "pib",
+    "moneycontrol", "business standard", "economic times", "isro", "pib", "news24", "times now",
+    "republic bharat", "zee business", "jagran josh", "the better india",
 ]
 
 # Google News "Top stories" (Hindi): a story in here is trending right now
@@ -84,7 +112,8 @@ BLOCKED_KEYWORDS = [
     "हत्या", "मर्डर", "रेप", "बलात्कार", "दुष्कर्म", "गिरफ्तार", "हमला", "हमले", "आतंक", "धमाका",
     "मौत", "मारे गए", "शव", "लाश", "अपराध", "पुलिस", "हादसा", "दुर्घटना", "गोली मार", "गोलीबारी", "चाकू", "घूस", "करप्शन",
     # religion / communal / war
-    "मंदिर-मस्जिद", "मस्जिद", "सांप्रदायिक", "दंगा", "धर्मांतरण", "युद्ध", "सेना", "पाकिस्तान",
+    "मंदिर-मस्जिद", "मस्जिद", "सांप्रदायिक", "दंगा", "धर्मांतरण", "युद्ध", "शहीद", "मुठभेड़", "घुसपैठ",
+    # ("सेना" and "पाकिस्तान" are allowed: army achievements, India-Pakistan cricket; tension/war is caught by Gemini)
     # rumour-prone
     "अफवाह", "वायरल वीडियो",
 ]

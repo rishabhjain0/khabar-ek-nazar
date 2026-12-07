@@ -37,7 +37,9 @@ WHAT_NEXT: what happens next / date to watch, or -
 LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
 MAIN_SOURCE: the most reliable publisher that reported it, or -
 FOUND: yes / no  (did you find reports of this exact story?)
-SENSITIVE: yes / no  (crime, violence, death, accident, religion/communal, war, unverified rumour; politics alone is NOT sensitive)
+SENSITIVE: yes / no  (crime, violence, death, accident, religion/communal, war, terror, border firing or India-Pakistan
+  tension, unverified rumour; politics alone is NOT sensitive; India-Pakistan CRICKET and army/defence achievements,
+  missile tests, exercises and recruitment are NOT sensitive)
 POLITICS: yes / no  (about parties, politicians, elections, government vs opposition)
 CONFIDENCE: high / medium / low
 VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
@@ -263,7 +265,8 @@ def rewrite(item, tip=False) -> dict:
         if facts.get("sensitive"):
             return {"sensitive": True, "_calls": 1}
         age = news_age_days(facts)
-        if not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS):
+        evergreen = item.get("category") == "inspiring"   # success stories are features, not breaking events
+        if not evergreen and (not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS)):
             when = f"first reported {facts.get('first_reported')}" if age is not None else "repeat of older news"
             return {"sensitive": True, "_reason": f"old news ({when})", "_calls": 1}
         if not facts.get("found", True) and facts.get("confidence") == "low":

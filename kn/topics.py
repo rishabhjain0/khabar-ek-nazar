@@ -8,14 +8,14 @@ TOPICS = {
     # ---- money / business
     "stock_market":        ("शेयर बाज़ार, सेंसेक्स-निफ्टी, IPO, निवेश", ["stock market", "financial chart", "business graph"], ["business"]),
     "gold_silver":         ("सोना-चांदी के दाम, गहने", ["gold jewellery", "gold bars", "gold coins"], ["business"]),
-    "money_rupee":         ("पैसा, सैलरी, बचत, महंगाई, बजट, टैक्स", ["indian rupee", "money coins", "cash notes", "calculator money"], ["business"]),
+    "money_rupee":         ("पैसा, सैलरी, बचत, महंगाई, बजट, टैक्स", ["indian rupee", "money coins", "cash notes", "calculator money"], ["business", "yojana"]),
     "digital_payment":     ("UPI, बैंक, ATM, कार्ड, लोन, EMI", ["mobile payment", "credit card", "atm machine", "bank"], ["business", "tech"]),
     "fuel_petrol":         ("पेट्रोल-डीज़ल, गैस सिलेंडर, ऊर्जा के दाम", ["fuel pump petrol", "gas station", "oil refinery"], ["business"]),
     "shopping_market":     ("बाज़ार, ख़रीदारी, ऑफ़र, सेल, ई-कॉमर्स", ["shopping market", "shopping bags", "grocery store"], ["business"]),
     "car_bike_auto":       ("कार, बाइक, ऑटो लॉन्च, गाड़ियों की बिक्री", ["car showroom", "new car", "motorcycle"], ["business", "tech"]),
     "real_estate_home":    ("घर, प्रॉपर्टी, किराया, होम लोन", ["apartment buildings", "house keys", "construction building"], ["business"]),
-    "office_jobs":         ("नौकरी, भर्ती, कंपनी, ऑफ़िस, स्टार्टअप", ["office work laptop", "business meeting", "job interview"], ["business"]),
-    "farming_agriculture": ("खेती, किसान, फसल, मंडी, गांव", ["farmer field", "wheat field", "rice paddy", "tractor farm"], ["business", "india"]),
+    "office_jobs":         ("नौकरी, भर्ती, कंपनी, ऑफ़िस, स्टार्टअप", ["office work laptop", "business meeting", "job interview"], ["business", "jobs"]),
+    "farming_agriculture": ("खेती, किसान, फसल, मंडी, गांव", ["farmer field", "wheat field", "rice paddy", "tractor farm"], ["business", "india", "yojana"]),
 
     # ---- sports
     "cricket":             ("क्रिकेट", ["cricket match", "cricket stadium", "cricket ball", "cricket bat"], ["sports"]),
@@ -49,10 +49,13 @@ TOPICS = {
     "flight_airport":      ("फ़्लाइट, एयरपोर्ट, हवाई यात्रा", ["airplane sky", "airport terminal", "aircraft"], ["india", "business"]),
     "road_traffic":        ("सड़क, हाईवे, ट्रैफ़िक, टोल, जाम", ["highway road", "traffic jam", "toll road"], ["india"]),
     "city_metro":          ("शहर, मेट्रो, बिजली-पानी, नगर सुविधाएं", ["metro train", "city skyline", "street lights"], ["india"]),
-    "education_exam":      ("स्कूल, कॉलेज, परीक्षा, रिज़ल्ट, छात्र", ["students classroom", "exam paper", "books study"], ["india"]),
+    "education_exam":      ("स्कूल, कॉलेज, परीक्षा, रिज़ल्ट, छात्र", ["students classroom", "exam paper", "books study"], ["india", "jobs", "inspiring"]),
     "festival_celebration":("त्योहार, मेला, उत्सव, रोशनी", ["diwali lights", "festival lights", "fireworks"], ["india", "entertainment"]),
     "tourism_monument":    ("पर्यटन, घूमना, ऐतिहासिक इमारतें", ["india gate", "taj mahal", "red fort", "palace india"], ["india"]),
-    "government_documents":("सरकारी योजना, दस्तावेज़, आधार/पैन, नियम बदले", ["documents paperwork", "office files", "signing document"], ["india", "business"]),
+    "government_documents":("सरकारी योजना, दस्तावेज़, आधार/पैन, नियम बदले", ["documents paperwork", "office files", "signing document"], ["india", "business", "yojana", "jobs"]),
+    "politics_govt":       ("राजनीति, नेता, संसद, सरकार, चुनाव", ["parliament building india", "indian flag", "podium microphones", "ballot voting"], ["politics"]),
+    "military_defence":    ("सेना, वायुसेना, नौसेना, मिसाइल, रक्षा", ["soldiers parade", "fighter jet", "navy warship", "military helicopter"], ["defence"]),
+    "success_inspiration": ("सफलता, प्रेरणा, संघर्ष की कहानी, उपलब्धि", ["graduation celebration", "mountain summit sunrise", "happy student"], ["inspiring"]),
 
     # ---- entertainment
     "cinema_movie":        ("फ़िल्म, बॉक्स ऑफ़िस, सिनेमा", ["cinema seats", "movie theater", "film camera"], ["entertainment"]),
@@ -60,7 +63,7 @@ TOPICS = {
     "tv_streaming":        ("टीवी शो, वेब सीरीज़, OTT", ["television remote", "watching tv", "tv screen"], ["entertainment"]),
 
     # ---- last resort
-    "news_generic":        ("कोई और विषय", ["newspaper", "newspapers stack", "news microphone"], ["india", "business", "sports", "science", "tech", "entertainment"]),
+    "news_generic":        ("कोई और विषय", ["newspaper", "newspapers stack", "news microphone"], ["india", "business", "sports", "science", "tech", "entertainment", "jobs", "yojana", "defence", "inspiring", "politics"]),
 }
 
 

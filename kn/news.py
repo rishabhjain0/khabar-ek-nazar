@@ -18,7 +18,7 @@ import feedparser
 
 from . import store
 from .config import (FEEDS, BLOCKED_KEYWORDS, POSTS_PER_BATCH, MAX_PER_CATEGORY, TRUSTED_SOURCES,
-                     TOP_STORIES_FEED, MAX_NEWS_AGE_HOURS, REPEAT_WINDOW_HOURS)
+                     TOP_STORIES_FEED, MAX_NEWS_AGE_HOURS, REPEAT_WINDOW_HOURS, CATEGORY_BOOST)
 
 _TAG = re.compile(r"<[^>]+>")
 _ANCHOR = re.compile(r"<a [^>]*>(.*?)</a>", re.S)
@@ -111,7 +111,8 @@ def fetch_all(verbose=False):
             tok = tokens(title)
             in_top = any(same_story(tok, t) for t in top)
             coverage = min(5, len(re.findall(r"<li", raw_summary)) or 1)
-            score = (6 if in_top else 0) + coverage + max(0, 5 - rank // 2) + _freshness(age)
+            score = ((6 if in_top else 0) + coverage + max(0, 5 - rank // 2) + _freshness(age)
+                     + CATEGORY_BOOST.get(cat, 0))
             items.append({"id": uid, "category": cat, "title": title, "summary": summary,
                           "source": source, "link": e.get("link", ""), "published": e.get("published", ""),
                           "age_h": round(age, 1), "trending": in_top, "score": score})
