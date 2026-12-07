@@ -1,0 +1,42 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: Mukta; font-weight: 400; src: url('../fonts/Mukta-Regular.ttf'); }
+@font-face { font-family: Mukta; font-weight: 600; src: url('../fonts/Mukta-SemiBold.ttf'); }
+@font-face { font-family: Mukta; font-weight: 800; src: url('../fonts/Mukta-ExtraBold.ttf'); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1640px; height: 856px; overflow: hidden; }
+body { font-family: Mukta, 'Nirmala UI', sans-serif; color: #fff;
+       background: radial-gradient(circle at 78% 30%, #2a0b0d 0, #0b0b0b 55%); position: relative; }
+.emoji { font-family: 'Segoe UI Emoji', 'Noto Color Emoji', sans-serif; }
+.stripe { position: absolute; left: 0; right: 0; top: 0; height: 14px; background: #e11d2a; }
+.stripe2 { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #ffd400; }
+/* everything inside the centre safe area (mobile crops the sides, desktop puts the profile photo bottom-left) */
+.safe { position: absolute; left: 260px; right: 260px; top: 120px; bottom: 120px; display: flex; flex-direction: column;
+        align-items: center; justify-content: center; text-align: center; }
+.logo { display: flex; border-radius: 16px; overflow: hidden; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.logo .a { background: #e11d2a; padding: 14px 34px 4px; font-size: 104px; font-weight: 800; line-height: 1.15; }
+.logo .b { background: #fff; color: #e11d2a; padding: 14px 34px 4px; font-size: 104px; font-weight: 800; line-height: 1.15; }
+.tag { margin-top: 34px; font-size: 52px; font-weight: 800; }
+.tag .y { color: #ffd400; }
+.chips { margin-top: 30px; display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
+.chip { border: 2px solid rgba(255,255,255,.55); border-radius: 40px; padding: 6px 24px 2px; font-size: 32px; font-weight: 600;
+        background: rgba(255,255,255,.06); }
+.foot { margin-top: 30px; font-size: 30px; color: #bdbdbd; }
+.foot b { color: #fff; }
+</style></head>
+<body>
+<div class="stripe"></div><div class="stripe2"></div>
+<div class="safe">
+  <div class="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>
+  <div class="tag">देश की ज़रूरी ख़बरें, <span class="y">आसान हिंदी में</span></div>
+  <div class="chips">
+    <div class="chip"><span class="emoji">🏏</span> क्रिकेट</div>
+    <div class="chip"><span class="emoji">🎓</span> नौकरी-परीक्षा</div>
+    <div class="chip"><span class="emoji">📋</span> योजना-पैसा</div>
+    <div class="chip"><span class="emoji">🪖</span> सेना</div>
+    <div class="chip"><span class="emoji">📰</span> देश</div>
+  </div>
+  <div class="foot">रोज़ सुबह 8 से रात 10 बजे तक • <b>Follow करें</b> <span class="emoji">🔔</span></div>
+</div>
+</body></html>
