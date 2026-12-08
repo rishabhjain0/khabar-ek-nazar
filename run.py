@@ -528,6 +528,10 @@ def cmd_summary(a):
              + (f" · 🤖 {auto} अपने-आप" if auto else "") + (f" · ⌛ {expired} पुरानी हुईं" if expired else "")]
     if best:
         lines.append(f"🏆 सबसे ज़्यादा लोगों तक: {best[1][:70]} ({best[0]:,} लोग)")
+    yt_ids = [v["yt_id"] for _, v in done if v.get("yt_id")]
+    if yt_ids and youtube.enabled():
+        yv = [youtube.views(i) for i in yt_ids]
+        lines.append(f"▶️ YouTube: {len(yt_ids)} Shorts · {sum(x or 0 for x in yv):,} views")
     lines.append(f"💰 आज का ख़र्च: ₹{usd * USD_INR:.2f}")
     text = "\n".join(lines)
     print(text)
