@@ -536,11 +536,12 @@ async function onCallback(env, cb) {
     await tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
     return refreshDashboard(env);
   }
+  const snap = await snapshot(env);   // one snapshot for the "#2 · ~18:30" label AND the dashboard
   await tg(env, "editMessageReplyMarkup", {
     chat_id: cb.message.chat.id, message_id: cb.message.message_id,
-    reply_markup: keyboard(id, decision, now, now ? "" : placeLabel(await snapshot(env), id)),
+    reply_markup: keyboard(id, decision, now, now ? "" : placeLabel(snap, id)),
   });
-  return refreshDashboard(env);
+  return refreshDashboard(env, false, snap);
 }
 
 // "✅ लाइन में #2 · ~18:30" — where an approved post sits and roughly when it goes out
@@ -563,9 +564,10 @@ function placeLabel(s, id) {
 async function dashText(env, s) {
   const slots = laterSlots(s);
   const free = slots.length - s.approved.length;
-  const cur = await usageDays(env, monthOf(0));
-  const posted = (await env.KV.get("stat:posted_by_day", "json")) || {};
-  const t = aggregate(cur, posted, [istDay()]);
+  const today = istDay();
+  const [py, bot, posted] = await Promise.all([env.KV.get(`usage:py:${today}`, "json"),
+    env.KV.get(`usage:bot:${today}`, "json"), env.KV.get("stat:posted_by_day", "json")]);
+  const t = aggregate({ [today]: { ...(py || {}), ...(bot ? { bot } : {}) } }, posted || {}, [today]);
   const quizPending = s.pending.some((r) => isQuiz(r.id));
   const quiz = s.quiz.length ? `✅ ${QUIZ_SLOT} पर जाएगा` : quizPending ? "⏳ आपके ✅ का इंतज़ार" : "—";
   const L = [
@@ -582,9 +584,11 @@ async function dashText(env, s) {
 const DASH_KB = { inline_keyboard: [[{ text: "🔍 नई ख़बरें", callback_data: "d:f" }, { text: "📋 लाइन", callback_data: "d:q" },
   { text: "💰 ख़र्च", callback_data: "d:c" }]] };
 
-async function refreshDashboard(env, repost = false) {
+// KV free plan: 1,000 list operations a day, and every snapshot() lists 4 prefixes — so the dashboard is
+// redrawn only when something happens (never on the clock) and re-uses a snapshot when one is at hand.
+async function refreshDashboard(env, repost = false, snap = null) {
   try {
-    const text = await dashText(env, await snapshot(env));
+    const text = await dashText(env, snap || await snapshot(env));
     const chat = env.TELEGRAM_CHAT_ID;
     const old = await env.KV.get("dash:msg");
     if (old && !repost) {
@@ -865,7 +869,6 @@ export default {
       if (isNews) jobs.push(startWorkflow(env, "generate.yml"));
     }
     if (t === "22:00") jobs.push(startWorkflow(env, "post.yml", { mode: "summary" }));
-    jobs.push(refreshDashboard(env));
     // safety net: a news tip still waiting 10+ minutes (its instant start failed)
     const waiting = await env.KV.list({ prefix: "request:" });
     if (waiting.keys.length) {
