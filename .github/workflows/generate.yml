@@ -35,7 +35,7 @@ jobs:
         run: |
           git config user.name "khabar-bot"
           git config user.email "khabar-bot@users.noreply.github.com"
-          git add -A data output
+          git add -A data && git add -u -- output
           git diff --cached --quiet || git commit -m "generate: $(date -u +%F_%H%M)"
           for i in 1 2 3 4; do
             git pull --rebase -q && git push -q && break
