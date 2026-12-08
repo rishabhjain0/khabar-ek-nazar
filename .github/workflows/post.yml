@@ -1,15 +1,16 @@
 name: Post to Facebook
 
-# Started by the Cloudflare Worker: at each post slot (mode=slot) and on 🚀 / approved tips (mode=now).
+# Started by the Cloudflare Worker: at each post slot (mode=slot), on 🚀 / approved tips (mode=now), and at
+# 22:00 for the evening summary (mode=summary). An empty slot is filled with a safe story without approval.
 on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "slot = normal scheduled post, now = only 🚀 post-now items"
+        description: "slot = scheduled post (auto-fills an empty slot), now = only 🚀 items, summary = evening report"
         default: slot
 
 concurrency:
-  group: khabar-post        # own lane: only writes data/posts_log.json, so it can run beside generate/tips
+  group: khabar-state       # shared lane: auto-fill also writes queue/seen/usage, so never beside the other jobs
   cancel-in-progress: false
 
 permissions:
@@ -18,13 +19,15 @@ permissions:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install -r requirements.txt
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+        if: inputs.mode != 'now'
       - name: Read approvals and post next approved item
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -33,7 +36,12 @@ jobs:
           WORKER_API_SECRET: ${{ secrets.WORKER_API_SECRET }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
-        run: python run.py post ${{ inputs.mode == 'now' && '--now-only' || '' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
+        run: |
+          if [ "${{ inputs.mode }}" = "summary" ]; then python run.py summary
+          elif [ "${{ inputs.mode }}" = "now" ]; then python run.py post --now-only
+          else python run.py post; fi
       - name: Save queue
         run: |
           git config user.name "khabar-bot"

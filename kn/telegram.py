@@ -19,17 +19,43 @@ def _api(method, **kw):
     return r.json()["result"]
 
 
-def send_text(text):
+def send_text(text, silent=False):
     if enabled():
-        _api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text})
+        return _api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text,
+                                         "disable_notification": "true" if silent else "false"})
+
+
+def delete_message(message_id):
+    try:
+        _api("deleteMessage", data={"chat_id": TELEGRAM_CHAT_ID, "message_id": message_id})
+    except Exception:
+        pass   # already gone / older than 48h
+
+
+def send_media(path, caption, video=False, silent=True):
+    with open(path, "rb") as f:
+        return _api("sendVideo" if video else "sendPhoto",
+                    data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption[:1000],
+                          "disable_notification": "true" if silent else "false"},
+                    files={"video" if video else "photo": f})
+
+
+def refresh_dashboard(repost=False):
+    """The pinned 📊 message (drawn by the Worker) — update it after things change."""
+    if worker_enabled():
+        try:
+            _worker("POST", "/api/dashboard", json={"repost": repost})
+        except Exception as e:
+            print(f"    dashboard not refreshed: {e}")
 
 
 def send_preview(entry):
     keyboard = {"inline_keyboard": [[
         {"text": "✅ Approve", "callback_data": f"a:{entry['id']}"},
-        {"text": "❌ Reject", "callback_data": f"r:{entry['id']}"},
+        {"text": "❌ हटाओ", "callback_data": f"r:{entry['id']}"},
     ], [
-        {"text": "🚀 Post now", "callback_data": f"p:{entry['id']}"},
+        {"text": "⏫ पहले", "callback_data": f"u:{entry['id']}"},
+        {"text": "🚀 अभी", "callback_data": f"p:{entry['id']}"},
     ]]}
     caption = entry["caption"]
     if entry.get("flags"):  # tips: verification verdict; news: politics note — visible only to you

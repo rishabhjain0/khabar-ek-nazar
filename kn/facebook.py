@@ -63,6 +63,21 @@ def post_reel(video_path, caption, state="PUBLISHED") -> str:
     return video_id
 
 
+def reach(obj_id, fmt="photo"):
+    """People reached (photo post) or plays (reel); None if Facebook doesn't say."""
+    try:
+        if fmt == "reel":
+            r = requests.get(f"{_base()}{obj_id}/video_insights", timeout=30,
+                             params={"metric": "fb_reels_total_plays", "access_token": FB_PAGE_TOKEN}).json()
+        else:
+            r = requests.get(f"{_base()}{obj_id}/insights", timeout=30,
+                             params={"metric": "post_total_media_view_unique", "period": "lifetime",
+                                     "access_token": FB_PAGE_TOKEN}).json()
+        return int(r["data"][0]["values"][0]["value"])
+    except Exception:
+        return None
+
+
 def reel_status(video_id) -> dict:
     r = requests.get(f"{_base()}{video_id}", params={"fields": "status", "access_token": FB_PAGE_TOKEN}, timeout=30)
     return r.json().get("status", {})

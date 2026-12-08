@@ -265,6 +265,7 @@ def cmd_tips(a):
     state["next_template"] = tpl
     store.save("state", state)
     usage.save()
+    telegram.refresh_dashboard()
 
 
 def _make_pick(req, q, tpl, folder, now) -> bool:
@@ -301,7 +302,15 @@ def _make_pick(req, q, tpl, folder, now) -> bool:
 
 
 def _capacity_line(now) -> str:
-    """How much room is left today, so you don't pick/approve more than can be posted."""
+    """Short room note for the list header ('🟢 2 जगह' / '🟡 लाइन भरी'); the details are on the dashboard."""
+    free = _free_room(now)
+    if free is None:
+        return ""
+    return f"🟢 {free} जगह बची" if free > 0 else "🟡 लाइन भरी — कुछ ख़ास हो तभी चुनें (फिर ⏫/🚀)"
+
+
+def _free_room(now):
+    """Slots left today minus approved posts waiting; None if it can't be worked out."""
     try:
         q = store.queue()
         telegram.sync_approvals(q)      # your latest ✅/❌ from the bot
@@ -316,15 +325,10 @@ def _capacity_line(now) -> str:
         slots = max(0, min(DAILY_POST_LIMIT - posted, len(later)))
         line = [e for e in q if e["status"] == "approved" and e.get("category") != "quiz"
                 and (e.get("tip") or e.get("_pri") or _age_hours(e, now) <= EXPIRE_APPROVED_HOURS)]
-        free = slots - len(line)
-        head = f"📊 आज: {posted} पोस्ट गईं · {slots} slots बचे · {len(line)} approved लाइन में"
-        if free > 0:
-            return f"{head}\n👉 बस {free} और चुनें"
-        return (f"{head}\n🟡 आज की लाइन भरी है — कुछ बहुत ख़ास हो तभी चुनें, और उसके preview पर "
-                "⏫ (अगले slot में सबसे पहले) या 🚀 (अभी) दबाएँ")
+        return slots - len(line)
     except Exception as e:
-        print(f"  capacity line skipped: {e}")
-        return ""
+        print(f"  room check skipped: {e}")
+        return None
 
 
 def cmd_digest(a):
@@ -334,24 +338,31 @@ def cmd_digest(a):
     items = news.fetch_all()
     batch = news.pick_batch(items, a.count)
     print(f"{len(items)} usable stories; offering {len(batch)}")
-    lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}", _capacity_line(now),
-             "जो बनवानी है उस पर 🎬 Reel या 🖼️ Post दबाएँ", ""]
-    rows = []
+    free = _free_room(now)
+    lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}  ·  {_capacity_line(now)}".rstrip(" ·"), ""]
+    reel_row, post_row = [], []
     for n, it in enumerate(batch, 1):
         _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
         hot = " 🔥" if it.get("trending") else ""
-        lines += [f"{n}. {emoji} {it['title']}{hot}", f"      {it['source']} · {it['age_h']:g} घंटे पहले", ""]
-        rows.append([{"text": f"{n} 🎬 Reel", "callback_data": f"k:r:{it['id']}"},
-                     {"text": f"{n} 🖼️ Post", "callback_data": f"k:p:{it['id']}"},
-                     {"text": f"{n} ❌", "callback_data": f"k:x:{it['id']}"}])
+        title = it["title"] if len(it["title"]) <= 95 else it["title"][:92].rsplit(" ", 1)[0] + "…"
+        lines += [f"{n}. {emoji} {title}{hot}", f"     {it['source']} · {it['age_h']:g} घं.", ""]
+        reel_row.append({"text": f"🎬{n}", "callback_data": f"k:r:{it['id']}"})
+        post_row.append({"text": f"🖼{n}", "callback_data": f"k:p:{it['id']}"})
+    lines.append("🎬 = reel · 🖼 = photo post  (बाक़ी अगली सूची के साथ हट जाएँगी)")
     text = "\n".join(lines).strip()
     if a.dry_run:
         print(text)
         return
+    state = store.load("state", {})
     if batch and telegram.enabled():
-        telegram._api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text[:4000],
-                                           "disable_web_page_preview": "true",
-                                           "reply_markup": json.dumps({"inline_keyboard": rows})})
+        if state.get("list_msg"):
+            telegram.delete_message(state["list_msg"])     # only the latest list stays in the chat
+        msg = telegram._api("sendMessage", data={
+            "chat_id": TELEGRAM_CHAT_ID, "text": text[:4000], "disable_web_page_preview": "true",
+            "disable_notification": "true" if (free is not None and free <= 0) else "false",
+            "reply_markup": json.dumps({"inline_keyboard": [reel_row, post_row]})})
+        state["list_msg"] = msg["message_id"]
+        store.save("state", state)
     offered = store.load("offered", {})
     cut = (now - timedelta(hours=48)).isoformat()
     offered = {k: v for k, v in offered.items() if v.get("offered", "") >= cut}
@@ -370,6 +381,7 @@ def cmd_digest(a):
             q.append(e)
     store.save_queue(q)
     usage.save()
+    telegram.refresh_dashboard()
     _cleanup()
 
 
@@ -401,10 +413,7 @@ def cmd_post(a):
         telegram.notify_posted(e["id"], e["headline"], "expired")
         telegram.mark_preview(e, "⌛ पुरानी हो गई — पोस्ट नहीं हुई")
     if stale:
-        print(f"{len(stale)} stale approved item(s) expired")
-        if not a.dry_run:
-            telegram.send_text(f"⌛ {len(stale)} approved ख़बर(ें) {EXPIRE_APPROVED_HOURS} घंटे से पुरानी हो गईं, "
-                               "पोस्ट नहीं कीं:\n" + "\n".join(f"• {e['headline']}" for e in stale))
+        print(f"{len(stale)} stale approved item(s) expired")   # their preview buttons now say ⌛
 
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
     todo = list(urgent)
@@ -430,10 +439,100 @@ def cmd_post(a):
         regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now)), reverse=True)
         todo = regular[:1]
     if not todo:
-        print("Nothing to post.")
+        if not a.now_only:
+            _autofill(now, a.dry_run)   # a slot is never left empty
+        else:
+            print("Nothing to post.")
         return
     for entry in todo:
         _publish(entry, now, a.dry_run)
+
+
+AUTO_SKIP = {"politics"}   # never posted without your ✅
+
+
+def _autofill(now, dry_run=False):
+    """Slot with nothing approved: the best SAFE story from the latest lists goes out without approval.
+    Safe = not politics, not sensitive, no fact-check flag or warning. You get a silent note with the post."""
+    q = store.queue()
+    log = store.load("posts_log", {})
+    have = {e["id"] for e in q} | set(log)
+    fresh = lambda it: (now - datetime.fromisoformat(it["offered"])).total_seconds() / 3600 + it.get("age_h", 0)
+    cands = [it for it in store.load("offered", {}).values()
+             if it["id"] not in have and it.get("category") not in AUTO_SKIP and fresh(it) <= 10]
+    cands.sort(key=lambda it: it.get("score", 0) - fresh(it), reverse=True)
+    if not cands:   # no list today yet: look for news now
+        cands = [i for i in news.pick_batch(news.fetch_all(), 5) if i.get("category") not in AUTO_SKIP]
+    today = now.strftime("%Y-%m-%d")
+    fmts = [v.get("format", "photo") for v in log.values() if (v.get("posted") or "").startswith(today)
+            and v.get("status") == "posted"]
+    want_reel = fmts.count("reel") < fmts.count("photo")
+    folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+    for item in cands[:3]:
+        usage.start_item()
+        try:
+            post = rewrite.rewrite(item)
+        except Exception as e:
+            print(f"  auto: rewrite failed ({e})")
+            continue
+        if post.get("sensitive") or post.get("_flags") or post.get("_problems"):
+            print(f"  auto: skipped (not safe to post without you): {item['title'][:60]}")
+            usage.count("skipped", usd=usage.item_cost())
+            continue
+        entry = _build(item, post, 0, folder, now, reel=want_reel)
+        if entry["warnings"]:
+            continue
+        entry.update(status="approved", auto=True, cost_usd=usage.item_cost())
+        usage.count("previews", usd=entry["cost_usd"])
+        print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
+        if dry_run:
+            return
+        _publish(entry, now, False)
+        ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
+        q.append(entry)
+        store.save_queue(q)
+        news.mark_seen([item["id"]])
+        news.remember_titles([item["title"]])
+        usage.save()
+        if ok:
+            reel = entry.get("format") == "reel"
+            try:
+                telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
+                                    f"🤖 अपने-आप पोस्ट हुई ({now.strftime('%H:%M')}) — इस slot के लिए कोई approved ख़बर "
+                                    f"नहीं थी\n\n{entry['headline']}", video=reel)
+            except Exception as e:
+                print(f"  auto note failed: {e}")
+        return
+    print("  auto: no safe story found — slot left empty")
+
+
+def cmd_summary(a):
+    """22:00: one evening message instead of many small ones during the day."""
+    now = store.now_ist()
+    today = now.strftime("%Y-%m-%d")
+    q = {e["id"]: e for e in store.queue()}
+    log = store.load("posts_log", {})
+    done = [(k, v) for k, v in log.items() if v.get("status") == "posted" and (v.get("posted") or "").startswith(today)]
+    fmts = [v.get("format", "photo") for _, v in done]
+    auto = sum(1 for k, _ in done if q.get(k, {}).get("auto"))
+    expired = sum(1 for e in q.values() if e.get("status") == "expired" and e.get("created", "").startswith(today))
+    best = None
+    for k, v in done:
+        n = facebook.reach(v.get("fb_post_id"), v.get("format", "photo"))
+        if n is not None and (best is None or n > best[0]):
+            best = (n, q.get(k, {}).get("headline", k))
+    day = store.load("gemini_usage", {}).get(today, {})
+    usd = usage.summary_usd(day)
+    lines = [f"🌙 आज का हिसाब · {today}",
+             f"📤 {len(done)} पोस्ट ({fmts.count('photo')} photo, {fmts.count('reel')} reel)"
+             + (f" · 🤖 {auto} अपने-आप" if auto else "") + (f" · ⌛ {expired} पुरानी हुईं" if expired else "")]
+    if best:
+        lines.append(f"🏆 सबसे ज़्यादा लोगों तक: {best[1][:70]} ({best[0]:,} लोग)")
+    lines.append(f"💰 आज का ख़र्च: ₹{usd * USD_INR:.2f}")
+    text = "\n".join(lines)
+    print(text)
+    if not a.dry_run:
+        telegram.send_text(text)
 
 
 def _publish(entry, now, dry_run):
@@ -454,9 +553,8 @@ def _publish(entry, now, dry_run):
                 store.log_post(entry["id"], commented=True)
             except Exception as e:
                 print(f"  first comment failed: {e}")
-        telegram.mark_preview(entry, "📤 Facebook पर पोस्ट हो गई")
+        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} पर Facebook पर पोस्ट हुई")
         print(f"Posted: {entry['headline']}  -> {post_id}")
-        telegram.send_text(f"✅ Posted on Facebook: {entry['headline']}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])
         telegram.notify_posted(entry["id"], entry["headline"], "failed")
@@ -533,13 +631,15 @@ def main():
     dg.add_argument("--count", type=int, default=5)
     qz = sub.add_parser("quiz")
     qz.add_argument("--dry-run", action="store_true", default=True)
+    sm = sub.add_parser("summary")
+    sm.add_argument("--dry-run", action="store_true")
     sub.add_parser("tips")
     sub.add_parser("status")
     sub.add_parser("check")
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
      "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz,
-     "digest": cmd_digest}[a.cmd](a)
+     "digest": cmd_digest, "summary": cmd_summary}[a.cmd](a)
 
 
 if __name__ == "__main__":

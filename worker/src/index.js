@@ -183,7 +183,10 @@ function statusText(s) {
 const HELP = [
   "🤖 ख़बर एक नज़र bot",
   "",
-  "• Preview के नीचे ✅ / ❌ दबाएँ — तुरंत save होता है",
+  "• हर घंटे 5 ख़बरों की सूची: 🎬 (reel) या 🖼 (post) दबाएँ → preview आएगा",
+  "• Preview पर ✅ लाइन में · ❌ हटाओ · ⏫ अगले slot में सबसे पहले · 🚀 अभी",
+  "• 📌 ऊपर pinned डैशबोर्ड: आज की गिनती, जगह, अगली पोस्ट, ख़र्च",
+  "• कोई slot ख़ाली रहे तो bot ख़ुद सुरक्षित ख़बर डाल देता है (🤖)",
   "• 🚀 Post now — वह ख़बर 1–2 मिनट में Facebook पर",
   "• कोई भी ख़बर text या screenshot में भेजें — मैं जाँच कर पोस्ट बनाऊँगा",
   "• कुछ भी पूछें, जैसे: \"अगली पोस्ट कब है?\" \"आज कितनी पोस्ट गईं?\"",
@@ -197,6 +200,7 @@ const HELP = [
   "/ask <सवाल> — ज़रूर सवाल समझा जाए",
   "/news <ख़बर> — ज़रूर ख़बर समझी जाए",
   "/fetch (🔍) — अभी नई ख़बरों की सूची (5 ख़बरें)",
+  "📊 आज — डैशबोर्ड नीचे लाओ",
   "/cost (💰) — Gemini ख़र्च: आज, महीना, प्रति post",
 ].join("\n");
 
@@ -398,8 +402,10 @@ async function costText(env) {
 }
 
 // ---------- menu buttons (always visible under the chat box) ----------
-const BTN = { fetch: "🔍 नई ख़बरें खोजो", cost: "💰 ख़र्च", queue: "📋 Queue", next: "⏰ अगली पोस्ट" };
-const MENU = { keyboard: [[{ text: BTN.fetch }, { text: BTN.cost }], [{ text: BTN.queue }, { text: BTN.next }]],
+const BTN = { fetch: "🔍 नई ख़बरें", queue: "📋 लाइन", today: "📊 आज", cost: "💰 ख़र्च" };
+const BTN_ACTION = { [BTN.fetch]: "fetch", [BTN.queue]: "queue", [BTN.today]: "today", [BTN.cost]: "cost",
+  "🔍 नई ख़बरें खोजो": "fetch", "📋 Queue": "queue", "⏰ अगली पोस्ट": "today" };   // older keyboard labels
+const MENU = { keyboard: [[{ text: BTN.fetch }, { text: BTN.queue }], [{ text: BTN.today }, { text: BTN.cost }]],
   resize_keyboard: true, is_persistent: true };
 
 async function onFetch(env, chat) {
@@ -415,11 +421,11 @@ async function onFetch(env, chat) {
 }
 
 // ---------- approvals ----------
-function keyboard(id, decision, now) {
+function keyboard(id, decision, now, label) {
   // after a decision, show the result plus a way to change your mind
-  if (now) return { inline_keyboard: [[{ text: "🚀 Posting now — ~1-2 min", callback_data: "x" }]] };
+  if (now) return { inline_keyboard: [[{ text: "🚀 Posting now — ~1-3 min", callback_data: "x" }]] };
   if (decision === "approved") {
-    return { inline_keyboard: [[{ text: LABEL.approved, callback_data: "x" }],
+    return { inline_keyboard: [[{ text: label || LABEL.approved, callback_data: "x" }],
       [{ text: "🚀 Post now", callback_data: `p:${id}` }, { text: "⏫ सबसे पहले", callback_data: `u:${id}` },
        { text: "↩️ ❌", callback_data: `r:${id}` }]] };
   }
@@ -481,6 +487,13 @@ async function onCallback(env, cb) {
   }
   const parts = (cb.data || "").split(":");
   if (parts[0] === "k") return onPick(env, cb, parts[1], parts[2]);
+  if (parts[0] === "d") {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+    const chat = cb.message.chat.id;
+    if (parts[1] === "f") return onFetch(env, chat);
+    if (parts[1] === "c") return say(env, chat, await costText(env));
+    return tg(env, "sendMessage", { chat_id: chat, ...queueView(await snapshot(env)) });
+  }
   const fromList = parts[0] === "q";
   const [action, id] = fromList ? parts.slice(1) : parts;
   const redraw = async () => {
@@ -518,30 +531,90 @@ async function onCallback(env, cb) {
     note = started ? "🚀 Posting now — ~1-2 min" : "✅ Approved — will post at next slot (instant start failed)";
   }
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note });
-  if (fromList) return redraw();
-  return tg(env, "editMessageReplyMarkup", {
-    chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: keyboard(id, decision, now),
+  if (fromList) { await redraw(); return refreshDashboard(env); }
+  if (decision === "rejected") {   // a rejected preview just leaves the chat
+    await tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+    return refreshDashboard(env);
+  }
+  await tg(env, "editMessageReplyMarkup", {
+    chat_id: cb.message.chat.id, message_id: cb.message.message_id,
+    reply_markup: keyboard(id, decision, now, now ? "" : placeLabel(await snapshot(env), id)),
   });
+  return refreshDashboard(env);
+}
+
+// "✅ लाइन में #2 · ~18:30" — where an approved post sits and roughly when it goes out
+function laterSlots(s) {
+  const n = istDate(); const cur = n.getUTCHours() * 60 + n.getUTCMinutes();
+  let later = POST_SLOTS.filter((x) => toMin(x) > cur);
+  if (s.quiz.length) later = later.filter((x) => x !== QUIZ_SLOT);
+  return later.slice(0, Math.max(0, DAILY_POST_LIMIT - s.postedToday.length));
+}
+
+function placeLabel(s, id) {
+  if (isQuiz(id)) return `✅ ${QUIZ_SLOT} पर जाएगा`;
+  const i = s.approved.findIndex((r) => r.id === id);
+  if (i < 0) return LABEL.approved;
+  const slots = laterSlots(s);
+  return i < slots.length ? `✅ लाइन में #${i + 1} · ~${slots[i]}` : `✅ लाइन में #${i + 1} · आज जगह नहीं (⏫ से आगे करें)`;
+}
+
+// ---------- 📌 dashboard: ONE pinned message, edited in place ----------
+async function dashText(env, s) {
+  const slots = laterSlots(s);
+  const free = slots.length - s.approved.length;
+  const cur = await usageDays(env, monthOf(0));
+  const posted = (await env.KV.get("stat:posted_by_day", "json")) || {};
+  const t = aggregate(cur, posted, [istDay()]);
+  const quizPending = s.pending.some((r) => isQuiz(r.id));
+  const quiz = s.quiz.length ? `✅ ${QUIZ_SLOT} पर जाएगा` : quizPending ? "⏳ आपके ✅ का इंतज़ार" : "—";
+  const L = [
+    `📊 आज · ${istDay()}   (${istTime(Date.now())} पर अपडेट)`,
+    `📤 ${s.postedToday.length}/${DAILY_POST_LIMIT} पोस्ट गईं   ⏰ अगली: ${nextSlot(POST_SLOTS)}`,
+    `📋 लाइन में ${s.approved.length} · ${free > 0 ? `🟢 ${free} जगह बची` : "🟡 जगह नहीं"}  (${slots.length} slots बचे)`,
+  ];
+  if (s.pending.filter((r) => !isQuiz(r.id)).length) L.push(`⏳ आपके फ़ैसले का इंतज़ार: ${s.pending.filter((r) => !isQuiz(r.id)).length} preview`);
+  if (!s.approved.length && slots.length) L.push("🤖 लाइन खाली है — अगले slot पर bot ख़ुद अच्छी ख़बर चुनकर डालेगा");
+  L.push(`❓ आज का सवाल: ${quiz}`, `💰 आज का ख़र्च: ${inr(t.usd)}`);
+  return L.join("\n");
+}
+
+const DASH_KB = { inline_keyboard: [[{ text: "🔍 नई ख़बरें", callback_data: "d:f" }, { text: "📋 लाइन", callback_data: "d:q" },
+  { text: "💰 ख़र्च", callback_data: "d:c" }]] };
+
+async function refreshDashboard(env, repost = false) {
+  try {
+    const text = await dashText(env, await snapshot(env));
+    const chat = env.TELEGRAM_CHAT_ID;
+    const old = await env.KV.get("dash:msg");
+    if (old && !repost) {
+      const r = await tg(env, "editMessageText", { chat_id: chat, message_id: Number(old), text, reply_markup: DASH_KB });
+      if (r.ok || (r.description || "").includes("not modified")) return r;
+    }
+    if (old) await tg(env, "deleteMessage", { chat_id: chat, message_id: Number(old) });
+    const m = await tg(env, "sendMessage", { chat_id: chat, text, reply_markup: DASH_KB, disable_notification: true });
+    if (m.ok) {
+      await env.KV.put("dash:msg", String(m.result.message_id));
+      await tg(env, "pinChatMessage", { chat_id: chat, message_id: m.result.message_id, disable_notification: true });
+    }
+    return m;
+  } catch (e) {
+    console.log("dashboard failed", e);
+  }
 }
 
 // ---------- hourly news list: you pick 🎬 Reel / 🖼️ Post / ❌ (Gemini works only on picked stories) ----------
 async function onPick(env, cb, fmt, id) {
   const rows = (cb.message.reply_markup && cb.message.reply_markup.inline_keyboard) || [];
-  const idx = rows.findIndex((r) => r.some((b) => (b.callback_data || "").endsWith(`:${id}`)));
-  const n = idx + 1;
-  let label, note;
-  if (fmt === "x") {
-    label = `✖️ ${n} छोड़ दी`;
-    note = "छोड़ दी";
-  } else {
-    const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
-    const req = { id: `k${id}`, kind: "pick", item: id, format: fmt === "r" ? "reel" : "photo", at: Date.now() };
-    await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
-    const started = await startWorkflow(env, "custom.yml");
-    label = `⏳ ${n} → ${kind} बन रही है`;
-    note = started ? `${kind} बन रही है — 2-4 मिनट में preview आएगा` : "अगले run में बनेगी";
+  const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
+  const req = { id: `k${id}`, kind: "pick", item: id, format: fmt === "r" ? "reel" : "photo", at: Date.now() };
+  await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
+  const started = await startWorkflow(env, "custom.yml");
+  const note = started ? `${kind} बन रही है — 2-4 मिनट में preview आएगा` : "अगले run में बनेगी";
+  // both buttons of that story (🎬n and 🖼n) become "⏳n"
+  for (const r of rows) for (const b of r) {
+    if ((b.callback_data || "").endsWith(`:${id}`)) { b.text = `⏳${(b.text.match(/\d+/) || [""])[0]}`; b.callback_data = "x"; }
   }
-  if (idx >= 0) rows[idx] = [{ text: label, callback_data: "x" }];
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note });
   return tg(env, "editMessageReplyMarkup", {
     chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: { inline_keyboard: rows },
@@ -607,12 +680,11 @@ async function onMessage(env, msg) {
     }
     return tg(env, "sendMessage", { chat_id: chat, text: HELP, reply_markup: MENU });   // /start /menu /help
   }
-  if (text === BTN.fetch) return onFetch(env, chat);
-  if (text === BTN.cost) return say(env, chat, await costText(env));
-  if (text === BTN.queue || text === BTN.next) {
-    const s = await snapshot(env);
-    return text === BTN.next ? say(env, chat, nextText(s)) : tg(env, "sendMessage", { chat_id: chat, ...queueView(s) });
-  }
+  const act = BTN_ACTION[text];
+  if (act === "fetch") return onFetch(env, chat);
+  if (act === "cost") return say(env, chat, await costText(env));
+  if (act === "today") return refreshDashboard(env, true);
+  if (act === "queue") return tg(env, "sendMessage", { chat_id: chat, ...queueView(await snapshot(env)) });
   if (text.startsWith("?")) return onQuestion(env, msg, text.slice(1).trim(), false);
   return onQuestion(env, msg, text, true);   // question about the bot, or a news tip? Gemini decides
 }
@@ -685,6 +757,11 @@ export default {
           expirationTtl: DAY * 30,
           metadata: { at: Date.now(), headline: (headline || "").slice(0, 150), status: status || "posted" },
         });
+        await refreshDashboard(env);
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/dashboard" && request.method === "POST") {
+        await refreshDashboard(env, !!(await request.json().catch(() => ({}))).repost);
         return json({ ok: true });
       }
       if (url.pathname === "/api/requests" && request.method === "GET") {
@@ -726,6 +803,8 @@ export default {
     const jobs = [];
     if (POST_SLOTS.includes(t)) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
     if (NEWS_SLOTS.includes(t)) jobs.push(startWorkflow(env, "generate.yml"));
+    if (t === "22:00") jobs.push(startWorkflow(env, "post.yml", { mode: "summary" }));
+    jobs.push(refreshDashboard(env));
     // safety net: a news tip still waiting 10+ minutes (its instant start failed)
     const waiting = await env.KV.list({ prefix: "request:" });
     if (waiting.keys.length) {
