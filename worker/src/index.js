@@ -691,9 +691,10 @@ async function onMessage(env, msg) {
 
 function infoPage(path) {
   const privacy = `<h1>Privacy Policy — ख़बर एक नज़र</h1>
-<p>Last updated: 7 December 2026</p>
-<p>"ख़बर एक नज़र" is a Hindi news Facebook Page. Its app ("khabar ek Nazar poster") is used only by the Page's own
-administrator to publish news posts to that Page.</p>
+<p>Last updated: 8 December 2026</p>
+<p>"ख़बर एक नज़र" is a Hindi news page on Facebook, Instagram and YouTube. Its tools ("khabar ek Nazar poster" for
+Facebook/Instagram and "Khabar Ek Nazar Uploader" for YouTube) are used only by the page's own administrator to
+publish our own news posts and short videos to our own accounts.</p>
 <h2>What we collect</h2>
 <p>Nothing from the public. The app does not log in visitors, does not read anyone's profile, messages, friends or
 comments, and does not use cookies or tracking. It only publishes posts to our own Page.</p>
@@ -701,6 +702,15 @@ comments, and does not use cookies or tracking. It only publishes posts to our o
 <p>Only our own content: post text, images and posting times, kept to run the Page. No personal data of users.</p>
 <h2>Sharing</h2>
 <p>We do not sell or share any data.</p>
+<h2>YouTube (YouTube API Services)</h2>
+<p>Our uploader uses YouTube API Services only to upload our own short videos to our own channel and to read the view
+counts of those videos for our internal daily report. It is used by one person (the channel owner); no other user
+signs in, and no YouTube user data is collected, shared or sold. View counts are kept for at most 30 days.</p>
+<p>By using YouTube features you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
+See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time
+at <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</p>
+<h2>Instagram</h2>
+<p>We publish the same posts to our own Instagram account through Meta's official API; no Instagram user data is read.</p>
 <h2>Photos</h2>
 <p>Photos are from our own library or freely licensed Wikimedia Commons images, credited in each post.</p>
 <h2>Contact</h2>
