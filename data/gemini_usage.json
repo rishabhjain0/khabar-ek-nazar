@@ -29,5 +29,32 @@
       "n": 15,
       "usd": 0.022322
     }
+  },
+  "2026-12-08": {
+    "research": {
+      "calls": 4,
+      "in": 2450,
+      "out": 1304,
+      "searches": 3,
+      "usd": 0.003995
+    },
+    "write": {
+      "calls": 2,
+      "in": 5717,
+      "out": 790,
+      "searches": 0,
+      "usd": 0.00369
+    },
+    "photo_check": {
+      "calls": 1,
+      "in": 4853,
+      "out": 38,
+      "searches": 0,
+      "usd": 0.001551
+    },
+    "_previews": {
+      "n": 2,
+      "usd": 0.009236
+    }
   }
 }
