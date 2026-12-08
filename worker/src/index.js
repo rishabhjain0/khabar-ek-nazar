@@ -706,6 +706,9 @@ comments, and does not use cookies or tracking. It only publishes posts to our o
 <p>Our uploader uses YouTube API Services only to upload our own short videos to our own channel and to read the view
 counts of those videos for our internal daily report. It is used by one person (the channel owner); no other user
 signs in, and no YouTube user data is collected, shared or sold. View counts are kept for at most 30 days.</p>
+<p><b>Deletion:</b> we keep no YouTube user data. Our own stored view counts are deleted automatically after 30 days;
+to have anything removed sooner, message us on Facebook and we delete it within 7 days. You can revoke our tool's
+access at any time (link below).</p>
 <p>By using YouTube features you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.
 See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. Access can be revoked at any time
 at <a href="https://security.google.com/settings/security/permissions">Google security settings</a>.</p>
@@ -720,7 +723,46 @@ at <a href="https://security.google.com/settings/security/permissions">Google se
 <p>If you still want something removed (for example a comment you think we stored), message the Page on Facebook:
 <a href="https://www.facebook.com/1430398736830534">ख़बर एक नज़र</a>, and we will delete it within 7 days.</p>
 <p>You can also remove the app at any time: Facebook → Settings &amp; privacy → Settings → Business integrations.</p>`;
-  const body = path === "/privacy" ? privacy : deletion;
+  const yt = `<svg width="22" height="16" viewBox="0 0 28 20" style="vertical-align:-3px"><rect width="28" height="20" rx="5" fill="#FF0000"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>`;
+  const foot = `<hr style="margin-top:40px"><p style="font-size:14px;color:#666">
+<a href="/">Home</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a> ·
+<a href="/data-deletion">Data deletion</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> ·
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>`;
+  const home = `<div style="display:flex;align-items:center;gap:0;margin-bottom:8px">
+<span style="background:#e11d2a;color:#fff;font-weight:800;font-size:30px;padding:6px 14px;border-radius:8px 0 0 8px">ख़बर</span>
+<span style="background:#fff;color:#e11d2a;font-weight:800;font-size:30px;padding:6px 14px;border:2px solid #e11d2a;border-radius:0 8px 8px 0">एक नज़र</span></div>
+<p style="font-size:18px">देश की ज़रूरी ख़बरें, आसान हिंदी में — Khabar Ek Nazar is a small independent Hindi news page.</p>
+<h2>Follow us</h2>
+<p>${yt} <b>YouTube</b>: <a href="https://www.youtube.com/@khabareknazar.n">ख़बर एक नज़र - Khabar Ek Nazar (@khabareknazar.n)</a> — short Hindi news videos (Shorts)</p>
+<p>📘 <b>Facebook</b>: <a href="https://www.facebook.com/1430398736830534">ख़बर एक नज़र</a></p>
+<p>📸 <b>Instagram</b>: <a href="https://www.instagram.com/khabareknazar.n">@khabareknazar.n</a></p>
+<h2>About our tools</h2>
+<p>We publish only our own content to our own accounts using official APIs. Our YouTube uploader ("Khabar Ek Nazar
+Uploader") uses YouTube API Services to upload our own Shorts; it is used only by the channel owner. Read how we handle
+data in our <a href="/privacy"><b>Privacy Policy</b></a>.</p>`;
+  const terms = `<h1>Terms of Service — ख़बर एक नज़र</h1>
+<p>Last updated: 8 December 2026</p>
+<p>These terms apply to the "ख़बर एक नज़र" (Khabar Ek Nazar) news page and its internal publishing tools.</p>
+<h2>1. Our content</h2>
+<p>We publish short Hindi news summaries, images and short videos on our own Facebook Page, Instagram account and
+YouTube channel. News is summarised from trusted publishers (credited in each post) and checked before publishing.
+Content is for general information only and is not professional, legal or financial advice.</p>
+<h2>2. Our tools</h2>
+<p>Our publishing tools ("khabar ek Nazar poster" and "Khabar Ek Nazar Uploader") are private and used only by the
+page owner. They are not offered to the public, and no other person can sign in to them.</p>
+<h2>3. YouTube</h2>
+<p>Our uploader uses YouTube API Services. By watching or interacting with our YouTube content you agree to the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; Google's handling of data is described in the
+<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+<h2>4. Images and music</h2>
+<p>Photos are from our own library or freely licensed Wikimedia Commons images (credited); music is royalty-free
+(Mixkit license).</p>
+<h2>5. Corrections and contact</h2>
+<p>If something we published is wrong, message us on <a href="https://www.facebook.com/1430398736830534">Facebook</a>
+and we will correct or remove it.</p>
+<h2>6. Privacy</h2>
+<p>See our <a href="/privacy">Privacy Policy</a>.</p>`;
+  const body = (path === "/" ? home : path === "/terms" ? terms : path === "/privacy" ? privacy : deletion) + foot;
   return new Response(`<!doctype html><html lang="hi"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1"><title>ख़बर एक नज़र</title>
 <style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}</style>
@@ -801,8 +843,8 @@ export default {
       }
     }
     // public pages Meta requires before the app can go Live (Privacy Policy + data deletion instructions)
-    if (url.pathname === "/privacy" || url.pathname === "/data-deletion") return infoPage(url.pathname);
-    return new Response("Khabar Ek Nazar bot", { status: 200 });
+    if (["/", "/privacy", "/terms", "/data-deletion"].includes(url.pathname)) return infoPage(url.pathname);
+    return new Response("Not found", { status: 404 });
   },
 
   // the clock (wrangler.toml [triggers]): start whichever GitHub job is due at this IST time
