@@ -479,7 +479,7 @@ def _autofill(now, dry_run=False):
             print(f"  auto: skipped (not safe to post without you): {item['title'][:60]}")
             usage.count("skipped", usd=usage.item_cost())
             continue
-        entry = _build(item, post, 0, folder, now, reel=want_reel)
+        entry = _build(item, post, 0, folder, now, reel=want_reel, remember=not dry_run)
         if entry["warnings"]:
             continue
         entry.update(status="approved", auto=True, cost_usd=usage.item_cost())
