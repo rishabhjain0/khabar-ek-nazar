@@ -1157,7 +1157,7 @@
   },
   {
     "id": "f9a758b15c20",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-08T17:24:27.727967+05:30",
     "image": "output/2026-12-08_1724/f9a758b15c20.jpg",
     "caption": "🎓 यूजीसी नेट परीक्षा के एडमिट कार्ड जारी, ऐसे करें डाउनलोड\n📍 भारत\n\nनेशनल टेस्टिंग एजेंसी (NTA) ने यूजीसी नेट दिसंबर 2026 (UGC NET December 2026) परीक्षा के लिए एडमिट कार्ड जारी कर दिए हैं। उम्मीदवार आधिकारिक वेबसाइट ugcnet.nta.nic.in पर जाकर अपने लॉगिन विवरण की मदद से हॉल टिकट डाउनलोड कर सकते हैं। यह परीक्षा उच्च शिक्षा में असिस्टेंट प्रोफेसर और जूनियर रिसर्च फेलोशिप (JRF) के साथ पीएचडी प्रवेश के लिए जरूरी है, जिससे छात्रों का भविष्य तय होता है। परीक्षा 14, 15, 16, 17, 18 और 21 दिसंबर 2026 को आयोजित की जाएगी। आपकी इस परीक्षा की तैयारी कैसी चल रही है?\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UGCNET #NTA #EducationNews #ExamUpdate #AdmitCard #HindiNews #यूजीसीनेट #परीक्षा #ख़बरएकनज़र #खबरएकनजर",
@@ -1175,6 +1175,7 @@
     "video": "output/2026-12-08_1724/f9a758b15c20.mp4",
     "cost_usd": 0.004315,
     "tg_file": "BAACAgUAAxkDAAPhaxfwWz96ak2vPNiioX469HKHBE0AAutMAAIvecBUGNKuXqnUEC89BA",
-    "tg_msg": 225
+    "tg_msg": 225,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A_yiR_vTfjKrRlLBIMmrxGv\"}}"
   }
 ]
