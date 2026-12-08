@@ -246,5 +246,11 @@
   "4e18d23d9f3f": {
     "status": "expired",
     "cleared": true
+  },
+  "aff15c788d38": {
+    "status": "posted",
+    "fb_post_id": "2286133415278927",
+    "posted": "2026-12-08T17:00:56.229417+05:30",
+    "format": "reel"
   }
 }
