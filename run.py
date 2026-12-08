@@ -499,7 +499,8 @@ def _autofill(now, dry_run=False):
             try:
                 telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
                                     f"🤖 अपने-आप पोस्ट हुई ({now.strftime('%H:%M')}) — इस slot के लिए कोई approved ख़बर "
-                                    f"नहीं थी\n\n{entry['headline']}", video=reel)
+                                    f"नहीं थी\n\n{entry['headline']}" + "".join(f"\n\n{t}: {u}" for t, u in _yt_links(entry)),
+                                    video=reel)
             except Exception as e:
                 print(f"  auto note failed: {e}")
         return
@@ -560,7 +561,7 @@ def _publish(entry, now, dry_run):
             except Exception as e:
                 print(f"  first comment failed: {e}")
         telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗")
-                                    + ("" if yt is None else " YT ✓" if yt else " YT ✗"))
+                                    + ("" if yt is None else " YT ✓" if yt else " YT ✗"), links=_yt_links(entry))
         print(f"Posted: {entry['headline']}  -> {post_id}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])
@@ -613,6 +614,14 @@ def _post_instagram(entry):
         telegram.send_text(f"⚠️ Instagram पर नहीं गई (Facebook पर गई है): {entry['headline']}\n{str(e)[:200]}",
                            silent=True)
         return False
+
+
+def _yt_links(entry):
+    """While Shorts upload as private (API audit pending): a button that opens the Short in YouTube Studio."""
+    yt_id = store.load("posts_log", {}).get(entry["id"], {}).get("yt_id")
+    if not yt_id or youtube.YT_PRIVACY != "private":
+        return []
+    return [("▶️ YouTube पर Public करें", f"https://studio.youtube.com/video/{yt_id}/edit")]
 
 
 def _post_youtube(entry):
