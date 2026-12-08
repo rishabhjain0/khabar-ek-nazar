@@ -98,7 +98,7 @@ def cmd_generate(a):
         return
 
     q_entry = None
-    if now.hour >= QUIZ_MAKE_FROM_HOUR and not any(e["id"] == _quiz_id(now) for e in q):
+    if now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
         q_entry = _make_quiz(now, q, folder)      # once a day: 'आज का सवाल' preview
         if q_entry:
             made.append(q_entry)
@@ -148,16 +148,33 @@ def _quiz_id(now):
     return f"q{now.strftime('%Y%m%d')}"
 
 
+QUIZ_TRIES = 3
+
+
+def _quiz_due(now, q):
+    """No question today yet, or only failed tries (fewer than QUIZ_TRIES)."""
+    e = next((e for e in q if e["id"] == _quiz_id(now)), None)
+    failed = e and (e.get("placeholder") or e.get("headline") == "❓ (सवाल नहीं बन पाया)")
+    return e is None or (failed and e.get("tries", 1) < QUIZ_TRIES)
+
+
 def _make_quiz(now, q, folder, dry_run=False):
     """Today's question -> yellow card + caption (with yesterday's answer) -> queue entry."""
     usage.start_item()
     item = quiz.make(now)
+    old = next((e for e in q if e["id"] == _quiz_id(now)), None)   # a failed try earlier today
     if not item:
         print("  quiz: no question passed the checks this time (will try again next batch)")
-        if not dry_run:   # don't retry every hour on a bad day: placeholder, rejected
-            q.append({"id": _quiz_id(now), "status": "rejected", "created": now.isoformat(), "category": "quiz",
-                      "headline": "❓ (सवाल नहीं बन पाया)", "caption": "", "image": ""})
+        if not dry_run:   # placeholder so we try at most QUIZ_TRIES times a day
+            if old:
+                old["tries"] = old.get("tries", 1) + 1
+            else:
+                q.append({"id": _quiz_id(now), "status": "rejected", "created": now.isoformat(), "category": "quiz",
+                          "headline": "❓ (सवाल नहीं बन पाया)", "caption": "", "image": "", "placeholder": True,
+                          "tries": 1})
         return None
+    if old and not dry_run:
+        q.remove(old)
     img = folder / f"{_quiz_id(now)}.jpg"
     render.render_quiz(item, img, date_hi(now))
     cap = quiz.caption(item, quiz.last_posted(q))

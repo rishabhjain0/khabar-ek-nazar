@@ -15,7 +15,7 @@ from .rewrite import _call, _json
 
 # rotated by day: (key, card emoji, what kind of question, hashtags)
 TYPES = [
-    ("daam", "💰", "तब और अब के दाम या पुरानी चीज़ें — 90s/2000s की यादें (टॉफी, टिकट, रिचार्ज, डाक, सिक्के, नोट)",
+    ("daam", "💰", "तब और अब — 90s/2000s की यादें जिनकी बात पक्की हो: बंद हो चुके नोट-सिक्के, पुराने फ़ोन और उनके गेम, पुराने ब्रांड/विज्ञापनों के नारे, डाक-रेल की पुरानी चीज़ें। किसी टॉफी/बिस्कुट का पुराना दाम या वज़न मत पूछो — उसका पक्का रिकॉर्ड नहीं मिलता",
      ["#Nostalgia", "#90sKids", "#पुरानीयादें"]),
     ("paheli", "🧠", "देसी पहेली / दिमाग़ी सवाल — शब्दों का खेल या चालाकी वाला जवाब, जैसे दादी-नानी पूछती थीं",
      ["#Paheli", "#पहेली", "#DimaagLagao"]),
@@ -179,10 +179,25 @@ def _items(text):
     return obj.get("items") or [obj]
 
 
-def make(day, rounds=2, checks_per_round=3) -> dict | None:
-    """One checked question for `day`, or None. Each round Gemini writes 5 candidates; each candidate goes
+FALLBACK = ["paheli", "ganit"]   # always checkable: if today's type has no question with a sure answer
+
+
+def make(day) -> dict | None:
+    """Today's type first; if nothing passes, a riddle, then a maths question."""
+    first = kind_for(day)
+    for t in [first] + [t for t in TYPES if t[0] in FALLBACK and t[0] != first[0]]:
+        if t is not first:
+            print(f"  quiz: trying a '{t[0]}' question instead")
+        q = _make_type(day, t, rounds=2 if t is first else 1)
+        if q:
+            return q
+    return None
+
+
+def _make_type(day, typ, rounds=2, checks_per_round=3) -> dict | None:
+    """One checked question of one type, or None. Each round Gemini writes 5 candidates; each candidate goes
     through the word rules and then the Google fact + taste check; the first one that passes wins."""
-    key, emoji, kind, tags = kind_for(day)
+    key, emoji, kind, tags = typ
     past = "\n".join(f"- {p['q']}" for p in _past()[-60:]) or "- (अभी कोई नहीं)"
     opt_rule = "पहेली है, इसलिए [] छोड़ दो" if key == "paheli" else "इस सवाल में ज़रूर दो, लोग बस A/B/C/D लिख सकें"
     retry = ""
