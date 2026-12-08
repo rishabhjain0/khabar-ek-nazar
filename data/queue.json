@@ -1137,7 +1137,7 @@
   },
   {
     "id": "54f91453cf2e",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-08T16:35:37.056548+05:30",
     "image": "output/2026-12-08_1635/54f91453cf2e.jpg",
     "caption": "💰 नवंबर में टूटे सारे रिकॉर्ड, बिकीं 41.72 लाख गाड़ियां\n📍 भारत\n\nभारतीय ऑटोमोबाइल बाजार (Indian Automobile Market) ने नवंबर 2026 में अब तक की सबसे बड़ी मासिक खुदरा बिक्री का नया इतिहास रच दिया है। फेडरेशन ऑफ ऑटोमोबाइल डीलर्स एसोसिएशन (FADA) के आंकड़ों के मुताबिक इस दौरान देश भर में कुल 41,72,236 वाहनों का रजिस्ट्रेशन हुआ। यह आंकड़ा पिछले साल की इसी अवधि के मुकाबले 21.23 प्रतिशत अधिक है। इस दौरान इलेक्ट्रिक वाहनों की खुदरा बिक्री में भी जबरदस्त उछाल देखने को मिला है। क्या आपके घर भी इस महीने कोई नई गाड़ी आई है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AutoSector #FADA #CarSales #ElectricVehicles #EV #AutoMarket #भारत #HindiNews #ख़बरएकनज़र #खबरएकनजर",
@@ -1153,11 +1153,16 @@
     "video": "output/2026-12-08_1635/54f91453cf2e.mp4",
     "cost_usd": 0.004171,
     "tg_file": "BAACAgUAAxkDAAPgaxfkrXspK81giW0oa_Q9qO0jAAFFAALbTAACL3nAVBUakpu0p0E1PQQ",
-    "tg_msg": 224
+    "tg_msg": 224,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A4qD96kDfvRxivhTlSQieGx\"}}",
+    "fb_post_id": "1872210540866627",
+    "posted": "2026-12-08T19:39:53.653047+05:30",
+    "ig_id": "17998094037099045",
+    "yt_id": "XLWNN71Cne0"
   },
   {
     "id": "f9a758b15c20",
-    "status": "failed",
+    "status": "posted",
     "created": "2026-12-08T17:24:27.727967+05:30",
     "image": "output/2026-12-08_1724/f9a758b15c20.jpg",
     "caption": "🎓 यूजीसी नेट परीक्षा के एडमिट कार्ड जारी, ऐसे करें डाउनलोड\n📍 भारत\n\nनेशनल टेस्टिंग एजेंसी (NTA) ने यूजीसी नेट दिसंबर 2026 (UGC NET December 2026) परीक्षा के लिए एडमिट कार्ड जारी कर दिए हैं। उम्मीदवार आधिकारिक वेबसाइट ugcnet.nta.nic.in पर जाकर अपने लॉगिन विवरण की मदद से हॉल टिकट डाउनलोड कर सकते हैं। यह परीक्षा उच्च शिक्षा में असिस्टेंट प्रोफेसर और जूनियर रिसर्च फेलोशिप (JRF) के साथ पीएचडी प्रवेश के लिए जरूरी है, जिससे छात्रों का भविष्य तय होता है। परीक्षा 14, 15, 16, 17, 18 और 21 दिसंबर 2026 को आयोजित की जाएगी। आपकी इस परीक्षा की तैयारी कैसी चल रही है?\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UGCNET #NTA #EducationNews #ExamUpdate #AdmitCard #HindiNews #यूजीसीनेट #परीक्षा #ख़बरएकनज़र #खबरएकनजर",
@@ -1176,6 +1181,9 @@
     "cost_usd": 0.004315,
     "tg_file": "BAACAgUAAxkDAAPhaxfwWz96ak2vPNiioX469HKHBE0AAutMAAIvecBUGNKuXqnUEC89BA",
     "tg_msg": 225,
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A_yiR_vTfjKrRlLBIMmrxGv\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A_yiR_vTfjKrRlLBIMmrxGv\"}}",
+    "fb_post_id": "2172318176715914",
+    "posted": "2026-12-08T19:40:42.618074+05:30",
+    "ig_id": "17924084190533574"
   }
 ]
