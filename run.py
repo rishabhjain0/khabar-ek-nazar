@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST)
@@ -547,6 +547,7 @@ def _publish(entry, now, dry_run):
         store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat(),
                        format=entry.get("format", "photo"))
         ig = _post_instagram(entry)   # same post on Instagram; a failure there never undoes Facebook
+        yt = _post_youtube(entry) if entry.get("format") == "reel" else None   # reels also as YouTube Shorts
         telegram.notify_posted(entry["id"], entry["headline"])
         if entry.get("first_comment"):
             try:   # a failed comment never undoes the post
@@ -554,7 +555,8 @@ def _publish(entry, now, dry_run):
                 store.log_post(entry["id"], commented=True)
             except Exception as e:
                 print(f"  first comment failed: {e}")
-        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗"))
+        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗")
+                                    + ("" if yt is None else " YT ✓" if yt else " YT ✗"))
         print(f"Posted: {entry['headline']}  -> {post_id}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])
@@ -606,6 +608,22 @@ def _post_instagram(entry):
         print(f"  Instagram failed: {e}")
         telegram.send_text(f"⚠️ Instagram पर नहीं गई (Facebook पर गई है): {entry['headline']}\n{str(e)[:200]}",
                            silent=True)
+        return False
+
+
+def _post_youtube(entry):
+    """None = YouTube not set up; True = uploaded; False = failed (silent note, Facebook/Instagram stand)."""
+    if not youtube.enabled():
+        return None
+    try:
+        yt_id = youtube.post_short(_media(entry, "video"), entry["headline"], entry["caption"])
+        store.log_post(entry["id"], yt_id=yt_id)
+        print(f"  YouTube: {yt_id} ({youtube.YT_PRIVACY})")
+        return True
+    except Exception as e:
+        store.log_post(entry["id"], yt_error=str(e)[:300])
+        print(f"  YouTube failed: {e}")
+        telegram.send_text(f"⚠️ YouTube पर नहीं गई: {entry['headline']} — {str(e)[:200]}", silent=True)
         return False
 
 

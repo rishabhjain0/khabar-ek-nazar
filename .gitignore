@@ -8,3 +8,6 @@ worker/node_modules/
 worker/.wrangler/
 # images and reels go to Telegram (the post job downloads them from there) — not into git
 output/
+
+# Google OAuth client for YouTube uploads (secret)
+client_secret*.json
