@@ -25,8 +25,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip            # re-use downloaded packages between runs
       - run: pip install -r requirements.txt
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+      - run: fc-list | grep -qi "color emoji" || sudo apt-get install -y -qq fonts-noto-color-emoji || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji)
         if: inputs.mode != 'now'
       - name: Read approvals and post next approved item
         env:

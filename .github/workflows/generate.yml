@@ -1,8 +1,14 @@
 name: Generate news posts
 
 # Started by the Cloudflare Worker clock every hour 06:30-21:30 IST, and by the 🔍 button in Telegram.
+# When a post slot falls at the same time (13:30, 18:30, 19:30, 20:30, 21:30) the Worker passes post=slot and this one
+# run posts first, then sends the news list — one GitHub run instead of two (saves free minutes).
 on:
-  workflow_dispatch: {}     # "Run workflow" button for manual tests
+  workflow_dispatch:
+    inputs:
+      post:
+        description: "slot = also do the scheduled Facebook/Instagram/YouTube post first"
+        default: "no"
 
 concurrency:
   group: khabar-state       # never run alongside the post job (both write data/)
@@ -20,8 +26,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip            # re-use downloaded packages between runs
       - run: pip install -r requirements.txt
-      - run: sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji
+      - run: fc-list | grep -qi "color emoji" || sudo apt-get install -y -qq fonts-noto-color-emoji || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji)
       - name: Generate and send previews to Telegram
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -30,7 +37,16 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           WORKER_URL: ${{ vars.WORKER_URL }}
           WORKER_API_SECRET: ${{ secrets.WORKER_API_SECRET }}
-        run: python run.py digest
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
+        run: |
+          if [ "${{ inputs.post }}" = "slot" ]; then python run.py post || echo "post step failed"; fi
+          python run.py digest
       - name: Save queue and images
         run: |
           git config user.name "khabar-bot"

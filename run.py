@@ -218,11 +218,23 @@ def cmd_quiz(a):
 
 
 def cmd_tips(a):
-    """News you sent to the bot (text/screenshot): verify -> post -> preview for approval."""
-    reqs = tips.fetch_requests()
-    print(f"{len(reqs)} news tip(s) waiting")
-    if not reqs:
-        return
+    """Your picks and news tips -> previews. Keeps checking ~40 s after finishing, so quick extra taps are built
+    in this same GitHub run (the Worker doesn't start a second run within a minute)."""
+    import time
+    done, idle = set(), 0
+    while idle < 2:
+        reqs = [r for r in tips.fetch_requests() if r["id"] not in done]
+        if not reqs:
+            idle += 1
+            time.sleep(20)
+            continue
+        idle = 0
+        done.update(r["id"] for r in reqs)
+        _do_requests(reqs)
+
+
+def _do_requests(reqs):
+    print(f"{len(reqs)} pick(s)/tip(s) waiting")
     now = store.now_ist()
     state = store.load("state", {})
     tpl = state.get("next_template", 0)

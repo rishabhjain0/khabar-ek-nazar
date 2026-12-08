@@ -609,7 +609,12 @@ async function onPick(env, cb, fmt, id) {
   const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
   const req = { id: `k${id}`, kind: "pick", item: id, format: fmt === "r" ? "reel" : "photo", at: Date.now() };
   await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
-  const started = await startWorkflow(env, "custom.yml");
+  const last = Number((await env.KV.get("custom:last")) || 0);
+  let started = true;
+  if (Date.now() - last > 60 * 1000) {   // taps within a minute share one GitHub run (saves free minutes)
+    started = await startWorkflow(env, "custom.yml");
+    if (started) await env.KV.put("custom:last", String(Date.now()), { expirationTtl: 600 });
+  }
   const note = started ? `${kind} बन रही है — 2-4 मिनट में preview आएगा` : "अगले run में बनेगी";
   // both buttons of that story (🎬n and 🖼n) become "⏳n"
   for (const r of rows) for (const b of r) {
@@ -853,8 +858,12 @@ export default {
     const half = 30 * 60 * 1000;
     const t = istTime(Math.round(event.scheduledTime / half) * half);   // "HH:MM" IST
     const jobs = [];
-    if (POST_SLOTS.includes(t)) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
-    if (NEWS_SLOTS.includes(t)) jobs.push(startWorkflow(env, "generate.yml"));
+    const isPost = POST_SLOTS.includes(t), isNews = NEWS_SLOTS.includes(t);
+    if (isPost && isNews) jobs.push(startWorkflow(env, "generate.yml", { post: "slot" }));   // one run does both
+    else {
+      if (isPost) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
+      if (isNews) jobs.push(startWorkflow(env, "generate.yml"));
+    }
     if (t === "22:00") jobs.push(startWorkflow(env, "post.yml", { mode: "summary" }));
     jobs.push(refreshDashboard(env));
     // safety net: a news tip still waiting 10+ minutes (its instant start failed)
