@@ -1,9 +1,8 @@
 """YouTube Shorts: every reel that goes to Facebook also goes to the channel.
 
 Login once with tools/youtube_login.py (saves YT_CLIENT_ID / YT_CLIENT_SECRET / YT_REFRESH_TOKEN).
-Until the YouTube API audit is approved, Google keeps API uploads PRIVATE whatever we ask — so the default
-privacy is "private" (YT_PRIVACY env); switch it to "public" once the audit passes.
-Quota: an upload costs 1,600 of the daily 10,000 units (~6 uploads a day).
+Uploads are public (YouTube API team, Dec 2026: no audit needed for public uploads; videos.insert now has its
+own 100 uploads/day bucket at 1 unit each). Set YT_PRIVACY=private to upload privately instead.
 """
 
 import json
@@ -17,7 +16,7 @@ from . import config  # noqa: F401  (loads .env into the environment)
 YT_CLIENT_ID = os.environ.get("YT_CLIENT_ID", "")
 YT_CLIENT_SECRET = os.environ.get("YT_CLIENT_SECRET", "")
 YT_REFRESH_TOKEN = os.environ.get("YT_REFRESH_TOKEN", "")
-YT_PRIVACY = os.environ.get("YT_PRIVACY", "private")   # private until the API audit is approved, then public
+YT_PRIVACY = os.environ.get("YT_PRIVACY", "public")
 
 
 def enabled() -> bool:
