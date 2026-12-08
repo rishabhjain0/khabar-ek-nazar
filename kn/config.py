@@ -29,6 +29,7 @@ FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "")
 PAGE_URL = "https://www.facebook.com/1430398736830534"
 FB_PAGE_TOKEN = os.environ.get("FB_PAGE_TOKEN", "")
 FB_GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "")  # empty = app default version
+IG_USER_ID = os.environ.get("IG_USER_ID", "")   # Instagram Business account linked to the Page (empty = FB only)
 # Cloudflare Worker that receives Telegram taps instantly (optional; without it we poll getUpdates)
 WORKER_URL = os.environ.get("WORKER_URL", "").rstrip("/")
 WORKER_API_SECRET = os.environ.get("WORKER_API_SECRET", "")

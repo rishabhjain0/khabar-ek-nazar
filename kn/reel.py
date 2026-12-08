@@ -121,7 +121,7 @@ def classic(v):
 #cta {{ margin-top: 22px; }} #src {{ margin-top: 26px; }}"""
     body = f"""{_photo(v, "")}<div class="shade"></div>{_brand(v)}
 <div class="panel"><div class="bar" id="bar"></div>{f'<div class="loc" id="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v["location"] else ''}
-<div class="head">{_words_html(v)}</div>{_pts(v)}<div class="cta" id="cta"><span class="emoji">👆</span> पूरी ख़बर कैप्शन में पढ़ें</div>
+<div class="head">{_words_html(v)}</div>{_pts(v)}<div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में पढ़ें</div>
 <div class="src" id="src">स्रोत: {v['source']} · {v['date']}</div></div>"""
     js = """
 window.setT = (t, o) => { o = o || 0; const u = t - o;
@@ -156,7 +156,7 @@ def ticker(v):
 <div class="live" id="live"><div class="r">बड़ी ख़बर</div><div class="d">{v['location'] or v['date']}</div></div>
 <div class="box" id="box"><div class="head" id="head"></div></div>
 <div class="tick" id="tick"><div class="lbl">मुख्य बातें</div><div class="run" id="run">{pts}  ●  {pts}  ●  {pts}</div></div>
-<div class="foot"><div class="cta" id="cta"><span class="emoji">👆</span> पूरी ख़बर कैप्शन में</div><div class="src" id="src">स्रोत: {v['source']}</div></div>"""
+<div class="foot"><div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में</div><div class="src" id="src">स्रोत: {v['source']}</div></div>"""
     js = """
 const N = graphemes(D.before + D.hl + D.after).length;
 window.setT = (t) => {
@@ -175,7 +175,7 @@ def cards(v):
               f'{" · " + v["location"] if v["location"] else ""}</div><div class="big">{_head_html(v)}</div>']
     for i, p in enumerate(v["points"]):
         slides.append(f'<div class="num">{i + 1}/{len(v["points"])}</div><div class="mid">{p}</div>')
-    slides.append('<div class="mid">पूरी ख़बर ऊपर<br>कैप्शन में पढ़ें <span class="emoji">👆</span></div>'
+    slides.append('<div class="mid">पूरी ख़बर<br>कैप्शन में पढ़ें <span class="emoji">👇</span></div>'
                   f'<div class="follow">Follow करें <span class="emoji">🔔</span> ख़बर एक नज़र</div>')
     css = f"""
 #phwrap, #img.photo {{ inset: 0; }} #img {{ filter: brightness(.38) blur(2px); }}
@@ -234,7 +234,7 @@ def cinematic(v):
     body = f"""{_photo(v, "")}<div class="grad"></div>{_brand(v)}
 {f'<div class="loc" id="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v["location"] else ''}
 <div class="head" id="head">{_head_html(v)}</div>
-<div class="panel" id="panel">{_pts(v)}<div class="cta" id="cta"><span class="emoji">👆</span> पूरी ख़बर कैप्शन में पढ़ें</div></div>"""
+<div class="panel" id="panel">{_pts(v)}<div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में पढ़ें</div></div>"""
     js = """
 window.setT = (t) => { $('img').style.transform = `scale(${1.18 - 0.08 * t / 9}) translateX(${-40 + 80 * t / 9}px)`;
   ($('phwrap') || $('img')).style.opacity = ease(t / 1.0);
@@ -267,7 +267,7 @@ def marker(v):
     body = f"""{_photo(v, "")}<div class="shade"></div>{_brand(v)}
 <div class="panel">{f'<div class="loc" id="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v["location"] else ''}
 <div class="head" id="head">{html.escape(v["before"])}{hl}{html.escape(v["after"])}</div>{pts}
-<div class="cta" id="cta"><span class="emoji">👆</span> पूरी ख़बर कैप्शन में पढ़ें</div></div>"""
+<div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में पढ़ें</div></div>"""
     js = """
 window.setT = (t) => { ($('phwrap') || $('img')).style.opacity = ease(t / 0.8); $('img').style.transform = `scale(${1 + 0.1 * t / 9})`;
   show($('logo'), (t - 0.3) / 0.5, -60, 0); show($('tag'), (t - 0.4) / 0.5, 60, 0); show($('loc'), (t - 0.7) / 0.4, 0, 20);
@@ -296,7 +296,7 @@ def compare(v):
 <div class="card" id="before"><div class="l">{html.escape(c['before_label'])}</div><div class="n">{html.escape(c['before'])}</div><div class="u">{html.escape(c.get('unit', ''))}</div></div>
 <div class="chg" id="chg"><span>{html.escape(c['change'])}</span></div>
 <div class="card" id="after"><div class="l">{html.escape(c['after_label'])}</div><div class="n" id="an">{html.escape(c['after'])}</div><div class="u">{html.escape(c.get('unit', ''))}</div></div>
-<div class="foot"><div class="cta" id="cta"><span class="emoji">👆</span> पूरी ख़बर कैप्शन में</div><div class="src">स्रोत: {v['source']}</div></div>"""
+<div class="foot"><div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में</div><div class="src">स्रोत: {v['source']}</div></div>"""
     js = """
 const num = (s) => parseFloat(String(s).replace(/[^0-9.]/g, '')) || 0;
 const fmt = (x, s) => { const d = (String(s).split('.')[1] || '').replace(/[^0-9]/g, '').length;

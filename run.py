@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST)
@@ -546,6 +546,7 @@ def _publish(entry, now, dry_run):
             post_id = facebook.post_photo(_media(entry, "image"), entry["caption"])
         store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat(),
                        format=entry.get("format", "photo"))
+        ig = _post_instagram(entry)   # same post on Instagram; a failure there never undoes Facebook
         telegram.notify_posted(entry["id"], entry["headline"])
         if entry.get("first_comment"):
             try:   # a failed comment never undoes the post
@@ -553,7 +554,7 @@ def _publish(entry, now, dry_run):
                 store.log_post(entry["id"], commented=True)
             except Exception as e:
                 print(f"  first comment failed: {e}")
-        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} पर Facebook पर पोस्ट हुई")
+        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗"))
         print(f"Posted: {entry['headline']}  -> {post_id}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])
@@ -586,6 +587,26 @@ def cmd_check(_):
     else:
         print("Telegram: TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID not set")
     print("Facebook OK, page:", facebook.check_token()) if facebook.enabled() else print("Facebook: FB_PAGE_ID / FB_PAGE_TOKEN not set")
+
+
+def _post_instagram(entry):
+    """None = Instagram not set up; True = posted; False = failed (silent note, Facebook post stands)."""
+    if not instagram.enabled():
+        return None
+    try:
+        if entry.get("format") == "reel":
+            ig_id = instagram.post_reel(_media(entry, "video"), entry["caption"])
+        else:
+            ig_id = instagram.post_photo(facebook.photo_url(facebook.last_photo_id), entry["caption"])
+        store.log_post(entry["id"], ig_id=ig_id)
+        print(f"  Instagram: {ig_id}")
+        return True
+    except Exception as e:
+        store.log_post(entry["id"], ig_error=str(e)[:300])
+        print(f"  Instagram failed: {e}")
+        telegram.send_text(f"⚠️ Instagram पर नहीं गई (Facebook पर गई है): {entry['headline']}\n{str(e)[:200]}",
+                           silent=True)
+        return False
 
 
 def _media(entry, key):

@@ -29,7 +29,18 @@ def post_photo(image_path, caption) -> str:
     if r.status_code != 200:
         raise RuntimeError(f"Facebook post failed ({r.status_code}): {r.text}")
     data = r.json()
+    global last_photo_id
+    last_photo_id = data.get("id")   # the photo itself (Instagram copies it from Facebook's CDN)
     return data.get("post_id") or data.get("id")
+
+
+last_photo_id = None
+
+
+def photo_url(photo_id) -> str:
+    """Public CDN url of the largest size of a photo we posted (Instagram downloads it from here)."""
+    r = requests.get(f"{_base()}{photo_id}", params={"fields": "images", "access_token": FB_PAGE_TOKEN}, timeout=30)
+    return max(r.json()["images"], key=lambda i: i["width"])["source"]
 
 
 def comment(post_id, text) -> str:
