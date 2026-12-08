@@ -4,7 +4,9 @@ Questions must read like a friend asking in a WhatsApp group, not like an AI qui
 checked with Google search before it reaches you; a question that fails the check is thrown away.
 """
 
+import ast
 import json
+import operator
 import re
 
 from . import store, usage
@@ -23,6 +25,10 @@ TYPES = [
      ["#Cricket", "#क्रिकेट", "#TeamIndia"]),
     ("bachpan", "🎒", "बचपन/स्कूल/घर की देसी यादें — टीवी शो, खेल, स्कूल की चीज़ें, विज्ञापन; ऐसा सवाल जिसका एक पक्का जवाब हो",
      ["#Bachpan", "#बचपन", "#90sKids"]),
+    ("ganit", "🔢", "आसान दिखने वाला पर चकमा देने वाला हिसाब — BODMAS/गुणा-भाग का ऐसा सवाल जो बच्चों वाला लगे पर ज़्यादातर लोग "
+     "जल्दी में ग़लत जवाब दें और कमेंट में बहस करें (जैसे 6 + 6 × 0 + 6 = ?)। सिर्फ़ +, −, ×, ÷ और कोष्ठक, गुणा हमेशा × से "
+     "लिखो (2(3) जैसा कभी नहीं), जवाब पूरी संख्या। विकल्पों में वो ग़लत जवाब रखो जो लोग अक्सर निकालते हैं",
+     ["#MathsPuzzle", "#BODMAS", "#दिमागलगाओ"]),
 ]
 
 PROMPT = """तुम एक Facebook पेज के लिए रोज़ का एक मज़ेदार सवाल लिखते हो। पढ़ने वाले उत्तर प्रदेश, बिहार, MP के आम लोग हैं।
@@ -63,6 +69,7 @@ PROMPT = """तुम एक Facebook पेज के लिए रोज़ �
 {{"question": "फोटो पर छपने वाला सवाल, 90 अक्षर से कम",
   "options": ["4 छोटे विकल्प (हर एक 20 अक्षर से कम), गलत विकल्प भी सुनने में सही लगें — {opt_rule}"],
   "hook": "कैप्शन की पहली लाइन, एक छोटी बोलचाल वाली बात जो सवाल की तरफ़ ले जाए (60 अक्षर से कम, जैसे 'आज देखते हैं 90s वाले कितने तेज़ हैं 😄')",
+  "expr": "सिर्फ़ हिसाब वाले सवाल में: वही हिसाब Python रूप में (× की जगह *, ÷ की जगह /, जैसे 6 + 6*0 + 6); बाक़ी सवालों में \"\"",
   "answer": "सही जवाब, छोटा (विकल्प हों तो विकल्प के शब्द बिल्कुल वैसे ही)",
   "explain": "जवाब के साथ एक लाइन की बोलचाल वाली असली जानकारी (120 अक्षर से कम)"}}"""
 
@@ -92,8 +99,38 @@ def kind_for(day):
     return TYPES[day.timetuple().tm_yday % len(TYPES)]
 
 
-def _problems(q):
+_OPS = {ast.Add: operator.add, ast.Sub: operator.sub, ast.Mult: operator.mul, ast.Div: operator.truediv}
+
+
+def _calc(expr: str):
+    """Safe arithmetic: numbers, + - * / and brackets only."""
+    def ev(n):
+        if isinstance(n, ast.Expression):
+            return ev(n.body)
+        if isinstance(n, ast.Constant) and isinstance(n.value, (int, float)):
+            return n.value
+        if isinstance(n, ast.BinOp) and type(n.op) in _OPS:
+            return _OPS[type(n.op)](ev(n.left), ev(n.right))
+        if isinstance(n, ast.UnaryOp) and isinstance(n.op, ast.USub):
+            return -ev(n.operand)
+        raise ValueError("not plain arithmetic")
+    return ev(ast.parse(expr.replace("×", "*").replace("÷", "/").replace("−", "-"), mode="eval"))
+
+
+def _problems(q, key=""):
     out = []
+    if key == "ganit":   # the computer, not Gemini, decides the right answer
+        try:
+            val = _calc(q.get("expr", ""))
+            nums_q = re.findall(r"\d+", q.get("question", ""))
+            if val != int(val):
+                out.append("जवाब पूरी संख्या नहीं है")
+            elif re.sub(r"[^\d-]", "", str(q.get("answer", ""))) != str(int(val)):
+                out.append(f"answer ग़लत है — सही हिसाब {int(val)} आता है")
+            elif sorted(re.findall(r"\d+", q["expr"])) != sorted(nums_q):
+                out.append("question और expr में अलग संख्याएँ हैं")
+        except Exception as e:
+            out.append(f"expr ठीक नहीं ({e})")
     text = " ".join([q.get("question", ""), q.get("hook", ""), q.get("explain", "")] + list(q.get("options") or []))
     out += [f"'{w}' शब्द मना है" for w in BANNED if w in text]
     if not (8 <= len(q.get("question", "")) <= 100):
@@ -141,7 +178,7 @@ def make(day, rounds=2, checks_per_round=3) -> dict | None:
                 continue
             q["options"] = [str(o).strip() for o in (q.get("options") or []) if str(o).strip()]
             q = {k: (v.strip() if isinstance(v, str) else v) for k, v in q.items()}
-            bad = _problems(q)
+            bad = _problems(q, key)
             if bad:
                 print(f"  quiz: rules — {'; '.join(bad)}")
                 failed.append(f"\"{q.get('question', '')}\": {'; '.join(bad)}")
