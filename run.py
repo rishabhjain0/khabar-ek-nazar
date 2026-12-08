@@ -6,12 +6,14 @@ Commands:
   python run.py generate             Same, then add to queue and send previews to Telegram for approval
   python run.py post                 Read Telegram approvals, post the oldest approved item to Facebook
   python run.py quiz --dry-run       Make today's 'आज का सवाल' card into output/dry-run (nothing sent)
+  python run.py digest               Hourly: best stories to Telegram with 🎬 Reel / 🖼️ Post buttons (no Gemini)
   python run.py tips                 Turn news you sent to the bot (text/screenshot) into verified previews
   python run.py status               Show the queue
   python run.py check                Check that Gemini / Telegram / Facebook keys work (free calls)
 """
 
 import argparse
+import json
 import sys
 from datetime import datetime, timedelta
 
@@ -19,7 +21,7 @@ from pathlib import Path
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
-                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR)
+                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -227,6 +229,14 @@ def cmd_tips(a):
     q = store.queue()
     for req in sorted(reqs, key=lambda r: r["at"]):
         reply = None
+        if req.get("kind") == "pick":          # a story you picked from the hourly news list
+            try:
+                if _make_pick(req, q, tpl, folder, now):
+                    tpl += 1
+            except Exception as e:
+                telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {str(e)[:200]}")
+            tips.done(req["id"])
+            continue
         try:
             usage.start_item()
             claim = tips.extract(req)
@@ -254,6 +264,84 @@ def cmd_tips(a):
     state["next_template"] = tpl
     store.save("state", state)
     usage.save()
+
+
+def _make_pick(req, q, tpl, folder, now) -> bool:
+    """You tapped 🎬 Reel / 🖼️ Post on a story in the news list: Gemini writes it now, preview for your ✅."""
+    item = store.load("offered", {}).get(req["item"])
+    if not item:
+        telegram.send_text("⚠️ यह ख़बर अब सूची में नहीं है (48 घंटे से पुरानी) — नई सूची से चुनें।")
+        return False
+    if any(e["id"] == item["id"] for e in q):
+        telegram.send_text(f"ℹ️ यह ख़बर पहले से बन चुकी है: {item['title'][:80]}")
+        return False
+    usage.start_item()
+    post = rewrite.rewrite(item)
+    if post.get("sensitive"):
+        usage.count("skipped", usd=usage.item_cost())
+        telegram.send_text(f"❌ यह ख़बर नहीं बन पाई: {item['title'][:90]}\n"
+                           f"कारण: {post.get('_reason', 'संवेदनशील विषय')}\nसूची से कोई दूसरी चुनें।")
+        print(f"  pick {item['id']} skipped: {post.get('_reason')}")
+        return False
+    want_reel = req.get("format") == "reel"
+    entry = _build(item, post, tpl, folder, now, reel=want_reel)
+    if want_reel and entry.get("format") != "reel":
+        entry["warnings"] = entry.get("warnings", []) + ["reel नहीं बन पाई (ख़बर की फोटो नहीं मिली) — फोटो पोस्ट बनी है"]
+    if post.get("_flags"):
+        entry["flags"] = post["_flags"]
+    entry["cost_usd"] = usage.item_cost()
+    usage.count("previews", usd=entry["cost_usd"])
+    entry["tg_msg"] = telegram.send_preview(entry)
+    q.append(entry)
+    store.save_queue(q)
+    telegram.notify_queued(entry)
+    print(f"  pick {item['id']} ({entry.get('format', 'photo')}) -> {entry['headline']}")
+    return True
+
+
+def cmd_digest(a):
+    """Every hour: the best new stories go to Telegram as a list with 🎬 Reel / 🖼️ Post / ❌ buttons.
+    No Gemini here — Gemini only works on the stories you pick. Also makes the day's 'आज का सवाल'."""
+    now = store.now_ist()
+    items = news.fetch_all()
+    batch = news.pick_batch(items, a.count)
+    print(f"{len(items)} usable stories; offering {len(batch)}")
+    lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}", "जो बनवानी है उस पर 🎬 Reel या 🖼️ Post दबाएँ", ""]
+    rows = []
+    for n, it in enumerate(batch, 1):
+        _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
+        hot = " 🔥" if it.get("trending") else ""
+        lines += [f"{n}. {emoji} {it['title']}{hot}", f"      {it['source']} · {it['age_h']:g} घंटे पहले", ""]
+        rows.append([{"text": f"{n} 🎬 Reel", "callback_data": f"k:r:{it['id']}"},
+                     {"text": f"{n} 🖼️ Post", "callback_data": f"k:p:{it['id']}"},
+                     {"text": f"{n} ❌", "callback_data": f"k:x:{it['id']}"}])
+    text = "\n".join(lines).strip()
+    if a.dry_run:
+        print(text)
+        return
+    if batch and telegram.enabled():
+        telegram._api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text[:4000],
+                                           "disable_web_page_preview": "true",
+                                           "reply_markup": json.dumps({"inline_keyboard": rows})})
+    offered = store.load("offered", {})
+    cut = (now - timedelta(hours=48)).isoformat()
+    offered = {k: v for k, v in offered.items() if v.get("offered", "") >= cut}
+    for it in batch:
+        offered[it["id"]] = {**it, "offered": now.isoformat()}
+    store.save("offered", offered)
+    news.mark_seen([i["id"] for i in batch])          # never offered twice
+    news.remember_titles([i["title"] for i in batch])  # nor another publisher's copy of it
+
+    q = store.queue()
+    if now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
+        e = _make_quiz(now, q, OUTPUT / now.strftime("%Y-%m-%d_%H%M"))
+        if e:
+            e["tg_msg"] = telegram.send_preview(e)
+            telegram.notify_queued(e)
+            q.append(e)
+    store.save_queue(q)
+    usage.save()
+    _cleanup()
 
 
 def best_rank(entry, now):
@@ -411,6 +499,9 @@ def main():
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--now-only", action="store_true", help="only post 🚀 post-now items (Worker trigger)")
+    dg = sub.add_parser("digest")
+    dg.add_argument("--dry-run", action="store_true")
+    dg.add_argument("--count", type=int, default=5)
     qz = sub.add_parser("quiz")
     qz.add_argument("--dry-run", action="store_true", default=True)
     sub.add_parser("tips")
@@ -418,7 +509,8 @@ def main():
     sub.add_parser("check")
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
-     "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz}[a.cmd](a)
+     "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz,
+     "digest": cmd_digest}[a.cmd](a)
 
 
 if __name__ == "__main__":

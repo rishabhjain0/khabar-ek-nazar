@@ -21,7 +21,7 @@ const LABEL = { approved: "✅ Approved — will post at next slot", rejected: "
 const DAY = 60 * 60 * 24;
 const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
-// news batch every hour at :30 (06:30-21:30, 2 previews each); Facebook: 10 slots, the BEST approved post each
+// news list every hour at :30 (06:30-21:30, top 5 stories, you pick 🎬/🖼️); Facebook: 10 slots, the BEST approved post each
 const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"];
 const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 const NEWS_SLOTS = Array.from({ length: 16 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
@@ -137,7 +137,7 @@ function nextText(s) {
   }
   if (s.quiz.length) lines.push(`❓ आज का सवाल ${QUIZ_SLOT} पर जाएगा: ${s.quiz[0].headline}`);
   if (s.expiring.length) lines.push(`⌛ ${s.expiring.length} approved ख़बर ${EXPIRE_HOURS} घंटे से पुरानी — पोस्ट नहीं होगी`);
-  lines.push(`🆕 अगली नई ख़बरें (2 previews): ${nextSlot(NEWS_SLOTS)}`);
+  lines.push(`🆕 अगली ख़बरों की सूची (5 ख़बरें): ${nextSlot(NEWS_SLOTS)}`);
   return lines.join("\n");
 }
 
@@ -153,7 +153,7 @@ function scheduleText(s) {
     `📤 Facebook पोस्ट (हर slot में सबसे बढ़िया 1 approved पोस्ट, दिन में max ${DAILY_POST_LIMIT}):`,
     POST_SLOTS.map((x) => `${mark(x, nextP)} ${x}`).join("   "),
     "",
-    "🆕 सबसे trending नई ख़बरें — 2 previews आपके पास:",
+    "🆕 हर घंटे 5 सबसे trending ख़बरों की सूची — आप 🎬 Reel / 🖼️ Post चुनें, फिर preview पर ✅:",
     NEWS_SLOTS.map((x) => `${mark(x, nextN)} ${x}`).join("   "),
     "",
     "📨 आपकी भेजी ख़बर: preview ~3–5 मिनट में; ✅ दबाते ही पोस्ट",
@@ -196,7 +196,7 @@ const HELP = [
   "/today — आज पोस्ट हुई ख़बरें",
   "/ask <सवाल> — ज़रूर सवाल समझा जाए",
   "/news <ख़बर> — ज़रूर ख़बर समझी जाए",
-  "/fetch (🔍) — अभी नई ख़बरें खोजो, 2 previews",
+  "/fetch (🔍) — अभी नई ख़बरों की सूची (5 ख़बरें)",
   "/cost (💰) — Gemini ख़र्च: आज, महीना, प्रति post",
 ].join("\n");
 
@@ -209,8 +209,10 @@ Only the page owner talks to you. Their message:
 
 How the system works: every hour (06:30-21:30 IST) it fetches Hindi news from trusted publishers, skips
 crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
-publishers cover it, freshness) and writes the 2 most trending as posts with Gemini (headline + description + photo
-from its own library), sending previews here. The owner taps ✅/❌ or 🚀 Post now (posts within ~1-2 minutes).
+publishers cover it, freshness) and sends the 5 most trending as a list here, each with 🎬 Reel / 🖼️ Post / ❌ buttons.
+Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
+🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
+~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
 At 10 post slots a day (max 10 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
@@ -403,12 +405,12 @@ const MENU = { keyboard: [[{ text: BTN.fetch }, { text: BTN.cost }], [{ text: BT
 async function onFetch(env, chat) {
   const last = Number((await env.KV.get("fetch:last")) || 0);
   if (Date.now() - last < 3 * 60 * 1000) {
-    return say(env, chat, "⏳ अभी-अभी खोज शुरू की है — 2-3 मिनट में previews आ जाएँगे।");
+    return say(env, chat, "⏳ अभी-अभी खोज शुरू की है — 1-2 मिनट में सूची आ जाएगी।");
   }
   await env.KV.put("fetch:last", String(Date.now()), { expirationTtl: 600 });
   const ok = await startWorkflow(env, "generate.yml");
   return say(env, chat, ok
-    ? "🔍 नई ख़बरें खोज रहा हूँ — सबसे trending 2 ख़बरों के previews ~2-4 मिनट में यहाँ आएँगे।"
+    ? "🔍 नई ख़बरें खोज रहा हूँ — 5 सबसे trending ख़बरों की सूची ~1-2 मिनट में; जो चाहिए उस पर 🎬 Reel या 🖼️ Post दबाएँ।"
     : "⚠️ खोज शुरू नहीं हो पाई (GitHub). थोड़ी देर बाद फिर दबाएँ।");
 }
 
@@ -478,6 +480,7 @@ async function onCallback(env, cb) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Not allowed" });
   }
   const parts = (cb.data || "").split(":");
+  if (parts[0] === "k") return onPick(env, cb, parts[1], parts[2]);
   const fromList = parts[0] === "q";
   const [action, id] = fromList ? parts.slice(1) : parts;
   const redraw = async () => {
@@ -518,6 +521,30 @@ async function onCallback(env, cb) {
   if (fromList) return redraw();
   return tg(env, "editMessageReplyMarkup", {
     chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: keyboard(id, decision, now),
+  });
+}
+
+// ---------- hourly news list: you pick 🎬 Reel / 🖼️ Post / ❌ (Gemini works only on picked stories) ----------
+async function onPick(env, cb, fmt, id) {
+  const rows = (cb.message.reply_markup && cb.message.reply_markup.inline_keyboard) || [];
+  const idx = rows.findIndex((r) => r.some((b) => (b.callback_data || "").endsWith(`:${id}`)));
+  const n = idx + 1;
+  let label, note;
+  if (fmt === "x") {
+    label = `✖️ ${n} छोड़ दी`;
+    note = "छोड़ दी";
+  } else {
+    const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
+    const req = { id: `k${id}`, kind: "pick", item: id, format: fmt === "r" ? "reel" : "photo", at: Date.now() };
+    await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
+    const started = await startWorkflow(env, "custom.yml");
+    label = `⏳ ${n} → ${kind} बन रही है`;
+    note = started ? `${kind} बन रही है — 2-4 मिनट में preview आएगा` : "अगले run में बनेगी";
+  }
+  if (idx >= 0) rows[idx] = [{ text: label, callback_data: "x" }];
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note });
+  return tg(env, "editMessageReplyMarkup", {
+    chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: { inline_keyboard: rows },
   });
 }
 
