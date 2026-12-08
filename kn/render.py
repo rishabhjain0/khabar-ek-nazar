@@ -154,7 +154,11 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
     }
     css, body = TEMPLATES[template_index % len(TEMPLATES)](v)
     page = f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>{_font_css()}{css}</style></head><body>{body}</body></html>"
+    return _shoot(page, out_path)
 
+
+def _shoot(page: str, out_path: Path) -> Path:
+    """HTML -> PNG/JPEG via headless Chrome."""
     out_path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         html_file = Path(tmp) / "post.html"
@@ -175,3 +179,48 @@ def render(item, post, template_index: int, out_path: Path, date_text: str, phot
         else:
             shutil.copyfile(shot, out_path)
     return out_path
+
+
+# ---------------------------------------------------------------- 'आज का सवाल' card
+def render_quiz(q: dict, out_path: Path, date_text: str) -> Path:
+    """Bright yellow question card — looks different from the news cards on purpose."""
+    esc = html.escape
+    question = esc(q["question"])
+    n = len(q["question"])
+    qsize = 92 if n <= 40 else 80 if n <= 60 else 68
+    opts = q.get("options") or []
+    opts_html = ""
+    if opts:
+        opts_html = '<div class="opts">' + "".join(
+            f'<div class="opt"><b>{"ABCD"[i]}</b>{esc(o)}</div>' for i, o in enumerate(opts)) + "</div>"
+    css = f"""
+body {{ background: #ffd400; color: #111; position: relative; }}
+.bg {{ position: absolute; right: -60px; bottom: 120px; font-size: 520px; opacity: .13; transform: rotate(-12deg); }}
+.logo {{ position: absolute; top: 44px; left: 48px; display: flex; border-radius: 10px; overflow: hidden;
+        box-shadow: 0 6px 20px rgba(0,0,0,.18); }}
+.logo .a {{ background: #e11d2a; color: #fff; padding: 10px 20px 6px; font-size: 40px; font-weight: 800; }}
+.logo .b {{ background: #fff; color: #e11d2a; padding: 10px 18px 6px; font-size: 40px; font-weight: 800; }}
+.date {{ position: absolute; top: 58px; right: 52px; font-size: 30px; font-weight: 600; color: #5a4a00; }}
+.pill {{ position: absolute; top: 190px; left: 0; right: 0; text-align: center; }}
+.pill span {{ display: inline-block; background: #111; color: #ffd400; font-size: 64px; font-weight: 800;
+             padding: 14px 48px 6px; border-radius: 60px; transform: rotate(-2deg); }}
+.main {{ position: absolute; top: 340px; bottom: 210px; left: 70px; right: 70px; display: flex; flex-direction: column;
+        justify-content: center; }}
+.q {{ font-size: {qsize}px; font-weight: 800; line-height: 1.3; text-align: center; }}
+.opts {{ margin-top: 48px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }}
+.opt {{ background: #fff; border: 4px solid #111; border-radius: 22px; padding: 18px 22px 12px; font-size: 40px;
+       font-weight: 600; box-shadow: 6px 6px 0 #111; }}
+.opt b {{ display: inline-block; background: #e11d2a; color: #fff; border-radius: 12px; padding: 0 14px; margin-right: 14px; }}
+.ask {{ position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 800; }}
+.foot {{ position: absolute; left: 0; right: 0; bottom: 0; height: 88px; background: #111; color: #ffd400;
+        display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 600; }}
+"""
+    body = f"""<div class="bg emoji">{q.get('emoji', '❓')}</div>
+<div class="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>
+<div class="date">{esc(date_text)}</div>
+<div class="pill"><span>आज का सवाल <span class="emoji" style="background:none;padding:0;font-size:60px">❓</span></span></div>
+<div class="main"><div class="q">{question}</div>{opts_html}</div>
+<div class="ask">आपका जवाब? <span class="emoji">🤔</span></div>
+<div class="foot">सही जवाब कल • Follow करें <span class="emoji">&nbsp;🔔</span></div>"""
+    page = f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>{_font_css()}{css}</style></head><body>{body}</body></html>"
+    return _shoot(page, out_path)

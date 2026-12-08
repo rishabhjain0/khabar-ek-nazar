@@ -148,18 +148,18 @@ class GeminiError(RuntimeError):
     pass
 
 
-def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write") -> str:
+def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write", model=None, price=None) -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
     if grounding:
         body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
     elif json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    r = requests.post(API.format(GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
+    r = requests.post(API.format(model or GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()
     searches = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or []) if grounding else 0
-    usage.add(kind, j, searches)
+    usage.add(kind, j, searches, price)
     if meta is not None:   # how many Google searches Gemini actually ran
         meta["searches"] = searches
     parts = j["candidates"][0]["content"].get("parts", [])

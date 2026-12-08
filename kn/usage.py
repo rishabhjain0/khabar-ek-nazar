@@ -10,7 +10,7 @@ Prices live in config.py (GEMINI_PRICE_*); update them there if Google changes p
 from . import store
 from .config import (GEMINI_PRICE_IN, GEMINI_PRICE_OUT, SEARCH_PRICE, USD_INR)
 
-KINDS = ("research", "write", "photo_check", "tip_read")
+KINDS = ("research", "write", "photo_check", "tip_read", "quiz")
 _day: dict = {}          # this run's totals, merged into the file by save()
 _item = {"usd": 0.0}     # cost of the story being worked on right now
 
@@ -19,13 +19,14 @@ def _blank():
     return {"calls": 0, "in": 0, "out": 0, "searches": 0, "usd": 0.0}
 
 
-def add(kind: str, resp: dict, searches: int = 0):
+def add(kind: str, resp: dict, searches: int = 0, price=None):
     """Record one Gemini response (the parsed JSON). Never raises."""
     try:
         u = resp.get("usageMetadata") or {}
         tin = u.get("promptTokenCount", 0) + u.get("toolUsePromptTokenCount", 0)   # search results are input too
         tout = u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)    # thinking is billed as output
-        usd = tin * GEMINI_PRICE_IN + tout * GEMINI_PRICE_OUT
+        p_in, p_out = price or (GEMINI_PRICE_IN, GEMINI_PRICE_OUT)
+        usd = tin * p_in + tout * p_out
         k = _day.setdefault(kind, _blank())
         k["calls"] += 1
         k["in"] += tin

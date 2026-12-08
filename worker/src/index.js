@@ -27,6 +27,8 @@ const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 const NEWS_SLOTS = Array.from({ length: 16 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
+const isQuiz = (id) => id.startsWith("q");   // 'आज का सवाल' — posted only at QUIZ_SLOT
+const QUIZ_SLOT = "20:30";                    // run.py QUIZ_SLOT_IST
 const DELAY_NOTE = "(GitHub कभी-कभी 5–20 मिनट देर से चलाता है)";
 
 async function tg(env, method, body) {
@@ -94,10 +96,11 @@ async function snapshot(env) {
                           score: items[id]?.score || (isTip(id) ? 25 : 10) })));
   // same order as run.py: 🚀 items go immediately; then ⏫ "first" items (last tapped first);
   // then the best (trending score, -1/hour waiting); stale auto-news (not ⏫) is skipped
-  const keep = (r) => isTip(r.id) || r.pri || r.created > stale;
+  const keep = (r) => isTip(r.id) || isQuiz(r.id) || r.pri || r.created > stale;
   const postingNow = all.filter((r) => r.now);
   const rank = (r) => (r.score || 10) - (Date.now() - r.created) / 3600000;   // same as run.py best_rank
-  const approved = all.filter((r) => !r.now && keep(r)).sort((a, b) => (b.pri - a.pri) || (rank(b) - rank(a)));
+  const quiz = all.filter((r) => !r.now && isQuiz(r.id));
+  const approved = all.filter((r) => !r.now && keep(r) && !isQuiz(r.id)).sort((a, b) => (b.pri - a.pri) || (rank(b) - rank(a)));
   const expiring = all.filter((r) => !r.now && !keep(r));
   const pending = Object.keys(items).filter((id) => !dec[id] && !doneIds.has(id))
     .map((id) => ({ id, headline: items[id].headline, created: items[id].created || 0 })).sort(byCreated);
@@ -106,7 +109,7 @@ async function snapshot(env) {
   const today = istDay();
   const weekAgo = Date.now() - 7 * DAY * 1000;
   return {
-    approved, postingNow, expiring, pending, rejected, posted,
+    approved, quiz, postingNow, expiring, pending, rejected, posted,
     postedToday: posted.filter((p) => istDay(p.at) === today),
     postedWeek: posted.filter((p) => p.at > weekAgo).length,
     tipsWaiting: reqKeys.length,
@@ -132,6 +135,7 @@ function nextText(s) {
   } else {
     lines.push("⚠️ कोई approved पोस्ट नहीं — यह slot खाली जाएगा। Preview पर ✅ दबाएँ।");
   }
+  if (s.quiz.length) lines.push(`❓ आज का सवाल ${QUIZ_SLOT} पर जाएगा: ${s.quiz[0].headline}`);
   if (s.expiring.length) lines.push(`⌛ ${s.expiring.length} approved ख़बर ${EXPIRE_HOURS} घंटे से पुरानी — पोस्ट नहीं होगी`);
   lines.push(`🆕 अगली नई ख़बरें (2 previews): ${nextSlot(NEWS_SLOTS)}`);
   return lines.join("\n");
@@ -287,7 +291,7 @@ async function onQuestion(env, msg, q, decide) {
 const PRICE_IN = 0.30 / 1e6, PRICE_OUT = 2.50 / 1e6, SEARCH_FREE = 5000, SEARCH_PRICE = 14 / 1000, USD_INR = 88;
 const KIND_LABEL = {
   research: "🔎 ख़बर की जाँच (Google search)", write: "✍️ पोस्ट लिखना", photo_check: "🖼️ फोटो चुनना",
-  tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", bot: "💬 bot के जवाब",
+  tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", quiz: "❓ आज का सवाल", bot: "💬 bot के जवाब",
 };
 const inr = (usd) => `₹${(usd * USD_INR).toFixed(usd * USD_INR < 10 ? 2 : 0)}`;
 

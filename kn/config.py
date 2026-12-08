@@ -81,6 +81,7 @@ CATEGORIES = {
     "defence":       ("सेना",          "🪖", "#556b2f"),
     "inspiring":     ("प्रेरणा",        "🌟", "#f9a825"),
     "politics":      ("राजनीति",       "🏛️", "#6d4c41"),
+    "quiz":          ("आज का सवाल",   "❓", "#ffd400"),
 }
 
 # Only stories from these publishers are used (substring match, case-insensitive)
@@ -129,6 +130,14 @@ BLOCKED_KEYWORDS = [
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
 # Facebook: at most 10 posts a day, the BEST approved one at each slot (news batches still every hour, 06:30-21:30)
 POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"]
-DAILY_POST_LIMIT = 10        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
+DAILY_POST_LIMIT = 10
+# 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
+# (that slot posts the question instead of news, so the day stays at max 10 posts)
+QUIZ_SLOT_IST = "20:30"
+QUIZ_MAKE_FROM_HOUR = 10
+# the question writer is the cheap model; the fact + taste JUDGE is the stronger Flash (1-8 calls a day).
+# Its price here is a deliberately high estimate so /cost never under-reports.
+QUIZ_CHECK_MODEL = "gemini-flash-latest"
+QUIZ_CHECK_PRICE = (1.00 / 1_000_000, 6.00 / 1_000_000)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
 
 KEEP_OUTPUT_DAYS = 7

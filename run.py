@@ -5,6 +5,7 @@ Commands:
   python run.py generate --dry-run   Fetch news + make images into output/, don't send/post anything
   python run.py generate             Same, then add to queue and send previews to Telegram for approval
   python run.py post                 Read Telegram approvals, post the oldest approved item to Facebook
+  python run.py quiz --dry-run       Make today's 'आज का सवाल' card into output/dry-run (nothing sent)
   python run.py tips                 Turn news you sent to the bot (text/screenshot) into verified previews
   python run.py status               Show the queue
   python run.py check                Check that Gemini / Telegram / Facebook keys work (free calls)
@@ -14,9 +15,9 @@ import argparse
 import sys
 from datetime import datetime, timedelta
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
-                       DAILY_POST_LIMIT)
+                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -96,6 +97,11 @@ def cmd_generate(a):
         print(f"Gemini cost of these previews: ${cost:.4f} (₹{cost * USD_INR:.2f}) — not saved (dry run)")
         return
 
+    q_entry = None
+    if now.hour >= QUIZ_MAKE_FROM_HOUR and not any(e["id"] == _quiz_id(now) for e in q):
+        q_entry = _make_quiz(now, q, folder)      # once a day: 'आज का सवाल' preview
+        if q_entry:
+            made.append(q_entry)
     usage.save()
     news.mark_seen(tried)
     news.remember_titles([i["title"] for i in candidates if i["id"] in {e["id"] for e in made}])
@@ -136,6 +142,45 @@ def _build(item, post, tpl, folder, now, remember=True):
             "gemini_calls": post.get("_calls", 0), "photo": bg_src,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"tip": item["tip"]} if item.get("tip") else {})}
+
+
+def _quiz_id(now):
+    return f"q{now.strftime('%Y%m%d')}"
+
+
+def _make_quiz(now, q, folder, dry_run=False):
+    """Today's question -> yellow card + caption (with yesterday's answer) -> queue entry."""
+    usage.start_item()
+    item = quiz.make(now)
+    if not item:
+        print("  quiz: no question passed the checks this time (will try again next batch)")
+        if not dry_run:   # don't retry every hour on a bad day: placeholder, rejected
+            q.append({"id": _quiz_id(now), "status": "rejected", "created": now.isoformat(), "category": "quiz",
+                      "headline": "❓ (सवाल नहीं बन पाया)", "caption": "", "image": ""})
+        return None
+    img = folder / f"{_quiz_id(now)}.jpg"
+    render.render_quiz(item, img, date_hi(now))
+    cap = quiz.caption(item, quiz.last_posted(q))
+    if not dry_run:
+        quiz.remember(item, now)
+    cost = usage.item_cost()
+    usage.count("previews", usd=cost)
+    print(f"  ❓ quiz ({item['kind']}): {item['question']}  -> {item['answer']}")
+    return {"id": _quiz_id(now), "status": "pending", "created": now.isoformat(),
+            "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"), "caption": cap,
+            "category": "quiz", "headline": "❓ " + item["question"], "score": 0, "gemini_calls": 2,
+            "photo": "", "warnings": [], "first_comment": "", "cost_usd": cost,
+            "quiz": {k: item[k] for k in ("question", "options", "answer", "explain", "kind")},
+            "flags": [f"❓ आज का सवाल — {QUIZ_SLOT_IST} पर जाएगा", f"🧩 सही जवाब: {item['answer']}",
+                      f"🔎 जाँच: {item.get('check', '')[:150]}"]}
+
+
+def cmd_quiz(a):
+    now = store.now_ist()
+    e = _make_quiz(now, store.queue(), OUTPUT / "dry-run", dry_run=True)
+    if e:
+        print("-" * 60, e["caption"], "-" * 60, sep="\n")
+        print(f"image: {e['image']}   cost ₹{e['cost_usd'] * USD_INR:.2f} (dry run, nothing sent)")
 
 
 def cmd_tips(a):
@@ -200,7 +245,7 @@ def cmd_post(a):
     approved = [e for e in q if e["status"] == "approved"]
 
     stale = [e for e in approved if e["id"] not in now_ids and not e.get("tip") and not e.get("_pri")
-             and _age_hours(e, now) > EXPIRE_APPROVED_HOURS]
+             and e.get("category") != "quiz" and _age_hours(e, now) > EXPIRE_APPROVED_HOURS]
     for e in stale:
         if a.dry_run:
             continue
@@ -222,7 +267,16 @@ def cmd_post(a):
         if done_today >= DAILY_POST_LIMIT:
             print(f"Daily limit reached ({done_today}/{DAILY_POST_LIMIT} posts today) — slot skipped.")
             return
-        regular = [e for e in approved if e not in stale]
+        posted_log = store.load("posts_log", {})
+        quiz_today = any(k.startswith("q") and v.get("status") == "posted" and (v.get("posted") or "").startswith(today)
+                         for k, v in posted_log.items())
+        h, m = map(int, QUIZ_SLOT_IST.split(":"))
+        quizzes = sorted((e for e in approved if e.get("category") == "quiz"), key=lambda e: e["created"], reverse=True)
+        late = now.hour * 60 + now.minute - (h * 60 + m)   # GitHub can start a slot run a few minutes late
+        if quizzes and not quiz_today and -15 <= late <= 40:
+            _publish(quizzes[0], now, a.dry_run)   # the question slot: the newest approved question
+            return
+        regular = [e for e in approved if e not in stale and e.get("category") != "quiz"]
         # ⏫ "post first" items (latest tap first), then the BEST: trending score minus 1 point per hour waited
         # — same order as the bot's /queue
         regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now)), reverse=True)
@@ -305,12 +359,14 @@ def main():
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--now-only", action="store_true", help="only post 🚀 post-now items (Worker trigger)")
+    qz = sub.add_parser("quiz")
+    qz.add_argument("--dry-run", action="store_true", default=True)
     sub.add_parser("tips")
     sub.add_parser("status")
     sub.add_parser("check")
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
-     "status": cmd_status, "check": cmd_check}[a.cmd](a)
+     "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz}[a.cmd](a)
 
 
 if __name__ == "__main__":
