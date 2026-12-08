@@ -87,7 +87,29 @@ CHECK = """इस सवाल और जवाब को Google से जा�
 OK: yes या no
 WHY: एक लाइन में कारण"""
 
-BANNED = ["क्या आप जानते", "आइए जानते", "रोचक", "दिलचस्प", "तथ्य", "क्विज़", "क्विज", "परखें", "बुद्धिमत्ता",
+# playful challenge under the question (card + caption), rotated daily. Tempting, never insulting, and never
+# "comment/like/share karo" (Facebook cuts reach for that).
+CHALLENGES = [
+    "दिमाग़ वाले ही बता पाएँगे 😎",
+    "जल्दबाज़ी मत करना, ध्यान से सोचो 😉",
+    "देखते हैं कौन पहली बार में सही बताता है 🏆",
+    "बच्चों वाला सवाल है… फिर भी बड़े-बड़े अटक जाते हैं 😄",
+    "सोचो, फिर बताओ… जवाब इतना आसान भी नहीं 🤓",
+    "दोस्तों से पहले जवाब देकर दिखाओ 💪",
+    "Google किए बिना बताओ तो मानें 😄",
+    "पक्का पता है? तो बताओ ज़रा 😏",
+    "ध्यान से… इसमें एक छोटा सा पेंच है 🤔",
+    "आज देखते हैं किसका दिमाग़ सबसे तेज़ चलता है ⚡",
+    "जो सही बताएगा, वही आज का चैंपियन 🏆",
+    "पहली नज़र में जो जवाब आया, वो शायद ग़लत है 😉",
+]
+
+
+def challenge_for(day):
+    return CHALLENGES[(day.timetuple().tm_yday * 5) % len(CHALLENGES)]
+
+
+BANNED = ["चाय की चुस्की", "क्या आप जानते", "आइए जानते", "रोचक", "दिलचस्प", "तथ्य", "क्विज़", "क्विज", "परखें", "बुद्धिमत्ता",
           "निम्नलिखित", "उपरोक्त", "प्रश्न", "!!"]
 
 
@@ -197,7 +219,7 @@ def make(day, rounds=2, checks_per_round=3) -> dict | None:
             ok = re.search(r"OK:\s*(yes|no)", verdict, re.I)
             why = (re.search(r"WHY:\s*(.+)", verdict) or [None, ""])[1].strip()
             if ok and ok.group(1).lower() == "yes":
-                q.update(kind=key, emoji=emoji, hashtags=tags, check=why)
+                q.update(kind=key, emoji=emoji, hashtags=tags, check=why, challenge=challenge_for(day))
                 return q
             print(f"  quiz: check — {q['question'][:50]} ({why[:90]})")
             failed.append(f"\"{q['question']}\": {why[:160]}")
@@ -223,7 +245,7 @@ def caption(q, prev=None) -> str:
     parts = ["❓ आज का सवाल", "", q.get("hook", ""), "", q["question"]]
     if q.get("options"):
         parts += [f"{letters[i]}) {o}" for i, o in enumerate(q["options"])]
-    parts += ["", "आपका जवाब? 🤔 सही जवाब कल बताएँगे।"]
+    parts += ["", q.get("challenge") or "आपका जवाब? 🤔", "सही जवाब कल बताएँगे।"]
     if prev:
         pq = prev["quiz"]
         parts += ["", f"✅ कल के सवाल का जवाब: {pq['answer']}", pq.get("explain", "")]

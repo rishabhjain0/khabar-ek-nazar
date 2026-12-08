@@ -182,6 +182,12 @@ def _shoot(page: str, out_path: Path) -> Path:
 
 
 # ---------------------------------------------------------------- 'आज का सवाल' card
+def _emoji_spans(text: str) -> str:
+    """Wrap emoji in the emoji font (Mukta has none)."""
+    import re
+    return re.sub(r"([🌀-🫿☀-➿]️?)", r'<span class="emoji">\g<1></span>', text)
+
+
 def render_quiz(q: dict, out_path: Path, date_text: str) -> Path:
     """Bright yellow question card — looks different from the news cards on purpose."""
     esc = html.escape
@@ -211,7 +217,8 @@ body {{ background: #ffd400; color: #111; position: relative; }}
 .opt {{ background: #fff; border: 4px solid #111; border-radius: 22px; padding: 18px 22px 12px; font-size: 40px;
        font-weight: 600; box-shadow: 6px 6px 0 #111; }}
 .opt b {{ display: inline-block; background: #e11d2a; color: #fff; border-radius: 12px; padding: 0 14px; margin-right: 14px; }}
-.ask {{ position: absolute; bottom: 120px; left: 0; right: 0; text-align: center; font-size: 46px; font-weight: 800; }}
+.ask {{ position: absolute; bottom: 112px; left: 60px; right: 60px; text-align: center; font-size: 44px; font-weight: 800;
+        line-height: 1.25; }}
 .foot {{ position: absolute; left: 0; right: 0; bottom: 0; height: 88px; background: #111; color: #ffd400;
         display: flex; align-items: center; justify-content: center; font-size: 32px; font-weight: 600; }}
 """
@@ -220,7 +227,7 @@ body {{ background: #ffd400; color: #111; position: relative; }}
 <div class="date">{esc(date_text)}</div>
 <div class="pill"><span>आज का सवाल <span class="emoji" style="background:none;padding:0;font-size:60px">❓</span></span></div>
 <div class="main"><div class="q">{question}</div>{opts_html}</div>
-<div class="ask">आपका जवाब? <span class="emoji">🤔</span></div>
+<div class="ask">{_emoji_spans(esc(q.get("challenge") or "आपका जवाब? 🤔"))}</div>
 <div class="foot">सही जवाब कल • Follow करें <span class="emoji">&nbsp;🔔</span></div>"""
     page = f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>{_font_css()}{css}</style></head><body>{body}</body></html>"
     return _shoot(page, out_path)
