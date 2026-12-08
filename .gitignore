@@ -6,3 +6,5 @@ output/dry-run/
 assets/_candidates/
 worker/node_modules/
 worker/.wrangler/
+# images and reels go to Telegram (the post job downloads them from there) — not into git
+output/

@@ -1,3 +1,5 @@
 feedparser>=6.0
 requests>=2.31
 Pillow>=10.0
+playwright>=1.40     # reels: draws frames with the system Chrome (no browser download)
+imageio-ffmpeg>=0.5  # reels: ffmpeg binary

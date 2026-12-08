@@ -15,6 +15,8 @@ import argparse
 import sys
 from datetime import datetime, timedelta
 
+from pathlib import Path
+
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR)
@@ -73,7 +75,10 @@ def cmd_generate(a):
             print(f"  skipped ({post.get('_reason', 'sensitive topic')}): {item['title'][:60]}")
             usage.count("skipped", usd=usage.item_cost())
             continue
-        entry = _build(item, post, tpl, folder, now, remember=not a.dry_run)
+        want_reel = state.get("next_format", "reel") == "reel"     # alternate: reel, photo, reel, photo …
+        entry = _build(item, post, tpl, folder, now, remember=not a.dry_run, reel=want_reel)
+        if entry.get("format") == "reel" or not want_reel:
+            state["next_format"] = "photo" if entry.get("format") == "reel" else "reel"
         entry["cost_usd"] = usage.item_cost()
         usage.count("previews", usd=entry["cost_usd"])
         if post.get("_flags"):
@@ -119,8 +124,8 @@ def cmd_generate(a):
     _cleanup()
 
 
-def _build(item, post, tpl, folder, now, remember=True):
-    """Photo + image + queue entry for one written post."""
+def _build(item, post, tpl, folder, now, remember=True, reel=False):
+    """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
     img = folder / f"{item['id']}.jpg"
     # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
     bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
@@ -133,6 +138,14 @@ def _build(item, post, tpl, folder, now, remember=True):
     else:
         bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
+    video = None
+    if reel and bg:
+        try:
+            from kn import reel as reels
+            video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
+                                      tall=render._is_tall(bg))
+        except Exception as e:   # no reel this time: it goes out as a photo post
+            print(f"  reel failed, photo post instead: {e}")
     if bg and found:
         bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
@@ -141,6 +154,7 @@ def _build(item, post, tpl, folder, now, remember=True):
             "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
+            **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
 
@@ -310,8 +324,12 @@ def _publish(entry, now, dry_run):
         print(f"[dry-run] would post: {entry['headline']}  ({entry['image']})")
         return
     try:
-        post_id = facebook.post_photo(OUTPUT.parent / entry["image"], entry["caption"])
-        store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat())
+        if entry.get("format") == "reel":
+            post_id = facebook.post_reel(_media(entry, "video"), entry["caption"])
+        else:
+            post_id = facebook.post_photo(_media(entry, "image"), entry["caption"])
+        store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat(),
+                       format=entry.get("format", "photo"))
         telegram.notify_posted(entry["id"], entry["headline"])
         if entry.get("first_comment"):
             try:   # a failed comment never undoes the post
@@ -355,8 +373,25 @@ def cmd_check(_):
     print("Facebook OK, page:", facebook.check_token()) if facebook.enabled() else print("Facebook: FB_PAGE_ID / FB_PAGE_TOKEN not set")
 
 
+def _media(entry, key):
+    """The image/reel file: on this computer if it is still here, otherwise from Telegram (files are not in git)."""
+    local = OUTPUT.parent / entry[key]
+    if local.exists():
+        return local
+    if not entry.get("tg_file"):
+        raise RuntimeError(f"{key} file missing and no Telegram copy: {entry[key]}")
+    return Path(telegram.download(entry["tg_file"], local))
+
+
 def _cleanup():
-    """Delete image folders older than KEEP_OUTPUT_DAYS (keeps the repo small)."""
+    """Delete image folders older than KEEP_OUTPUT_DAYS; keep the queue to the last 30 days."""
+    now = store.now_ist()
+    q = store.load("queue", [])
+    keep = [e for e in q if e.get("status") in ("pending", "approved")
+            or e.get("created", "") >= (now - timedelta(days=30)).isoformat()]
+    if len(keep) < len(q):
+        store.save_queue(keep)
+    # posts_log is written only by the post job (no git conflicts); it is tiny, so it is not trimmed
     cutoff = (store.now_ist() - timedelta(days=KEEP_OUTPUT_DAYS)).strftime("%Y-%m-%d")
     for d in OUTPUT.glob("20*_*"):
         if d.is_dir() and d.name[:10] < cutoff:

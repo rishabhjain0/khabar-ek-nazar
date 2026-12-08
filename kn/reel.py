@@ -23,9 +23,11 @@ from pathlib import Path
 from .config import ROOT, CATEGORIES
 from .render import _font_css, _chrome, _emoji_spans
 
-W, H, FPS, SECONDS = 1080, 1920, 25, 9.0
+W, H, FPS, SECONDS = 1080, 1920, 25, 10.0
+HOOK = 1.8   # seconds of the stop-scrolling hook screen before the story (bignum uses its own opener instead)
 MUSIC = ROOT / "assets" / "music"
-STYLES = ["classic", "ticker", "cards", "bignum", "cinematic", "marker"]   # 'compare' only when data exists
+STYLES = ["cards", "bignum", "cinematic", "marker"]   # owner-approved; 'compare' added when the story has data
+# (classic and ticker still work via style=..., just not in the rotation)
 
 COMMON_CSS = """
 body { background: #0b0b0b; color: #fff; position: relative; }
@@ -40,6 +42,13 @@ body { background: #0b0b0b; color: #fff; position: relative; }
 .hl { color: #111; background: #ffd400; border-radius: 8px; padding: 0 10px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .photo { position: absolute; background-size: cover; background-position: center; }
 .photo.whole { background-size: contain; background-repeat: no-repeat; }
+#hook { position: absolute; inset: 0; z-index: 20; overflow: hidden; background: #0b0b0b; }
+#hook .hbg { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: brightness(.42) saturate(1.2); }
+#hook .hin { position: absolute; left: 70px; right: 130px; top: 0; bottom: 420px; display: flex; flex-direction: column;
+             justify-content: center; align-items: flex-start; }
+#hook .kick { font-size: 40px; font-weight: 800; background: #e11d2a; padding: 8px 26px 2px; border-radius: 10px; margin-bottom: 34px; }
+#hook .htx { font-size: 104px; font-weight: 800; line-height: 1.18; color: #111; background: #ffd400; padding: 14px 30px 4px;
+             border-radius: 16px; box-decoration-break: clone; -webkit-box-decoration-break: clone; transform-origin: 30% 50%; }
 .blur { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(30px) brightness(.5); }
 """
 
@@ -198,22 +207,22 @@ def bignum(v):
 .opener { position: absolute; inset: 0; background: radial-gradient(circle at 50% 42%, #3a0a0e 0, #0b0b0b 70%); z-index: 8;
           display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 0 90px 300px; }
 .knum { font-size: 230px; font-weight: 800; color: #ffd400; line-height: 1; text-shadow: 0 12px 50px rgba(255,212,0,.25); }
-.klab { margin-top: 40px; font-size: 52px; font-weight: 600; line-height: 1.3; }"""
+.klab { margin-top: 40px; font-size: 64px; font-weight: 800; line-height: 1.3; }"""
     body += (f'<div class="opener" id="op"><div class="knum" id="kn">{html.escape(v["keynum"])}</div>'
-             f'<div class="klab" id="kl">{v["keylabel"]}</div></div>')
+             f'<div class="klab" id="kl">{html.escape(v["hook"]) if v["hook"] else v["keylabel"]}</div></div>')
     js += """
 const base = window.setT;
 window.setT = (t) => { base(t, 2.3); const op = $('op');
-  op.style.opacity = 1 - ease((t - 2.2) / 0.4); const z = ease(t / 0.7);
-  $('kn').style.transform = `scale(${2.4 - 1.4 * z})`; $('kn').style.filter = `blur(${(1 - z) * 18}px)`; $('kn').style.opacity = z;
-  show($('kl'), (t - 0.7) / 0.5, 0, 40); };"""
+  op.style.opacity = 1 - ease((t - 2.2) / 0.4); const z = ease(t / 0.35);
+  $('kn').style.transform = `scale(${1.35 - 0.35 * z + (t > 0.35 && t < 0.7 ? 0.03 * Math.sin((t - 0.35) * 40) : 0)})`;
+  show($('kl'), (t - 0.25) / 0.35, 0, 30); };"""
     return css, body, js
 
 
 def cinematic(v):
     css = f"""
 #phwrap, #img.photo {{ inset: 0; }} #img {{ transform-origin: 30% 50%; }}
-.grad {{ position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.15) 0, rgba(0,0,0,0) 30%, rgba(0,0,0,.85) 62%, rgba(0,0,0,.95) 100%); }}
+.grad {{ position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.30) 0, rgba(0,0,0,.35) 22%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.95) 100%); }}
 .loc {{ position: absolute; top: 650px; left: 60px; font-size: 38px; font-weight: 600; color: #ffd400; }}
 .head {{ position: absolute; top: 710px; left: 60px; right: 120px; font-size: {v['hsize'] + 6}px; font-weight: 800; line-height: 1.22;
         text-shadow: 0 4px 24px rgba(0,0,0,.7); }}
@@ -300,6 +309,32 @@ window.setT = (t) => { show($('logo'), (t - 0.2) / 0.4, -60, 0); show($('tag'), 
     return css, body, js
 
 
+def hook_text(post):
+    """The stop-scrolling line: Gemini's reel_hook, else the highlighted words of the headline."""
+    h = (post.get("reel_hook") or "").strip()
+    if h:
+        return h
+    hl = (post.get("highlight") or "").strip()
+    return hl if hl and len(hl) <= 34 else post["headline"]
+
+
+def _with_hook(v, css, body, js):
+    """Frame 0 = a full-screen photo with the hook in big yellow — visible at once, a zoom-punch, then the story."""
+    bg = (f'<div class="hbg" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
+          f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
+    body += (f'<div id="hook">{bg}<div class="hin"><div class="kick" id="hk"><span class="emoji">{v["emoji"]}</span> '
+             f'{v["label"]}</div><div class="htx" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div></div></div>')
+    js += """
+const story = window.setT;
+window.setT = (t) => { story(Math.max(0, t - %(H)s));
+  const hk = $('hook'); hk.style.opacity = 1 - ease((t - (%(H)s - 0.25)) / 0.3); hk.style.display = t > %(H)s + 0.1 ? 'none' : 'block';
+  hk.querySelector('.hbg').style.transform = `scale(${1.15 - 0.1 * clamp(t / %(H)s)})`;
+  const p = ease(t / 0.3); const shake = (t > 0.3 && t < 0.6) ? 6 * Math.sin((t - 0.3) * 60) * (0.6 - t) / 0.3 : 0;
+  $('ht').style.transform = `scale(${1.18 - 0.18 * p}) translateX(${shake}px) rotate(-1.5deg)`;
+  prog(t); };""" % {"H": HOOK}
+    return css, body, js
+
+
 BUILDERS = {"classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
             "marker": marker, "compare": compare}
 
@@ -320,7 +355,9 @@ def styles_for(post):
     ok = list(STYLES)
     if not key_number(post)[0]:
         ok.remove("bignum")
-    if post.get("compare"):
+    c = post.get("compare") or {}
+    nums = [re.sub(r"[^\d.]", "", str(c.get(k, ""))) for k in ("before", "after")]
+    if all(nums) and nums[0] != nums[1] and c.get("before_label") and c.get("after_label"):
         ok.append("compare")
     return ok
 
@@ -331,14 +368,14 @@ def _vars(item, post, photo, tall, date_text):
     before, _, after = head.partition(hl) if hl and hl in head else (head, "", "")
     kn, kl = key_number(post)
     n = len(head)
-    return {"photo": Path(photo).resolve().as_uri() if photo else "", "tall": tall, "accent": accent, "emoji": emoji,
+    return {"hooktext": hook_text(post), "photo": Path(photo).resolve().as_uri() if photo else "", "tall": tall, "accent": accent, "emoji": emoji,
             "label": html.escape(label), "location": html.escape(post.get("location", "")),
             "headline": head, "before": before, "hl": hl if hl in head else "", "after": after,
             "points": [_emoji_spans(html.escape(p)) for p in (post.get("points") or [])[:3]],
             "points_text": [html.escape(p) for p in (post.get("points") or [])[:3]],
             "source": html.escape(item.get("source", "")), "date": html.escape(date_text),
             "hsize": 86 if n <= 35 else 78 if n <= 50 else 70, "keynum": kn, "keylabel": html.escape(kl),
-            "compare": post.get("compare") or {}}
+            "compare": post.get("compare") or {}, "hook": (post.get("reel_hook") or "").strip()}
 
 
 def music_tracks():
@@ -351,6 +388,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     style = style or random.Random(item["id"]).choice(styles_for(post))
     v = _vars(item, post, photo, tall, date_text)
     css, body, js = BUILDERS[style](v)
+    if style != "bignum":
+        css, body, js = _with_hook(v, css, body, js)
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
@@ -364,7 +403,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         page_file = tmp / "reel.html"
         page_file.write_text(page, encoding="utf-8")
         with sync_playwright() as pw:
-            browser = pw.chromium.launch(executable_path=_chrome(), args=["--no-sandbox", "--hide-scrollbars"])
+            import shutil
+            browser = pw.chromium.launch(executable_path=shutil.which(_chrome()) or _chrome(), args=["--no-sandbox", "--hide-scrollbars"])
             pg = browser.new_page(viewport={"width": W, "height": H}, device_scale_factor=1)
             errors = []
             pg.on("pageerror", lambda e: errors.append(str(e)))

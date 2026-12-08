@@ -38,3 +38,35 @@ def comment(post_id, text) -> str:
     if r.status_code != 200:
         raise RuntimeError(f"Facebook comment failed ({r.status_code}): {r.text[:300]}")
     return r.json().get("id", "")
+
+
+def post_reel(video_path, caption, state="PUBLISHED") -> str:
+    """Publish a Reel on the Page (3 steps: start -> upload bytes -> finish). Returns the video id.
+    state="DRAFT" uploads without publishing (used to test permissions)."""
+    import os
+    base = f"{_base()}{FB_PAGE_ID}/video_reels"
+    r = requests.post(base, data={"upload_phase": "start", "access_token": FB_PAGE_TOKEN}, timeout=60)
+    if r.status_code != 200:
+        raise RuntimeError(f"Reel start failed ({r.status_code}): {r.text[:300]}")
+    video_id = r.json()["video_id"]
+    size = os.path.getsize(video_path)
+    with open(video_path, "rb") as f:
+        r = requests.post(f"https://rupload.facebook.com/video-upload/{FB_GRAPH_VERSION or 'v23.0'}/{video_id}",
+                          headers={"Authorization": f"OAuth {FB_PAGE_TOKEN}", "offset": "0", "file_size": str(size)},
+                          data=f, timeout=300)
+    if r.status_code != 200 or not r.json().get("success"):
+        raise RuntimeError(f"Reel upload failed ({r.status_code}): {r.text[:300]}")
+    r = requests.post(base, data={"upload_phase": "finish", "video_id": video_id, "video_state": state,
+                                  "description": caption, "access_token": FB_PAGE_TOKEN}, timeout=120)
+    if r.status_code != 200 or not r.json().get("success"):
+        raise RuntimeError(f"Reel publish failed ({r.status_code}): {r.text[:300]}")
+    return video_id
+
+
+def reel_status(video_id) -> dict:
+    r = requests.get(f"{_base()}{video_id}", params={"fields": "status", "access_token": FB_PAGE_TOKEN}, timeout=30)
+    return r.json().get("status", {})
+
+
+def delete_object(obj_id):
+    return requests.delete(f"{_base()}{obj_id}", params={"access_token": FB_PAGE_TOKEN}, timeout=30).json()

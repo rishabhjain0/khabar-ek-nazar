@@ -36,13 +36,34 @@ def send_preview(entry):
         caption = ("📨 आपकी भेजी ख़बर\n" if str(entry["id"]).startswith("t") else "") + "\n".join(entry["flags"]) + "\n" + "─" * 12 + "\n\n" + caption
     if entry.get("warnings"):
         caption = "⚠️ जाँचें: " + "; ".join(entry["warnings"]) + "\n\n" + caption
+    if entry.get("format") == "reel":
+        caption = "🎬 REEL\n" + caption
     if len(caption) > 1000:  # Telegram photo caption limit is 1024
         caption = caption[:1000] + "…"
-    with open(entry["image"], "rb") as f:
-        msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption,
-                                      "reply_markup": json.dumps(keyboard)},
-                   files={"photo": f})
+    if entry.get("format") == "reel":
+        with open(entry["video"], "rb") as f:
+            msg = _api("sendVideo", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption, "supports_streaming": "true",
+                                          "width": 1080, "height": 1920, "reply_markup": json.dumps(keyboard)},
+                       files={"video": f})
+        entry["tg_file"] = msg["video"]["file_id"]
+    else:
+        with open(entry["image"], "rb") as f:
+            msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption,
+                                          "reply_markup": json.dumps(keyboard)},
+                       files={"photo": f})
+        entry["tg_file"] = msg["photo"][-1]["file_id"]   # largest size; the post job downloads it from here
     return msg["message_id"]
+
+
+def download(file_id, dest):
+    """Files live in Telegram, not in git: the post job fetches the image/reel it is about to post."""
+    info = _api("getFile", data={"file_id": file_id})
+    r = requests.get(f"https://api.telegram.org/file/bot{TELEGRAM_BOT_TOKEN}/{info['file_path']}", timeout=120)
+    r.raise_for_status()
+    from pathlib import Path
+    Path(dest).parent.mkdir(parents=True, exist_ok=True)
+    Path(dest).write_bytes(r.content)
+    return dest
 
 
 def _worker(method, path, **kw):
