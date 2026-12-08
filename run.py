@@ -21,7 +21,8 @@ from pathlib import Path
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
-                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID)
+                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
+                       POST_SLOTS_IST)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -299,6 +300,33 @@ def _make_pick(req, q, tpl, folder, now) -> bool:
     return True
 
 
+def _capacity_line(now) -> str:
+    """How much room is left today, so you don't pick/approve more than can be posted."""
+    try:
+        q = store.queue()
+        telegram.sync_approvals(q)      # your latest ✅/❌ from the bot
+        today = now.strftime("%Y-%m-%d")
+        posted = sum(1 for v in store.load("posts_log", {}).values()
+                     if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
+        cur = now.hour * 60 + now.minute
+        later = [s for s in POST_SLOTS_IST if int(s[:2]) * 60 + int(s[3:]) > cur]
+        quiz_waiting = any(e.get("category") == "quiz" and e["status"] == "approved" for e in q)
+        if quiz_waiting and QUIZ_SLOT_IST in later:
+            later.remove(QUIZ_SLOT_IST)     # that slot belongs to the question
+        slots = max(0, min(DAILY_POST_LIMIT - posted, len(later)))
+        line = [e for e in q if e["status"] == "approved" and e.get("category") != "quiz"
+                and (e.get("tip") or e.get("_pri") or _age_hours(e, now) <= EXPIRE_APPROVED_HOURS)]
+        free = slots - len(line)
+        head = f"📊 आज: {posted} पोस्ट गईं · {slots} slots बचे · {len(line)} approved लाइन में"
+        if free > 0:
+            return f"{head}\n👉 बस {free} और चुनें"
+        return (f"{head}\n🟡 आज की लाइन भरी है — कुछ बहुत ख़ास हो तभी चुनें, और उसके preview पर "
+                "⏫ (अगले slot में सबसे पहले) या 🚀 (अभी) दबाएँ")
+    except Exception as e:
+        print(f"  capacity line skipped: {e}")
+        return ""
+
+
 def cmd_digest(a):
     """Every hour: the best new stories go to Telegram as a list with 🎬 Reel / 🖼️ Post / ❌ buttons.
     No Gemini here — Gemini only works on the stories you pick. Also makes the day's 'आज का सवाल'."""
@@ -306,7 +334,8 @@ def cmd_digest(a):
     items = news.fetch_all()
     batch = news.pick_batch(items, a.count)
     print(f"{len(items)} usable stories; offering {len(batch)}")
-    lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}", "जो बनवानी है उस पर 🎬 Reel या 🖼️ Post दबाएँ", ""]
+    lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}", _capacity_line(now),
+             "जो बनवानी है उस पर 🎬 Reel या 🖼️ Post दबाएँ", ""]
     rows = []
     for n, it in enumerate(batch, 1):
         _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
