@@ -23,11 +23,13 @@ from pathlib import Path
 from .config import ROOT, CATEGORIES
 from .render import _font_css, _chrome, _emoji_spans
 
-W, H, FPS, SECONDS = 1080, 1920, 25, 10.0
-HOOK = 1.8   # seconds of the stop-scrolling hook screen before the story (bignum uses its own opener instead)
+W, H, FPS, SECONDS = 1080, 1920, 25, 12.0
+HOOK = 1.5   # seconds of the cover (hook) screen before the story
 MUSIC = ROOT / "assets" / "music"
-STYLES = ["cards", "bignum", "cinematic", "marker"]   # owner-approved; 'compare' added when the story has data
-# (classic and ticker still work via style=..., just not in the rotation)
+# Dec 2026 redesign: the video tells the actual story — 3 full sentences (Gemini's reel_lines) shown big, one by one.
+# 'bignum' = story with the key number on the cover; 'compare' added when the story has a before/after.
+STYLES = ["story", "story", "bignum", "cards"]
+# (classic, ticker, cinematic and marker still work via style=..., just not in the rotation)
 
 COMMON_CSS = """
 body { background: #0b0b0b; color: #fff; position: relative; }
@@ -43,12 +45,17 @@ body { background: #0b0b0b; color: #fff; position: relative; }
 .photo { position: absolute; background-size: cover; background-position: center; }
 .photo.whole { background-size: contain; background-repeat: no-repeat; }
 #hook { position: absolute; inset: 0; z-index: 20; overflow: hidden; background: #0b0b0b; }
-#hook .hbg { position: absolute; inset: -40px; background-size: cover; background-position: center; filter: brightness(.42) saturate(1.2); }
-#hook .hin { position: absolute; left: 70px; right: 130px; top: 0; bottom: 420px; display: flex; flex-direction: column;
-             justify-content: center; align-items: flex-start; }
-#hook .kick { font-size: 40px; font-weight: 800; background: #e11d2a; padding: 8px 26px 2px; border-radius: 10px; margin-bottom: 34px; }
-#hook .htx { font-size: 104px; font-weight: 800; line-height: 1.18; color: #111; background: #ffd400; padding: 14px 30px 4px;
-             border-radius: 16px; box-decoration-break: clone; -webkit-box-decoration-break: clone; transform-origin: 30% 50%; }
+#hook .hbg { position: absolute; left: -30px; right: -30px; top: -30px; height: 1180px; background-size: cover;
+             background-position: center 22%; filter: saturate(1.15); }
+#hook .hbg.whole { background-size: contain; background-repeat: no-repeat; background-color: #0b0b0b; }
+#hook .hfade { position: absolute; left: 0; right: 0; top: 640px; height: 520px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b 92%); }
+#hook .hlogo { position: absolute; top: 120px; left: 50px; z-index: 3; }
+#hook .hin { position: absolute; left: 64px; right: 110px; top: 860px; bottom: 470px; display: flex; flex-direction: column;
+             justify-content: flex-end; align-items: flex-start; }
+#hook .kick { font-size: 40px; font-weight: 800; background: #e11d2a; padding: 8px 26px 2px; border-radius: 10px; margin-bottom: 26px; }
+#hook .knum { font-size: 190px; font-weight: 800; color: #ffd400; line-height: 1; margin-bottom: 10px; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
+#hook .htx { font-size: 100px; font-weight: 800; line-height: 1.16; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.8); transform-origin: 0 50%; }
+#hook .hsub { margin-top: 26px; font-size: 44px; font-weight: 600; line-height: 1.3; color: #d6d6d6; border-left: 8px solid #ffd400; padding-left: 22px; }
 .blur { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(30px) brightness(.5); }
 """
 
@@ -170,11 +177,49 @@ window.setT = (t) => {
     return css, body, js
 
 
+def story(v):
+    """Photo on top, headline under it (key words get a yellow marker), then the 3 story sentences come in one by
+    one in big letters; earlier ones stay (dimmed) so the whole story is on screen at the end."""
+    hl = f'<span class="mk" id="mk">{html.escape(v["hl"])}</span>' if v["hl"] else ""
+    lines = '<ul class="lines">' + "".join(f'<li id="l{i}">{x}</li>' for i, x in enumerate(v["lines"])) + "</ul>"
+    css = f"""
+#phwrap, #img.photo {{ left: 0; top: 0; width: 1080px; height: 720px; }} #img {{ background-position: center 22%; }}
+.shade {{ position: absolute; left: 0; right: 0; top: 430px; height: 300px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
+.panel {{ position: absolute; top: 650px; left: 60px; right: 110px; bottom: 470px; }}
+.loc {{ font-size: 34px; font-weight: 600; color: #ffd400; margin-bottom: 12px; }}
+.head {{ font-size: {v['hsize'] - 8}px; font-weight: 800; line-height: 1.22; }}
+.head .mk {{ background-image: linear-gradient(#ffd400, #ffd400); background-repeat: no-repeat; background-position: 0 85%;
+            background-size: 0% 100%; padding: 0 6px; border-radius: 6px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }}
+.lines {{ margin-top: 30px; list-style: none; }}
+.lines li {{ font-size: 58px; font-weight: 600; line-height: 1.3; padding-left: 34px; position: relative; margin-bottom: 24px;
+            color: #fff; transition: none; }}
+.lines li::before {{ content: ""; position: absolute; left: 0; top: 8px; bottom: 6px; width: 10px; background: #e11d2a; border-radius: 5px; }}
+.lines li.old {{ color: #a9a9a9; }} .lines li.old::before {{ background: #4a4a4a; }}
+#cta {{ position: absolute; top: 560px; left: 60px; z-index: 6; }}"""
+    body = f"""{_photo(v, "")}<div class="shade"></div>{_brand(v)}
+<div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में</div>
+<div class="panel" id="panel">{f'<div class="loc" id="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v["location"] else ''}
+<div class="head" id="head">{html.escape(v["before"])}{hl}{html.escape(v["after"])}</div>{lines}</div>"""
+    js = """
+(function fit() { const pn = $('panel'), lis = document.querySelectorAll('.lines li'); let fs = 58;
+  while (pn.scrollHeight > pn.clientHeight + 2 && fs > 40) { fs -= 2; lis.forEach((li) => li.style.fontSize = fs + 'px'); } })();
+const LS = [1.5, 4.2, 6.9];
+window.setT = (t) => { const S = %(S)s - %(H)s;
+  $('img').style.transform = `scale(${1.02 + 0.1 * t / S})`;   // photo already on screen under the fading cover
+  show($('logo'), (t + 0.2) / 0.4, -60, 0); show($('tag'), (t + 0.2) / 0.4, 60, 0); show($('loc'), (t + 0.1) / 0.4, 0, 20);
+  show($('head'), (t + 0.15) / 0.45, 0, 40);   // starts while the cover fades, so there is no empty moment
+  const mk = $('mk'); if (mk) { mk.style.backgroundSize = `${100 * ease((t - 0.6) / 0.7)}% 100%`; mk.style.color = t > 1.0 ? '#111' : '#fff'; }
+  document.querySelectorAll('.lines li').forEach((li, i) => { show(li, (t - LS[i]) / 0.45, 0, 50);
+    li.className = (LS[i + 1] !== undefined && t > LS[i + 1] && i < 2) ? 'old' : ''; });
+  show($('cta'), (t - 9.2) / 0.4, 0, 0, 0.6); prog(t + HK); };""".replace("%(S)s", str(SECONDS)).replace("%(H)s", str(HOOK)).replace("HK", str(HOOK))
+    return css, body, js
+
+
 def cards(v):
     slides = [f'<div class="kick"><span class="emoji">{v["emoji"]}</span> {v["label"]}'
               f'{" · " + v["location"] if v["location"] else ""}</div><div class="big">{_head_html(v)}</div>']
-    for i, p in enumerate(v["points"]):
-        slides.append(f'<div class="num">{i + 1}/{len(v["points"])}</div><div class="mid">{p}</div>')
+    for i, p in enumerate(v["lines"]):
+        slides.append(f'<div class="num">{i + 1}/{len(v["lines"])}</div><div class="mid">{p}</div>')
     slides.append('<div class="mid">पूरी ख़बर<br>कैप्शन में पढ़ें <span class="emoji">👇</span></div>'
                   f'<div class="follow">Follow करें <span class="emoji">🔔</span> ख़बर एक नज़र</div>')
     css = f"""
@@ -183,7 +228,7 @@ def cards(v):
 .kick {{ font-size: 38px; font-weight: 600; color: #ffd400; margin-bottom: 24px; }}
 .big {{ font-size: {v['hsize'] + 12}px; font-weight: 800; line-height: 1.25; }}
 .num {{ font-size: 44px; font-weight: 800; color: #111; background: #ffd400; align-self: flex-start; padding: 6px 22px 0; border-radius: 12px; margin-bottom: 26px; }}
-.mid {{ font-size: 76px; font-weight: 800; line-height: 1.28; }}
+.mid {{ font-size: 68px; font-weight: 800; line-height: 1.28; }}
 .follow {{ margin-top: 34px; font-size: 40px; color: #ddd; }}
 .dots {{ position: absolute; top: 1430px; left: 70px; display: flex; gap: 14px; }}
 .dots i {{ width: 22px; height: 22px; border-radius: 11px; background: rgba(255,255,255,.35); }}
@@ -191,7 +236,7 @@ def cards(v):
     body = (_photo(v, "") + _brand(v) + "".join(f'<div class="s" id="s{i}">{s}</div>' for i, s in enumerate(slides))
             + '<div class="dots">' + "".join(f'<i id="d{i}"></i>' for i in range(len(slides))) + "</div>")
     js = """
-const S = document.querySelectorAll('.s').length; const starts = [0.3, 2.5, 4.0, 5.5, 7.0].slice(0, S);
+const S = document.querySelectorAll('.s').length; const starts = [0.2, 1.9, 4.5, 7.1, 9.5].slice(0, S);
 window.setT = (t) => { $('img').style.transform = `scale(${1.08 - 0.06 * t / 9})`; show($('logo'), (t - 0.1) / 0.4, -60, 0); show($('tag'), (t - 0.2) / 0.4, 60, 0);
   for (let i = 0; i < S; i++) { const el = $('s' + i), a = starts[i], b = starts[i + 1] || 99;
     const pin = ease((t - a) / 0.45), pout = ease((t - b + 0.05) / 0.45);
@@ -318,24 +363,32 @@ def hook_text(post):
     return hl if hl and len(hl) <= 34 else post["headline"]
 
 
-def _with_hook(v, css, body, js):
-    """Frame 0 = a full-screen photo with the hook in big yellow — visible at once, a zoom-punch, then the story."""
-    bg = (f'<div class="hbg" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
+def _with_hook(v, css, body, js, number=False):
+    """Frame 0 (also the thumbnail) = the photo in full colour on top; below it the hook in big white letters
+    (the key number huge in yellow for 'bignum') and the headline for context. A zoom-punch, then the story."""
+    bg = (f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
-    body += (f'<div id="hook">{bg}<div class="hin"><div class="kick" id="hk"><span class="emoji">{v["emoji"]}</span> '
-             f'{v["label"]}</div><div class="htx" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div></div></div>')
+    num = f'<div class="knum">{html.escape(v["keynum"])}</div>' if number and v["keynum"] else ""
+    sub = html.escape(v["headline"]) if v["hooktext"] != v["headline"] else ""
+    body += (f'<div id="hook">{bg}<div class="hfade"></div><div class="logo hlogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+             f'<div class="hin"><div class="kick" id="hk"><span class="emoji">{v["emoji"]}</span> {v["label"]}</div>{num}'
+             f'<div class="htx" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div>'
+             + (f'<div class="hsub">{sub}</div>' if sub else "") + '</div></div>')
+    js += """
+(function fitHook() { const t = $('ht'), box = document.querySelector('#hook .hin'); let fs = 100;
+  while (box.scrollHeight > box.clientHeight + 2 && fs > 64) { fs -= 4; t.style.fontSize = fs + 'px'; } })();"""
     js += """
 const story = window.setT;
 window.setT = (t) => { story(Math.max(0, t - %(H)s));
   const hk = $('hook'); hk.style.opacity = 1 - ease((t - (%(H)s - 0.25)) / 0.3); hk.style.display = t > %(H)s + 0.1 ? 'none' : 'block';
   hk.querySelector('.hbg').style.transform = `scale(${1.15 - 0.1 * clamp(t / %(H)s)})`;
   const p = ease(t / 0.3); const shake = (t > 0.3 && t < 0.6) ? 6 * Math.sin((t - 0.3) * 60) * (0.6 - t) / 0.3 : 0;
-  $('ht').style.transform = `scale(${1.18 - 0.18 * p}) translateX(${shake}px) rotate(-1.5deg)`;
+  $('ht').style.transform = `scale(${1.12 - 0.12 * p}) translateX(${shake}px)`;
   prog(t); };""" % {"H": HOOK}
     return css, body, js
 
 
-BUILDERS = {"classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
+BUILDERS = {"story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
             "marker": marker, "compare": compare}
 
 _UNIT = r"(?:\s?(?:लाख|करोड़|हज़ार|हजार|रन|विकेट|साल|किलो|किमी|km|%|प्रतिशत|अंक|मीटर|घंटे|दिन|सीटें|पद))"
@@ -373,6 +426,8 @@ def _vars(item, post, photo, tall, date_text):
             "headline": head, "before": before, "hl": hl if hl in head else "", "after": after,
             "points": [_emoji_spans(html.escape(p)) for p in (post.get("points") or [])[:3]],
             "points_text": [html.escape(p) for p in (post.get("points") or [])[:3]],
+            "lines": [_emoji_spans(html.escape(str(x).strip())) for x in (post.get("reel_lines") or post.get("points") or [])
+                      if str(x).strip()][:3],
             "source": html.escape(item.get("source", "")), "date": html.escape(date_text),
             "hsize": 86 if n <= 35 else 78 if n <= 50 else 70, "keynum": kn, "keylabel": html.escape(kl),
             "compare": post.get("compare") or {}, "hook": (post.get("reel_hook") or "").strip()}
@@ -387,9 +442,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     from playwright.sync_api import sync_playwright
     style = style or random.Random(item["id"]).choice(styles_for(post))
     v = _vars(item, post, photo, tall, date_text)
-    css, body, js = BUILDERS[style](v)
-    if style != "bignum":
-        css, body, js = _with_hook(v, css, body, js)
+    css, body, js = BUILDERS["story" if style == "bignum" else style](v)
+    css, body, js = _with_hook(v, css, body, js, number=(style == "bignum"))
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
