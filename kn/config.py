@@ -115,15 +115,10 @@ EXPIRE_APPROVED_HOURS = 12   # approved auto-news not posted within this is skip
 # Topics the page never covers (checked in headline + summary, case-insensitive).
 # Gemini also flags sensitive stories; this list is the cheap first filter.
 BLOCKED_KEYWORDS = [
-    # politics is ALLOWED (every post is approved by hand); only mud-slinging / outrage stays blocked
-    # controversy / outrage
-    "गद्दार", "विवाद", "भड़के", "भड़कीं", "अपमान", "निशाना", "आरोप", "माफी",
-    # crime / violence / accidents
-    "हत्या", "मर्डर", "रेप", "बलात्कार", "दुष्कर्म", "गिरफ्तार", "हमला", "हमले", "आतंक", "धमाका",
-    "मौत", "मारे गए", "शव", "लाश", "अपराध", "पुलिस", "हादसा", "दुर्घटना", "गोली मार", "गोलीबारी", "चाकू", "घूस", "करप्शन",
-    # religion / communal / war
-    "मंदिर-मस्जिद", "मस्जिद", "सांप्रदायिक", "दंगा", "धर्मांतरण", "युद्ध", "शहीद", "मुठभेड़", "घुसपैठ",
-    # ("सेना" and "पाकिस्तान" are allowed: army achievements, India-Pakistan cricket; tension/war is caught by Gemini)
+    # 2026-12-09: politics, political fights, crime and accidents are ALLOWED (written neutrally, approved by hand —
+    # see WRITE_PROMPT rule 0). Only religion/caste/community clashes and rumours stay blocked: those bring platform
+    # strikes and police complaints. Gemini's SENSITIVE check catches the rest (unofficial war/terror news, victims).
+    "मंदिर-मस्जिद", "मस्जिद", "सांप्रदायिक", "दंगा", "धर्मांतरण", "लव जिहाद", "लिंचिंग", "जातीय हिंसा",
     # rumour-prone
     "अफवाह", "वायरल वीडियो",
 ]
@@ -137,6 +132,11 @@ DAILY_POST_LIMIT = 10
 REPLY_WINDOW_DAYS = 3
 MAX_REPLIES_PER_RUN = 25
 REPLY_GAP_SECONDS = 4
+# YouTube: only the best reels go up as Shorts — at most YT_DAILY_LIMIT a day, at these slots, YT_MIN_GAP_HOURS apart.
+# At each YouTube slot the highest-'rank' reel posted (on FB/IG) in the last 12 hours that isn't on YouTube yet is uploaded.
+YT_SLOTS_IST = ["10:00", "13:30", "17:00", "19:30", "21:30"]
+YT_DAILY_LIMIT = 5
+YT_MIN_GAP_HOURS = 2
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
 # (that slot posts the question instead of news, so the day stays at max 10 posts)
 QUIZ_SLOT_IST = "20:30"

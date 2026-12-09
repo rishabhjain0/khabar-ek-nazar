@@ -62,6 +62,8 @@ def send_preview(entry):
         caption = ("📨 आपकी भेजी ख़बर\n" if str(entry["id"]).startswith("t") else "") + "\n".join(entry["flags"]) + "\n" + "─" * 12 + "\n\n" + caption
     if entry.get("warnings"):
         caption = "⚠️ जाँचें: " + "; ".join(entry["warnings"]) + "\n\n" + caption
+    if entry.get("rank"):   # Gemini's 1-10: how much this story stops people (the best go to YouTube)
+        caption = f"🔥 {entry['rank']}/10" + (f" — {entry['rank_why']}" if entry.get("rank_why") else "") + "\n" + caption
     if entry.get("format") == "reel":
         caption = "🎬 REEL\n" + caption
     if len(caption) > 1000:  # Telegram photo caption limit is 1024

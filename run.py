@@ -22,7 +22,7 @@ from pathlib import Path
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST)
+                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -91,7 +91,7 @@ def cmd_generate(a):
         warn = f"  ⚠ {'; '.join(entry['warnings'])}" if entry["warnings"] else ""
         hot = "🔥" if item.get("trending") else ""
         print(f"  {hot}[{entry['category']} score {item.get('score')} {item.get('age_h')}h] "
-              f"({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}{warn}")
+              f"({entry['gemini_calls']} calls, photo: {entry['photo']})  {post['headline']}  [rank {entry.get('rank')}/10: {entry.get('rank_why', '')}]{warn}")
 
     if errors and not made and not a.dry_run:
         # e.g. Gemini key/billing problem or a retired model: tell the owner instead of failing silently
@@ -176,6 +176,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
             "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
+            "rank": post.get("rank", 5), "rank_why": post.get("rank_why", ""),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
@@ -422,9 +423,10 @@ def cmd_digest(a):
 
 
 def best_rank(entry, now):
-    """Trending score when fetched, minus 1 per hour it has waited (news gets stale). Own tips count as top."""
+    """Trending score when fetched + 2 x Gemini's 1-10 'rank' (how much it stops people), minus 1 per hour it has
+    waited (news gets stale). Own tips count as top."""
     score = entry.get("score") or (25 if entry.get("tip") else 10)
-    return score - _age_hours(entry, now)
+    return score + 2 * (entry.get("rank") or 5) - _age_hours(entry, now)
 
 
 def _age_hours(entry, now):
@@ -432,6 +434,50 @@ def _age_hours(entry, now):
 
 
 def cmd_post(a):
+    _post_slot(a)
+    if not a.now_only:
+        try:
+            _youtube_turn(store.now_ist(), a.dry_run)
+        except Exception as e:
+            print(f"YouTube turn failed: {e}")
+
+
+def _youtube_turn(now, dry_run=False):
+    """At a YouTube slot: upload the best-ranked reel of the last 12 hours that isn't on YouTube yet.
+    At most YT_DAILY_LIMIT a day, YT_MIN_GAP_HOURS apart (a new channel is slowed down by too many uploads)."""
+    if not youtube.enabled():
+        return
+    cur = now.hour * 60 + now.minute
+    if not any(-15 <= cur - (int(s[:2]) * 60 + int(s[3:])) <= 50 for s in YT_SLOTS_IST):
+        return
+    log = store.load("posts_log", {})
+    today = now.strftime("%Y-%m-%d")
+    ups = [v.get("yt_at") or v.get("posted", "") for v in log.values() if v.get("yt_id")]
+    if sum(1 for u in ups if u.startswith(today)) >= YT_DAILY_LIMIT:
+        print(f"YouTube: {YT_DAILY_LIMIT} Shorts already today")
+        return
+    last = max(ups, default="")
+    if last and (now - datetime.fromisoformat(last)).total_seconds() < YT_MIN_GAP_HOURS * 3600:
+        print("YouTube: last Short was less than", YT_MIN_GAP_HOURS, "hours ago")
+        return
+    cands = [e for e in store.queue() if e.get("status") == "posted" and e.get("format") == "reel"
+             and not e.get("yt_id") and not e.get("yt_error") and e.get("posted")
+             and (now - datetime.fromisoformat(e["posted"])).total_seconds() < 12 * 3600]
+    if not cands:
+        print("YouTube: no new reel to upload")
+        return
+    best = max(cands, key=lambda e: (e.get("rank") or 5, e["posted"]))
+    print(f"YouTube pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
+    if dry_run:
+        return
+    if _post_youtube(best):
+        store.log_post(best["id"], yt_at=now.isoformat())
+        yt = store.load("posts_log", {}).get(best["id"], {}).get("yt_id", "")
+        telegram.send_text(f"▶️ YouTube Short ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
+                           f"https://youtube.com/shorts/{yt}", silent=True)
+
+
+def _post_slot(a):
     """Post 🚀 'post now' items (and approved news tips) right away; on a scheduled slot also post the
     freshest approved news. Approved auto-news older than EXPIRE_APPROVED_HOURS is skipped as stale.
     Writes only data/posts_log.json (see store.queue)."""
@@ -600,7 +646,7 @@ def _publish(entry, now, dry_run):
         store.log_post(entry["id"], status="posted", fb_post_id=post_id, posted=now.isoformat(),
                        format=entry.get("format", "photo"))
         ig = _post_instagram(entry)   # same post on Instagram; a failure there never undoes Facebook
-        yt = _post_youtube(entry) if entry.get("format") == "reel" else None   # reels also as YouTube Shorts
+        yt = None   # YouTube: only the best reels, picked at the YouTube slots (_youtube_turn)
         telegram.notify_posted(entry["id"], entry["headline"])
         if entry.get("first_comment"):
             own = []

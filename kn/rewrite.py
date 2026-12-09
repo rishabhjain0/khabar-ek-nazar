@@ -38,10 +38,12 @@ WHAT_NEXT: what happens next / date to watch, or -
 LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
 MAIN_SOURCE: the most reliable publisher that reported it, or -
 FOUND: yes / no  (did you find reports of this exact story?)
-SENSITIVE: yes / no  (crime, violence, death, accident, religion/communal, war, terror, border firing or India-Pakistan
-  tension, unverified rumour; politics alone is NOT sensitive; India-Pakistan CRICKET and army/defence achievements,
-  missile tests, exercises and recruitment are NOT sensitive)
+SENSITIVE: yes / no  (ONLY these: religion/caste/community clash or hate, riots, mob lynching, communal tension;
+  war, terror attack or border firing details that come from unofficial or unconfirmed sources; a sexual crime where the
+  victim could be identified; an unverified rumour. NOT sensitive: politics, political fights, statements and
+  allegations, crime, accidents, deaths, court cases, official army/defence news, India-Pakistan cricket)
 POLITICS: yes / no  (about parties, politicians, elections, government vs opposition)
+CRIME: yes / no  (crime, police case, accident, death, court case)
 CONFIDENCE: high / medium / low
 VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
 VERDICT_REASON: one short Hindi sentence
@@ -61,8 +63,13 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 तथ्य (JSON): {facts}
 
 नियम:
-0. राजनीतिक ख़बर हो तो पूरी तरह निष्पक्ष रहो: सिर्फ़ तथ्य (क्या फ़ैसला/नतीजा/घोषणा हुई), किसी पार्टी या नेता की तारीफ़ या बुराई नहीं,
-   आरोप-प्रत्यारोप या तीखे बयान नहीं, "करारा जवाब", "घेरा", "पलटवार" जैसे शब्द नहीं। सवाल भी तटस्थ हो।
+0. राजनीति, बयानबाज़ी, टकराव, अपराध और हादसे की ख़बरें चलेंगी — पर पेज की अपनी आवाज़ पूरी तरह निष्पक्ष:
+   - तीखे बयान/टकराव हों तो असली बयान, बोलने वाले के नाम से ("X बोले: '...'")। पेज ख़ुद किसी को सही-ग़लत, अच्छा-बुरा नहीं कहता।
+     दूसरे पक्ष का जवाब तथ्यों में हो तो वह भी दो। "तंज", "पलटवार", "निशाना" चलेंगे जब वे सच में हुआ बताएँ;
+     "करारा जवाब", "धो डाला", "बोलती बंद" जैसे पक्ष लेने वाले शब्द नहीं। आरोप को आरोप ही लिखो ("आरोप लगाया"), साबित तथ्य नहीं।
+   - अपराध/हादसा: सिर्फ़ पुष्ट तथ्य (क्या, कहाँ, पुलिस/अधिकारियों ने क्या कहा); सज़ा से पहले "आरोपी", "अपराधी" नहीं।
+     ख़ून-ख़राबे का ब्योरा नहीं। यौन अपराध के पीड़ित या किसी नाबालिग का नाम/पहचान कभी नहीं (क़ानूनन मना है)।
+   - किसी धर्म, जाति या समुदाय के ख़िलाफ़ कोई बात कभी नहीं। सवाल भी तटस्थ हो।
 1. headline — फोटो पर बड़े अक्षरों में छपेगा।
    - एक पूरा, अपने आप में समझ आने वाला वाक्य; अधूरा या बीच में कटा हुआ बिल्कुल नहीं।
    - छोटा और करारा (crispy): 25 से 55 अक्षर (characters), ज़्यादा से ज़्यादा 9-10 शब्द। एक नज़र में समझ आए।
@@ -76,6 +83,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
      ख़राब: "रेहान वाड्रा की शादी 15 फरवरी 2027 को" → अच्छा: "प्रियंका के बेटे रेहान की शादी की तारीख़ तय!"
      ख़राब: "HMD XR30 लीक, 6200mAh बैटरी" → अच्छा: "6200mAh बैटरी वाला 'मज़बूत' फोन आ रहा!"
      ख़राब: "सोने के दाम में गिरावट दर्ज" → अच्छा: "सोना ₹1,200 सस्ता, ख़रीदने का मौक़ा?"
+   - जितना हो सके दिलचस्प: ख़बर में सच में जो सबसे दमदार है वही सामने — टकराव ("गावस्कर का गंभीर पर तंज"),
+     दाँव (कितना पैसा, कितने लोग), आप पर असर, या हैरानी। मसालेदार हो, पर हर शब्द तथ्यों से सच।
    - झूठा क्लिकबेट नहीं: headline में जो वादा हो वह description में पूरा हो। "शॉकिंग", "होश उड़ जाएंगे" जैसे शब्द नहीं।
    - जो बात नई है वह headline में ज़रूर हो (कौन-सा टूर्नामेंट/फ़ॉर्मेट, कौन-सी तारीख़/संख्या), ताकि पुरानी मिलती-जुलती ख़बर
      जैसी न लगे। जैसे "बिहार की कप्तानी" नहीं, "विजय हजारे ट्रॉफी में बिहार की वनडे कप्तानी"।
@@ -140,9 +149,18 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    जैसे ["RBI ने आज रेपो रेट 0.25% घटाकर 5.25% किया।", "होम लोन की EMI करीब ₹400 महीना कम होगी।",
    "नई दरें अगले महीने से बैंकों में लागू होंगी।"]
 
+14. rank — 1 से 10: यह ख़बर आम भारतीय दर्शक को स्क्रॉल करते-करते कितना रोकेगी (देखे, कमेंट करे, शेयर करे)।
+   ईमानदारी से — ज़्यादातर ख़बरें 4-6 होती हैं, 9-10 बहुत कम:
+   9-10: लगभग हर घर पर सीधा असर या देश भर में चर्चा (Swiggy/Zomato सेवा बंद, LPG/पेट्रोल के दाम, बड़ा परीक्षा नतीजा,
+         बहुत बड़ी हस्ती का बड़ा फ़ैसला या तीखी टक्कर, भारत की बड़ी जीत)
+   7-8: बड़ा नाम + दिलचस्प बात, पैसे/नौकरी का ठोस मौक़ा, बड़ा राजनीतिक टकराव, चौंकाने वाली घटना
+   4-6: आम ख़बर — घोषणा, बाज़ार की सामान्य चाल, किसी एक राज्य की ख़बर
+   1-3: रूटीन या सूखी सरकारी सूचना, बहुत छोटे दायरे की ख़बर
+   rank_why — 6-10 शब्द में कारण।
+
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -213,7 +231,7 @@ def _parse_report(text: str) -> dict:
         "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
         "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
-        "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
+        "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "crime": yes("CRIME"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
         "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),
     }
@@ -343,7 +361,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
@@ -351,9 +369,16 @@ def rewrite(item, tip=False, picked=False) -> dict:
                         if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:8]
     loc = str(post.get("location") or "").strip().strip("।.📍 ")
     post["location"] = loc if 0 < len(loc) <= 40 else ""
+    try:
+        post["rank"] = max(1, min(10, int(round(float(post.get("rank") or 5)))))
+    except (TypeError, ValueError):
+        post["rank"] = 5
+    post["rank_why"] = str(post.get("rank_why") or "").strip()[:80]
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
     if facts.get("politics") and not tip:
         post["_flags"] = ["🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"]
+    if facts.get("crime") and not tip:
+        post["_flags"] = post.get("_flags", []) + ["🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"]
     if old_flag:
         post["_flags"] = post.get("_flags", []) + [old_flag]
     if tip:
@@ -364,7 +389,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
         if facts.get("politics"):
             flags.append("🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें")
         if facts.get("sensitive"):
-            flags.append("🚫 संवेदनशील विषय (अपराध/धर्म/हादसा) — सोच-समझकर approve करें")
+            flags.append("🚫 संवेदनशील विषय (धर्म/जाति/दंगा/अपुष्ट) — सोच-समझकर approve करें")
         post["_flags"] = flags
     return post
 
