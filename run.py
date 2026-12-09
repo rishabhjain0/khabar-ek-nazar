@@ -508,6 +508,29 @@ def _story_turn(now, dry_run=False):
         return
     best = max(cands, key=lambda e: (e.get("rank") or 5, e["posted"]))
     print(f"Story pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
+    _share_story(best, now, dry_run)
+
+
+def _story_candidates(now, hours=12):
+    log = store.load("posts_log", {})
+    return [e for e in store.queue() if e.get("status") == "posted" and e.get("posted")
+            and not log.get(e["id"], {}).get("story_at")
+            and (now - datetime.fromisoformat(e["posted"])).total_seconds() < hours * 3600]
+
+
+def cmd_stories(a):
+    """Share the N best-ranked posts of the last 24 hours as Stories right now (outside the slots)."""
+    import time
+    now = store.now_ist()
+    cands = sorted(_story_candidates(now, 24), key=lambda e: (e.get("rank") or 5, e["posted"]), reverse=True)
+    for i, e in enumerate(cands[:a.count]):
+        if i:
+            time.sleep(30)
+        print(f"Story {i + 1} (rank {e.get('rank', '?')}/10): {e['headline']}")
+        _share_story(e, store.now_ist(), a.dry_run)
+
+
+def _share_story(best, now, dry_run=False):
     reel = best.get("format") == "reel"
     if reel:
         path = _media(best, "video")
@@ -864,6 +887,9 @@ def main():
     sm = sub.add_parser("summary")
     sm.add_argument("--dry-run", action="store_true")
     sub.add_parser("tips")
+    st = sub.add_parser("stories", help="share the best recent posts as Stories now")
+    st.add_argument("--count", type=int, default=4)
+    st.add_argument("--dry-run", action="store_true")
     rp = sub.add_parser("replies")
     rp.add_argument("--dry-run", action="store_true")
     sub.add_parser("status")
@@ -871,7 +897,7 @@ def main():
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
      "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz,
-     "digest": cmd_digest, "summary": cmd_summary, "replies": cmd_replies}[a.cmd](a)
+     "digest": cmd_digest, "summary": cmd_summary, "replies": cmd_replies, "stories": cmd_stories}[a.cmd](a)
 
 
 if __name__ == "__main__":
