@@ -14,7 +14,7 @@ import requests
 
 from . import store
 from . import usage
-from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS
+from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS, QUIZ_CHECK_MODEL, QUIZ_CHECK_PRICE
 from .topics import TOPICS, prompt_list
 
 USE_GROUNDING = os.environ.get("GEMINI_GROUNDING", "1") != "0"
@@ -229,11 +229,13 @@ def research(item) -> dict:
     prompt = RESEARCH_PROMPT.format(**item, today=store.now_ist().strftime("%Y-%m-%d (%A)"))
     if USE_GROUNDING:
         try:
-            for attempt in range(2):
+            for attempt in range(3):
                 meta = {}
+                # 3rd try: the bigger model, which reliably uses the search tool (a little dearer, rarely needed)
+                big = {"model": QUIZ_CHECK_MODEL, "price": QUIZ_CHECK_PRICE} if attempt == 2 else {}
                 text = _call(prompt if attempt == 0 else
                              "You did not search last time. Use the Google Search tool first.\n\n" + prompt,
-                             grounding=True, meta=meta, kind="research")
+                             grounding=True, meta=meta, kind="research", **big)
                 if meta["searches"]:
                     return {**_parse_report(text), "_searched": meta["searches"]}
                 print("    Gemini answered without searching — asking again")
@@ -297,7 +299,9 @@ def rewrite(item, tip=False, picked=False) -> dict:
         verdict = "plausible"            # nothing was checked against news reports
     if not tip:
         if USE_GROUNDING and not facts.get("_searched"):
-            return {"sensitive": True, "_reason": "Google search not used, facts unverified", "_calls": 1}
+            if not picked:
+                return {"sensitive": True, "_reason": "Google search not used, facts unverified", "_calls": 1}
+            old_flag = "🔎 Google से जाँच नहीं हो पाई — सिर्फ़ ख़बर के text से बनी है, तथ्य देखकर ✅ करें"
         if facts.get("sensitive"):
             return {"sensitive": True, "_calls": 1}
         age = news_age_days(facts)
@@ -306,7 +310,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
             when = f"first reported {facts.get('first_reported')}" if age is not None else "repeat of older news"
             if not picked:
                 return {"sensitive": True, "_reason": f"old news ({when})", "_calls": 1}
-            old_flag = (f"🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार {facts.get('first_reported') or 'पहले'}) — "
+            old_flag = ((old_flag + "\n") if old_flag else "") + (f"🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार {facts.get('first_reported') or 'पहले'}) — "
                         f"यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें")
         if not facts.get("found", True) and facts.get("confidence") == "low":
             return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
