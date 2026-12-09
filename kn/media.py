@@ -40,7 +40,7 @@ def pexels_video(query: str, dest: Path, seed: str = "", min_seconds: int = 8):
         print(f"  pexels search failed: {e}")
         return None, None
     used = _used()
-    vids.sort(key=lambda v: (v["id"] in used, abs(v.get("duration", 0) - 15)))   # fresh clips first, ~15 s long
+    vids.sort(key=lambda v: v["id"] in used)   # keep Pexels' relevance order; unused clips first
     for v in vids[:5]:
         files = [f for f in v.get("video_files", []) if f.get("height") and f.get("width")
                  and f["height"] > f["width"] and 1280 <= f["height"] <= 2160 and f.get("file_type") == "video/mp4"]
@@ -74,17 +74,21 @@ def pixabay_video(query: str, dest: Path, min_seconds: int = 8):
         return None, None
     try:
         r = requests.get("https://pixabay.com/api/videos/", timeout=30, params={
-            "key": PIXABAY_API_KEY, "q": query[:100], "safesearch": "true", "per_page": 20, "order": "popular"})
+            "key": PIXABAY_API_KEY, "q": query[:100], "safesearch": "true", "per_page": 30, "order": "popular",
+            "video_type": "film"})
         r.raise_for_status()
-        hits = [h for h in r.json().get("hits", []) if h.get("duration", 0) >= min_seconds]
+        # real camera footage only: no AI-generated or animated clips (fake-looking in a news reel)
+        hits = [h for h in r.json().get("hits", []) if h.get("duration", 0) >= min_seconds
+                and h.get("type") == "film" and not h.get("isAiGenerated") and not h.get("isLowQuality")
+                and "ai generated" not in (h.get("tags") or "").lower()]
     except Exception as e:
         print(f"  pixabay search failed: {e}")
         return None, None
     used = _used()
-    hits.sort(key=lambda h: (f"px{h['id']}" in used, abs(h.get("duration", 0) - 15)))
+    hits.sort(key=lambda h: f"px{h['id']}" in used)   # keep Pixabay's relevance order; unused clips first
     for h in hits[:5]:
         vids = h.get("videos") or {}
-        f = next((vids[k] for k in ("large", "medium") if (vids.get(k) or {}).get("url") and vids[k].get("height", 0) >= 720), None)
+        f = next((vids[k] for k in ("medium", "large") if (vids.get(k) or {}).get("url") and vids[k].get("height", 0) >= 720), None)
         if not f:
             continue
         try:
