@@ -34,6 +34,7 @@ jobs:
           WORKER_API_SECRET: ${{ secrets.WORKER_API_SECRET }}
         run: python run.py tips
       - name: Save queue and images
+        if: always()
         run: |
           git config user.name "khabar-bot"
           git config user.email "khabar-bot@users.noreply.github.com"

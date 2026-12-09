@@ -487,6 +487,7 @@ async function onCallback(env, cb) {
   }
   const parts = (cb.data || "").split(":");
   if (parts[0] === "k") return onPick(env, cb, parts[1], parts[2]);
+  if (parts[0] === "t") return onTipFormat(env, cb, parts[1], parts[2]);
   if (parts[0] === "d") {
     await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
     const chat = cb.message.chat.id;
@@ -654,11 +655,40 @@ async function onNewsTip(env, msg, textOverride) {
     at: Date.now(),
   };
   if (!req.text && !req.file_id) return say(env, msg.chat.id, "ख़बर का text या screenshot भेजें।", msg.message_id);
+  // first ask the format; the request goes to GitHub only after your tap (see onTipFormat)
+  await env.KV.put(`tip:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
+  return tg(env, "sendMessage", {
+    chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: "📥 मिल गया! इसे क्या बनाऊँ?",
+    reply_markup: { inline_keyboard: [[{ text: "🎬 Reel", callback_data: `t:r:${req.id}` },
+      { text: "🖼️ Post", callback_data: `t:p:${req.id}` }, { text: "❌ रहने दो", callback_data: `t:x:${req.id}` }]] },
+  });
+}
+
+async function onTipFormat(env, cb, fmt, id) {
+  const chat = cb.message.chat.id, mid = cb.message.message_id;
+  const req = await env.KV.get(`tip:${id}`, "json");
+  if (!req) {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "यह पहले ही चुना जा चुका है" });
+    return tg(env, "deleteMessage", { chat_id: chat, message_id: mid });
+  }
+  await env.KV.delete(`tip:${id}`);
+  if (fmt === "x") {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "ठीक है, छोड़ दिया" });
+    return tg(env, "deleteMessage", { chat_id: chat, message_id: mid });
+  }
+  req.format = fmt === "r" ? "reel" : "photo";
   await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
-  const started = await startWorkflow(env, "custom.yml");
-  return say(env, msg.chat.id, started
-    ? "📥 मिल गया! ख़बर की जाँच करके पोस्ट तैयार कर रहा हूँ (~3-5 मिनट)।"
-    : "📥 मिल गया! अगले scheduled run में पोस्ट तैयार होगी।", msg.message_id);
+  const last = Number((await env.KV.get("custom:last")) || 0);
+  let started = true;
+  if (Date.now() - last > 60 * 1000) {   // taps within a minute share one GitHub run
+    started = await startWorkflow(env, "custom.yml");
+    if (started) await env.KV.put("custom:last", String(Date.now()), { expirationTtl: 600 });
+  }
+  const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `${kind} बनेगी` });
+  return tg(env, "editMessageText", { chat_id: chat, message_id: mid, text: started
+    ? `⏳ ${kind} बन रही है — ख़बर की जाँच करके ~3-5 मिनट में preview आएगा`
+    : `⏳ ${kind} अगले run में बनेगी` });
 }
 
 // ---------- messages ----------
@@ -827,7 +857,10 @@ export default {
       }
       if (url.pathname === "/api/requests" && request.method === "GET") {
         const out = [];
-        for (const k of await listAll(env, "request:")) out.push(JSON.parse(await env.KV.get(k.name)));
+        for (const k of await listAll(env, "request:")) {
+          const v = await env.KV.get(k.name, "json");   // a just-deleted key can still be listed for a while
+          if (v) out.push(v);
+        }
         return json(out);
       }
       if (url.pathname === "/api/request_done" && request.method === "POST") {

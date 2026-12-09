@@ -124,12 +124,15 @@ def notify_posted(item_id, headline="", status="posted"):
         _worker("POST", "/api/posted", json={"id": item_id, "headline": headline, "status": status})
 
 
-def mark_preview(entry, text, links=None):
+def mark_preview(entry, text, links=None, actions=None):
     """Replace the buttons under a preview with a final label (e.g. posted on Facebook), plus optional
-    link buttons [(label, url)] — e.g. open the YouTube Short in Studio to make it public."""
+    link buttons [(label, url)] — e.g. open the YouTube Short in Studio — and one row of bot buttons
+    [(label, callback_data)] — e.g. post an expired item anyway."""
     if not (enabled() and entry.get("tg_msg")):
         return
     rows = [[{"text": text, "callback_data": "x"}]] + [[{"text": t, "url": u}] for t, u in (links or [])]
+    if actions:
+        rows.append([{"text": t, "callback_data": d} for t, d in actions])
     try:
         _api("editMessageReplyMarkup", data={
             "chat_id": TELEGRAM_CHAT_ID, "message_id": entry["tg_msg"],

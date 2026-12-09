@@ -49,6 +49,7 @@ jobs:
           elif [ "${{ inputs.mode }}" = "now" ]; then python run.py post --now-only
           else python run.py post; fi
       - name: Save queue
+        if: always()
         run: |
           git config user.name "khabar-bot"
           git config user.email "khabar-bot@users.noreply.github.com"

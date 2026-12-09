@@ -223,7 +223,7 @@ def cmd_tips(a):
     import time
     done, idle = set(), 0
     while idle < 2:
-        reqs = [r for r in tips.fetch_requests() if r["id"] not in done]
+        reqs = [r for r in tips.fetch_requests() if r and r["id"] not in done]
         if not reqs:
             idle += 1
             time.sleep(20)
@@ -258,7 +258,10 @@ def _do_requests(reqs):
             flags = post.get("_flags", [])
             if not claim.get("is_news"):
                 flags.insert(0, f"🤔 यह ख़बर जैसा नहीं लगता: {claim.get('reason', '')}")
-            entry = _build(item, post, tpl, folder, now)
+            want_reel = req.get("format") == "reel"
+            entry = _build(item, post, tpl, folder, now, reel=want_reel)
+            if want_reel and entry.get("format") != "reel":
+                entry["warnings"] = entry.get("warnings", []) + ["reel नहीं बन पाई (फोटो नहीं मिली) — फोटो पोस्ट बनी है"]
             entry["flags"] = flags
             entry["cost_usd"] = usage.item_cost()
             usage.count("tips", usd=entry["cost_usd"])
@@ -284,7 +287,7 @@ def _make_pick(req, q, tpl, folder, now) -> bool:
     """You tapped 🎬 Reel / 🖼️ Post on a story in the news list: Gemini writes it now, preview for your ✅."""
     item = store.load("offered", {}).get(req["item"])
     if not item:
-        telegram.send_text("⚠️ यह ख़बर अब सूची में नहीं है (48 घंटे से पुरानी) — नई सूची से चुनें।")
+        telegram.send_text("⚠️ यह ख़बर अब सूची में नहीं है (7 दिन से पुरानी) — नई सूची से चुनें।")
         return False
     if any(e["id"] == item["id"] for e in q):
         telegram.send_text(f"ℹ️ यह ख़बर पहले से बन चुकी है: {item['title'][:80]}")
@@ -376,7 +379,7 @@ def cmd_digest(a):
         state["list_msg"] = msg["message_id"]
         store.save("state", state)
     offered = store.load("offered", {})
-    cut = (now - timedelta(hours=48)).isoformat()
+    cut = (now - timedelta(days=7)).isoformat()
     offered = {k: v for k, v in offered.items() if v.get("offered", "") >= cut}
     for it in batch:
         offered[it["id"]] = {**it, "offered": now.isoformat()}
@@ -423,7 +426,8 @@ def cmd_post(a):
             continue
         store.log_post(e["id"], status="expired")
         telegram.notify_posted(e["id"], e["headline"], "expired")
-        telegram.mark_preview(e, "⌛ पुरानी हो गई — पोस्ट नहीं हुई")
+        telegram.mark_preview(e, f"⌛ {EXPIRE_APPROVED_HOURS} घंटे पुरानी — अपने-आप नहीं जाएगी",
+                              actions=[("🚀 फिर भी अभी पोस्ट करो", f"p:{e['id']}"), ("⏫ अगले slot में", f"u:{e['id']}")])
     if stale:
         print(f"{len(stale)} stale approved item(s) expired")   # their preview buttons now say ⌛
 
