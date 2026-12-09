@@ -1352,5 +1352,37 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIBJmsY5vA9orB-fNejlqYOKXjva_a8AAJ1E2sbuInJVP9ifgu3vU5AAQADAgADeQADPQQ",
     "tg_msg": 294
+  },
+  {
+    "id": "c75df2d60ab1",
+    "status": "pending",
+    "created": "2026-12-09T11:00:48.502681+05:30",
+    "image": "output/2026-12-09_1100/c75df2d60ab1.jpg",
+    "caption": "📋 ₹500 से कम के लेन-देन पर नहीं आएगा SMS\n📍 भारत\n\nएचडीएफसी (HDFC), आईसीआईसीआई (ICICI) और केनरा बैंक (Canara Bank) ने जनवरी 2027 से 500 रुपये या उससे कम के छोटे डिजिटल और इलेक्ट्रॉनिक लेनदेन पर एसएमएस अलर्ट भेजना बंद करने का फैसला किया है। यह बदलाव भारतीय रिजर्व बैंक (RBI) के नए दिशानिर्देशों के तहत किया जा रहा है। ग्राहकों को इन सभी छोटे लेन-देन की जानकारी ईमेल के जरिए मुफ्त मिलती रहेगी। छोटे भुगतान करने वाले ग्राहकों को अब हर छोटे खर्च का फोन पर एसएमएस नहीं मिलेगा, इसलिए बैंक खाते में ईमेल आईडी अपडेट रखना जरूरी हो गया है। क्या आपके बैंक खाते में ईमेल आईडी अपडेट है?\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HDFC #ICICIBank #CanaraBank #RBI #BankNews #BankingRules #DigitalPayments #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQcjY3RE5Db29TVUJ4azd2cWkySDM2NU92ZnhYMndid01lNHNYLWtCWlF6bTJyQVdiSmxneTFUNUdaTk5EOGV2Nm4xNXpPZldWOVRReWJnNG02OWhzeGQ0TkJZTWdPb1J6VkVEM2dLTkt3akFrOW9FUGtNRnV0cmIzY2NoT3dZMW4wWDFCT3VacnJmdlpBZUY2VUx4b0dGWldBdDB5a045T0h1aTg5Zng0aTh1VW9JaVEtMUdYRTR3STRVa1FGRXUxdGxndE9rVWdkQnJYTXNzTnFEdkRWQlVGZFdkRFJ1Z2t1MHM3STRCNGx6QWI1dmfSAfsBQVVfeXFMUE9CQkl4UUUyZ0NlcDluTkMxd2VNTnZpNGZjcDRLcjRFR3l4eXNZZF82SUE5bWM1RS0yenJGeXFUU0dBdXZNQXp5M05hdlM0bTVfWXE5V2V4TWFoNHJTV3lCd2pPWHRsMmd2M0xiZ1haeGx5VnR5OUdtWWluUUVPZmJodnpUUEFNczc3LXpSZ3ctQ2tZV2t3WV9GOWlZQnZRZGtFdUtLYUQ4V0d1MUxWWmZFWS1uWWRwVkFieGlhQ0x4NUZnZ3JIdGx3WllzM2VkTS01aWZFWmtWMmRndUpmTkFfYUE3UExsUi1mODItTXFpWEkwRm5rS3VPOEE?oc=5",
+    "category": "yojana",
+    "headline": "₹500 से कम के लेन-देन पर नहीं आएगा SMS",
+    "score": 15,
+    "gemini_calls": 3,
+    "photo": "Pixabay video + digital_payment",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-202987/",
+        "credit": "Natures_Embrace",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 जनवरी 2027 से लागू होने वाले इस नियम के बाद क्या आपने अपने बैंक खाते में ईमेल आईडी अपडेट कर ली है?",
+    "format": "reel",
+    "video": "output/2026-12-09_1100/c75df2d60ab1.mp4",
+    "cost_usd": 0.006291,
+    "tg_file": "BAACAgUAAxkDAAIBKGsY57l47lXMtEwRwBNrer-sWN72AAKmIQACuInJVG7EaENpWuQOPQQ",
+    "tg_msg": 296
   }
 ]
