@@ -1,0 +1,8 @@
+Sound effects from Mixkit (https://mixkit.co) — Mixkit Sound Effects Free License: free for commercial use, no attribution required.
+slam   = "Quick zoom impact" (772)
+impact = "Cinematic whoosh deep impact" (1143)
+tick   = "Select click" (1109)
+alert  = "Urgent simple tone loop" (2976)
+whoosh = "Fast small sweep transition" (166)
+click  = "Cool interface click tone" (2568)
+ding   = "Confirmation tone" (2867)

@@ -24,11 +24,15 @@ from .config import ROOT, CATEGORIES
 from .render import _font_css, _chrome, _emoji_spans
 
 W, H, FPS, SECONDS = 1080, 1920, 25, 12.0
-HOOK = 1.5   # seconds of the cover (hook) screen before the story
+HOOK = 2.0   # seconds of the stop-scrolling hook before the story
 MUSIC = ROOT / "assets" / "music"
+SFX = ROOT / "assets" / "sfx"   # Mixkit sound effects (free licence, see assets/sfx/LICENSE.txt)
 # Dec 2026 redesign: the video tells the actual story — 3 full sentences (Gemini's reel_lines) shown big, one by one.
-# 'bignum' = story with the key number on the cover; 'compare' added when the story has a before/after.
-STYLES = ["story", "story", "bignum", "cards"]
+# The hook (first 2 s) is picked per story by Gemini's hook_type: number slam / 'you' / shock question / breaking.
+# 'compare' is added when the story has a before/after.
+STYLES = ["story", "story", "cards"]
+# Follow + Subscribe prompt (seconds from the start): slides in, a finger taps both, slides away
+CTA_IN, TAP1, TAP2, CTA_OUT = 4.0, 4.7, 5.25, 6.3
 # (classic, ticker, cinematic and marker still work via style=..., just not in the rotation)
 
 COMMON_CSS = """
@@ -48,14 +52,25 @@ body { background: #0b0b0b; color: #fff; position: relative; }
 #hook .hbg { position: absolute; left: -30px; right: -30px; top: -30px; height: 1180px; background-size: cover;
              background-position: center 22%; filter: saturate(1.15); }
 #hook .hbg.whole { background-size: contain; background-repeat: no-repeat; background-color: #0b0b0b; }
-#hook .hfade { position: absolute; left: 0; right: 0; top: 640px; height: 520px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b 92%); }
+#hook .hfade { position: absolute; left: 0; right: 0; top: 640px; bottom: 0; background: linear-gradient(rgba(11,11,11,0), #0b0b0b 520px); }
 #hook .hlogo { position: absolute; top: 120px; left: 50px; z-index: 3; }
 #hook .hin { position: absolute; left: 64px; right: 110px; top: 860px; bottom: 470px; display: flex; flex-direction: column;
              justify-content: flex-end; align-items: flex-start; }
 #hook .kick { font-size: 40px; font-weight: 800; background: #e11d2a; padding: 8px 26px 2px; border-radius: 10px; margin-bottom: 26px; }
 #hook .knum { font-size: 190px; font-weight: 800; color: #ffd400; line-height: 1; margin-bottom: 10px; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
 #hook .htx { font-size: 100px; font-weight: 800; line-height: 1.16; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.8); transform-origin: 0 50%; }
-#hook .hsub { margin-top: 26px; font-size: 44px; font-weight: 600; line-height: 1.3; color: #d6d6d6; border-left: 8px solid #ffd400; padding-left: 22px; }
+#hook .htx.q { color: #ffd400; }
+#hook .flash { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 4; pointer-events: none; }
+#hook .brk { position: absolute; left: 0; right: 0; top: 720px; height: 120px; z-index: 3; display: flex; align-items: center;
+             justify-content: center; gap: 22px; font-size: 64px; font-weight: 800; letter-spacing: 2px; background: #e11d2a; color: #fff; }
+#hook .brk .dot { width: 34px; height: 34px; border-radius: 17px; background: #fff; }
+#fcta { position: absolute; left: 0; right: 0; z-index: 15; display: flex; justify-content: center; gap: 30px; opacity: 0; }
+#fcta.top { top: 470px; } #fcta.low { top: 1250px; }
+#fcta .fb { min-width: 400px; text-align: center; padding: 24px 36px 14px; border-radius: 70px; font-size: 50px; font-weight: 800;
+            box-shadow: 0 12px 40px rgba(0,0,0,.55); }
+#fcta .f1 { background: #fff; color: #111; } #fcta .f2 { background: #e11d2a; color: #fff; }
+#fcta .fb.done { background: #3b3b3b; color: #e6e6e6; }
+#fcta .finger { position: absolute; font-size: 130px; line-height: 1; left: 0; top: 0; opacity: 0; filter: drop-shadow(0 8px 20px rgba(0,0,0,.6)); }
 .repr { position: absolute; top: 205px; right: 50px; font-size: 26px; color: #fff; background: rgba(0,0,0,.55);
         padding: 4px 16px 0; border-radius: 8px; z-index: 5; }
 body.cover > *:not(#hook):not(#prog) { visibility: hidden; }   /* nothing of the story peeks through the cover */
@@ -210,7 +225,7 @@ def story(v):
     js = """
 (function fit() { const pn = $('panel'), lis = document.querySelectorAll('.lines li'); let fs = 58;
   while (pn.scrollHeight > pn.clientHeight + 2 && fs > 40) { fs -= 2; lis.forEach((li) => li.style.fontSize = fs + 'px'); } })();
-const LS = [1.5, 4.2, 6.9];
+const LS = [1.2, 3.8, 6.4];
 window.setT = (t) => { const S = %(S)s - %(H)s;
   $('img').style.transform = `scale(${1.02 + 0.1 * t / S})`;   // photo already on screen under the fading cover
   show($('logo'), (t + 0.2) / 0.4, -60, 0); show($('tag'), (t + 0.2) / 0.4, 60, 0); show($('loc'), (t + 0.1) / 0.4, 0, 20);
@@ -218,7 +233,7 @@ window.setT = (t) => { const S = %(S)s - %(H)s;
   const mk = $('mk'); if (mk) { mk.style.backgroundSize = `${100 * ease((t - 0.6) / 0.7)}% 100%`; mk.style.color = t > 1.0 ? '#111' : '#fff'; }
   document.querySelectorAll('.lines li').forEach((li, i) => { show(li, (t - LS[i]) / 0.45, 0, 50);
     li.className = (LS[i + 1] !== undefined && t > LS[i + 1] && i < 2) ? 'old' : ''; });
-  show($('cta'), (t - 9.2) / 0.4, 0, 0, 0.6); prog(t + HK); };""".replace("%(S)s", str(SECONDS)).replace("%(H)s", str(HOOK)).replace("HK", str(HOOK))
+  show($('cta'), (t - 8.6) / 0.4, 0, 0, 0.6); prog(t + HK); };""".replace("%(S)s", str(SECONDS)).replace("%(H)s", str(HOOK)).replace("HK", str(HOOK))
     return css, body, js
 
 
@@ -243,7 +258,7 @@ def cards(v):
     body = (_photo(v, "") + _brand(v) + "".join(f'<div class="s" id="s{i}">{s}</div>' for i, s in enumerate(slides))
             + '<div class="dots">' + "".join(f'<i id="d{i}"></i>' for i in range(len(slides))) + "</div>")
     js = """
-const S = document.querySelectorAll('.s').length; const starts = [0.2, 1.9, 4.5, 7.1, 9.5].slice(0, S);
+const S = document.querySelectorAll('.s').length; const starts = [0.0, 1.5, 3.9, 6.3, 8.6].slice(0, S);
 window.setT = (t) => { $('img').style.transform = `scale(${1.08 - 0.06 * t / 9})`; show($('logo'), (t - 0.1) / 0.4, -60, 0); show($('tag'), (t - 0.2) / 0.4, 60, 0);
   for (let i = 0; i < S; i++) { const el = $('s' + i), a = starts[i], b = starts[i + 1] || 99;
     const pin = ease((t - a) / 0.45), pout = ease((t - b + 0.05) / 0.45);
@@ -370,29 +385,121 @@ def hook_text(post):
     return hl if hl and len(hl) <= 34 else post["headline"]
 
 
-def _with_hook(v, css, body, js, number=False):
-    """Frame 0 (also the thumbnail) = the photo in full colour on top; below it the hook in big white letters
-    (the key number huge in yellow for 'bignum') and the headline for context. A zoom-punch, then the story."""
+HOOK_KINDS = ("number", "you", "question", "breaking")
+NUM_LAND, BRK_LAND = 0.72, 0.18   # when the hook text slams in (number counts up first; breaking bar first)
+
+
+def hook_kind(post):
+    """Gemini's hook_type; a number hook needs a number. Older posts: number if the story has one, else question."""
+    k = (post.get("hook_type") or "").strip().lower()
+    num = hook_number(post)
+    if k not in HOOK_KINDS:
+        k = "number" if num else "question"
+    if k == "number" and not num:
+        k = "question"
+    return k
+
+
+def hook_number(post):
+    """{'pre','val','dec','comma','post'} for the count-up, from Gemini's hook_number (else the story's key number)."""
+    raw = (post.get("hook_number") or "").strip() or key_number(post)[0]
+    m = re.search(r"\d[\d,]*(?:\.\d+)?", raw)
+    if not m:
+        return None
+    digits = m.group(0)
+    try:
+        val = float(digits.replace(",", ""))
+    except ValueError:
+        return None
+    return {"pre": raw[:m.start()], "post": raw[m.end():], "val": val, "comma": "," in digits,
+            "dec": len(digits.split(".")[1]) if "." in digits else 0}
+
+
+def sfx_events(kind):
+    """(sound, start second, volume) — must match the animation times in _with_hook."""
+    ev = []
+    if kind == "number":
+        ev += [("click", round(i * 0.1, 2), 0.55) for i in range(7)] + [("impact", NUM_LAND - 0.04, 1.0)]
+    elif kind == "breaking":
+        ev += [("alert", 0.0, 0.8), ("slam", BRK_LAND - 0.03, 1.0)]
+    else:
+        ev += [("slam", 0.0, 1.0)]
+    ev += [("whoosh", CTA_IN - 0.05, 0.9), ("click", TAP1, 1.0), ("click", TAP2, 1.0), ("ding", TAP2 + 0.05, 0.7)]
+    return ev
+
+
+def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top"):
+    """The first 2 s, made to stop the scroll: picture pushing in fast, a white flash, the hook slamming in with a
+    shake + sound (number: counts up then slams; breaking: flashing red bar; you: talks to the viewer).
+    Frame 0 shows the finished hook — it is also the reel's thumbnail. Then the story, and at ~4 s the
+    Follow + Subscribe buttons slide in and a finger taps both."""
     bg = ('<div class="hbg" style="background:none"></div>' if v.get("video") else
           f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
-    num = f'<div class="knum">{html.escape(v["keynum"])}</div>' if number and v["keynum"] else ""
-    sub = html.escape(v["headline"]) if v["hooktext"] != v["headline"] else ""
-    body += (f'<div id="hook">{bg}<div class="hfade"></div><div class="logo hlogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
-             f'<div class="hin"><div class="kick" id="hk"><span class="emoji">{v["emoji"]}</span> {v["label"]}</div>{num}'
-             f'<div class="htx" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div>'
-             + (f'<div class="hsub">{sub}</div>' if sub else "") + '</div></div>')
+    kick = ("" if kind == "breaking" else
+            '<div class="kick" id="hk"><span class="emoji">👉</span> आपके काम की ख़बर</div>' if kind == "you" else
+            f'<div class="kick" id="hk"><span class="emoji">{v["emoji"]}</span> {v["label"]}</div>')
+    numdiv = '<div class="knum" id="kn"><span id="knv"></span></div>' if kind == "number" and num else ""
+    brk = ('<div class="brk" id="hb"><div class="dot" id="hbd"></div>BREAKING · ब्रेकिंग</div>' if kind == "breaking" else "")
+    body += (f'<div id="hook">{bg}<div class="hfade"></div>{brk}<div class="flash" id="hf"></div>'
+             f'<div class="logo hlogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+             f'<div class="hin" id="hin">{kick}{numdiv}'
+             f'<div class="htx{" q" if kind == "question" else ""}" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div></div></div>'
+             f'<div id="fcta" class="{cta_pos}"><div class="fb f1" id="fb1"><span class="emoji">👤</span> <b id="fb1t">Follow</b></div>'
+             f'<div class="fb f2" id="fb2"><span class="emoji">🔔</span> <b id="fb2t">Subscribe</b></div>'
+             f'<div class="finger" id="fing"><span class="emoji">👆</span></div></div>')
     js += """
-(function fitHook() { const t = $('ht'), box = document.querySelector('#hook .hin'); let fs = 100;
-  while (box.scrollHeight > box.clientHeight + 2 && fs > 64) { fs -= 4; t.style.fontSize = fs + 'px'; } })();"""
-    js += """
+const HKIND = '%(K)s', NUM = %(NUM)s, HD = %(H)s, LAND = %(LAND)s;
+function fmtNum(x) { if (!NUM) return ''; const d = NUM.dec;
+  const s = NUM.comma ? x.toLocaleString('en-IN', { minimumFractionDigits: d, maximumFractionDigits: d }) : x.toFixed(d);
+  return NUM.pre + s + NUM.post; }
+function fitHook() { const box = $('hin'), t = $('ht'), kn = $('kn');
+  if (kn) { $('knv').textContent = fmtNum(NUM.val); let f = 190; kn.style.fontSize = f + 'px';
+    while (kn.scrollWidth > box.clientWidth + 2 && f > 90) { f -= 8; kn.style.fontSize = f + 'px'; } }
+  let fs = kn ? 104 : 168; t.style.fontSize = fs + 'px';
+  // content is packed to the bottom, so too much text sticks out at the top (emoji overhang at the bottom is ignored)
+  const over = () => box.firstElementChild.getBoundingClientRect().top < box.getBoundingClientRect().top - 2
+                     || t.scrollWidth > box.clientWidth + 2;
+  while (over() && fs > 64) { fs -= 4; t.style.fontSize = fs + 'px'; } }
+fitHook(); document.fonts.ready.then(fitHook);   // again once the real fonts are in
+const shake = (x) => (x > 0 && x < 0.32) ? 12 * Math.sin(x * 75) * (1 - x / 0.32) : 0;
+// finger positions: over the middle of each button
+const FC = $('fcta'), B1 = $('fb1'), B2 = $('fb2'), FG = $('fing');
+function fpos(b) { return [b.offsetLeft + b.offsetWidth / 2 - 30, b.offsetTop + b.offsetHeight / 2 - 10]; }
+function cta(t) { const a = %(CI)s, t1 = %(T1)s, t2 = %(T2)s, z = %(CO)s;
+  const pin = ease((t - a) / 0.3), pout = ease((t - z) / 0.3);
+  FC.style.opacity = Math.min(pin, 1 - pout); FC.style.transform = `translateY(${(1 - pin) * 140 + pout * 140}px)`;
+  const p1 = fpos(B1), p2 = fpos(B2), start = [p2[0] + 260, p2[1] + 260];
+  let x, y; const m1 = ease((t - a - 0.25) / 0.4), m2 = ease((t - t1 - 0.1) / 0.4);
+  if (t < t1 + 0.1) { x = start[0] + (p1[0] - start[0]) * m1; y = start[1] + (p1[1] - start[1]) * m1; }
+  else { x = p1[0] + (p2[0] - p1[0]) * m2; y = p1[1] + (p2[1] - p1[1]) * m2; }
+  const press = (Math.abs(t - t1) < 0.08 || Math.abs(t - t2) < 0.08) ? 0.82 : 1;
+  FG.style.opacity = clamp((t - a - 0.2) / 0.2) * (1 - pout);
+  FG.style.transform = `translate(${x}px, ${y}px) scale(${press})`;
+  B1.style.transform = `scale(${Math.abs(t - t1) < 0.08 ? 0.93 : 1})`; B2.style.transform = `scale(${Math.abs(t - t2) < 0.08 ? 0.93 : 1})`;
+  const d1 = t >= t1, d2 = t >= t2;
+  B1.classList.toggle('done', d1); $('fb1t').textContent = d1 ? 'Following ✓' : 'Follow';
+  B2.classList.toggle('done', d2); $('fb2t').textContent = d2 ? 'Subscribed ✓' : 'Subscribe'; }
 const story = window.setT;
-window.setT = (t) => { story(Math.max(0, t - %(H)s)); document.body.classList.toggle('cover', t < %(H)s - 0.25);
-  const hk = $('hook'); hk.style.opacity = 1 - ease((t - (%(H)s - 0.25)) / 0.3); hk.style.display = t > %(H)s + 0.1 ? 'none' : 'block';
-  hk.querySelector('.hbg').style.transform = `scale(${1.15 - 0.1 * clamp(t / %(H)s)})`;
-  const p = ease(t / 0.3); const shake = (t > 0.3 && t < 0.6) ? 6 * Math.sin((t - 0.3) * 60) * (0.6 - t) / 0.3 : 0;
-  $('ht').style.transform = `scale(${1.12 - 0.12 * p}) translateX(${shake}px)`;
-  prog(t); };""" % {"H": HOOK}
+window.setT = (t0) => { story(Math.max(0, t0 - HD));
+  const t = t0 === 0 ? 1.3 : t0;   // frame 0 = the finished hook (it is the thumbnail too)
+  document.body.classList.toggle('cover', t0 < HD - 0.25);
+  const hk = $('hook'); hk.style.opacity = 1 - ease((t0 - (HD - 0.25)) / 0.3); hk.style.display = t0 > HD + 0.1 ? 'none' : 'block';
+  hk.querySelector('.hbg').style.transform = `scale(${1.32 - 0.22 * ease(t / 0.45) - 0.06 * clamp(t / HD)})`;
+  $('hf').style.opacity = t0 === 0 ? 0 : Math.max(0, 0.6 * (1 - t / 0.16));
+  const kn = $('kn');
+  if (kn) { const c = ease(clamp(t / (LAND - 0.04))); $('knv').textContent = fmtNum(t >= LAND - 0.04 ? NUM.val : NUM.val * c);
+    const sl = clamp((t - LAND + 0.04) / 0.14); kn.style.transform = t < LAND - 0.04 ? `scale(${0.85 + 0.15 * c})` : `scale(${1.25 - 0.25 * ease(sl)})`; }
+  const hb = $('hb'); if (hb) { const on = t < 1.3 && Math.floor(t * 6) %% 2 === 1;
+    hb.style.background = on ? '#fff' : '#e11d2a'; hb.style.color = on ? '#e11d2a' : '#fff'; $('hbd').style.background = on ? '#e11d2a' : '#fff';
+    hb.style.transform = `translateX(${(1 - ease(t / 0.15)) * -1080}px)`; }
+  show($('hk'), (t - 0.05) / 0.2, -40, 0);
+  const s = clamp((t - LAND) / 0.16), ht = $('ht');
+  ht.style.opacity = t < LAND ? 0 : 1; ht.style.transform = `scale(${1.9 - 0.9 * ease(s)})`;
+  $('hin').style.transform = `translateX(${shake(t - LAND - 0.16)}px)`;
+  cta(t0); prog(t0); };""" % {"K": kind, "NUM": json.dumps(num, ensure_ascii=False) if num else "null", "H": HOOK,
+                             "LAND": NUM_LAND if kind == "number" and num else BRK_LAND if kind == "breaking" else 0,
+                             "CI": CTA_IN, "T1": TAP1, "T2": TAP2, "CO": CTA_OUT}
     return css, body, js
 
 
@@ -438,7 +545,7 @@ def key_number(post):
 
 def styles_for(post):
     ok = list(STYLES)
-    if not key_number(post)[0]:
+    if "bignum" in ok and not key_number(post)[0]:
         ok.remove("bignum")
     c = post.get("compare") or {}
     nums = [re.sub(r"[^\d.]", "", str(c.get(k, ""))) for k in ("before", "after")]
@@ -469,6 +576,33 @@ def music_tracks():
     return sorted(MUSIC.glob("*.mp3"))
 
 
+def _audio(track, events, first):
+    """ffmpeg inputs + filter for the music (starts at full level at 0 s) with the sound effects laid on top.
+    Returns (input args, filter text ending in [a], map/codec args). `first` = index of the first audio input."""
+    ins, chains, labels, i = [], [], [], first
+    fmt = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo"
+    if track:
+        ins += ["-i", str(track)]
+        chains.append(f"[{i}:a]{fmt},atrim=0:{SECONDS},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,"
+                      f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.7[m]")
+    else:
+        ins += ["-f", "lavfi", "-t", str(SECONDS), "-i", "anullsrc=r=44100:cl=stereo"]
+        chains.append(f"[{i}:a]{fmt}[m]")
+    labels.append("[m]")
+    i += 1
+    for k, (name, at, vol) in enumerate(events):
+        f = SFX / f"{name}.mp3"
+        if not f.exists():
+            continue
+        ms = max(0, int(at * 1000))
+        ins += ["-i", str(f)]
+        chains.append(f"[{i}:a]{fmt},adelay={ms}|{ms},volume={vol}[e{k}]")
+        labels.append(f"[e{k}]")
+        i += 1
+    chains.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
+    return ins, ";".join(chains), ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
+
+
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
                 representative: bool = False) -> Path:
@@ -480,7 +614,11 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     v = _vars(item, post, photo, tall, date_text)
     v["video"], v["representative"] = bool(video), bool(video and representative)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
-    css, body, js = _with_hook(v, css, body, js, number=(style == "bignum"))
+    kind = hook_kind(post)
+    if style == "bignum" and hook_number(post):
+        kind = "number"
+    css, body, js = _with_hook(v, css, body, js, kind=kind, num=hook_number(post) if kind == "number" else None,
+                               cta_pos="top" if style in ("story", "bignum") else "low")
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
@@ -514,18 +652,14 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
                 raise RuntimeError(f"reel page error ({style}): {errors[0]}")
         out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
-        if video:
-            ai = 2   # inputs: 0 footage, 1 frames, 2 music
-            audio = ([["-i", str(track)], f";[{ai}:a]atrim=0:{SECONDS},afade=t=in:d=0.3,"
-                      f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.8[a]", ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]]
-                     if track else [[], "", ["-an"]])
-            cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(str(tmp / "f%04d.png"), video, style, out_args, audio)
+        events = sfx_events(kind)
+        if video:   # inputs: 0 footage, 1 frames, 2… music + sound effects
+            ins, fc, maps = _audio(track, events, 2)
+            cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(str(tmp / "f%04d.png"), video, style, out_args,
+                                                                      [ins, ";" + fc, maps])
         else:
-            cmd = [_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")]
-            if track:
-                cmd += ["-i", str(track), "-filter_complex",
-                        f"[1:a]atrim=0:{SECONDS},afade=t=in:d=0.3,afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.8[a]",
-                        "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
-            cmd += out_args
+            ins, fc, maps = _audio(track, events, 1)
+            cmd = ([_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")] + ins
+                   + ["-filter_complex", fc, "-map", "0:v"] + maps + out_args)
         subprocess.run(cmd, check=True)
     return out_path

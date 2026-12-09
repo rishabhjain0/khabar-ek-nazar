@@ -114,10 +114,17 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 9. first_comment — पोस्ट होते ही पेज ख़ुद पहला कमेंट करेगा: 1-2 छोटी पंक्तियाँ, शुरुआत "📌" से।
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
    एक आसान सवाल। कोई लिंक, हैशटैग या "Follow करें" नहीं। नई बात न हो तो सिर्फ़ एक सवाल।
-10. reel_hook — reel के पहले 2 सेकंड में पूरी स्क्रीन पर बड़े अक्षरों में दिखने वाली लाइन, ताकि स्क्रॉल करता आदमी रुक जाए:
-   3-6 शब्द, 30 अक्षर से कम, ख़बर की सबसे चौंकाने वाली बात — कोई संख्या, उम्र, नाम या फ़ायदा।
-   जैसे "17 साल का लड़का, दिल्ली का कप्तान!", "₹2000 सीधे खाते में!", "UP में 10 दिन की छुट्टी?"। headline दोहराओ मत।
+10. reel_hook, hook_type, hook_number — reel का पहला सेकंड, जो स्क्रॉल करते आदमी को रोक दे।
+   reel_hook: ज़्यादा से ज़्यादा 5 शब्द, 26 अक्षर से कम, एक नज़र में पढ़ने लायक। headline दोहराओ मत।
    पूरी तरह सच हो (तथ्यों से), झूठा डर/लालच नहीं। ज़्यादा से ज़्यादा 1 emoji।
+   hook_type — इनमें से वो एक जो इस ख़बर पर सबसे ज़्यादा जमे:
+   "number"   ख़बर की ताक़त एक बड़ी संख्या है → hook_number में वो संख्या इकाई के साथ ("₹2,000", "10 शहर",
+              "17,572 पद"), और reel_hook उसके बाद की बात ("में Swiggy की डिलीवरी बंद", "सीधे खाते में!")
+   "you"      आम आदमी की जेब/रोज़ की ज़िंदगी पर सीधा असर → दर्शक से सीधी बात ("Swiggy यूज़ करते हो? 👀",
+              "आपका LPG सस्ता होगा?")
+   "question" चौंकाने वाली बात → ऐसा सवाल जिसका जवाब reel में मिले ("Swiggy बंद? 😳", "कोहली टीम से बाहर?")
+   "breaking" सिर्फ़ अभी-अभी हुई बड़ी घटना (हादसा, आपदा, बड़ा फ़ैसला/नतीजा) → छोटा, सीधा ("दिल्ली में भूकंप के झटके")
+   hook_type "number" न हो तो hook_number ""।
 11. compare — सिर्फ़ तब जब ख़बर में साफ़ "पहले vs अब" वाली दो संख्याएँ हों (दाम, रेट, रिकॉर्ड, सीटें); वरना {{}}।
    {{"before_label": "पहले/पिछला (कब)", "before": "83,797", "after_label": "अब (कब)", "after": "84,478",
      "change": "▲ 681 अंक", "unit": "किसकी संख्या (जैसे सेंसेक्स, ₹ प्रति 10 ग्राम)"}} — संख्याएँ तथ्यों से ही।
@@ -135,7 +142,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "compare": {{}}, "reel_lines": [], "broll": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -336,7 +343,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "compare", "reel_lines", "broll"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
