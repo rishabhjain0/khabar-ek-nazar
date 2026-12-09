@@ -40,6 +40,11 @@ async function tg(env, method, body) {
   return r.json();
 }
 
+// Who may tap buttons / send commands: ALLOWED_USERS = "id1,id2" (you + brother). TELEGRAM_CHAT_ID is where the
+// bot talks (a group). Without ALLOWED_USERS only TELEGRAM_CHAT_ID itself (a private chat = your user id) counts.
+const isAllowed = (env, uid) =>
+  String(env.ALLOWED_USERS || env.TELEGRAM_CHAT_ID).split(",").map((s) => s.trim()).includes(String(uid));
+
 const say = (env, chat, text, replyTo) =>
   tg(env, "sendMessage", { chat_id: chat, text, ...(replyTo ? { reply_to_message_id: replyTo } : {}) });
 
@@ -482,7 +487,7 @@ function queueView(s) {
 }
 
 async function onCallback(env, cb) {
-  if (String(cb.from.id) !== String(env.TELEGRAM_CHAT_ID)) {
+  if (!isAllowed(env, cb.from.id)) {
     return tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "Not allowed" });
   }
   const parts = (cb.data || "").split(":");
@@ -693,11 +698,23 @@ async function onTipFormat(env, cb, fmt, id) {
 
 // ---------- messages ----------
 async function onMessage(env, msg) {
-  if (String(msg.chat.id) !== String(env.TELEGRAM_CHAT_ID)) return;
+  // /id: tells anyone their chat id and user id (needed to set up the team group)
+  if (/^\/id(@\w+)?$/i.test((msg.text || "").trim())) {
+    await env.KV.put(`seen:${msg.chat.id}:${msg.from && msg.from.id}`, JSON.stringify({
+      chat: msg.chat.id, type: msg.chat.type, title: msg.chat.title || "", user: msg.from && msg.from.id,
+      name: (msg.from && msg.from.first_name) || "", at: Date.now() }), { expirationTtl: 7 * DAY });
+    return say(env, msg.chat.id, `chat: ${msg.chat.id}\nyou: ${msg.from && msg.from.id} (${(msg.from && msg.from.first_name) || ""})`, msg.message_id);
+  }
+  if (String(msg.chat.id) !== String(env.TELEGRAM_CHAT_ID) || !isAllowed(env, msg.from && msg.from.id)) return;
   const chat = msg.chat.id;
   if (msg.photo || msg.document) return onNewsTip(env, msg);
   const text = (msg.text || "").trim();
   if (!text) return;
+  // in the team group, normal chat between you two is ignored; the bot only reacts to commands, menu buttons,
+  // "?question", links, forwarded news, or replies to its own messages
+  if (msg.chat.type !== "private" && !text.startsWith("/") && !BTN_ACTION[text] && !text.startsWith("?")
+      && !/https?:\/\//.test(text) && !msg.forward_origin && !msg.forward_date
+      && !(msg.reply_to_message && msg.reply_to_message.from && msg.reply_to_message.from.is_bot)) return;
 
   if (text.startsWith("/")) {
     const cmd = text.split(/[\s@]/)[0].toLowerCase();
