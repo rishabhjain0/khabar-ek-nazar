@@ -1842,5 +1842,40 @@
     "cost_usd": 0.005172,
     "tg_file": "BAACAgUAAxkDAAIBVmsZUdyvMud_Nk1PDzQfieiZFy6zAAI0KAACjxfIVDOv1e71VCMDPQQ",
     "tg_msg": 342
+  },
+  {
+    "id": "a91fc0020080",
+    "status": "pending",
+    "created": "2026-12-09T23:40:42.312884+05:30",
+    "image": "output/2026-12-09_2340/a91fc0020080.jpg",
+    "caption": "🗞️ तेलंगाना में निपाह वायरस का खतरा, 3 दिन में 5 की मौत\n📍 तेलंगाना\n\nतेलंगाना (Telangana) में निपाह वायरस के मामलों के चलते स्वास्थ्य विभाग की चिंता बढ़ गई है और राज्य में तीन दिनों के भीतर पांच लोगों की मौत की सूचना सामने आई है। जगतियाल में तीन और करीमनगर में दो मौतें दर्ज की गई हैं। संक्रमण को फैलने से रोकने के लिए प्रशासन ने कॉन्टैक्ट ट्रेसिंग तेज कर दी है तथा बड़ी संख्या में लोगों को क्वारंटीन और आइसोलेशन में रखा गया है। कुल 64 सैंपल जांचे गए जिनमें से 58 की रिपोर्ट निगेटिव आई है और मुख्यमंत्री रेवंत रेड्डी ने स्वास्थ्य विभाग के साथ आपात बैठक की है। निपाह वायरस एक गंभीर और जानलेवा संक्रमण है, इसलिए लक्षण दिखने पर तुरंत डॉक्टर से संपर्क करना और एहतियात बरतना आम परिवारों के लिए बेहद जरूरी है। आपके इलाके में स्वास्थ्य विभाग की क्या तैयारी है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NipahVirus #निपाहवायरस #Telangana #तेलंगाना #HealthNews #स्वास्थ्य #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNdVIxaEpaV1BCRzRhc1duQi1CSnZWNllYd25iS0hzUUJhT0xpc1p4aFpZVDhTT29zTTdTbm5vd1VGRHlOVE44QVFZQ0R2NTRWX2lRTEJOVWJpczhIQzBKZ05QUTVKVWtYT05BVjJNLVAyNkhDdFVnT0RhQldWUnB3cG0xNmJuRk5HNWZUc2I0cTVpRWIwUDRYaERnZ0pnM3I3cEtVLTNBZHFFVlZ5cnhEYm5MTGVxbVVjOG8xbi00OG1vUzJfRXV2VHA0bnBPMVFkOXVVWFk0MkFvMGtMLUstZTJhM1lQM0dCZjhhVFdzQzlXdGtN0gH6AUFVX3lxTFBpRGRlSF9OV0xKalMtSG1MNjFpSXpwbmdCNWgybW5jZUtFOURCRDIzaTc1ajhvN2J0ZGk4UEl2NUFUdE5FY3hoQWtrVko1YlZpRG5rXzFQRVZnV3hLQ2d2Z0xQS29XOWhNNm1kSUFjOHJKR3N2d21DZXo1a1NWM2luYTM0c0lfTy03Tm9xOUJNcHY5OVNVLUdxZTVoSllFaktWejg3V3lURlZTRXF4eUp6S3VxbGVkcGw2enZpRXhhd0FvNXZpN0VLcG1YdkNOLXN2WWk5ZkV6S3RERFVZWHU5R2lCcXhrWkktaWtFaHFnNXl5YnhXMXNFYWc?oc=5",
+    "category": "india",
+    "headline": "तेलंगाना में निपाह वायरस का खतरा, 3 दिन में 5 की मौत",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "जानलेवा बीमारी और कई मौतों से जुड़ी बड़ी स्वास्थ्य खबर।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + health_medical",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-49813/",
+        "credit": "Hassas_Arts",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 कुल 64 सैंपल जांचे गए थे जिनमें से 58 की रिपोर्ट निगेटिव आई है। क्या आपके परिवार में किसी ने हाल ही में स्वास्थ्य जांच कराई है?",
+    "format": "reel",
+    "video": "output/2026-12-09_2340/a91fc0020080.mp4",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.005216,
+    "tg_file": "BAACAgUAAxkDAAIBZWsZmeoLlnU7YAWebUNVz44_5nTKAAKHIQACjxfQVHVplLlZbAWYPQQ",
+    "tg_msg": 357
   }
 ]
