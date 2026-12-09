@@ -516,5 +516,21 @@
   },
   "b39bd529b194": {
     "status": "expired"
+  },
+  "4b2effffe9a7": {
+    "status": "expired"
+  },
+  "c75df2d60ab1": {
+    "status": "posted",
+    "fb_post_id": "919649691172527",
+    "posted": "2026-12-09T23:44:28.352143+05:30",
+    "format": "reel",
+    "ig_id": "18204467629379510",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "919649691172527_2400092044090271",
+      "18127979632926281"
+    ]
   }
 }
