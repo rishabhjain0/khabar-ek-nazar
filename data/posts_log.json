@@ -22,12 +22,20 @@
   "06eb7d0b2d67": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108551563563196",
-    "posted": "2026-12-06T21:30:45.099689+05:30"
+    "posted": "2026-12-06T21:30:45.099689+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108551563563196_2713728889056805"
+    ]
   },
   "1f5bc64f6d56": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108589573563196",
-    "posted": "2026-12-06T22:45:14.435233+05:30"
+    "posted": "2026-12-06T22:45:14.435233+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108589573563196_995342926631962"
+    ]
   },
   "5be8d367138f": {
     "status": "expired"
@@ -44,52 +52,92 @@
   "735b16793732": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108790261563196",
-    "posted": "2026-12-07T08:00:46.685821+05:30"
+    "posted": "2026-12-07T08:00:46.685821+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108790261563196_1174726368425922"
+    ]
   },
   "04e903f4b2c5": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108829339563196",
-    "posted": "2026-12-07T09:30:46.660650+05:30"
+    "posted": "2026-12-07T09:30:46.660650+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108829339563196_3948762685300285"
+    ]
   },
   "f2ed1661836d": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108855397563196",
-    "posted": "2026-12-07T11:00:43.221903+05:30"
+    "posted": "2026-12-07T11:00:43.221903+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108855397563196_1186558323996607"
+    ]
   },
   "2748a3a86a6e": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108874831563196",
-    "posted": "2026-12-07T12:00:31.940200+05:30"
+    "posted": "2026-12-07T12:00:31.940200+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108874831563196_1822075302349724"
+    ]
   },
   "f9b04602e9f9": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122108918517563196",
-    "posted": "2026-12-07T14:00:48.839414+05:30"
+    "posted": "2026-12-07T14:00:48.839414+05:30",
+    "commented": true,
+    "own_comments": [
+      "122108918517563196_2610218596167077"
+    ]
   },
   "dbc12198194c": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109013257563196",
-    "posted": "2026-12-07T17:00:44.287386+05:30"
+    "posted": "2026-12-07T17:00:44.287386+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109013257563196_1178430344884911"
+    ]
   },
   "4f975df3675a": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109055719563196",
-    "posted": "2026-12-07T18:30:45.775945+05:30"
+    "posted": "2026-12-07T18:30:45.775945+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109055719563196_1020691377173518"
+    ]
   },
   "64dfa6fe5c34": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109081549563196",
-    "posted": "2026-12-07T19:30:47.618559+05:30"
+    "posted": "2026-12-07T19:30:47.618559+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109081549563196_2576360362849566"
+    ]
   },
   "19d813b7bd9b": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109109761563196",
-    "posted": "2026-12-07T20:30:46.566751+05:30"
+    "posted": "2026-12-07T20:30:46.566751+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109109761563196_1629472872510759"
+    ]
   },
   "ae03b219c1b9": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109127935563196",
-    "posted": "2026-12-07T21:30:50.144616+05:30"
+    "posted": "2026-12-07T21:30:50.144616+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109127935563196_2732069170547729"
+    ]
   },
   "bdbd9ae8b86d": {
     "status": "expired"
@@ -118,38 +166,66 @@
   "f582e2ee76a2": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109335481563196",
-    "posted": "2026-12-08T08:00:48.519049+05:30"
+    "posted": "2026-12-08T08:00:48.519049+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109335481563196_1730649488574377"
+    ]
   },
   "06910f3ce011": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109377409563196",
-    "posted": "2026-12-08T10:00:48.145301+05:30"
+    "posted": "2026-12-08T10:00:48.145301+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109377409563196_29472759279047936"
+    ]
   },
   "e4b68a4899e3": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109410397563196",
-    "posted": "2026-12-08T12:00:44.132466+05:30"
+    "posted": "2026-12-08T12:00:44.132466+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109410397563196_2665990923880832"
+    ]
   },
   "453e2600a333": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109441831563196",
-    "posted": "2026-12-08T13:30:44.455638+05:30"
+    "posted": "2026-12-08T13:30:44.455638+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109441831563196_2235121920721990"
+    ]
   },
   "62b1abc81406": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109444189563196",
-    "posted": "2026-12-08T13:34:25.161845+05:30"
+    "posted": "2026-12-08T13:34:25.161845+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109444189563196_4531445157120831"
+    ]
   },
   "05315a8e65db": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109503601563196",
-    "posted": "2026-12-08T15:00:44.761669+05:30"
+    "posted": "2026-12-08T15:00:44.761669+05:30",
+    "commented": true,
+    "own_comments": [
+      "122109503601563196_1038693765955959"
+    ]
   },
   "1fd6e8764852": {
     "status": "posted",
     "fb_post_id": "1763998895094077",
     "posted": "2026-12-08T15:52:28.191419+05:30",
-    "format": "reel"
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1763998895094077_1459099169218607"
+    ]
   },
   "fbef9dc984fe": {
     "status": "expired",
@@ -251,7 +327,11 @@
     "status": "posted",
     "fb_post_id": "2286133415278927",
     "posted": "2026-12-08T17:00:56.229417+05:30",
-    "format": "reel"
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "2286133415278927_837455372796393"
+    ]
   },
   "f9a758b15c20": {
     "status": "posted",
@@ -260,7 +340,13 @@
     "posted": "2026-12-08T19:40:42.618074+05:30",
     "format": "reel",
     "ig_id": "17924084190533574",
-    "yt_id": "hzDVQ4lt8zw"
+    "yt_id": "hzDVQ4lt8zw",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2172318176715914_1467653628876958",
+      "17882269722566400"
+    ]
   },
   "54f91453cf2e": {
     "status": "posted",
@@ -269,14 +355,26 @@
     "posted": "2026-12-08T19:39:53.653047+05:30",
     "format": "reel",
     "ig_id": "17998094037099045",
-    "yt_id": "XLWNN71Cne0"
+    "yt_id": "XLWNN71Cne0",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1872210540866627_1170653932012505",
+      "18109364651202377"
+    ]
   },
   "497fd227b105": {
     "status": "posted",
     "fb_post_id": "1430398736830534_122109900747563196",
     "posted": "2026-12-09T08:00:51.924611+05:30",
     "format": "photo",
-    "ig_id": "17920417977470914"
+    "ig_id": "17920417977470914",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122109900747563196_2077859592931446",
+      "18654694945036789"
+    ]
   },
   "t97de48cd8db": {
     "status": "posted",
@@ -284,7 +382,13 @@
     "posted": "2026-12-09T09:22:59.436987+05:30",
     "format": "reel",
     "ig_id": "18135679282744438",
-    "yt_id": "Hcolc7Bxspw"
+    "yt_id": "Hcolc7Bxspw",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1830054378275066_1170922915656990",
+      "17937301062423781"
+    ]
   },
   "4855b35101b1": {
     "status": "posted",
@@ -292,7 +396,13 @@
     "posted": "2026-12-09T10:00:51.874229+05:30",
     "format": "reel",
     "ig_id": "17927458266221815",
-    "yt_id": "LOOsamfgvfQ"
+    "yt_id": "LOOsamfgvfQ",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2177335852992528_1539599201566941",
+      "18100079789445902"
+    ]
   },
   "5c5f355f22e3": {
     "status": "posted",
@@ -300,7 +410,13 @@
     "posted": "2026-12-09T12:00:47.689925+05:30",
     "format": "reel",
     "ig_id": "18130323721895308",
-    "yt_id": "7R8-3QUDBsk"
+    "yt_id": "7R8-3QUDBsk",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1832738987775994_1511381877593338",
+      "18122912846469994"
+    ]
   },
   "34b0bd3bd402": {
     "status": "posted",
@@ -308,7 +424,13 @@
     "posted": "2026-12-09T12:38:32.938847+05:30",
     "format": "reel",
     "ig_id": "17924867760464382",
-    "yt_id": "mmRjBibnFo4"
+    "yt_id": "mmRjBibnFo4",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2679482845837086_2094644007922245",
+      "18121442468000847"
+    ]
   },
   "a866b3235021": {
     "status": "posted",
@@ -316,7 +438,13 @@
     "posted": "2026-12-09T13:30:49.872073+05:30",
     "format": "reel",
     "ig_id": "18105004274555293",
-    "yt_id": "OQfVkwcwcyM"
+    "yt_id": "OQfVkwcwcyM",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1801239725344493_1473619657601616",
+      "18128314324903248"
+    ]
   },
   "tfb9ce87f2a1": {
     "status": "posted",
@@ -324,7 +452,13 @@
     "posted": "2026-12-09T15:00:48.584438+05:30",
     "format": "reel",
     "ig_id": "17899183998617074",
-    "yt_id": "KaRJMK8c58Q"
+    "yt_id": "KaRJMK8c58Q",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1388013666603210_2198955384045763",
+      "18087627554379796"
+    ]
   },
   "b59a9dafa342": {
     "status": "posted",
@@ -332,7 +466,13 @@
     "posted": "2026-12-09T16:09:28.573595+05:30",
     "format": "reel",
     "ig_id": "17896894422621810",
-    "yt_id": "h-v3lEoZLbI"
+    "yt_id": "h-v3lEoZLbI",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1841779023394798_1171680112391508",
+      "17995519889865332"
+    ]
   },
   "85a44bf9b9d7": {
     "status": "posted",
@@ -340,7 +480,13 @@
     "posted": "2026-12-09T17:00:49.130881+05:30",
     "format": "reel",
     "ig_id": "18135397213876458",
-    "yt_id": "ZHLLEXe5Ir0"
+    "yt_id": "ZHLLEXe5Ir0",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1034690626346956_2361091191347919",
+      "18136515616829305"
+    ]
   },
   "a5888892eb94": {
     "status": "posted",
@@ -348,6 +494,12 @@
     "posted": "2026-12-09T18:30:52.574627+05:30",
     "format": "reel",
     "ig_id": "18103630469437772",
-    "yt_error": "YouTube upload start failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reaso"
+    "yt_error": "YouTube upload start failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reaso",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1669346258008169_1176675944753783",
+      "18134789689865967"
+    ]
   }
 }
