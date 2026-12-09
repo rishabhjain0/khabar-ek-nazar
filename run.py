@@ -460,6 +460,9 @@ def cmd_post(a):
                            "पोस्ट नहीं हो सकती। कृपया वह ख़बर bot को दोबारा भेजें।")
         st["lost_told"] = sorted(told | lost)[-50:]
         store.save("state", st)
+    for lid in lost if not a.dry_run else ():
+        telegram.notify_posted(lid, "", "failed")   # clears its 🚀 so the bot stops showing it as "posting now"
+        now_ids.discard(lid)
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
     todo = list(urgent)
     if not urgent and not a.now_only:
