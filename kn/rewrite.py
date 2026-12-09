@@ -121,6 +121,10 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 11. compare — सिर्फ़ तब जब ख़बर में साफ़ "पहले vs अब" वाली दो संख्याएँ हों (दाम, रेट, रिकॉर्ड, सीटें); वरना {{}}।
    {{"before_label": "पहले/पिछला (कब)", "before": "83,797", "after_label": "अब (कब)", "after": "84,478",
      "change": "▲ 681 अंक", "unit": "किसकी संख्या (जैसे सेंसेक्स, ₹ प्रति 10 ग्राम)"}} — संख्याएँ तथ्यों से ही।
+13. broll — reel के पीछे चलने वाले stock वीडियो के लिए 2-4 ENGLISH शब्द, जो ख़बर का दृश्य दिखाएँ (जैसे "cyclone storm sea waves",
+   "stock market trading screen", "traffic jam highway", "hospital emergency ward", "gold jewellery shop", "farmer wheat field")।
+   सिर्फ़ जगह/चीज़ों का दृश्य — किसी ख़ास व्यक्ति का नाम नहीं। अगर ख़बर किसी व्यक्ति के बयान/मैच/फ़िल्म पर है और ऐसा
+   दृश्य बेमतलब होगा, तो ""।
 12. reel_lines — reel में बड़े अक्षरों में एक-एक कर दिखने वाली असली ख़बर: ठीक 3 पूरे, सरल वाक्य (list),
    हर वाक्य 7-13 शब्द और 75 अक्षर से कम। जो सिर्फ़ वीडियो देखे, उसे पूरी ख़बर समझ आ जाए:
    (1) ठीक-ठीक क्या हुआ — कौन, कहाँ, कब (2) सबसे अहम तथ्य: असली बयान/उद्धरण, संख्या या फ़ैसला
@@ -131,7 +135,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "compare": {{}}, "reel_lines": []}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "compare": {{}}, "reel_lines": [], "broll": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -322,7 +326,7 @@ def rewrite(item, tip=False) -> dict:
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "compare", "reel_lines"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "compare", "reel_lines", "broll"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]

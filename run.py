@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST)
@@ -130,32 +130,53 @@ def cmd_generate(a):
 def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
     img = folder / f"{item['id']}.jpg"
-    # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
-    bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
-                                  folder / f"{item['id']}_photo.jpg", remember=remember,
-                                  person=post.get("photo_person", ""))
+    used = []   # where every picture/clip came from + its licence (kept with the post)
+    # 0) a real photo of the event from today's government release (PIB, only when PIB_ENABLED=1)
+    bg, info = media.pib_photo(post["headline"], post.get("photo_search", ""), folder / f"{item['id']}_pib.jpg")
+    found = None
     if bg:
+        used.append(info)
+        post["_photo_credit"] = "फोटो: PIB"
+        bg_src = "PIB"
+    # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
+    else:
+        bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
+                                      folder / f"{item['id']}_photo.jpg", remember=remember,
+                                      person=post.get("photo_person", ""))
+    if bg and found:
         post["_photo_credit"] = commons.credit(found)
         post["_calls"] = post.get("_calls", 0) + 1
         bg_src = f"commons: {found['title'][5:60]}"
-    else:
+        used.append({"type": "photo", "source": "Wikimedia Commons", "url": found.get("page", ""),
+                     "credit": post["_photo_credit"], "license": found.get("license", "free licence (Commons)")})
+    elif not bg:
         bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
-    video = None
-    if reel and bg:
+    video, clip = None, None
+    # reels: moving stock footage of the scene — unless we have a real photo of the person / the event itself
+    real_photo = bg_src == "PIB" or (found and post.get("photo_person"))
+    if reel and post.get("broll") and media.stock_enabled() and not real_photo:
+        clip, info = media.stock_video(post["broll"], folder / f"{item['id']}_clip.mp4")
+        if clip:
+            used.append(info)
+            bg_src = f"{info['source']} video + {bg_src}"
+    if reel and (bg or clip):
         try:
             from kn import reel as reels
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
-                                      tall=render._is_tall(bg))
+                                      tall=render._is_tall(bg) if bg else False, video=clip,
+                                      representative=bool(clip))
         except Exception as e:   # no reel this time: it goes out as a photo post
             print(f"  reel failed, photo post instead: {e}")
-    if bg and found:
+    if clip:
+        clip.unlink(missing_ok=True)
+    if bg and (found or bg_src == "PIB"):
         bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
             "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
-            "gemini_calls": post.get("_calls", 0), "photo": bg_src,
+            "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
             **({"tip": item["tip"]} if item.get("tip") else {})}

@@ -56,6 +56,9 @@ body { background: #0b0b0b; color: #fff; position: relative; }
 #hook .knum { font-size: 190px; font-weight: 800; color: #ffd400; line-height: 1; margin-bottom: 10px; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
 #hook .htx { font-size: 100px; font-weight: 800; line-height: 1.16; color: #fff; text-shadow: 0 6px 30px rgba(0,0,0,.8); transform-origin: 0 50%; }
 #hook .hsub { margin-top: 26px; font-size: 44px; font-weight: 600; line-height: 1.3; color: #d6d6d6; border-left: 8px solid #ffd400; padding-left: 22px; }
+.repr { position: absolute; top: 205px; right: 50px; font-size: 26px; color: #fff; background: rgba(0,0,0,.55);
+        padding: 4px 16px 0; border-radius: 8px; z-index: 5; }
+body.cover > *:not(#hook):not(#prog) { visibility: hidden; }   /* nothing of the story peeks through the cover */
 .blur { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(30px) brightness(.5); }
 """
 
@@ -82,6 +85,9 @@ def _ffmpeg():
 
 
 def _photo(v, cls, extra=""):
+    if v.get("video"):   # moving footage is laid under the frames by ffmpeg: keep the photo box see-through
+        return (f'<div class="photo {cls}" id="phwrap" style="{extra};overflow:hidden;background:none">'
+                f'<div class="photo" id="img" style="inset:0;background:none"></div></div>')
     if not v["photo"]:
         return (f'<div class="photo {cls}" id="img" style="{extra};background: radial-gradient(circle at 50% 40%, '
                 f'{v["accent"]} 0, #0b0b0b 75%);display:flex;align-items:center;justify-content:center;font-size:340px">'
@@ -92,8 +98,9 @@ def _photo(v, cls, extra=""):
 
 
 def _brand(v):
+    rep = '<div class="repr">प्रतीकात्मक वीडियो</div>' if v.get("representative") else ""
     return (f'<div class="prog" id="prog"></div><div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
-            f'<div class="tag" id="tag"><span class="emoji">{v["emoji"]}</span> {v["label"]}</div>')
+            f'<div class="tag" id="tag"><span class="emoji">{v["emoji"]}</span> {v["label"]}</div>{rep}')
 
 
 def _head_html(v):
@@ -366,7 +373,8 @@ def hook_text(post):
 def _with_hook(v, css, body, js, number=False):
     """Frame 0 (also the thumbnail) = the photo in full colour on top; below it the hook in big white letters
     (the key number huge in yellow for 'bignum') and the headline for context. A zoom-punch, then the story."""
-    bg = (f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
+    bg = ('<div class="hbg" style="background:none"></div>' if v.get("video") else
+          f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
     num = f'<div class="knum">{html.escape(v["keynum"])}</div>' if number and v["keynum"] else ""
     sub = html.escape(v["headline"]) if v["hooktext"] != v["headline"] else ""
@@ -379,7 +387,7 @@ def _with_hook(v, css, body, js, number=False):
   while (box.scrollHeight > box.clientHeight + 2 && fs > 64) { fs -= 4; t.style.fontSize = fs + 'px'; } })();"""
     js += """
 const story = window.setT;
-window.setT = (t) => { story(Math.max(0, t - %(H)s));
+window.setT = (t) => { story(Math.max(0, t - %(H)s)); document.body.classList.toggle('cover', t < %(H)s - 0.25);
   const hk = $('hook'); hk.style.opacity = 1 - ease((t - (%(H)s - 0.25)) / 0.3); hk.style.display = t > %(H)s + 0.1 ? 'none' : 'block';
   hk.querySelector('.hbg').style.transform = `scale(${1.15 - 0.1 * clamp(t / %(H)s)})`;
   const p = ease(t / 0.3); const shake = (t > 0.3 && t < 0.6) ? 6 * Math.sin((t - 0.3) * 60) * (0.6 - t) / 0.3 : 0;
@@ -387,6 +395,30 @@ window.setT = (t) => { story(Math.max(0, t - %(H)s));
   prog(t); };""" % {"H": HOOK}
     return css, body, js
 
+
+
+VIDEO_CSS = """
+html, body { background: transparent !important; }
+#hook { background: transparent; }
+#img { filter: none !important; transform: none !important; }
+"""
+# where the footage shows, per layout: (cover height, story height); the rest of the frame is #0b0b0b
+VIDEO_BOX = {"story": 720, "bignum": 720, "cards": H, "classic": 1000, "ticker": 960, "cinematic": H, "marker": 860}
+COVER_BOX = 1160
+
+
+def _composite(frames_glob, video, style, out_args, track_args):
+    """Footage scaled into the layout's photo box (cover box for the first HOOK seconds), page frames on top."""
+    box = VIDEO_BOX.get(style, 720)
+    dim = ",eq=brightness=-0.42:saturation=0.8" if style == "cards" else ""   # cards: text sits on the footage
+    fc = (f"[0:v]fps={FPS},split[a][b];"
+          f"[a]scale={W}:{COVER_BOX}:force_original_aspect_ratio=increase,crop={W}:{COVER_BOX},setsar=1[cv];"
+          f"[b]scale={W}:{box}:force_original_aspect_ratio=increase,crop={W}:{box},setsar=1{dim}[sv];"
+          f"color=c=0x0b0b0b:s={W}x{H}:r={FPS}:d={SECONDS}[base];"
+          f"[base][sv]overlay=0:0[s1];[s1][cv]overlay=0:0:enable='lt(t,{HOOK + 0.05})'[s2];"
+          f"[s2][1:v]overlay=0:0:format=auto[v]")
+    return (["-stream_loop", "-1", "-i", str(video), "-framerate", str(FPS), "-i", frames_glob] + track_args[0]
+            + ["-filter_complex", fc + track_args[1], "-map", "[v]"] + track_args[2] + out_args)
 
 BUILDERS = {"story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
             "marker": marker, "compare": compare}
@@ -438,15 +470,21 @@ def music_tracks():
 
 
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
-                track: Path | None = None, tall=False, style: str | None = None) -> Path:
+                track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
+                representative: bool = False) -> Path:
+    """video = moving footage for the photo areas (frames are then drawn see-through and laid over it)."""
     from playwright.sync_api import sync_playwright
     style = style or random.Random(item["id"]).choice(styles_for(post))
+    if video and style == "compare":
+        style = "story"   # compare has no photo area
     v = _vars(item, post, photo, tall, date_text)
+    v["video"], v["representative"] = bool(video), bool(video and representative)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
     css, body, js = _with_hook(v, css, body, js, number=(style == "bignum"))
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
+            f"{VIDEO_CSS if video else ''}"
             f"</style></head><body>{body}<script>const D = {json.dumps(data, ensure_ascii=False)};"
             f"const C = {json.dumps(v['compare'], ensure_ascii=False)};{COMMON_JS}{js}\nwindow.setT(0);</script></body></html>")
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -464,18 +502,30 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
             pg.on("pageerror", lambda e: errors.append(str(e)))
             pg.goto(page_file.as_uri())
             pg.evaluate("document.fonts.ready")
+            ext = "png" if video else "jpg"   # png keeps the see-through photo box for the footage
             for i in range(int(SECONDS * FPS)):
                 pg.evaluate(f"window.setT({i / FPS})")
-                pg.screenshot(path=str(tmp / f"f{i:04d}.jpg"), type="jpeg", quality=88)
+                if video:
+                    pg.screenshot(path=str(tmp / f"f{i:04d}.png"), type="png", omit_background=True)
+                else:
+                    pg.screenshot(path=str(tmp / f"f{i:04d}.jpg"), type="jpeg", quality=88)
             browser.close()
             if errors:
                 raise RuntimeError(f"reel page error ({style}): {errors[0]}")
-        cmd = [_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")]
-        if track:
-            cmd += ["-i", str(track), "-filter_complex",
-                    f"[1:a]atrim=0:{SECONDS},afade=t=in:d=0.3,afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.8[a]",
-                    "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
-        cmd += ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
-                "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
+        out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
+                    "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
+        if video:
+            ai = 2   # inputs: 0 footage, 1 frames, 2 music
+            audio = ([["-i", str(track)], f";[{ai}:a]atrim=0:{SECONDS},afade=t=in:d=0.3,"
+                      f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.8[a]", ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]]
+                     if track else [[], "", ["-an"]])
+            cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(str(tmp / "f%04d.png"), video, style, out_args, audio)
+        else:
+            cmd = [_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")]
+            if track:
+                cmd += ["-i", str(track), "-filter_complex",
+                        f"[1:a]atrim=0:{SECONDS},afade=t=in:d=0.3,afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.8[a]",
+                        "-map", "0:v", "-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
+            cmd += out_args
         subprocess.run(cmd, check=True)
     return out_path
