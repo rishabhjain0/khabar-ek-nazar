@@ -37,6 +37,16 @@ def post_photo(image_path, caption) -> str:
 last_photo_id = None
 
 
+def post_photo_unpublished(image_path) -> str:
+    """Upload a photo that is NOT shown on the Page (used to give Instagram a public image url). Returns its id."""
+    with open(image_path, "rb") as f:
+        r = requests.post(f"{_base()}{FB_PAGE_ID}/photos", files={"source": f}, timeout=120,
+                          data={"published": "false", "access_token": FB_PAGE_TOKEN})
+    if r.status_code != 200:
+        raise RuntimeError(f"Facebook photo upload failed ({r.status_code}): {r.text[:300]}")
+    return r.json()["id"]
+
+
 def photo_url(photo_id) -> str:
     """Public CDN url of the largest size of a photo we posted (Instagram downloads it from here)."""
     r = requests.get(f"{_base()}{photo_id}", params={"fields": "images", "access_token": FB_PAGE_TOKEN}, timeout=30)

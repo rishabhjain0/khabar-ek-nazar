@@ -137,6 +137,11 @@ REPLY_GAP_SECONDS = 4
 YT_SLOTS_IST = ["10:00", "13:30", "17:00", "19:30", "21:30"]
 YT_DAILY_LIMIT = 5
 YT_MIN_GAP_HOURS = 2
+# Stories (Facebook + Instagram, kn/stories.py): the best-ranked post of the last 12 hours that isn't a Story yet is
+# shared again as a 24-hour Story at these slots (photo posts on a 9:16 blurred canvas; reels as they are).
+STORY_SLOTS_IST = ["10:00", "13:30", "18:30", "21:30"]
+STORY_DAILY_LIMIT = 4
+STORY_MIN_GAP_HOURS = 2
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
 # (that slot posts the question instead of news, so the day stays at max 10 posts)
 QUIZ_SLOT_IST = "20:30"

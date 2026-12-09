@@ -19,10 +19,11 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS)
+                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
+                       STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -440,6 +441,10 @@ def cmd_post(a):
             _youtube_turn(store.now_ist(), a.dry_run)
         except Exception as e:
             print(f"YouTube turn failed: {e}")
+        try:
+            _story_turn(store.now_ist(), a.dry_run)
+        except Exception as e:
+            print(f"Story turn failed: {e}")
 
 
 def _youtube_turn(now, dry_run=False):
@@ -475,6 +480,70 @@ def _youtube_turn(now, dry_run=False):
         yt = store.load("posts_log", {}).get(best["id"], {}).get("yt_id", "")
         telegram.send_text(f"▶️ YouTube Short ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
                            f"https://youtube.com/shorts/{yt}", silent=True)
+
+
+def _story_turn(now, dry_run=False):
+    """At a Story slot: share the best-ranked post (photo or reel) of the last 12 hours as a Facebook + Instagram
+    Story. At most STORY_DAILY_LIMIT a day, STORY_MIN_GAP_HOURS apart."""
+    if not facebook.enabled():
+        return
+    cur = now.hour * 60 + now.minute
+    if not any(-15 <= cur - (int(s[:2]) * 60 + int(s[3:])) <= 50 for s in STORY_SLOTS_IST):
+        return
+    log = store.load("posts_log", {})
+    today = now.strftime("%Y-%m-%d")
+    done = [v["story_at"] for v in log.values() if v.get("story_at")]
+    if sum(1 for d in done if d.startswith(today)) >= STORY_DAILY_LIMIT:
+        print(f"Stories: {STORY_DAILY_LIMIT} already today")
+        return
+    last = max(done, default="")
+    if last and (now - datetime.fromisoformat(last)).total_seconds() < STORY_MIN_GAP_HOURS * 3600:
+        print("Stories: last Story was less than", STORY_MIN_GAP_HOURS, "hours ago")
+        return
+    cands = [e for e in store.queue() if e.get("status") == "posted" and e.get("posted")
+             and not log.get(e["id"], {}).get("story_at")
+             and (now - datetime.fromisoformat(e["posted"])).total_seconds() < 12 * 3600]
+    if not cands:
+        print("Stories: nothing new to share")
+        return
+    best = max(cands, key=lambda e: (e.get("rank") or 5, e["posted"]))
+    print(f"Story pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
+    reel = best.get("format") == "reel"
+    if reel:
+        path = _media(best, "video")
+    else:
+        src = _media(best, "image")
+        path = stories.story_image(src, Path(src).with_name(Path(src).stem + "_story.jpg"))
+    if dry_run:
+        print(f"[dry-run] story file: {path}")
+        return
+    fb = ig = None
+    photo_id = None
+    try:
+        if reel:
+            fb = stories.fb_video_story(path)
+        else:
+            fb, photo_id = stories.fb_photo_story(path)
+        print(f"  FB story: {fb}")
+    except Exception as e:
+        print(f"  FB story failed: {e}")
+        fb = False
+    if instagram.enabled():
+        try:
+            if reel:
+                ig = stories.ig_video_story(path)
+            else:
+                if not photo_id:   # Instagram fetches the image from a public url: use a hidden Facebook copy
+                    photo_id = facebook.post_photo_unpublished(path)
+                ig = stories.ig_photo_story(facebook.photo_url(photo_id))
+            print(f"  IG story: {ig}")
+        except Exception as e:
+            print(f"  IG story failed: {e}")
+            ig = False
+    if fb or ig:
+        store.log_post(best["id"], story_at=now.isoformat(), story_fb=fb or "", story_ig=ig or "")
+    telegram.send_text(f"📲 Story ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
+                       f"FB {'✓' if fb else '✗'}" + ("" if ig is None else f"  IG {'✓' if ig else '✗'}"), silent=True)
 
 
 def _post_slot(a):
