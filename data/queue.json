@@ -1656,5 +1656,39 @@
     "posted": "2026-12-09T17:00:49.130881+05:30",
     "ig_id": "18135397213876458",
     "yt_id": "ZHLLEXe5Ir0"
+  },
+  {
+    "id": "c4794f0c2e41",
+    "status": "pending",
+    "created": "2026-12-09T18:33:24.798393+05:30",
+    "image": "output/2026-12-09_1833/c4794f0c2e41.jpg",
+    "caption": "📋 पीएम किसान योजना की 25वीं किस्त से पहले नए किसानों को झटका?\n📍 भारत\n\nपीएम किसान योजना (PM Kisan Yojana) की आगामी 25वीं किस्त जारी होने से पहले किसानों के लिए जरूरी अपडेट सामने आया है। मीडिया रिपोर्ट्स के मुताबिक ई-केवाईसी और भूलेख सत्यापन न कराने वाले नए या मौजूदा किसानों को पैसों के रुकने का झटका लग सकता है। जिन किसानों के दस्तावेजों में कमियां हैं, उन्हें 2-2 हजार रुपये की अगली किस्त मिलने में परेशानी आ सकती है। साधारण किसान परिवारों को समय पर वित्तीय सहायता सुनिश्चित करने के लिए अपने दस्तावेज, बैंक खाता आधार सीडिंग और ई-केवाईसी समय पर पूरी कर लेनी चाहिए ताकि अगली किस्त रुक न सके। आधिकारिक घोषणा के अनुसार अभी किस्त जारी होने की तिथि का इंतजार है। क्या आपने अपनी ई-केवाईसी पूरी कर ली है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PMKisan #पीएमकिसानयोजना #Kisan #किसान #SarkariYojana #सरकारीयोजना #HindiNews #India #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSWxQQ1I0a1RfR1pjSGdieGlpaFBGTEZ5Yk03SXktcXViOFdNcUkwMGliV3hNM0VlSm5MS2ZMUmxqR0RlUDZSRjRGekxubEVEUE1vZFlwdVJBcXBBWUdHVDRUbzhRcno4My1VMUxpWUhQekJBWm1pV2RGRVpQcU1iNEhxYi1NNEhjSk5YOGJBLWZBVkRjNTBVTmJ5QWNBLWdqcW9XbDhrMmZFeXVZZ2g0TThVellpX1l2WVZ3TF9jekVQeFZjZjJIbXk1SGVManIxUFlzN0tNMGg5dw?oc=5",
+    "category": "yojana",
+    "headline": "पीएम किसान योजना की 25वीं किस्त से पहले नए किसानों को झटका?",
+    "score": 15,
+    "gemini_calls": 2,
+    "photo": "Pixabay video + farming_agriculture",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-17285/",
+        "credit": "ulleo",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 जिन किसानों के दस्तावेजों में कमियां हैं, उन्हें अगली किस्त मिलने में परेशानी आ सकती है। क्या आपके दस्तावेजों में सभी औपचारिकताएं पूरी हैं?",
+    "format": "reel",
+    "video": "output/2026-12-09_1833/c4794f0c2e41.mp4",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-07) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.005172,
+    "tg_file": "BAACAgUAAxkDAAIBVmsZUdyvMud_Nk1PDzQfieiZFy6zAAI0KAACjxfIVDOv1e71VCMDPQQ",
+    "tg_msg": 342
   }
 ]
