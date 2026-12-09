@@ -341,5 +341,13 @@
     "format": "reel",
     "ig_id": "18135397213876458",
     "yt_id": "ZHLLEXe5Ir0"
+  },
+  "a5888892eb94": {
+    "status": "posted",
+    "fb_post_id": "1669346258008169",
+    "posted": "2026-12-09T18:30:52.574627+05:30",
+    "format": "reel",
+    "ig_id": "18103630469437772",
+    "yt_error": "YouTube upload start failed (400): {\n  \"error\": {\n    \"code\": 400,\n    \"message\": \"The user has exceeded the number of videos they may upload.\",\n    \"errors\": [\n      {\n        \"message\": \"The user has exceeded the number of videos they may upload.\",\n        \"domain\": \"youtube.video\",\n        \"reaso"
   }
 }
