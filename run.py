@@ -431,6 +431,14 @@ def cmd_post(a):
     if stale:
         print(f"{len(stale)} stale approved item(s) expired")   # their preview buttons now say ⌛
 
+    lost = now_ids - {e["id"] for e in q}   # 🚀 on a preview that was never saved (e.g. a crashed run)
+    st = store.load("state", {})
+    told = set(st.get("lost_told", []))
+    if lost - told and not a.dry_run:
+        telegram.send_text("⚠️ जिस preview पर 🚀 दबाया, वह सेव नहीं हुई थी (उस run में गड़बड़ी हुई थी) — "
+                           "पोस्ट नहीं हो सकती। कृपया वह ख़बर bot को दोबारा भेजें।")
+        st["lost_told"] = sorted(told | lost)[-50:]
+        store.save("state", st)
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
     todo = list(urgent)
     if not urgent and not a.now_only:
