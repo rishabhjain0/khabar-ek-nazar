@@ -63,3 +63,9 @@ def post_reel(video_path, caption) -> str:
     if r.status_code != 200 or not r.json().get("success"):
         raise RuntimeError(f"Instagram reel upload failed: {r.text[:200]}")
     return _publish(c["id"])
+
+
+def comment(media_id, text) -> str:
+    """Our account comments on its own post (needs instagram_manage_comments)."""
+    return _ok(requests.post(G + f"{media_id}/comments", data={"message": text[:2200], "access_token": FB_PAGE_TOKEN},
+                             timeout=60))["id"]

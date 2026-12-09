@@ -132,6 +132,11 @@ BLOCKED_KEYWORDS = [
 # Facebook: at most 10 posts a day, the BEST approved one at each slot (news batches still every hour, 06:30-21:30)
 POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"]
 DAILY_POST_LIMIT = 10
+# Comment replies (kn/comments.py): after each post run, one Gemini call answers all new comments on posts from
+# the last few days, each reply ending with a follow invite. Spaced out so it never looks like a spam burst.
+REPLY_WINDOW_DAYS = 3
+MAX_REPLIES_PER_RUN = 25
+REPLY_GAP_SECONDS = 4
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
 # (that slot posts the question instead of news, so the day stays at max 10 posts)
 QUIZ_SLOT_IST = "20:30"

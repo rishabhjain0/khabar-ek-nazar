@@ -50,7 +50,7 @@ jobs:
         run: |
           if [ "${{ inputs.mode }}" = "summary" ]; then python run.py summary
           elif [ "${{ inputs.mode }}" = "now" ]; then python run.py post --now-only
-          else python run.py post; fi
+          else python run.py post; python run.py replies || echo "replies failed (posts are fine)"; fi
       - name: Save queue
         if: always()
         run: |

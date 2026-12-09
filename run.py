@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST)
@@ -603,11 +603,21 @@ def _publish(entry, now, dry_run):
         yt = _post_youtube(entry) if entry.get("format") == "reel" else None   # reels also as YouTube Shorts
         telegram.notify_posted(entry["id"], entry["headline"])
         if entry.get("first_comment"):
+            own = []
             try:   # a failed comment never undoes the post
-                facebook.comment(post_id, entry["first_comment"])
+                own.append(facebook.comment(post_id, entry["first_comment"]))
                 store.log_post(entry["id"], commented=True)
             except Exception as e:
                 print(f"  first comment failed: {e}")
+            ig_id = store.load("posts_log", {}).get(entry["id"], {}).get("ig_id")
+            if ig and ig_id:
+                try:
+                    own.append(instagram.comment(ig_id, entry["first_comment"]))
+                    store.log_post(entry["id"], ig_commented=True)
+                except Exception as e:
+                    print(f"  Instagram first comment failed: {e}")
+            if own:   # so the reply job never answers our own comment
+                store.log_post(entry["id"], own_comments=own)
         telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗")
                                     + ("" if yt is None else " YT ✓" if yt else " YT ✗"), links=_yt_links(entry))
         print(f"Posted: {entry['headline']}  -> {post_id}")
@@ -618,6 +628,11 @@ def _publish(entry, now, dry_run):
         print(f"FAILED: {e}")
         telegram.send_text(f"⚠️ Facebook post failed: {entry['headline']}\n{str(e)[:300]}\n"
                            "ऊपर preview पर दोबारा ✅ दबाकर फिर कोशिश करें।")
+
+
+def cmd_replies(a):
+    done, skipped = comments.run(store.now_ist(), dry_run=a.dry_run)
+    print(f"Replies: {done} sent, {skipped} skipped")
 
 
 def cmd_status(_):
@@ -734,12 +749,14 @@ def main():
     sm = sub.add_parser("summary")
     sm.add_argument("--dry-run", action="store_true")
     sub.add_parser("tips")
+    rp = sub.add_parser("replies")
+    rp.add_argument("--dry-run", action="store_true")
     sub.add_parser("status")
     sub.add_parser("check")
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
      "status": cmd_status, "check": cmd_check, "quiz": cmd_quiz,
-     "digest": cmd_digest, "summary": cmd_summary}[a.cmd](a)
+     "digest": cmd_digest, "summary": cmd_summary, "replies": cmd_replies}[a.cmd](a)
 
 
 if __name__ == "__main__":

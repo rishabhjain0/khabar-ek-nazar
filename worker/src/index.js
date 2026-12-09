@@ -303,6 +303,7 @@ const PRICE_IN = 0.30 / 1e6, PRICE_OUT = 2.50 / 1e6, SEARCH_FREE = 5000, SEARCH_
 const KIND_LABEL = {
   research: "🔎 ख़बर की जाँच (Google search)", write: "✍️ पोस्ट लिखना", photo_check: "🖼️ फोटो चुनना",
   tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", quiz: "❓ आज का सवाल", bot: "💬 bot के जवाब",
+  reply: "🗨️ कमेंट के जवाब",
 };
 const inr = (usd) => `₹${(usd * USD_INR).toFixed(usd * USD_INR < 10 ? 2 : 0)}`;
 
