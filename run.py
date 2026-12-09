@@ -314,7 +314,7 @@ def _make_pick(req, q, tpl, folder, now) -> bool:
         telegram.send_text(f"ℹ️ यह ख़बर पहले से बन चुकी है: {item['title'][:80]}")
         return False
     usage.start_item()
-    post = rewrite.rewrite(item)
+    post = rewrite.rewrite(item, picked=True)
     if post.get("sensitive"):
         usage.count("skipped", usd=usage.item_cost())
         telegram.send_text(f"❌ यह ख़बर नहीं बन पाई: {item['title'][:90]}\n"

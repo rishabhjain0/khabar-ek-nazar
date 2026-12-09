@@ -280,9 +280,12 @@ def _fallback(item):
     }
 
 
-def rewrite(item, tip=False) -> dict:
+def rewrite(item, tip=False, picked=False) -> dict:
     """tip=True: news you sent to the bot. Never skipped — instead flagged with a verification
-    verdict (shown only to you in Telegram) and written cautiously if not confirmed."""
+    verdict (shown only to you in Telegram) and written cautiously if not confirmed.
+    picked=True: you chose it from the list — an "old news" verdict becomes a warning on the preview, not a
+    refusal (Gemini's first-reported date is not reliable; you decide with ✅/❌)."""
+    old_flag = None
     if not GEMINI_API_KEY:
         return _fallback(item)
 
@@ -301,7 +304,10 @@ def rewrite(item, tip=False) -> dict:
         evergreen = item.get("category") == "inspiring"   # success stories are features, not breaking events
         if not evergreen and (not facts.get("is_new", True) or (age is not None and age > MAX_EVENT_AGE_DAYS)):
             when = f"first reported {facts.get('first_reported')}" if age is not None else "repeat of older news"
-            return {"sensitive": True, "_reason": f"old news ({when})", "_calls": 1}
+            if not picked:
+                return {"sensitive": True, "_reason": f"old news ({when})", "_calls": 1}
+            old_flag = (f"🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार {facts.get('first_reported') or 'पहले'}) — "
+                        f"यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें")
         if not facts.get("found", True) and facts.get("confidence") == "low":
             return {"sensitive": True, "_reason": "story could not be verified", "_calls": 1}
     if not item.get("source"):
@@ -337,6 +343,8 @@ def rewrite(item, tip=False) -> dict:
     post.update(sensitive=False, _facts=facts, _problems=problems, _calls=calls)
     if facts.get("politics") and not tip:
         post["_flags"] = ["🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"]
+    if old_flag:
+        post["_flags"] = post.get("_flags", []) + [old_flag]
     if tip:
         flags = [f"{VERDICT_LABEL[verdict]}: {facts.get('verdict_reason', '')}".strip(": ")]
         age = news_age_days(facts)
