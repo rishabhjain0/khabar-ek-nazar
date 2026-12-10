@@ -1969,5 +1969,40 @@
     "cost_usd": 0.016047,
     "tg_file": "BAACAgUAAxkDAAIBb2saHkZWEwZ1ctBLdaJI0HEd7a1vAALCKgACsDTRVJTlaq_17npEPQQ",
     "tg_msg": 367
+  },
+  {
+    "id": "1047fac6e5f9",
+    "status": "pending",
+    "created": "2026-12-10T09:56:55.061346+05:30",
+    "image": "output/2026-12-10_0956/1047fac6e5f9.jpg",
+    "caption": "🏏 IPL 2027 मिनी ऑक्शन 16 दिसंबर को गोवा में\n📍 गोवा, भारत\n\nआईपीएल 2027 (IPL 2027) के आगामी मिनी ऑक्शन को लेकर चर्चाएं तेज हो गई हैं, जिसमें 16 दिसंबर को गोवा में कुल 282 खिलाड़ियों की नीलामी होगी। इस ऑक्शन के जरिए विभिन्न फ्रेंचाइजी द्वारा कुल 66 स्लॉट भरे जाने हैं। घरेलू क्रिकेट और हालिया सैयद मुश्ताक अली ट्रॉफी में बेहतरीन प्रदर्शन करने वाले अनकैप्ड खिलाड़ियों पर सभी की निगाहें टिकी रहेंगी। क्रिकेट प्रेमियों और आम परिवारों के लिए यह देखना दिलचस्प होगा कि कैसे घरेलू स्तर के युवा खिलाड़ी अपनी मेहनत के दम पर इस बड़े मंच पर चमकते हैं। 16 दिसंबर 2026 को होने वाले आईपीएल 2027 ऑक्शन पर सबकी नजरें टिकी हैं। आपकी इस पर क्या राय है?\n\nस्रोत: Olympic Channel\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IPL2027 #आईपीएल #Cricket #क्रिकेट #IPL #TeamIndia #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10blJfdWZNenVaMFVSdjE2eXJEYjlKNGJ3YTh2ZTlmRHpjOFlzLVBJcDZEZzZ4ODVJdGVYWkZpejh3aDhUWEd6VUg3aHA1cnM3ckVBTTdEQ2c0Zm0waXlyQnFuRWQ5aHZMY05IX0VGTF91bFdQ?oc=5",
+    "category": "sports",
+    "headline": "IPL 2027 मिनी ऑक्शन 16 दिसंबर को गोवा में",
+    "score": 16,
+    "rank": 6,
+    "rank_why": "आईपीएल ऑक्शन और अनकैप्ड खिलाड़ियों की चर्चा से क्रिकेट फैंस जुड़ेंगे।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-10827/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस नीलामी में बड़ी संख्या में अनकैप्ड खिलाड़ी शामिल हैं जिन पर भारी भरकम बोली लग सकती है।",
+    "format": "reel",
+    "video": "output/2026-12-10_0956/1047fac6e5f9.mp4",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-03) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.006497,
+    "tg_file": "BAACAgUAAxkDAAIBcWsaKkbc0XJVudW8x4EflyFfHMoRAALcKgACsDTRVOhkzJMZ0YNePQQ",
+    "tg_msg": 369
   }
 ]
