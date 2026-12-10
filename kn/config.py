@@ -127,6 +127,18 @@ BLOCKED_KEYWORDS = [
 # Facebook: at most 10 posts a day, the BEST approved one at each slot (news batches still every hour, 06:30-21:30)
 POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"]
 DAILY_POST_LIMIT = 10
+# 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
+# BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
+# APPROVED BY ITSELF (owner's decision 2026-12-10) and posted at the very next slot, before everything else.
+# ❌ on its preview still stops it. A story whose fact check finds a problem waits for ✅ instead.
+BREAKING_MIN_SCORE = 19
+BREAKING_MAX_AGE_H = 3
+BREAKING_DAILY_LIMIT = 4
+BREAKING_PER_RUN = 2
+# ⭐ untapped 🔥 stories with at least CARRY_MIN_SCORE stay in the hourly list for CARRY_HOURS (max CARRY_MAX per list)
+CARRY_MIN_SCORE = 16
+CARRY_HOURS = 3
+CARRY_MAX = 2
 # Comment replies (kn/comments.py): after each post run, one Gemini call answers all new comments on posts from
 # the last few days, each reply ending with a follow invite. Spaced out so it never looks like a spam burst.
 REPLY_WINDOW_DAYS = 3

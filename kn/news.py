@@ -76,7 +76,7 @@ def _top_story_tokens() -> list[set]:
 
 
 def _freshness(age: float) -> int:
-    return 5 if age <= 3 else 3 if age <= 6 else 1 if age <= 12 else 0
+    return 5 if age <= 3 else 3 if age <= 6 else 0 if age <= 12 else -5   # a day-old story drops well down
 
 
 def fetch_all(verbose=False):

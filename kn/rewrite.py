@@ -44,6 +44,9 @@ SENSITIVE: yes / no  (ONLY these: religion/caste/community clash or hate, riots,
   allegations, crime, accidents, deaths, court cases, official army/defence news, India-Pakistan cricket)
 POLITICS: yes / no  (about parties, politicians, elections, government vs opposition)
 CRIME: yes / no  (crime, police case, accident, death, court case)
+BREAKING: yes / no  (yes ONLY for a big, real event that happened in the last few hours: major accident or disaster, a
+  famous person hurt/arrested/dead, a big government/RBI/court decision, a big price/rate change, a major result or
+  record. NO for gossip, opinions, reactions, previews, trailers, live-score updates, explainers, features)
 CONFIDENCE: high / medium / low
 VERDICT: confirmed (reliable reports confirm it) / plausible (no reliable report found, nothing contradicts it) / unlikely (reports contradict it, it is old news, or it looks fake/edited)
 VERDICT_REASON: one short Hindi sentence
@@ -246,7 +249,7 @@ def _parse_report(text: str) -> dict:
         "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
         "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
-        "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "crime": yes("CRIME"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
+        "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "crime": yes("CRIME"), "breaking": yes("BREAKING"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
         "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),
     }

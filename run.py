@@ -23,7 +23,9 @@ from kn import store, news, rewrite, render, telegram, facebook, photos, tips, c
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
-                       STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS)
+                       STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
+                       BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
+                       CARRY_MAX)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -388,8 +390,11 @@ def cmd_digest(a):
     No Gemini here — Gemini only works on the stories you pick. Also makes the day's 'आज का सवाल'."""
     now = store.now_ist()
     items = news.fetch_all()
-    batch = news.pick_batch(items, a.count)
-    print(f"{len(items)} usable stories; offering {len(batch)}")
+    breaking = _breaking(now, items, a.dry_run)       # 🚨 made and posted without waiting for a tap
+    carried = _carry_over(now)                        # ⭐ untapped 🔥 stories stay a few hours
+    batch = carried + news.pick_batch(items, max(0, a.count - len(carried)))
+    carried_ids = {c["id"] for c in carried}
+    print(f"{len(items)} usable stories; breaking {len(breaking)}; offering {len(batch)} ({len(carried)} carried over)")
     free = _free_room(now)
     lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}  ·  {_capacity_line(now)}".rstrip(" ·"), ""]
     reel_row, post_row = [], []
@@ -397,10 +402,13 @@ def cmd_digest(a):
         _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
         hot = " 🔥" if it.get("trending") else ""
         title = it["title"] if len(it["title"]) <= 95 else it["title"][:92].rsplit(" ", 1)[0] + "…"
-        lines += [f"{n}. {emoji} {title}{hot}", f"     {it['source']} · {it['age_h']:g} घं.", ""]
+        since = f" · ⏳ {it['offered'][11:16]} से सूची में" if it["id"] in carried_ids else ""
+        lines += [f"{n}. {emoji} {title}{hot}", f"     {it['source']} · {it['age_h']:g} घं.{since}", ""]
         reel_row.append({"text": f"🎬{n}", "callback_data": f"k:r:{it['id']}"})
         post_row.append({"text": f"🖼{n}", "callback_data": f"k:p:{it['id']}"})
-    lines.append("🎬 = reel · 🖼 = photo post  (बाक़ी अगली सूची के साथ हट जाएँगी)")
+    lines.append("🎬 = reel · 🖼 = photo post  (🔥 बड़ी ख़बरें 3 घंटे तक सूची में रहती हैं)")
+    if breaking:
+        lines.insert(1, "🚨 ब्रेकिंग अपने-आप बनी, अगले स्लॉट पर जाएगी: " + " | ".join(e["headline"] for e in breaking))
     text = "\n".join(lines).strip()
     if a.dry_run:
         print(text)
@@ -419,7 +427,8 @@ def cmd_digest(a):
     cut = (now - timedelta(days=7)).isoformat()
     offered = {k: v for k, v in offered.items() if v.get("offered", "") >= cut}
     for it in batch:
-        offered[it["id"]] = {**it, "offered": now.isoformat()}
+        if it["id"] not in carried_ids:              # carried ones keep their first time (they leave after CARRY_HOURS)
+            offered[it["id"]] = {**it, "offered": now.isoformat()}
     store.save("offered", offered)
     news.mark_seen([i["id"] for i in batch])          # never offered twice
     news.remember_titles([i["title"] for i in batch])  # nor another publisher's copy of it
@@ -435,6 +444,90 @@ def cmd_digest(a):
     usage.save()
     telegram.refresh_dashboard()
     _cleanup()
+
+
+def _next_slot(now):
+    cur = now.hour * 60 + now.minute
+    for s in POST_SLOTS_IST:
+        if int(s[:2]) * 60 + int(s[3:]) > cur + 5:
+            return s
+    return "कल " + POST_SLOTS_IST[0]
+
+
+def _breaking(now, items, dry_run=False):
+    """🚨 Breaking news doesn't wait for anyone to tap it in the list: a 🔥 Top-stories story, at most
+    BREAKING_MAX_AGE_H old, trending score >= BREAKING_MIN_SCORE is written, made into a voiced reel, approved by the
+    bot itself and posted at the next slot (first in line). ❌ on its preview stops it. If the fact check finds a
+    problem, it waits for ✅ like any other preview. At most BREAKING_DAILY_LIMIT a day."""
+    q = store.queue()
+    today = now.strftime("%Y-%m-%d")
+    done = sum(1 for e in q if e.get("breaking") and e.get("created", "").startswith(today))
+    room = min(BREAKING_PER_RUN, BREAKING_DAILY_LIMIT - done)
+    have = {e["id"] for e in q} | set(store.load("posts_log", {}))
+    cands = [i for i in news.pick_batch(items, 12) if i.get("trending") and i["age_h"] <= BREAKING_MAX_AGE_H
+             and i["score"] >= BREAKING_MIN_SCORE and i["id"] not in have]
+    for i in cands:
+        print(f"  🚨 breaking candidate (score {i['score']}, {i['age_h']}h): {i['title'][:70]}")
+    if dry_run or room <= 0 or not cands:
+        if cands and room <= 0:
+            print(f"  breaking limit reached ({done}/{BREAKING_DAILY_LIMIT} today)")
+        return []
+    folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+    state = store.load("state", {})
+    tpl = state.get("next_template", 0)
+    slot = _next_slot(now)
+    made = []
+    for item in cands:
+        if len(made) >= room:
+            break
+        usage.start_item()
+        news.mark_seen([item["id"]])
+        try:
+            post = rewrite.rewrite(item)
+        except Exception as e:
+            print(f"  breaking: rewrite failed ({e})")
+            continue
+        if post.get("sensitive"):
+            usage.count("skipped", usd=usage.item_cost())
+            print(f"  breaking skipped ({post.get('_reason', 'sensitive')}): {item['title'][:60]}")
+            continue
+        entry = _build(item, post, tpl, folder, now, reel=True)
+        tpl += 1
+        entry["cost_usd"] = usage.item_cost()
+        usage.count("previews", usd=entry["cost_usd"])
+        flags = list(post.get("_flags") or [])
+        if not (post.get("_facts") or {}).get("breaking"):   # trending, but not real breaking news (gossip, reactions…)
+            flags.insert(0, "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी")
+        elif entry["warnings"]:
+            flags.insert(0, "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी")
+        else:
+            entry.update(status="approved", breaking=True, auto=True)
+            flags.insert(0, f"🚨 BREAKING — अपने-आप {slot} बजे पोस्ट होगी (रोकना हो तो ❌)")
+        entry["flags"] = flags
+        entry["tg_msg"] = telegram.send_preview(entry)
+        telegram.notify_queued(entry)
+        q.append(entry)
+        store.save_queue(q)
+        news.remember_titles([item["title"]])
+        made.append(entry)
+        print(f"  🚨 breaking made ({entry.get('format', 'photo')}, {entry['status']}): {entry['headline']}")
+    state["next_template"] = tpl
+    store.save("state", state)
+    usage.save()
+    return made
+
+
+def _carry_over(now):
+    """⭐ 🔥 stories from the last CARRY_HOURS that nobody tapped: offered again (a missed tap isn't a 'no')."""
+    have = {e["id"] for e in store.queue()} | set(store.load("posts_log", {}))
+    out = []
+    for it in store.load("offered", {}).values():
+        hrs = (now - datetime.fromisoformat(it["offered"])).total_seconds() / 3600
+        if (it.get("trending") and it.get("score", 0) >= CARRY_MIN_SCORE and 0.5 <= hrs <= CARRY_HOURS
+                and it["id"] not in have and it.get("age_h", 0) + hrs <= 8):
+            out.append(it)
+    out.sort(key=lambda it: it.get("score", 0), reverse=True)
+    return out[:CARRY_MAX]
 
 
 def best_rank(entry, now):
@@ -617,7 +710,12 @@ def _post_slot(a):
         now_ids.discard(lid)
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
     todo = list(urgent)
-    if not urgent and not a.now_only:
+    brk = sorted((e for e in approved if e.get("breaking") and e not in stale and e["id"] not in now_ids),
+                 key=lambda e: e["created"])
+    if not urgent and not a.now_only and brk:
+        todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (also past the daily limit)
+        print(f"🚨 breaking first: {brk[0]['headline']}")
+    elif not urgent and not a.now_only:
         today = now.strftime("%Y-%m-%d")
         done_today = sum(1 for v in store.load("posts_log", {}).values()
                          if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
