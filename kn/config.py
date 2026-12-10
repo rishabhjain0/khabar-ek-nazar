@@ -158,7 +158,7 @@ STORY_MIN_GAP_HOURS = 2
 # in one fixed female voice, with the mood set per story. The reel is as long as the voice. KN_VOICE=0 turns it off.
 VOICE_ON = os.environ.get("KN_VOICE", "1") != "0"
 VOICE_NAME = "Kore"
-VOICE_MALE = "Charon"   # male anchor for these categories and for crime/accident stories; Kore for everything else
+VOICE_MALE = ""   # owner 2026-12-10: female voice (Kore) only. Set to "Charon" to bring back the male anchor
 VOICE_MALE_CATEGORIES = {"politics", "defence", "sports", "business"}
 VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र के साथ।"   # always the last words of every voice-over
 VOICE_MODEL = "gemini-3.8-flash-tts"

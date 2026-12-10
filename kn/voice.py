@@ -29,7 +29,7 @@ def enabled() -> bool:
 def pick(category, serious_beat=False):
     """Which anchor reads this story: Charon (male) for politics, defence, sports, business and any political or
     crime/accident story (serious_beat), whatever its category."""
-    return VOICE_MALE if (category in VOICE_MALE_CATEGORIES or serious_beat) else VOICE_NAME
+    return VOICE_MALE if VOICE_MALE and (category in VOICE_MALE_CATEGORIES or serious_beat) else VOICE_NAME
 
 
 def _prompt(text, tone, male=False):
