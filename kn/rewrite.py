@@ -68,6 +68,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
      दूसरे पक्ष का जवाब तथ्यों में हो तो वह भी दो। "तंज", "पलटवार", "निशाना" चलेंगे जब वे सच में हुआ बताएँ;
      "करारा जवाब", "धो डाला", "बोलती बंद" जैसे पक्ष लेने वाले शब्द नहीं। आरोप को आरोप ही लिखो ("आरोप लगाया"), साबित तथ्य नहीं।
    - अपराध/हादसा: सिर्फ़ पुष्ट तथ्य (क्या, कहाँ, पुलिस/अधिकारियों ने क्या कहा); सज़ा से पहले "आरोपी", "अपराधी" नहीं।
+   - आत्महत्या/संदिग्ध मौत: तरीक़ा कभी मत बताओ (फांसी, ज़हर आदि नहीं); "अधिकारियों के मुताबिक" कहकर लिखो; परिवार या
+     किसी पक्ष का अलग दावा हो तो वो भी बताओ। headline में भी तय फ़ैसला मत सुनाओ ("मौत", न कि "आत्महत्या")।
      ख़ून-ख़राबे का ब्योरा नहीं। यौन अपराध के पीड़ित या किसी नाबालिग का नाम/पहचान कभी नहीं (क़ानूनन मना है)।
    - किसी धर्म, जाति या समुदाय के ख़िलाफ़ कोई बात कभी नहीं। सवाल भी तटस्थ हो।
 1. headline — फोटो पर बड़े अक्षरों में छपेगा।
@@ -157,10 +159,23 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    4-6: आम ख़बर — घोषणा, बाज़ार की सामान्य चाल, किसी एक राज्य की ख़बर
    1-3: रूटीन या सूखी सरकारी सूचना, बहुत छोटे दायरे की ख़बर
    rank_why — 6-10 शब्द में कारण।
+15. voice — reel की आवाज़ (महिला न्यूज़ एंकर) जो बोलेगी: 26-32 शब्द (करीब 11 सेकंड), सिर्फ़ तथ्यों से।
+   (आख़िर में "जुड़े रहिए ख़बर एक नज़र के साथ" हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
+   पहला वाक्य = बोला गया hook, जो स्क्रीन के reel_hook के साथ ही सुनाई देगा: reel_hook वाली बात ही, बोलने लायक,
+   4-7 शब्द, '!' के साथ (गंभीर ख़बर में '।') — सबसे बड़ी संख्या/असर/चौंकाने वाली बात, कोई भूमिका नहीं,
+   जैसे "बीस करोड़ की बोली लगेगी!", "अब आपके फ़ोन पर नहीं आएगा बैंक का SMS!", "ब्रेकिंग — तेलंगाना में निपाह से पाँच मौतें।"
+   फिर 2-3 छोटे वाक्य: क्या हुआ, सबसे अहम तथ्य, असर/आगे क्या — reel_lines को शब्दशः मत दोहराओ, अपने शब्दों में थोड़ा ज़्यादा बताओ।
+   मना: "नमस्कार", "दोस्तों", "आज हम बात करेंगे", "क्या आप जानते हैं", पेज का नाम, follow/like की अपील, emoji, hashtag।
+   बोलने लायक लिखो: अंक और ₹ शब्दों में ("पाँच मौतें", "बीस करोड़ रुपये", "दो हज़ार सत्ताईस"), अंग्रेज़ी नाम देवनागरी में।
+   गंभीर ख़बर (मौत, हादसा, बीमारी, अपराध) में सनसनी नहीं — सीधी, शांत बात। आरोप को आरोप ही कहो।
+   कोई नई संख्या, रिकॉर्ड या दावा मत जोड़ो जो ऊपर के तथ्यों में नहीं है (जैसे 'शतकीय साझेदारी' तभी जब तथ्यों में हो)।
+   voice_tone — ENGLISH में 4-8 शब्द: इस ख़बर पर एंकर का भाव, जैसे "excited and energetic", "serious, concerned and calm",
+   "urgent breaking news", "warm and positive". जीत/रिकॉर्ड/पैसे का मौका/बड़ा फ़ैसला → excited and energetic;
+   मौत/हादसा/बीमारी/अपराध → serious, concerned and calm; राजनीति → confident but neutral; बाक़ी → confident and lively।
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -197,7 +212,7 @@ def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write",
         body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
     elif json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    r = requests.post(API.format(model or GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
+    r = requests.post(API.format(model or GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()
@@ -361,7 +376,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
                                   + "\n\nphoto_topic सूची:\n" + prompt_list()))
         calls = 3
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]

@@ -90,8 +90,8 @@ const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;');
 function typed(D, k) { const b = graphemes(D.before), h = graphemes(D.hl), a = graphemes(D.after);
   const kb = Math.min(k, b.length), kh = Math.min(Math.max(k - b.length, 0), h.length), ka = Math.max(k - b.length - h.length, 0);
   return esc(b.slice(0, kb).join('')) + (kh ? `<span class="hl">${esc(h.slice(0, kh).join(''))}</span>` : '') + esc(a.slice(0, ka).join('')); }
-function prog(t) { $('prog').style.width = `${100 * t / %(S)s}%%`; }
-""" % {"S": SECONDS}
+function prog(t) { $('prog').style.width = `${100 * t / REEL_S}%`; }
+"""
 
 
 def _ffmpeg():
@@ -225,7 +225,7 @@ def story(v):
     js = """
 (function fit() { const pn = $('panel'), lis = document.querySelectorAll('.lines li'); let fs = 58;
   while (pn.scrollHeight > pn.clientHeight + 2 && fs > 40) { fs -= 2; lis.forEach((li) => li.style.fontSize = fs + 'px'); } })();
-const LS = [1.2, 3.8, 6.4];
+const KS = (REEL_S - %(H)s) / 10, LS = [1.2 * KS, 3.8 * KS, 6.4 * KS];   // spread over a longer (voiced) reel
 window.setT = (t) => { const S = %(S)s - %(H)s;
   $('img').style.transform = `scale(${1.02 + 0.1 * t / S})`;   // photo already on screen under the fading cover
   show($('logo'), (t + 0.2) / 0.4, -60, 0); show($('tag'), (t + 0.2) / 0.4, 60, 0); show($('loc'), (t + 0.1) / 0.4, 0, 20);
@@ -233,7 +233,7 @@ window.setT = (t) => { const S = %(S)s - %(H)s;
   const mk = $('mk'); if (mk) { mk.style.backgroundSize = `${100 * ease((t - 0.6) / 0.7)}% 100%`; mk.style.color = t > 1.0 ? '#111' : '#fff'; }
   document.querySelectorAll('.lines li').forEach((li, i) => { show(li, (t - LS[i]) / 0.45, 0, 50);
     li.className = (LS[i + 1] !== undefined && t > LS[i + 1] && i < 2) ? 'old' : ''; });
-  show($('cta'), (t - 8.6) / 0.4, 0, 0, 0.6); prog(t + HK); };""".replace("%(S)s", str(SECONDS)).replace("%(H)s", str(HOOK)).replace("HK", str(HOOK))
+  show($('cta'), (t - 8.6 * KS) / 0.4, 0, 0, 0.6); prog(t + HK); };""".replace("%(S)s", str(SECONDS)).replace("%(H)s", str(HOOK)).replace("HK", str(HOOK))
     return css, body, js
 
 
@@ -258,7 +258,7 @@ def cards(v):
     body = (_photo(v, "") + _brand(v) + "".join(f'<div class="s" id="s{i}">{s}</div>' for i, s in enumerate(slides))
             + '<div class="dots">' + "".join(f'<i id="d{i}"></i>' for i in range(len(slides))) + "</div>")
     js = """
-const S = document.querySelectorAll('.s').length; const starts = [0.0, 1.5, 3.9, 6.3, 8.6].slice(0, S);
+const S = document.querySelectorAll('.s').length; const starts = [0.0, 1.5, 3.9, 6.3, 8.6].slice(0, S).map((x) => x * REEL_S / 12);
 window.setT = (t) => { $('img').style.transform = `scale(${1.08 - 0.06 * t / 9})`; show($('logo'), (t - 0.1) / 0.4, -60, 0); show($('tag'), (t - 0.2) / 0.4, 60, 0);
   for (let i = 0; i < S; i++) { const el = $('s' + i), a = starts[i], b = starts[i + 1] || 99;
     const pin = ease((t - a) / 0.45), pout = ease((t - b + 0.05) / 0.45);
@@ -576,7 +576,7 @@ def music_tracks():
     return sorted(MUSIC.glob("*.mp3"))
 
 
-def _audio(track, events, first):
+def _audio(track, events, first, voice=None):
     """ffmpeg inputs + filter for the music (starts at full level at 0 s) with the sound effects laid on top.
     Returns (input args, filter text ending in [a], map/codec args). `first` = index of the first audio input."""
     ins, chains, labels, i = [], [], [], first
@@ -584,7 +584,7 @@ def _audio(track, events, first):
     if track:
         ins += ["-i", str(track)]
         chains.append(f"[{i}:a]{fmt},atrim=0:{SECONDS},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,"
-                      f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume=0.7[m]")
+                      f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume={0.18 if voice else 0.7}[m]")
     else:
         ins += ["-f", "lavfi", "-t", str(SECONDS), "-i", "anullsrc=r=44100:cl=stereo"]
         chains.append(f"[{i}:a]{fmt}[m]")
@@ -599,14 +599,22 @@ def _audio(track, events, first):
         chains.append(f"[{i}:a]{fmt},adelay={ms}|{ms},volume={vol}[e{k}]")
         labels.append(f"[e{k}]")
         i += 1
+    if voice:
+        ins += ["-i", str(voice)]
+        chains.append(f"[{i}:a]{fmt},volume=1.5[vo]")
+        labels.append("[vo]")
+        i += 1
     chains.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
     return ins, ";".join(chains), ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
 
 
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
-                representative: bool = False) -> Path:
-    """video = moving footage for the photo areas (frames are then drawn see-through and laid over it)."""
+                representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0) -> Path:
+    """video = moving footage for the photo areas (frames are then drawn see-through and laid over it).
+    voice = the anchor's voice-over (.wav, starts at 0 s); the reel is then as long as the voice (min 12 s)."""
+    global SECONDS
+    SECONDS = max(12.0, round(voice_secs + 0.9, 2)) if voice else 12.0
     from playwright.sync_api import sync_playwright
     style = style or random.Random(item["id"]).choice(styles_for(post))
     if video and style == "compare":
@@ -624,7 +632,7 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
             f"{VIDEO_CSS if video else ''}"
             f"</style></head><body>{body}<script>const D = {json.dumps(data, ensure_ascii=False)};"
-            f"const C = {json.dumps(v['compare'], ensure_ascii=False)};{COMMON_JS}{js}\nwindow.setT(0);</script></body></html>")
+            f"const C = {json.dumps(v['compare'], ensure_ascii=False)};const REEL_S = {SECONDS};{COMMON_JS}{js}\nwindow.setT(0);</script></body></html>")
     out_path.parent.mkdir(parents=True, exist_ok=True)
     tracks = music_tracks()
     track = track or (random.Random(item["id"] + "m").choice(tracks) if tracks else None)
@@ -653,12 +661,14 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
         events = sfx_events(kind)
+        if voice:   # the anchor's first word is on frame 1: opening sounds stay under it
+            events = [(n, at, round(vol * (0.4 if at < HOOK else 0.7), 2)) for n, at, vol in events]
         if video:   # inputs: 0 footage, 1 frames, 2… music + sound effects
-            ins, fc, maps = _audio(track, events, 2)
+            ins, fc, maps = _audio(track, events, 2, voice)
             cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(str(tmp / "f%04d.png"), video, style, out_args,
                                                                       [ins, ";" + fc, maps])
         else:
-            ins, fc, maps = _audio(track, events, 1)
+            ins, fc, maps = _audio(track, events, 1, voice)
             cmd = ([_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")] + ins
                    + ["-filter_complex", fc, "-map", "0:v"] + maps + out_args)
         subprocess.run(cmd, check=True)

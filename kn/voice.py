@@ -1,0 +1,85 @@
+"""Reel voice-over: Gemini TTS reads the story's spoken script (post['voice']) as a female Hindi news anchor.
+
+Always the same voice (VOICE_NAME), the mood changes per story (post['voice_tone'], chosen by Gemini when it writes
+the post). The style goes in a "DIRECTOR'S NOTES" block — written as a plain sentence, the TTS model reads the
+instructions out loud. As a free safety net, audio much longer than the script needs is made again once.
+Leading silence is cut, so the first word lands on the reel's first frame.
+"""
+
+import base64
+import subprocess
+import wave
+from pathlib import Path
+
+import requests
+
+from . import usage
+from .config import GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_PRICE, VOICE_OUTRO
+
+API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
+
+
+def enabled() -> bool:
+    from .config import VOICE_ON
+    return bool(VOICE_ON and GEMINI_API_KEY)
+
+
+def _prompt(text, tone):
+    return ("### DIRECTOR'S NOTES\n"
+            "Style: female Hindi TV news anchor. Punchy, confident and authoritative; hits the key words and numbers "
+            f"hard; the first sentence lands strong. Mood for this story: {tone or 'confident and lively'}.\n"
+            "Pace: brisk news-bulletin pace, crisp diction, short pauses.\n\n"
+            f"#### TRANSCRIPT\n{text}")
+
+
+def _seconds(path):
+    with wave.open(str(path)) as w:
+        return w.getnframes() / w.getframerate()
+
+
+def _tts(text, tone, raw):
+    r = requests.post(API.format(VOICE_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
+        "contents": [{"parts": [{"text": _prompt(text, tone)}]}],
+        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE_NAME}}}}})
+    if r.status_code != 200:
+        raise RuntimeError(f"TTS {r.status_code}: {r.text[:300]}")
+    j = r.json()
+    usage.add("voice", j, price=VOICE_PRICE)
+    part = j["candidates"][0]["content"]["parts"][0]["inlineData"]
+    data, mt = base64.b64decode(part["data"]), part.get("mimeType", "")
+    if "wav" in mt:
+        raw.write_bytes(data)
+    else:   # raw 16-bit PCM (audio/L16;rate=24000)
+        rate = int(mt.split("rate=")[-1].split(";")[0]) if "rate=" in mt else 24000
+        with wave.open(str(raw), "wb") as w:
+            w.setnchannels(1)
+            w.setsampwidth(2)
+            w.setframerate(rate)
+            w.writeframes(data)
+
+
+def speak(text, tone, out: Path) -> float:
+    """Write the voice to `out` (.wav, leading silence cut). Returns its length in seconds."""
+    from .reel import _ffmpeg
+    text = " ".join(str(text).split())
+    if VOICE_OUTRO and VOICE_OUTRO.rstrip("।") not in text:   # the sign-off, added here so it never changes
+        text = text.rstrip() + " " + VOICE_OUTRO
+    words = len(text.split())
+    limit = words / 2.0 + 2.5          # normal speech is ~3 words a second; far longer = instructions were read
+    raw = out.with_name(out.stem + "_raw.wav")
+    for attempt in range(2):
+        _tts(text, tone, raw)
+        secs = _seconds(raw)
+        if secs <= limit:
+            break
+        print(f"    voice too long ({secs:.1f}s for {words} words) — making it again")
+    else:
+        raw.unlink(missing_ok=True)
+        raise RuntimeError(f"voice came out too long twice ({secs:.1f}s for {words} words)")
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(raw), "-af",
+                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+                    "-ar", "44100", "-ac", "2", str(out)], check=True)
+    raw.unlink(missing_ok=True)
+    return _seconds(out)

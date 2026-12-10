@@ -142,6 +142,13 @@ YT_MIN_GAP_HOURS = 2
 STORY_SLOTS_IST = ["10:00", "13:30", "18:30", "21:30"]
 STORY_DAILY_LIMIT = 4
 STORY_MIN_GAP_HOURS = 2
+# Voice-over on reels (kn/voice.py): Gemini TTS reads post['voice'] (spoken hook first, then a short description)
+# in one fixed female voice, with the mood set per story. The reel is as long as the voice. KN_VOICE=0 turns it off.
+VOICE_ON = os.environ.get("KN_VOICE", "1") != "0"
+VOICE_NAME = "Kore"
+VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र के साथ।"   # always the last words of every voice-over
+VOICE_MODEL = "gemini-3.8-flash-tts"
+VOICE_PRICE = (1.00 / 1_000_000, 18.00 / 1_000_000)   # in (text) / out (audio, 25 tokens a second): 2027 prices
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
 # (that slot posts the question instead of news, so the day stays at max 10 posts)
 QUIZ_SLOT_IST = "20:30"

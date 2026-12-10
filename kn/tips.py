@@ -59,7 +59,7 @@ def extract(req: dict) -> dict:
                                                 cats=json.dumps(list(CATEGORIES)))})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json"}}
-    r = requests.post(API.format(GEMINI_MODEL), params={"key": GEMINI_API_KEY}, json=body, timeout=90)
+    r = requests.post(API.format(GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     usage.add("tip_read", r.json())

@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories, voice
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
@@ -161,14 +161,25 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         if clip:
             used.append(info)
             bg_src = f"{info['source']} video + {bg_src}"
+    vo, vo_secs = None, 0.0
+    if reel and (bg or clip) and voice.enabled() and str(post.get("voice") or "").strip():
+        try:   # the anchor's voice-over; the reel is made as long as it
+            vo = folder / f"{item['id']}_voice.wav"
+            vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo)
+            print(f"  voice: {vo_secs:.1f}s ({post.get('voice_tone', '')}): {post['voice']}")
+        except Exception as e:   # the reel still goes out, just without the voice
+            print(f"  voice failed, silent reel: {e}")
+            vo = None
     if reel and (bg or clip):
         try:
             from kn import reel as reels
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
-                                      representative=bool(clip))
+                                      representative=bool(clip), voice=vo, voice_secs=vo_secs)
         except Exception as e:   # no reel this time: it goes out as a photo post
             print(f"  reel failed, photo post instead: {e}")
+    if vo:
+        vo.unlink(missing_ok=True)
     if clip:
         clip.unlink(missing_ok=True)
     if bg and (found or bg_src == "PIB"):
@@ -181,6 +192,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
+            **({"voiced": True, "voice_text": post["voice"]} if video and vo else {}),
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
 
@@ -830,7 +842,8 @@ def _post_youtube(entry):
     if not youtube.enabled():
         return None
     try:
-        yt_id = youtube.post_short(_media(entry, "video"), entry["headline"], entry["caption"])
+        yt_id = youtube.post_short(_media(entry, "video"), entry["headline"], entry["caption"],
+                                   synthetic=entry.get("voiced", False))
         store.log_post(entry["id"], yt_id=yt_id)
         print(f"  YouTube: {yt_id} ({youtube.YT_PRIVACY})")
         return True

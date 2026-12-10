@@ -37,12 +37,13 @@ def _title(headline: str) -> str:
     return (t[:88] + " #Shorts") if len(t) > 88 else f"{t} #Shorts"
 
 
-def post_short(video_path, headline, caption) -> str:
+def post_short(video_path, headline, caption, synthetic=False) -> str:
     """Upload one Short; returns the video id."""
     tags = [h.lstrip("#") for h in re.findall(r"#\w+", caption)][:15]
     meta = {"snippet": {"title": _title(headline), "description": caption[:4900], "tags": tags,
                         "categoryId": "25", "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
-            "status": {"privacyStatus": YT_PRIVACY, "selfDeclaredMadeForKids": False}}
+            "status": {"privacyStatus": YT_PRIVACY, "selfDeclaredMadeForKids": False,
+                       "containsSyntheticMedia": bool(synthetic)}}   # AI voice-over is declared
     tok = _token()
     size = os.path.getsize(video_path)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos",

@@ -115,7 +115,7 @@ def _pick(cands: list[dict], headline: str, query: str) -> int:
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
-                      params={"key": GEMINI_API_KEY}, json=body, timeout=90)
+                      headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
     r.raise_for_status()
     usage.add("photo_check", r.json())
     text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", []))
