@@ -161,12 +161,14 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         if clip:
             used.append(info)
             bg_src = f"{info['source']} video + {bg_src}"
-    vo, vo_secs = None, 0.0
+    vo, vo_secs, vo_name = None, 0.0, ""
     if reel and (bg or clip) and voice.enabled() and str(post.get("voice") or "").strip():
         try:   # the anchor's voice-over; the reel is made as long as it
             vo = folder / f"{item['id']}_voice.wav"
-            vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo)
-            print(f"  voice: {vo_secs:.1f}s ({post.get('voice_tone', '')}): {post['voice']}")
+            facts = post.get("_facts") or {}   # political / crime stories filed under 'india' also get Charon
+            vo_name = voice.pick(item["category"], bool(facts.get("crime") or facts.get("politics")))
+            vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo, name=vo_name)
+            print(f"  voice {vo_name}: {vo_secs:.1f}s ({post.get('voice_tone', '')}): {post['voice']}")
         except Exception as e:   # the reel still goes out, just without the voice
             print(f"  voice failed, silent reel: {e}")
             vo = None
@@ -192,7 +194,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
-            **({"voiced": True, "voice_text": post["voice"]} if video and vo else {}),
+            **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
 

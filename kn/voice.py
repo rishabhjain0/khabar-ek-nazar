@@ -1,4 +1,5 @@
-"""Reel voice-over: Gemini TTS reads the story's spoken script (post['voice']) as a female Hindi news anchor.
+"""Reel voice-over: Gemini TTS reads the story's spoken script (post['voice']) as a Hindi news anchor:
+Kore (female) or Charon (male) — see pick().
 
 Always the same voice (VOICE_NAME), the mood changes per story (post['voice_tone'], chosen by Gemini when it writes
 the post). The style goes in a "DIRECTOR'S NOTES" block — written as a plain sentence, the TTS model reads the
@@ -14,7 +15,8 @@ from pathlib import Path
 import requests
 
 from . import usage
-from .config import GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_PRICE, VOICE_OUTRO
+from .config import (GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_PRICE, VOICE_OUTRO, VOICE_MALE,
+                     VOICE_MALE_CATEGORIES)
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
@@ -24,9 +26,15 @@ def enabled() -> bool:
     return bool(VOICE_ON and GEMINI_API_KEY)
 
 
-def _prompt(text, tone):
+def pick(category, serious_beat=False):
+    """Which anchor reads this story: Charon (male) for politics, defence, sports, business and any political or
+    crime/accident story (serious_beat), whatever its category."""
+    return VOICE_MALE if (category in VOICE_MALE_CATEGORIES or serious_beat) else VOICE_NAME
+
+
+def _prompt(text, tone, male=False):
     return ("### DIRECTOR'S NOTES\n"
-            "Style: female Hindi TV news anchor. Punchy, confident and authoritative; hits the key words and numbers "
+            f"Style: {'male' if male else 'female'} Hindi TV news anchor. Punchy, confident and authoritative; hits the key words and numbers "
             f"hard; the first sentence lands strong. Mood for this story: {tone or 'confident and lively'}.\n"
             "Pace: brisk news-bulletin pace, crisp diction, short pauses.\n\n"
             f"#### TRANSCRIPT\n{text}")
@@ -37,11 +45,11 @@ def _seconds(path):
         return w.getnframes() / w.getframerate()
 
 
-def _tts(text, tone, raw):
+def _tts(text, tone, raw, name):
     r = requests.post(API.format(VOICE_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
-        "contents": [{"parts": [{"text": _prompt(text, tone)}]}],
+        "contents": [{"parts": [{"text": _prompt(text, tone, male=name == VOICE_MALE)}]}],
         "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE_NAME}}}}})
+            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}})
     if r.status_code != 200:
         raise RuntimeError(f"TTS {r.status_code}: {r.text[:300]}")
     j = r.json()
@@ -59,7 +67,7 @@ def _tts(text, tone, raw):
             w.writeframes(data)
 
 
-def speak(text, tone, out: Path) -> float:
+def speak(text, tone, out: Path, name: str = "") -> float:
     """Write the voice to `out` (.wav, leading silence cut). Returns its length in seconds."""
     from .reel import _ffmpeg
     text = " ".join(str(text).split())
@@ -70,7 +78,7 @@ def speak(text, tone, out: Path) -> float:
     longest, shortest = words / 2.0 + 2.5, words / 4.5
     raw = out.with_name(out.stem + "_raw.wav")
     for attempt in range(3):
-        _tts(text, tone, raw)
+        _tts(text, tone, raw, name or VOICE_NAME)
         secs = _seconds(raw)
         if shortest <= secs <= longest:
             break
