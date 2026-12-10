@@ -1898,5 +1898,41 @@
     "cost_usd": 0.005216,
     "tg_file": "BAACAgUAAxkDAAIBZWsZmeoLlnU7YAWebUNVz44_5nTKAAKHIQACjxfQVHVplLlZbAWYPQQ",
     "tg_msg": 357
+  },
+  {
+    "id": "92854c217917",
+    "status": "pending",
+    "created": "2026-12-10T07:08:50.145915+05:30",
+    "image": "output/2026-12-10_0708/92854c217917.jpg",
+    "caption": "🗞️ राजस्थान में 33 साल फर्जी नौकरी करने वाला शिक्षक गिरफ्तार!\n📍 जयपुर/टोंक, राजस्थान\n\nराजस्थान (Rajasthan) एसओजी ने फर्जी बीएड डिग्री के आधार पर 33 साल तक सरकारी शिक्षक के रूप में नौकरी करने वाले 61 वर्षीय आरोपी को गिरफ्तार कर लिया है। आरोपी कृष्णचंद्र जेकवाल को साल 2025 में उसकी सेवानिवृत्ति से महज सात दिन पहले शिक्षा विभाग द्वारा सेवा से बर्खास्त कर दिया गया था। जांच में सामने आया कि उसने उत्तर प्रदेश के लखनऊ विश्वविद्यालय के फर्जी दस्तावेजों का इस्तेमाल करके यह नौकरी हासिल की थी। इस मामले में आगे की कानूनी कार्रवाई जारी है। आपकी इस मामले पर क्या राय है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Rajasthan #राजस्थान #SarkariNaukri #सरकारीनौकरी #Jaipur #जयपुर #HindiNews #CrimeNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUnoyeGZhMG9zNVJtR0RpX2xXQ0diNTQ3TnJaVXk0WC1SQmRLem1xeEpnUzdoa05LY1AxN0pkMkhURk9jVHZoSFRhclJzdUx3TkJ5dEo3eW5RRVBucE83RjI2ZC1nRkFSX1lHQ19GX3psLXFvU19KR2k4dUZUbi05VkQ1RDFaWkUzZ0czNjZCYWstbEpNNkRXTGttWkRqRXlEaFBQSWZIZkk3MXdiMVFBRXlGb084RGdjdjFLTGRfc3NhTklaVGdfb2Zn?oc=5",
+    "category": "india",
+    "headline": "राजस्थान में 33 साल फर्जी नौकरी करने वाला शिक्षक गिरफ्तार!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "फर्जी डिग्री से लंबी नौकरी का हैरान करने वाला मामला।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + office_jobs",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3608/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 आरोपी की नौकरी की शुरुआत वर्ष 1992-93 में जिला परिषद टोंक के माध्यम से हुई थी। क्या ऐसे मामलों में जांच और सख्त होनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-10_0708/92854c217917.mp4",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें",
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-09) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.004542,
+    "tg_file": "BAACAgUAAxkDAAIBbGsaAupnc9-dOwoSs7YZyDm_q3-HAAJnKgACsDTRVNShzulcyCf9PQQ",
+    "tg_msg": 364
   }
 ]
