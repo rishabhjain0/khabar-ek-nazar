@@ -2247,5 +2247,26 @@
     "cost_usd": 0.004641,
     "tg_file": "BAACAgUAAxkDAAIBoWsago9GKAEQDaC1syjkCN-IrOjbAAI7JgACsDTZVPQk5qEn6Zk9PQQ",
     "tg_msg": 417
+  },
+  {
+    "id": "8296239adbe8",
+    "status": "pending",
+    "created": "2026-12-10T16:44:37.367210+05:30",
+    "image": "output/2026-12-10_1644/8296239adbe8.jpg",
+    "caption": "🗞️ यूपी में बदलेगा मौसम का मिजाज, अगले 72 घंटे बारिश का अलर्ट\n📍 उत्तर प्रदेश\n\nउत्तर प्रदेश (Uttar Pradesh) में पश्चिमी विक्षोभ के सक्रिय होने के कारण मौसम का मिजाज बदलने वाला है। मौसम विभाग के अनुसार 11 से 13 दिसंबर के बीच प्रदेश के पश्चिमी इलाकों से लेकर पूर्वांचल तक कई हिस्सों में बारिश होने के आसार हैं। बारिश थमने के बाद 12 दिसंबर से घना कोहरा छाने और तापमान में 4 से 6 डिग्री सेल्सियस तक की भारी गिरावट आने की संभावना है। इस बेमौसम बारिश और ठंड से बच्चों व बुजुर्गों के स्वास्थ्य पर असर पड़ सकता है। 11 से 13 दिसंबर के दौरान बारिश और 12 दिसंबर के बाद कोहरे व ठंड के हालात पर नजर रखें। क्या आपके यहां भी ठंड बढ़ने लगी है?\n\nस्रोत: Amar Ujala\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UttarPradesh #उत्तरप्रदेश #WeatherUpdate #मौसम #RainAlert #Lucknow #लखनऊ #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVWd4SlJIRW9keGlINVFEZFdtOGRwYUpLaDVzSDlyT1B4Q1ExR2JHVzhwTWhxOExDcVFYZGJ5WTk1ekpmN1JsWkVJMG5CTkwxQkNCN0F5NURWaHVCOFI2NXhhTWNpcWtmZk1TM3J6dFRpbXJHV0dmSmxYNXNIQURMbUw5SlZSZk1ENXB3dTlicjRzWmk0dDQ5VENzWW1OazhqQ3pjZ0xHLTBpeXp3X2tSeEtlTUdVa245TGRSR015NHIyRjBGZTZyUVZ30gHPAUFVX3lxTE1CYzh1QU9wYlgtb0drWWhQdUVDTEFIS1lQSllCSE1sWnplakRFa0RYNlQwdkZ5TTZzM00xYzktaVl1SVVkS243NEVFaF95Y1dSVHJyRy1TOTMxN2ZxUG9LbklZOUVKM3hjRWplVmk5azBkZ1l4bVBkY1g4Q3FEQ3Njak9CZkEzYktaUE01UlRDcHFYRGZhcWhJSkxxS2l2czRhVVdsZEZqamtiVXZ2MTc0eW9vaFRid1hCbGlUcG5OLWxjQ2QtZzl0cFJfLUtWaw?oc=5",
+    "category": "india",
+    "headline": "यूपी में बदलेगा मौसम का मिजाज, अगले 72 घंटे बारिश का अलर्ट",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "पूरे उत्तर प्रदेश के मौसम और ठंड से जुड़ा मामला",
+    "gemini_calls": 2,
+    "photo": "weather_rain",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 लखनऊ मौसम केंद्र के वरिष्ठ वैज्ञानिक अतुल कुमार सिंह के अनुसार 12 दिसंबर से तापमान में भारी गिरावट आएगी। आपके यहां मौसम कैसा है?",
+    "cost_usd": 0.005248,
+    "tg_file": "AgACAgUAAxkDAAIBrWsaiad0IFv-3ZdOlkSxxoLS0FP8AAI4E2sbsDTZVB2d2OVdkO0-AQADAgADdwADPQQ",
+    "tg_msg": 429
   }
 ]
