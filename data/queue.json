@@ -1934,5 +1934,40 @@
     "cost_usd": 0.004542,
     "tg_file": "BAACAgUAAxkDAAIBbGsaAupnc9-dOwoSs7YZyDm_q3-HAAJnKgACsDTRVNShzulcyCf9PQQ",
     "tg_msg": 364
+  },
+  {
+    "id": "defe06f5eade",
+    "status": "pending",
+    "created": "2026-12-10T09:05:10.606561+05:30",
+    "image": "output/2026-12-10_0905/defe06f5eade.jpg",
+    "caption": "🏛️ जी20 में ट्रेड डील का एलान नहीं: रुबियो\n📍 वाशिंगटन, अमेरिका\n\nअमेरिकी विदेश मंत्री मार्को रुबियो (Marco Rubio) ने स्पष्ट किया है कि मियामी में होने वाले आगामी जी20 शिखर सम्मेलन के दौरान भारत और अमेरिका के बीच व्यापार समझौते का एलान नहीं होगा। उन्होंने वाशिंगटन में प्रेस कॉन्फ्रेंस के दौरान जानकारी दी कि दोनों देश समझौते के बेहद करीब हैं और बातचीत में काफी प्रगति हुई है। प्रधानमंत्री नरेंद्र मोदी इस जी20 सम्मेलन में हिस्सा लेने अमेरिका जा रहे हैं, जो 14 और 15 दिसंबर 2026 को मियामी में आयोजित होना है। रुबियो के अनुसार बची हुई अड़चनों को सुलझाने में कुछ और हफ्तों के काम की आवश्यकता है, जिससे आने वाले हफ्तों में व्यापार वार्ता जारी रहेगी। भारत-अमेरिका के बीच ट्रेड डील होने से दोनों देशों के बीच व्यापारिक रिश्ते मजबूत होंगे। आपकी क्या राय है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MarcoRubio #मार्कोरूबियो #USIndia #TradeDeal #G20 #PMModi #NarendraModi #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPM3J4TWxUd0ZPQnVERjBfMGtrVWNVQWFaelhjTkpTc3p4dTloX1FGbzNibFhfQ2h0N1FNcF93SGRZLU94ejhyd3JtLU9NSV8xMEFpNjRfcnZzd3UzaENrZDhXX0ctTzFSNk1xb1d6X2pocFd2RUFpUHZLTTdEeEduT0xrZkowS0M3ZW85eHpLZVBZOEUzMnF4OWlKUlNZR3NYWTUwTHFjSG9GVHZoNGtFWDNxalRCalpBSGZHQnBYZW9wQ2FvY3FXbFZfUHFlQzgtS2FzUDVlMlgxZVZsTl9vQzJTUm5LVVh4VXpBcHdrZTJZSVFlZHc?oc=5",
+    "category": "politics",
+    "headline": "जी20 में ट्रेड डील का एलान नहीं: रुबियो",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "भारत और अमेरिका के व्यापार समझौते से जुड़ा बड़ा अपडेट है।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-364783/",
+        "credit": "Motionwell",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 मियामी में 14 और 15 दिसंबर 2026 को जी20 शिखर सम्मेलन आयोजित होना है। क्या इस साल भारत-अमेरिका ट्रेड डील पूरी हो पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-10_0905/defe06f5eade.mp4",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.016047,
+    "tg_file": "BAACAgUAAxkDAAIBb2saHkZWEwZ1ctBLdaJI0HEd7a1vAALCKgACsDTRVJTlaq_17npEPQQ",
+    "tg_msg": 367
   }
 ]
