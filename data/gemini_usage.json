@@ -126,22 +126,22 @@
   },
   "2026-12-10": {
     "research": {
-      "calls": 13,
-      "in": 8817,
-      "out": 5700,
-      "searches": 15,
-      "usd": 0.022514
+      "calls": 16,
+      "in": 10866,
+      "out": 8313,
+      "searches": 17,
+      "usd": 0.037246
     },
     "write": {
-      "calls": 10,
-      "in": 33731,
-      "out": 5362,
+      "calls": 11,
+      "in": 37939,
+      "out": 5853,
       "searches": 0,
-      "usd": 0.023525
+      "usd": 0.026015
     },
     "_previews": {
-      "n": 7,
-      "usd": 0.053304
+      "n": 8,
+      "usd": 0.070526
     },
     "photo_check": {
       "calls": 4,
