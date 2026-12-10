@@ -2360,5 +2360,45 @@
     "cost_usd": 0.014925,
     "tg_file": "BAACAgUAAxkDAAIBx2sajqcMZhxdP8244CP876v4qiTfAAKHJgACsDTZVI1wRPUzcyo-PQQ",
     "tg_msg": 455
+  },
+  {
+    "id": "2c79a19103c4",
+    "status": "approved",
+    "created": "2026-12-10T17:30:52.256583+05:30",
+    "image": "output/2026-12-10_1730/2c79a19103c4.jpg",
+    "caption": "🏏 विनेश फोगाट को 6 महीने के लिए किया सस्पेंड\n📍 नई दिल्ली, भारत\n\nभारतीय कुश्ती महासंघ (WFI) ने स्टार महिला पहलवान विनेश फोगाट को छह महीने के लिए निलंबित कर दिया है। यह कार्रवाई अनुशासन समिति के नोटिस का संतोषजनक जवाब न मिलने और नियमों के उल्लंघन पर की गई है। इस प्रतिबंध के कारण वह आगामी कुश्ती प्रतियोगिताओं में हिस्सा नहीं ले पाएँगी। यह निलंबन 9 मई 2027 तक जारी रहेगा। आपकी इस पर क्या राय है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VineshPhogat #विनेशफोगाट #WFI #Wrestling #कुश्ती #SportsNews #खेल #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdGlIbmh0WGNXYk5GMzhYdVk4SmJBTU5VaDAtUGpIRnlwbXgyQjZCclFEUUhKNmRkRHVNTHFMMUVHRjA2M05xcDlrNDRqenZDeUE5aTBDNUxZNXBkdy1GTENreWs0U25KWm9UczJDR1NhbFIzN3pnSkx4V0J3c1QyNmFfdmdMbEVwTlR3Q1hIejVUenU1NmIzY3gxT0ZGZThaVWp4TE9KV2c1WUZFZTdUNjlkQ1ZQcGhv0gG-AUFVX3lxTE9ROHRWYW1fN2pMR251bTJfVThId3NJZWwzZUZCeXZuckZweVV5OWU0cEZ0RWYwSTRFOE1mcXJYcDUzajE2aWNYVGlWTWlkNGVVN19aTkkxOXktQ1JsaVNNREFOdng4MEdDdU1feVJxb2tScTFQYmtIQjlqRUs2a3Zid1NhU3RYY1laU09OdnAzLWZwVlBydmNXX2FaRkhMRTdnb2xUZUN6Qm1vNTJHYU1iWkNDZEI2TWJ4ZnFHb3c?oc=5",
+    "category": "sports",
+    "headline": "विनेश फोगाट को 6 महीने के लिए किया सस्पेंड",
+    "score": 20,
+    "rank": 8,
+    "rank_why": "प्रसिद्ध पहलवान विनेश फोगाट पर बड़ी कार्रवाई का मामला।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + athletics_olympics",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-239964/",
+        "credit": "Valentin_Aleksandrov",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह निलंबन 9 दिसंबर 2026 से 9 मई 2027 तक प्रभावी रहेगा। क्या इस प्रतिबंध से विनेश के करियर को बड़ा झटका लगेगा?",
+    "format": "reel",
+    "video": "output/2026-12-10_1730/2c79a19103c4.mp4",
+    "voiced": true,
+    "voice_name": "Charon",
+    "voice_text": "विनेश फोगाट छह महीने के लिए सस्पेंड! भारतीय कुश्ती महासंघ ने स्टार पहलवान पर यह बड़ी कार्रवाई की है। वजन सीमा और नियमों के उल्लंघन के चलते यह प्रतिबंध नौ मई दो हज़ार सत्ताईस तक रहेगा।",
+    "cost_usd": 0.010289,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 18:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIBy2salNg1GMrNQc4G_8ETaz9N8IFZAAKkJgACsDTZVMb21KizXxLsPQQ",
+    "tg_msg": 459
   }
 ]
