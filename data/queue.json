@@ -2204,5 +2204,39 @@
     "cost_usd": 0.017222,
     "tg_file": "BAACAgUAAxkDAAIBkmsafwsupeLa5RYt89sZkLdve-4kAAIDJgACsDTZVBk2ZvrjGYAPPQQ",
     "tg_msg": 402
+  },
+  {
+    "id": "01bb9666ff44",
+    "status": "pending",
+    "created": "2026-12-10T16:13:43.002141+05:30",
+    "image": "output/2026-12-10_1613/01bb9666ff44.jpg",
+    "caption": "🏛️ भूपेंद्र यादव संभालेंगे यूपी चुनाव की कमान\n📍 नई दिल्ली, भारत\n\nभारतीय जनता पार्टी (BJP) ने वर्ष 2027 के उत्तर प्रदेश विधानसभा चुनाव के लिए केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव को चुनाव प्रभारी नियुक्त किया है। उनके साथ डॉ. संजय जायसवाल, कविता पाटीदार और विजय शर्मा को सह-प्रभारी बनाया गया है। पार्टी ने यह कदम आगामी चुनावों की तैयारियों और संगठनात्मक गतिविधियों को गति देने के लिए उठाया है। इस राजनीतिक नियुक्ति से देश के सबसे बड़े राज्य उत्तर प्रदेश में आगामी विधानसभा चुनावों की राजनीतिक सरगर्मी और रणनीतिक तैयारियां तेज हो गई हैं।\n\nस्रोत: Hindustan\n📷 फ़ाइल फोटो: Ministry of Environment, Forest and Climate Change / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BhupenderYadav #भूपेंद्रयादव #BJP #भाजपा #UTNews #ഉत्तरપ્રदेश #UttarPradesh #राजनीति #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQY3h3M3Q2ZE9UWjA1cWJoS1hRSXA4SE54UUl2ZHh6SHNuc3hDMGo2OUxpSzIxMlFhVjdjOEVFbnFfSUh1c19vN0V3QV9tdXdPTjlSaGR2WlhqNW1wa2FVb0k4QUhVVGo1cmVZRXFxRUQ5MFJ0WW1KN242LXotVFVoRlpHb040UTQ5VkVnSjhtNmRMaGZwQ1Z4QVl4MHFxLXpGSzhieTREd2pwLUpEMVJINVd4UGxpTUdfaS1Ecjlkbnk3UThaWkpUaEhSOWVwcnZ60gHWAUFVX3lxTE5oamViWjE3cUtiLTJ4eFpMcFBaZ2dwSmpNbGs0cG03WDh6YWNSY1RQQzZwLURwdFprbWdOZ0x6ZkhVZlMwZHlRczg2cC1HbjFhX3RYZ3N2dUhBRndVRGxETW56bGVjRTV2aDRFTFlkS0oxZEZPQXltQkNkODBtVEVKT2pBRS1XRGwzWm1kbEUydlhydWx0YThtaXh6VHU2bkNpbkR2V3BVWEszS1liM043SjRvWUIxSjF4WTRQX0U1UDZqeE1ZVHFDRVB0OXNjVXMzeGM0bWc?oc=5",
+    "category": "politics",
+    "headline": "भूपेंद्र यादव संभालेंगे यूपी चुनाव की कमान",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "बड़े राज्य के चुनाव प्रभारी की अहम घोषणा।",
+    "gemini_calls": 3,
+    "photo": "commons: Bhupender Yadav assuming charge as the Minister of Envi",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bhupender_Yadav_assuming_charge_as_the_Minister_of_Environment,_Forest_and_Climate_Change.jpg",
+        "credit": "Ministry of Environment, Forest and Climate Change / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सह-प्रभारी के रूप में डॉ. संजय जायसवाल, कविता पाटीदार और विजय शर्मा को जिम्मेदारी दी गई है। क्या भाजपा इस रणनीति से 2027 में बाजी मार पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-10_1613/01bb9666ff44.mp4",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.004641,
+    "tg_file": "BAACAgUAAxkDAAIBoWsago9GKAEQDaC1syjkCN-IrOjbAAI7JgACsDTZVPQk5qEn6Zk9PQQ",
+    "tg_msg": 417
   }
 ]
