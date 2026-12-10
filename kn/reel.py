@@ -582,7 +582,7 @@ def _audio(track, events, first, voice=None):
     ins, chains, labels, i = [], [], [], first
     fmt = "aresample=44100,aformat=sample_fmts=fltp:channel_layouts=stereo"
     if track:
-        ins += ["-i", str(track)]
+        ins += ["-stream_loop", "-1", "-i", str(track)]   # some tracks are only 15 s: loop to cover long reels
         chains.append(f"[{i}:a]{fmt},atrim=0:{SECONDS},asetpts=PTS-STARTPTS,afade=t=in:d=0.05,"
                       f"afade=t=out:st={SECONDS - 1.2}:d=1.2,volume={0.18 if voice else 0.7}[m]")
     else:
@@ -672,4 +672,20 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
             cmd = ([_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")] + ins
                    + ["-filter_complex", fc, "-map", "0:v"] + maps + out_args)
         subprocess.run(cmd, check=True)
+    if voice:   # strict: the whole voice must be in the finished reel
+        got = audio_seconds(out_path)
+        if got < voice_secs + 0.3:
+            out_path.unlink(missing_ok=True)
+            raise RuntimeError(f"reel audio {got:.1f}s is shorter than the voice {voice_secs:.1f}s")
     return out_path
+
+
+def audio_seconds(path) -> float:
+    """Length of the audio stream of a media file (decoded, so a cut-off track shows up)."""
+    r = subprocess.run([_ffmpeg(), "-hide_banner", "-i", str(path), "-vn", "-f", "null", "-"],
+                       capture_output=True, text=True, encoding="utf-8", errors="ignore")
+    times = re.findall(r"time=(\d+):(\d+):([\d.]+)", r.stderr)
+    if not times:
+        return 0.0
+    h, m, s = times[-1]
+    return int(h) * 3600 + int(m) * 60 + float(s)

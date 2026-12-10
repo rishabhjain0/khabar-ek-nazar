@@ -171,7 +171,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    कोई नई संख्या, रिकॉर्ड या दावा मत जोड़ो जो ऊपर के तथ्यों में नहीं है (जैसे 'शतकीय साझेदारी' तभी जब तथ्यों में हो)।
    voice_tone — ENGLISH में 4-8 शब्द: इस ख़बर पर एंकर का भाव, जैसे "excited and energetic", "serious, concerned and calm",
    "urgent breaking news", "warm and positive". जीत/रिकॉर्ड/पैसे का मौका/बड़ा फ़ैसला → excited and energetic;
-   मौत/हादसा/बीमारी/अपराध → serious, concerned and calm; राजनीति → confident but neutral; बाक़ी → confident and lively।
+   मौत/हादसा/बीमारी/अपराध → serious, concerned and calm (serious सिर्फ़ इन्हीं में — परीक्षा/नौकरी/योजना नहीं); राजनीति → confident but neutral; बाक़ी → confident and lively।
 
 {caution}
 केवल JSON लौटाओ:

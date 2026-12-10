@@ -66,17 +66,18 @@ def speak(text, tone, out: Path) -> float:
     if VOICE_OUTRO and VOICE_OUTRO.rstrip("।") not in text:   # the sign-off, added here so it never changes
         text = text.rstrip() + " " + VOICE_OUTRO
     words = len(text.split())
-    limit = words / 2.0 + 2.5          # normal speech is ~3 words a second; far longer = instructions were read
+    # normal speech is ~3 words a second. Far longer = the style notes were read out; far shorter = it stopped early.
+    longest, shortest = words / 2.0 + 2.5, words / 4.5
     raw = out.with_name(out.stem + "_raw.wav")
-    for attempt in range(2):
+    for attempt in range(3):
         _tts(text, tone, raw)
         secs = _seconds(raw)
-        if secs <= limit:
+        if shortest <= secs <= longest:
             break
-        print(f"    voice too long ({secs:.1f}s for {words} words) — making it again")
+        print(f"    voice {'too long' if secs > longest else 'cut short'} ({secs:.1f}s for {words} words) — making it again")
     else:
         raw.unlink(missing_ok=True)
-        raise RuntimeError(f"voice came out too long twice ({secs:.1f}s for {words} words)")
+        raise RuntimeError(f"voice not right 3 times ({secs:.1f}s for {words} words)")
     subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(raw), "-af",
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
