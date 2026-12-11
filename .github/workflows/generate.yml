@@ -50,7 +50,8 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_PRIVACY: ${{ vars.YT_PRIVACY || 'public' }}
         run: |
-          if [ "${{ inputs.post }}" = "slot" ]; then python run.py post || echo "post step failed"; fi
+          if [ "${{ inputs.post }}" = "slot" ]; then python run.py post || echo "post step failed"
+          else python run.py post --catch-up || echo "catch-up failed"; fi   # a cancelled slot run is done here
           python run.py digest
       - name: Save queue and images
         if: always()

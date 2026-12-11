@@ -550,8 +550,37 @@ def _age_hours(entry, now):
     return (now - datetime.fromisoformat(entry["created"])).total_seconds() / 3600
 
 
+def _slot_key(now, back_min=75, ahead_min=10):
+    """The posting slot this run belongs to: the latest slot from back_min minutes ago up to ahead_min from now."""
+    cur = now.hour * 60 + now.minute
+    best = None
+    for s in POST_SLOTS_IST:
+        m = int(s[:2]) * 60 + int(s[3:])
+        if -ahead_min <= cur - m <= back_min:
+            best = s
+    return f"{now.strftime('%Y-%m-%d')} {best}" if best else None
+
+
 def cmd_post(a):
+    """A slot run (or 🚀 post-now with --now-only). Every slot runs once: data/slot_runs.json remembers it.
+    --catch-up (from the hourly list job): GitHub sometimes CANCELS a queued slot run (only one run can wait per
+    queue); then the next hourly job does that slot's work — posting, YouTube, Story — if it is less than 75 min old."""
+    now = store.now_ist()
+    key = None if a.now_only else _slot_key(now)
+    runs = store.load("slot_runs", {})
+    if getattr(a, "catch_up", False):
+        if not key or key in runs:
+            print(f"Catch-up: nothing missed ({key or 'no slot in the last 75 min'})")
+            return
+        print(f"Catch-up: slot {key} never ran (its GitHub run was cancelled) — doing it now")
+    elif key and key in runs:
+        print(f"Slot {key} already done at {runs[key][11:16]} — not posting again")
+        return
     _post_slot(a)
+    if key and not a.dry_run:
+        runs = {k: v for k, v in store.load("slot_runs", {}).items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
+        runs[key] = now.isoformat()
+        store.save("slot_runs", runs)
     if not a.now_only:
         try:
             _youtube_turn(store.now_ist(), a.dry_run)
@@ -1001,6 +1030,7 @@ def main():
     p = sub.add_parser("post")
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--now-only", action="store_true", help="only post 🚀 post-now items (Worker trigger)")
+    p.add_argument("--catch-up", action="store_true", help="do a slot whose own run was cancelled (hourly job)")
     dg = sub.add_parser("digest")
     dg.add_argument("--dry-run", action="store_true")
     dg.add_argument("--count", type=int, default=5)
