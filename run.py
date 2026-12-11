@@ -286,7 +286,10 @@ def _do_requests(reqs):
                 if _make_pick(req, q, tpl, folder, now):
                     tpl += 1
             except Exception as e:
-                telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {str(e)[:200]}")
+                import traceback
+                traceback.print_exc()   # the full error in the GitHub log (Telegram gets the short version)
+                telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {str(e)[:200]}\n"
+                                   "सूची में उसी ख़बर पर 🎬/🖼 दोबारा दबाएँ — दोबारा कोशिश होगी।")
             tips.done(req["id"])
             continue
         try:

@@ -235,6 +235,20 @@ def _json(text: str) -> dict:
     return json.loads(m.group(0))
 
 
+def _json_call(prompt: str, tries: int = 2, **kw) -> dict:
+    """A Gemini call whose answer must be a JSON object. A broken/cut-off answer is asked again (once)."""
+    for n in range(tries):
+        try:
+            res = _json(_call(prompt, **kw))
+            if not isinstance(res, dict):
+                raise GeminiError(f"JSON is a {type(res).__name__}, not an object")
+            return res
+        except (GeminiError, ValueError) as e:      # json.JSONDecodeError is a ValueError
+            if n == tries - 1:
+                raise
+            print(f"    Gemini gave broken JSON ({str(e)[:80]}) — asking again")
+
+
 def _parse_report(text: str) -> dict:
     """LABEL: value lines -> the facts dict the writer uses."""
     f = {}
@@ -368,15 +382,15 @@ def rewrite(item, tip=False, picked=False) -> dict:
                         "verdict": verdict, "verdict_reason": facts.get("verdict_reason", "")}
     facts_json = json.dumps(writer_facts, ensure_ascii=False)
     caution = CAUTION if (tip and verdict != "confirmed") else ""
-    post = _json(_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json,
-                                           topics=prompt_list(), caution=caution)))  # call 2
+    post = _json_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json,
+                                          topics=prompt_list(), caution=caution))  # call 2
     calls = 2
     problems = check(post)
     first = post
     if problems:                                             # call 3 (only when needed)
-        post = _json(_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in problems),
-                                             previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
-                                  + "\n\nphoto_topic सूची:\n" + prompt_list()))
+        post = _json_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in problems),
+                                            previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
+                          + "\n\nphoto_topic सूची:\n" + prompt_list())
         calls = 3
         problems = check(post)
         for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone"):                # the fix call sometimes drops extra fields
