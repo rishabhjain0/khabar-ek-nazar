@@ -21,10 +21,10 @@ const LABEL = { approved: "✅ Approved — will post at next slot", rejected: "
 const DAY = 60 * 60 * 24;
 const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
-// news list every hour at :30 (06:30-21:30, top 5 stories, you pick 🎬/🖼️); Facebook: 10 slots, the BEST approved post each
-const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"];
+// news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 10 slots, the BEST approved post each
+const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"];   // 12 slots, still max DAILY_POST_LIMIT posts
 const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
-const NEWS_SLOTS = Array.from({ length: 16 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
+const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
 const isQuiz = (id) => id.startsWith("q");   // 'आज का सवाल' — posted only at QUIZ_SLOT
@@ -216,7 +216,7 @@ Only the page owner talks to you. Their message:
 
 {mode}
 
-How the system works: every hour (06:30-21:30 IST) it fetches Hindi news from trusted publishers, skips
+How the system works: every hour (06:30-23:30 IST) it fetches Hindi news from trusted publishers, skips
 crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
 publishers cover it, freshness) and sends the 5 most trending as a list here, each with 🎬 Reel / 🖼️ Post / ❌ buttons.
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if

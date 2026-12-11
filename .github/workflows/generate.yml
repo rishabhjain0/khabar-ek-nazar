@@ -1,7 +1,7 @@
 name: Generate news posts
 
-# Started by the Cloudflare Worker clock every hour 06:30-21:30 IST, and by the 🔍 button in Telegram.
-# When a post slot falls at the same time (13:30, 18:30, 19:30, 20:30, 21:30) the Worker passes post=slot and this one
+# Started by the Cloudflare Worker clock every hour 06:30-23:30 IST, and by the 🔍 button in Telegram.
+# When a post slot falls at the same time (13:30, 18:30, 19:30, 20:30, 21:30, 22:30, 23:30) the Worker passes post=slot and this one
 # run posts first, then sends the news list — one GitHub run instead of two (saves free minutes).
 on:
   workflow_dispatch:

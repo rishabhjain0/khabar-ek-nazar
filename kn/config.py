@@ -124,8 +124,9 @@ BLOCKED_KEYWORDS = [
 ]
 
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
-# Facebook: at most 10 posts a day, the BEST approved one at each slot (news batches still every hour, 06:30-21:30)
-POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30"]
+# Facebook: at most 10 posts a day, the BEST approved one at each slot (news lists every hour, 06:30-23:30).
+# 12 slots but still max 10 posts: once 10 are out, the late slots stay empty (owner 2026-12-11)
+POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"]
 DAILY_POST_LIMIT = 10
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
