@@ -3773,5 +3773,43 @@
     "cost_usd": 0.009684,
     "tg_file": "BAACAgUAAxkDAAICXGscM0DAbH5DUR2FuTh8Mst6uDLjAALtKAACJKXhVLMXl5DQLEGEPQQ",
     "tg_msg": 604
+  },
+  {
+    "id": "76278866a263",
+    "status": "pending",
+    "created": "2026-12-11T23:02:21.838317+05:30",
+    "image": "output/2026-12-11_2302/76278866a263.jpg",
+    "caption": "🗞️ राहुल गांधी के 'वोट चोरी' बयान पर मथुरा में घमासान!\n📍 मथुरा, उत्तर प्रदेश\n\nमथुरा (Mathura) में एक रैली के दौरान लोकसभा में नेता प्रतिपक्ष राहुल गांधी (Rahul Gandhi) द्वारा प्रधानमंत्री नरेंद्र मोदी पर 'वोट चोरी' का आरोप लगाने के बाद सियासी घमासान मच गया है। इस बयान पर पलटवार करते हुए केंद्रीय संसदीय कार्य मंत्री किरेन रिजिजू (Kiren Rijiju) ने इसे भारतीय लोकतंत्र और जनता के जनादेश पर हमला बताया। रिजिजू ने कहा कि 2014 में जब बीजेपी पूर्ण बहुमत में आई थी, तब केंद्र में कांग्रेस की सरकार थी और चुनाव आयोग के अधिकारी भी उसी समय के नियुक्त किए हुए थे। देश के बड़े राजनीतिक दलों के बीच चल रहे ऐसे तीखे विवाद और बयानबाजी से प्रशासनिक स्थिरता और राजनीतिक माहौल प्रभावित होता है। आपकी इस राजनीतिक बयानबाजी पर क्या राय है?\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #KirenRijiju #Mathura #राहुलगांधी #किरेनरिजिजू #मथुरा #PoliticalNews #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbTB5dXVpRDBiNXBhaXUyNElnRFNhSXVuRWZ2Zmk0SV9MaGFERjlGNUVud0Q5UXowVnpBRWhYY0VidV9vOF9uNVA5WjQzNG1vUXVIbjBiemh5QTlrSmtheENGTVFjek91bmEweFNweGlWMC15STZrMGpXTTNVN3g2UTd0VjNBeVgyaFktM2ZGakNqVDhNRDVPXzF1bXRCTkFTS3FESHl6d0lrZGJuekg3a2ZaUWg0eXE3VVdEWF9tQ3pHU2tzM1JB0gHMAUFVX3lxTE1MbXNGYlpvWUpyNm1OUHFNT3hlblBZN3RoVHljNlNkbWFVZDMxWWFRc0JPUnJHSmw2c0trM3hWbVdMQ0ZrUXVJcE5ZamNrclQ4YmJsUjFHTGp6WUZjb0lSc2ZUZW4yZ1BPeUhPTmJfd21Ndl83VWVwdGRkRFhMWko1QWtfLWIwbFJHcnQ2MnZLS2RGNVdBQWhtUUpjbHRILW9BYXowR25WdUlOT1dOQ1E4T1dONFZ3R0lMVGZfQVZfRG5FV0tFbjY1S2FHag?oc=5",
+    "category": "india",
+    "headline": "राहुल गांधी के 'वोट चोरी' बयान पर मथुरा में घमासान!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़े नेताओं के बीच तीखा राजनीतिक टकराव और बयानबाजी।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-122971/",
+        "credit": "AttilaPergel",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 केंद्रीय मंत्री किरेन रिजिजू ने इस बयान को भारतीय लोकतंत्र और जनता के जनादेश पर हमला बताया है। इस राजनीतिक बयानबाजी पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-11_2302/76278866a263.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मथुरा में राहुल गांधी के बयान पर सियासी घमासान मचा है! राहुल गांधी ने प्रधानमंत्री नरेंद्र मोदी पर वोट चोरी का आरोप लगाया। केंद्रीय मंत्री किरेन रिजिजू ने इसे लोकतंत्र पर हमला बताया।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.010932,
+    "tg_file": "BAACAgUAAxkDAAICXmscM-xKbDyOL2d4TWp12MkwqfXLAALuKAACJKXhVJcCB_CpQK0FPQQ",
+    "tg_msg": 606
   }
 ]
