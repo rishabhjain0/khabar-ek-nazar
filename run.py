@@ -288,7 +288,9 @@ def _do_requests(reqs):
             except Exception as e:
                 import traceback
                 traceback.print_exc()   # the full error in the GitHub log (Telegram gets the short version)
-                telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {str(e)[:200]}\n"
+                title = (store.load("offered", {}).get(req.get("item"), {}) or {}).get("title", "")
+                telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {title[:100] or req.get('item', '')}\n"
+                                   f"गड़बड़ी: {str(e)[:200]}\n"
                                    "सूची में उसी ख़बर पर 🎬/🖼 दोबारा दबाएँ — दोबारा कोशिश होगी।")
             tips.done(req["id"])
             continue
@@ -314,7 +316,11 @@ def _do_requests(reqs):
             telegram.notify_queued(entry)
             print(f"  tip {req['id']} -> {entry['headline']}  [{' | '.join(flags)}]")
         except Exception as e:
-            reply = f"⚠️ पोस्ट बनाने में दिक्कत आई: {str(e)[:200]}"
+            import traceback
+            traceback.print_exc()
+            sent = str(req.get("text") or req.get("caption") or "").strip().replace("\n", " ")
+            reply = (f"⚠️ आपकी भेजी ख़बर से पोस्ट बनाने में दिक्कत आई: {sent[:100] or '(फोटो/लिंक)'}\n"
+                     f"गड़बड़ी: {str(e)[:200]}\nदोबारा भेज दें — दोबारा कोशिश होगी।")
         if reply:
             print(f"  tip {req['id']}: {reply}")
             telegram.send_text(reply)

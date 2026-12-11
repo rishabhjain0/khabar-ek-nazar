@@ -67,8 +67,44 @@ def _tts(text, tone, raw, name):
             w.writeframes(data)
 
 
+LEAK_WORDS = ("director", "style", "pace", "mood", "tone", "anchor", "punchy", "authoritative", "confident",
+              "transcript", "keywords", "diction", "sentence", "lands strong", "story")
+
+
+def heard_ok(wav: Path, script: str) -> tuple[bool, str]:
+    """Gemini listens to the voice: is it exactly the script, and nothing else (no style notes read out)?
+    ~₹0.05. If the check itself fails (network), the voice is accepted — the length check still applies."""
+    import json
+    from .config import GEMINI_MODEL
+    try:
+        b = base64.b64encode(wav.read_bytes()).decode()
+        r = requests.post(API.format(GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=120, json={
+            "contents": [{"parts": [{"inline_data": {"mime_type": "audio/wav", "data": b}}, {"text": (
+                "Listen to this Hindi voice-over and compare it with the SCRIPT below.\n"
+                "Write down every word spoken (\"heard\"), then decide ok=true ONLY if it speaks the whole script "
+                "from start to end, nothing missing, and nothing else — especially NO English instructions about "
+                "style, tone, mood, pace or anchor. Numbers said as digits/words and small pronunciation "
+                "differences are fine.\n"
+                'Reply JSON: {"heard": "...", "ok": true, "why": "short reason if not ok"}\n\n'
+                f"SCRIPT: {script}")}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}})
+        j = r.json()
+        usage.add("voice", j)
+        res = json.loads(j["candidates"][0]["content"]["parts"][0]["text"])
+        heard = str(res.get("heard", "")).lower()
+        import re   # whole words only ('space' is not 'pace')
+        leaked = [w for w in LEAK_WORDS if re.search(r"\b" + re.escape(w) + r"\b", heard)]
+        if leaked:
+            return False, "instructions read out: " + ", ".join(leaked[:3])
+        return bool(res.get("ok")), str(res.get("why", ""))[:120]
+    except Exception as e:
+        print(f"    voice check skipped ({str(e)[:80]})")
+        return True, ""
+
+
 def speak(text, tone, out: Path, name: str = "") -> float:
-    """Write the voice to `out` (.wav, leading silence cut). Returns its length in seconds."""
+    """Write the voice to `out` (.wav, leading silence cut). Returns its length in seconds.
+    Every try is checked twice: its length, and Gemini listening to it (whole script, nothing else)."""
     from .reel import _ffmpeg
     text = " ".join(str(text).split())
     if VOICE_OUTRO and VOICE_OUTRO.rstrip("।") not in text:   # the sign-off, added here so it never changes
@@ -80,12 +116,16 @@ def speak(text, tone, out: Path, name: str = "") -> float:
     for attempt in range(3):
         _tts(text, tone, raw, name or VOICE_NAME)
         secs = _seconds(raw)
-        if shortest <= secs <= longest:
+        if not shortest <= secs <= longest:
+            print(f"    voice {'too long' if secs > longest else 'cut short'} ({secs:.1f}s for {words} words) — making it again")
+            continue
+        ok, why = heard_ok(raw, text)          # strict: it must SAY the script, and only the script
+        if ok:
             break
-        print(f"    voice {'too long' if secs > longest else 'cut short'} ({secs:.1f}s for {words} words) — making it again")
+        print(f"    voice does not match the script ({why}) — making it again")
     else:
         raw.unlink(missing_ok=True)
-        raise RuntimeError(f"voice not right 3 times ({secs:.1f}s for {words} words)")
+        raise RuntimeError(f"voice not right in 3 tries — reel goes without voice")
     subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(raw), "-af",
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                     "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
