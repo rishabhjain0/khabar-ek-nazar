@@ -208,6 +208,13 @@
       "out": 66,
       "searches": 0,
       "usd": 0.003013
+    },
+    "reply": {
+      "calls": 1,
+      "in": 1086,
+      "out": 265,
+      "searches": 0,
+      "usd": 0.000988
     }
   }
 }
