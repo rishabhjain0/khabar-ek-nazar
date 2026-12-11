@@ -2747,5 +2747,119 @@
     "cost_usd": 0.011472,
     "tg_file": "BAACAgUAAxkDAAIB9msbXXyjd3TVa2qbRXXs-AW8YC4yAAKKJgACsDThVGWNtoiiV1IDPQQ",
     "tg_msg": 502
+  },
+  {
+    "id": "a6582139ec17",
+    "status": "pending",
+    "created": "2026-12-11T09:00:47.108995+05:30",
+    "image": "output/2026-12-11_0900/a6582139ec17.jpg",
+    "caption": "🗞️ भारत-यूरोप एफटीए मंज़ूर, मर्सिडीज कारें होंगी आधी कीमत पर!\n📍 ब्रसेल्स, बेल्जियम\n\nयूरोपीय परिषद (European Council) ने भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौते को मंजूरी दे दी है, जिसे 'मदर ऑफ ऑल डील्स' कहा जा रहा है। प्रधानमंत्री नरेंद्र मोदी 16 दिसंबर को ब्रसेल्स में इस समझौते पर हस्ताक्षर कर सकते हैं। इस करार के तहत बीएमडब्ल्यू (BMW) और मर्सिडीज जैसी यूरोपीय कारों पर आयात शुल्क 110% से घटकर 10% तक होने का प्रावधान है। इस समझौते से यूरोप से आने वाली लग्जरी कारें और अन्य सामान सस्ते हो सकते हैं, जिससे भारतीय उपभोक्ताओं को फायदा मिलने की उम्मीद है। 16 दिसंबर 2026 को ब्रसेल्स में होने वाले समझौते और हस्ताक्षर पर नजर रहेगी। आपकी इस समझौते पर क्या राय है?\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: Thijs ter Haar / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #नेंद्रमोदी #BMW #Mercedes #FTA #BusinessNews #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZElpWXVwNXdJRUVxMDF0ZkkzeEVUVlkwY1lpWW5oSVB5M180NTVZUlFsdWZPX1p5WjVrMXpBVjVPTzEtaW1YaDB3TGtPdmVLWnVPV25xbzVGczJRbGIyeXl3a1hhTUF2WW4wWVUtVXplQ2Y3cGxMTUtESEVLSTlSMXBhUndiakt4cXhKb0VBN3dIcHpOZkVDNjV1eWNUNXZJR3dLU1dINlFiX19OZURkNQ?oc=5",
+    "category": "india",
+    "headline": "भारत-यूरोप एफटीए मंज़ूर, मर्सिडीज कारें होंगी आधी कीमत पर!",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "लग्जरी कारों की कीमतें कम होने से सीधे उपभोक्ताओं पर असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: European Union Flags 2.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:European_Union_Flags_2.jpg",
+        "credit": "Thijs ter Haar / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1670/",
+        "credit": "Nova_27",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस समझौते के तहत 90% से अधिक सामानों पर टैरिफ खत्म या कम किया जाएगा।",
+    "format": "reel",
+    "video": "output/2026-12-11_0900/a6582139ec17.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मर्सिडीज कारें होंगी आधी कीमत पर! यूरोपीय परिषद ने भारत और यूरोपीय संघ के बीच मुक्त व्यापार समझौते को मंजूरी दे दी है। प्रधानमंत्री नरेंद्र मोदी सोलह दिसंबर को ब्रसेल्स में इस समझौते पर हस्ताक्षर कर सकते हैं। बीएमडब्ल्यू और मर्सिडीज जैसी यूरोपीय कारों पर आयात शुल्क एक सौ दस प्रतिशत से घटकर दस प्रतिशत तक होने का प्रावधान है।",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-01-27) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.015807,
+    "tg_file": "BAACAgUAAxkDAAIB-Wsbbt-vczpVItlZ28SaFOZcT3bdAALRJgACsDThVAQAAa9aEp69aD0E",
+    "tg_msg": 505
+  },
+  {
+    "id": "d77921bc2088",
+    "status": "pending",
+    "created": "2026-12-11T09:02:50.676175+05:30",
+    "image": "output/2026-12-11_0902/d77921bc2088.jpg",
+    "caption": "🏏 जावोखिर सिंदारोव बने विश्व शतरंज चैंपियन, डी. गुकेश चूके\n📍 जिनेवा, स्विट्जरलैंड\n\nभारत के शतरंज खिलाड़ी डी. गुकेश (D. Gukesh) विश्व शतरंज चैंपियनशिप में अपना खिताब बचाने में असफल रहे हैं। जिनेवा (Geneva) में खेले गए 13वें राउंड का मुकाबला ड्रॉ रहने के बाद उज्बेकिस्तान के जावोखिर सिंदारोव ने एक बाजी बाकी रहते यह चैंपियनशिप जीत ली है। सिंदारोव ने इस मुकाबले को 7.5-5.5 के स्कोर से अपने नाम किया और इतिहास के 19वें विश्व चैंपियन बने। इस मुकाबले में 13वां गेम 69 चालों के बाद ड्रॉ हुआ। यह खबर भारत के खेल प्रेमियों और युवाओं के लिए प्रेरणा और चर्चा का विषय है, क्योंकि देश के युवा खिलाड़ी डी. गुकेश ने विश्व स्तर पर कड़ी टक्कर दी। आपकी इस पर क्या राय है?\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: MiroJP / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DGukesh #ڈیгуकेश #Chess #चेस #WorldChessChampionship #Geneva #SportsNews #खेल #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOWZwcDJKRUFzaDFnTmlBeko1VTZfZ1RSQ29iSl80Wk1lNHJPdGtjQUo2eU9kb2loeW5iVFRuV2s1SGxMNHpCVjJhdFozWXE4MkN4bUVodVlTT0Q0aktVVU0xUDRaREp5eElsbTVaQlYtSlk1SkZtNnV6UEFOVk42RGsyVmloaGo5M1c0dm5iUUlWTlV4VUNyai1CQ0ZpcFJFQURreFNxVHVJMWJENkQ4aTZFN0FOczR4S1hYQ2MybWFpSkhaR3MxWWwxZXRkMHZwVXNvTHhR0gHbAUFVX3lxTE5YY0xraDhyQ2VaU1dkSHRDRi1LSmZXajR0U0doRk1Qd3pqVjhrTHhFcXVSMDQ4bUx4Mnhzc1lxT25tRERmeFBvMnRaSW9IT1FSdHJoR3RxODl3Y2lXWE9EVXAyTVdHWDI2OFEzYVRGaEZhWmVUVy03Q0F4Vjh1WmJRbkc5WlZzczB6RUNZWXJWWlBvazFSUDZPdXBpd2huZ28wYVlWUGltRlJlRng5cFpjUlFscjExajloYjBBbXN3Sk14OVBodkh1dVlTZVFyN2p2enl1QzdzVHcyaw?oc=5",
+    "category": "sports",
+    "headline": "जावोखिर सिंदारोव बने विश्व शतरंज चैंपियन, डी. गुकेश चूके",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "विश्व चैंपियनशिप और भारतीय खिलाड़ी की बड़ी हार।",
+    "gemini_calls": 3,
+    "photo": "commons: Javokhir Sindarov.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Javokhir_Sindarov.jpg",
+        "credit": "MiroJP / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह मुकाबला जिनेवा में 11 दिसंबर 2026 को खेला गया था। क्या डी. गुकेश अगले साल वापसी कर पाएंगे?",
+    "format": "reel",
+    "video": "output/2026-12-11_0902/d77921bc2088.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "डी. गुकेश चूके खिताब! भारत के शतरंज खिलाड़ी डी. गुकेश विश्व चैंपियनशिप में अपना खिताब बचाने में असफल रहे हैं। जिनेवा में मुकाबला ड्रॉ होने के बाद उज्बेकिस्तान के जावोखिर सिंदारोव नए चैंपियन बने हैं।",
+    "cost_usd": 0.012415,
+    "tg_file": "BAACAgUAAxkDAAIB-msbbyLdc1kgYArXqcH9C2HGwNJ9AALSJgACsDThVGg2MHntFUP7PQQ",
+    "tg_msg": 506
+  },
+  {
+    "id": "c4dcedac7b40",
+    "status": "pending",
+    "created": "2026-12-11T09:02:50.676175+05:30",
+    "image": "output/2026-12-11_0902/c4dcedac7b40.jpg",
+    "caption": "🎬 हनीमून पर गोबर साफ करते दिखे अर्चना और परमीत!\n📍 नई दिल्ली, भारत\n\nरियलिटी शो 'पति पत्नी पंगा' में अर्चना पूरन सिंह (Archana Puran Singh) और परमीत सेठी (Parmeet Sethi) को हनीमून के नाम पर एक तबेले में भेज दिया गया। यहाँ इस जोड़ी को रोमांटिक माहौल की बजाय भैंसों को नहलाने और गोबर साफ करने जैसे काम करने पड़े। यह टेलीविज़न रियलिटी शो का एक मनोरंजक हिस्सा है, जिसका आम लोगों के जीवन पर कोई सीधा असर नहीं पड़ता। शो के आगामी एपिसोड्स में अन्य प्रतियोगिताओं और गतिविधियों का प्रसारण किया जाएगा। आपकी इस अनोखे हनीमून पर क्या राय है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ArchanaPuranSingh #अर्चनापूरसिंह #ParmeetSethi #परमीतसेठी #PatiPatniPanga #पतिपत्नीपंगा #RealityShow #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQX1hWQUNfX1NiOTc0d2lESmVyRHZyS0Y0R1BvbUVhUGk3RGpTdUtBX0tIWlk2T3VmWnBSX3A3ek5SaG10ZzNiZlBDVDluNkROTXhkY1lxWnhma0xIRmtjU3FMb1l1N2VDblRaVjJiZ19wcmpVTTNPaXJMTGJDdy1tQUdsRGNfYXBqNEM0LUVJSHdzNkxaYWI1VjZLVFU2YnJOZWI0T1dZZjhDUlFfVk0wdEhuU2VVY1dmTTc4VFVmOWg5VDdKZEhDVHVhX3I1T2o0Wkd3Yk5SMVdVX1BwdFlHTDVsUTN2ZlhmLXRyZTlvZTZaRExKTmxfemZYMV92SUp0aWfSAYcCQVVfeXFMTmpRZ1lPdEFnYi1DSS1MUmg3dGxHdFFhZXFOQklrdll2V2I2N21Zb3hpMTFQOTBnZnBKdEpFa0NNS2cwWG52b1BjVVVFUEVPMGVPaEo3cEdTekhUOGZiUTNxaV80M2w2a1A4b3M4ZV9fY215ekktZlJPUjlQNVJGeG5FZGFiNmNfMElnZGFqZXB6LWpfYnRJVWk0dkNWdGoxNlVsN21JWjJkNTlZY2dFREVkUHhydmZxY25DRW1tNHo5enFDN0lLNzlTcHgyM29hZEIwbHV2VWhVZlRTUjNsOGZJNXZtdXNCVEZYcVliWGIzVGpLS3R0dW85NWlZeEhKeWp4QmZlRlU?oc=5",
+    "category": "entertainment",
+    "headline": "हनीमून पर गोबर साफ करते दिखे अर्चना और परमीत!",
+    "score": 17,
+    "rank": 5,
+    "rank_why": "लोकप्रिय कलाकारों का मजेदार रियलिटी शो से जुड़ा किस्सा।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-179207/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह एपिसोड 11 दिसंबर 2026 को पब्लिश हुआ था। क्या आप ऐसे रियलिटी शो देखना पसंद करते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-11_0902/c4dcedac7b40.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "तबेले में फँसे अर्चना और परमीत! रियलिटी शो पति पत्नी पंगा में इस मशहूर जोड़े को हनीमून के नाम पर तबेले में भेजा गया। यहाँ इन्हें रोमांटिक माहौल की बजाय भैंसों को नहलाने और गोबर साफ करने जैसे काम करने पड़े।",
+    "cost_usd": 0.012484,
+    "tg_file": "BAACAgUAAxkDAAIB-2sbb3NnwTMZFiwWq-OnXkcmZ4QCAALTJgACsDThVAJRJrrn5eEcPQQ",
+    "tg_msg": 507
   }
 ]
