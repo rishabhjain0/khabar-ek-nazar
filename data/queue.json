@@ -2623,5 +2623,46 @@
       "1707294740574221_1201701068960998",
       "18122787289788568"
     ]
+  },
+  {
+    "id": "6bd5109c0dd2",
+    "status": "approved",
+    "created": "2026-12-11T06:30:51.575356+05:30",
+    "image": "output/2026-12-11_0630/6bd5109c0dd2.jpg",
+    "caption": "🗞️ महादेव ऐप मामला: हर्षवर्धन सिंह रायपुर से गिरफ्तार\n📍 रायपुर, छत्तीसगढ़\n\nप्रवर्तन निदेशालय (ED) ने महादेव ऑनलाइन सट्टा ऐप मामले में उत्तर प्रदेश के एक सेवानिवृत्त एडीजी के बेटे और फिल्म निर्माता हर्षवर्धन सिंह को रायपुर से गिरफ्तार किया है। आरोपी पर महादेव ऐप के प्रमोटरों को कानूनी राहत दिलाने के नाम पर 15 करोड़ रुपये की कथित डील में बिचौलिए की भूमिका निभाने का आरोप है। अदालत ने उसे 15 दिसंबर तक के लिए ईडी की रिमांड पर भेज दिया है। इस मामले में नोएडा आवास से 49.30 लाख रुपये नकद और बैंक खाते में लगभग 2.94 करोड़ रुपये के लेनदेन की जांच की जा रही है। इस तरह के सट्टेबाजी और वित्तीय धोखाधड़ी के मामलों में आम नागरिकों को अवैध ऐप्स व जालसाजों से दूर रहने की प्रेरणा मिलती है। मामले में आगे की कानूनी कार्रवाई जारी है। आपकी इस मामले पर क्या राय है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MahadevApp #महादेवएप #ED #Raipur #रायपुर #CrimeNews #अपराध #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRmtXODRqTmo5YUl4WEZqTTFhTS1kZGRfVXRBUnFicU10bXZrX2Z2b3BQSUd1cGRpVEljYkNjS0hBNmpzY3lRaTRvRjNDcFBNWjZNOWxGQ096S1c1OVU1Y2FDaDU4cDNhc3hDUkFQY0J3ejZ0MklrZUhVd0ZUYmtvb2NmVWZYSzZ4RHNVSVRlLTNyZkVxQXd0dTUtS2xuUzdqbnpVSTd6OWI?oc=5",
+    "category": "india",
+    "headline": "महादेव ऐप मामला: हर्षवर्धन सिंह रायपुर से गिरफ्तार",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़े हाई-प्रोफाइल सट्टा मामले में गिरफ्तारी की खबर",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + internet_apps",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-20857/",
+        "credit": "RoyBuri",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 आरोपी हर्षवर्धन सिंह की उम्र 29 वर्ष है। इस मामले में अगली सुनवाई 15 दिसंबर 2026 को होगी।",
+    "format": "reel",
+    "video": "output/2026-12-11_0630/6bd5109c0dd2.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "₹15 करोड़ की कथित डील! प्रवर्तन निदेशालय ने महादेव सट्टा ऐप मामले में एक सेवानिवृत्त एडीजी के बेटे हर्षवर्धन सिंह को रायपुर से गिरफ्तार किया है। आरोपी को 15 दिसंबर तक के लिए ईडी की रिमांड पर भेजा गया है।",
+    "cost_usd": 0.014224,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 08:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIB8msbS7-E3Gr4odruIj5egzs0J9MJAAJrKAACsDTZVG75QAtlAAHyCz0E",
+    "tg_msg": 498
   }
 ]

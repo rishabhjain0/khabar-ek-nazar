@@ -175,5 +175,32 @@
       "searches": 0,
       "usd": 0.051195
     }
+  },
+  "2026-12-11": {
+    "research": {
+      "calls": 1,
+      "in": 741,
+      "out": 471,
+      "searches": 1,
+      "usd": 0.0014
+    },
+    "write": {
+      "calls": 2,
+      "in": 6419,
+      "out": 1284,
+      "searches": 0,
+      "usd": 0.005136
+    },
+    "voice": {
+      "calls": 1,
+      "in": 129,
+      "out": 420,
+      "searches": 0,
+      "usd": 0.007689
+    },
+    "_previews": {
+      "n": 1,
+      "usd": 0.014224
+    }
   }
 }
