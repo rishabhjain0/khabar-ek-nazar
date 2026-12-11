@@ -124,10 +124,10 @@ BLOCKED_KEYWORDS = [
 ]
 
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
-# Facebook: at most 10 posts a day, the BEST approved one at each slot (news lists every hour, 06:30-23:30).
-# 12 slots but still max 10 posts: once 10 are out, the late slots stay empty (owner 2026-12-11)
+# Facebook: at most 12 posts a day (owner 2026-12-11), the BEST approved one at each of the 12 slots
+# (news lists every hour, 06:30-23:30)
 POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"]
-DAILY_POST_LIMIT = 10
+DAILY_POST_LIMIT = 12
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
 # APPROVED BY ITSELF (owner's decision 2026-12-10) and posted at the very next slot, before everything else.
@@ -165,7 +165,7 @@ VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र क
 VOICE_MODEL = "gemini-3.8-flash-tts"
 VOICE_PRICE = (1.00 / 1_000_000, 18.00 / 1_000_000)   # in (text) / out (audio, 25 tokens a second): 2027 prices
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
-# (that slot posts the question instead of news, so the day stays at max 10 posts)
+# (that slot posts the question instead of news, so the day stays at max DAILY_POST_LIMIT posts)
 QUIZ_SLOT_IST = "20:30"
 QUIZ_MAKE_FROM_HOUR = 10
 # the question writer is the cheap model; the fact + taste JUDGE is the stronger Flash (1-8 calls a day).

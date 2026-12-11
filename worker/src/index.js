@@ -23,7 +23,7 @@ const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
 // news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 10 slots, the BEST approved post each
 const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"];   // 12 slots, still max DAILY_POST_LIMIT posts
-const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
+const DAILY_POST_LIMIT = 12;   // run.py DAILY_POST_LIMIT
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
@@ -222,7 +222,7 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
-At 10 post slots a day (max 10 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
+At 12 post slots a day (max 12 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
