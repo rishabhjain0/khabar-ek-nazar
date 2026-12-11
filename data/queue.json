@@ -2944,7 +2944,9 @@
     "own_comments": [
       "1158413813256354_1841724280496352",
       "18581854819073866"
-    ]
+    ],
+    "yt_id": "uZzKLMcz7dU",
+    "yt_at": "2026-12-11T11:46:17.610582+05:30"
   },
   {
     "id": "26544678d057",
@@ -3135,5 +3137,44 @@
     ],
     "tg_file": "BAACAgUAAxkDAAICHGsbkfUHLTqphExF-4ph7mbFeIuMAAJhJwACsDThVLZOTllukGSpPQQ",
     "tg_msg": 540
+  },
+  {
+    "id": "a9066c3313b0",
+    "status": "pending",
+    "created": "2026-12-11T11:59:49.358091+05:30",
+    "image": "output/2026-12-11_1159/a9066c3313b0.jpg",
+    "caption": "🎬 टाटा संस लिस्टिंग पर राहुल का कॉरपोरेट पर सवाल\n📍 नई दिल्ली, भारत\n\nकांग्रेस नेता राहुल गांधी (Rahul Gandhi) ने टाटा संस की संभावित लिस्टिंग को लेकर कॉरपोरेट जगत की चुप्पी पर सवाल उठाया है। उन्होंने इसे देश की सबसे भरोसेमंद कंपनी का नियंत्रण निजी हाथों में जबरन ट्रांसफर करने जैसा बताया है। राहुल गांधी ने उद्योग जगत को चेतावनी दी है कि अगला नंबर उनका हो सकता है। यह मामला भारतीय रिजर्व बैंक (RBI) के नियमों और टाटा संस से जुड़ा है। देश के बड़े व्यावसायिक घरानों और कॉरपोरेट मामलों में होने वाले बड़े बदलाव आम आर्थिक और बाजार व्यवस्था को प्रभावित कर सकते हैं।\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Sidheeq / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #राहुलगांधी #TataSons #टाटासंस #RBI #Corporate #कॉरपोरेट #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2MWpTMGdZRnNzbm14aWt6SS1LYVVwRHdhR1pacG1XQVNUR3Uza3ExeXpvVFBtWV9BUEZyQ0JxZV90V3JzV3N6dFNZTVVxMFI4Y2ZGYzd3WQ?oc=5",
+    "category": "entertainment",
+    "headline": "टाटा संस लिस्टिंग पर राहुल का कॉरपोरेट पर सवाल",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "बड़े राजनीतिक बयान से जुड़ी अहम आर्थिक ख़बर।",
+    "gemini_calls": 4,
+    "photo": "commons: Rahul Gandhi in Shillong (cropped).jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Rahul_Gandhi_in_Shillong_(cropped).jpg",
+        "credit": "Sidheeq / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 क्या कॉरपोरेट जगत को इस मामले पर अपनी बात रखनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-11_1159/a9066c3313b0.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कॉरपोरेट की चुप्पी पर बड़ा सवाल! राहुल गांधी ने टाटा संस की संभावित लिस्टिंग को लेकर कॉरपोरेट जगत की चुप्पी पर सवाल उठाया है। इसे नियंत्रण निजी हाथों में जबरन ट्रांसफर करने जैसा बताया गया है।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.013728,
+    "tg_file": "BAACAgUAAxkDAAICIWsbmJ-UQ5nuURB9nC56Q3uSh6IgAAKCJwACsDThVGA9eDlv3IJBPQQ",
+    "tg_msg": 545
   }
 ]
