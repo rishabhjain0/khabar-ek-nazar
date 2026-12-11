@@ -2861,5 +2861,43 @@
     "cost_usd": 0.012484,
     "tg_file": "BAACAgUAAxkDAAIB-2sbb3NnwTMZFiwWq-OnXkcmZ4QCAALTJgACsDThVAJRJrrn5eEcPQQ",
     "tg_msg": 507
+  },
+  {
+    "id": "37c694682458",
+    "status": "pending",
+    "created": "2026-12-11T09:35:32.289647+05:30",
+    "image": "output/2026-12-11_0935/37c694682458.jpg",
+    "caption": "📱 शुरुआती डाउनलोड सिर्फ 1GB में आया BGMI Air!\n📍 भारत\n\nक्राफ्टन इंडिया (Krafton India) ने भारत में 'बीजीएमआई एयर' (BGMI Air) गेम को लॉन्च कर दिया है। यह लोकप्रिय गेम बीजीएमआई का एक हल्का वर्जन है, जिसे शुरुआती डाउनलोड के लिए सिर्फ लगभग 1GB साइज में उपलब्ध कराया गया है। इस नए गेम को 17 मिलियन से अधिक प्री-रजिस्ट्रेशन मिल चुके हैं। कम स्टोरेज या साधारण रैम वाले स्मार्टफोन का उपयोग करने वाले भारतीय यूज़र्स और परिवारों के लिए अब कम डेटा और स्पेस में बिना रुकावट गेम खेलना आसान हो गया है। क्या आप इस नए गेम को डाउनलोड करेंगे?\n\nस्रोत: Navbharat Live\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BGMIAir #BGMI #KraftonIndia #Crafton #MobileGaming #TechNews #India #GamingNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdktQMnBfc3oxbFRsbU85aGFaZERIZ1M1Q0l1M2NZejd3OUZVdHRJaktjRlNRemZPbkdFcXV4NjZvMXpRLVA1d1phbGVYeGdsemVuc2tyTzVuVldkenpoOUROUVdYdkhHenY0dVo2T2cyZFNkZGNHbjFabWNqSG9jM0RFem9kV2hNS21ESUR2MGJOWnVkemw5d0hpSUlmUdIBqwFBVV95cUxQZmVDbm5vSkVsbzNGZm1LbGs2eE1JN0h4SnM3SVE3cEJ4SjdxS0hoWDZ0YWxQN2RFaW0tTU81bGNHN3g4R2JrRjB0UjRSQ0VyZVB1aWVOcnVQNDJHVHBtUEJlckJtektOZ3hNRXZSY0NqMDdPdkhWaE1pS0dQZGJLcTBPdkgzdTRtUnVXMWx1RHdoUzZmMkVBcmNnYVRfbUpJa3IwWTVUSU9TOGM?oc=5",
+    "category": "tech",
+    "headline": "शुरुआती डाउनलोड सिर्फ 1GB में आया BGMI Air!",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "गेमिंग प्रेमियों के बीच लोकप्रिय बीजीएमआई के नए वर्जन से जुड़ा है।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + smartphone",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-26619/",
+        "credit": "ninosouza",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस नए गेम की रिलीज़ की तारीख 10 दिसंबर 2026 तय की गई है। क्या आप इसे अपने फोन में डाउनलोड करेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-11_0935/37c694682458.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सिर्फ एक जीबी में आया बीजीएमआई एयर! क्राफ्टन इंडिया ने भारत में लोकप्रिय गेम बीजीएमआई का हल्का वर्जन लॉन्च कर दिया है। इसे सत्रह मिलियन से अधिक प्री-रजिस्ट्रेशन मिले हैं। कम स्टोरेज वाले स्मार्टफोन यूज़र्स के लिए अब बिना रुकावट गेम खेलना आसान हो गया है।",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-11-25) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.011475,
+    "tg_file": "BAACAgUAAxkDAAICCGsbdvO_yr-tpua_xZJv1X6g-ewmAAL-JgACsDThVD5SCkyLZKfzPQQ",
+    "tg_msg": 520
   }
 ]
