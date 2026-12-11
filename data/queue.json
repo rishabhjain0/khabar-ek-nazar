@@ -3469,5 +3469,42 @@
     "cost_usd": 0.013432,
     "tg_file": "BAACAgUAAxkDAAICN2sbteX8fA1VPFngWyPWqvjvMmtiAAIdKAACsDThVEeNPAknZiGzPQQ",
     "tg_msg": 567
+  },
+  {
+    "id": "eb857b73e96c",
+    "status": "pending",
+    "created": "2026-12-11T14:30:56.390803+05:30",
+    "image": "output/2026-12-11_1430/eb857b73e96c.jpg",
+    "caption": "🏏 मोहम्मद सिराज को लेकर ब्रेट ली का बड़ा बयान\n📍 चेन्नई, भारत\n\nऑस्ट्रेलिया के पूर्व तेज गेंदबाज ब्रेट ली (Brett Lee) ने भारतीय गेंदबाज मोहम्मद सिराज (Mohammed Siraj) को प्लेइंग-11 में लगातार मौके न मिलने पर अपना समर्थन दिया है। चेन्नई में मीडिया बातचीत के दौरान उन्होंने सिराज को धैर्य रखने की सलाह दी और उनकी तुलना एक स्पोर्ट्स कार से करते हुए कहा कि तेज गेंदबाजों को गैरेज में बंद करके रखने का कोई मतलब नहीं है। ब्रेट ली ने अपने करियर में 18 महीने तक पानी पिलाने (ड्रिंक्स ले जाने) का भी जिक्र किया और माइक हसी का उदाहरण दिया। यह खबर खेल प्रेमियों और युवाओं के लिए प्रेरणादायक है कि किस तरह कठिन समय में धैर्य रखकर और अपनी बारी का इंतजार करके खिलाड़ी वापसी कर सकते हैं। आपकी क्या राय है?\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Unknown / Wikimedia Commons (CC BY-SA 2.5)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MohammedSiraj #मोहम्मदसिराज #BrettLee #ब्रेटली #TeamIndia #Cricket #क्रिकेट #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaWRIU3M2Y0dYMTNjVlNnUk5OVTJjUmVmS0dabWxZVkUzWUZoZWt4T3FuenFPYzU5c3dBZkR6WWF5SkoyYmxGWnVfZmI2cGpZSFNDNm4tSm9CUEhKLWVXSVlJb19iSWlXX3RaSFJoRGU2LUJuQ1Vkdnd0QTR4RDhfWDk1ZjJBSXNfYlJ6Umtpbl9sbVdPaVloTlN2M1JtOXBjRExtRlN5OXMzZWM4RVlfLWxyb19yVmJEUDN4RVdvYTFiUXU0NGMwLWVBRHRoZUZtUmfSAdcBQVVfeXFMTTZyUHl6YlU0ZVJSN0tsQVRhX0NzR0xRaENUZFFraXlka1pQeGtiWFF6Um41WUJnX01pRk1BeEJqRjllQ1J4V3BHdTdGSGJOQmo5VEtHbzcwckFmeC0zTm44TnJNZlRYeUZwUUV5Y2hxRGdMYWNBV296RjRmRFB0NG5rVDdZRUs3TEhQSGNvWFN5XzRIbzhXT3lySTVtMU9WblE1YnBZN21BU0tnb1loNXVTdjlmNnhUaHhLN09HZnhSLWZ2emJSYzUwakNXcHg5Q2d5Q3RFMkk?oc=5",
+    "category": "sports",
+    "headline": "मोहम्मद सिराज को लेकर ब्रेट ली का बड़ा बयान",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "दिग्गज खिलाड़ी का बयान और भारतीय गेंदबाज से जुड़ा मामला।",
+    "gemini_calls": 3,
+    "photo": "commons: Brett lee.JPG",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Brett_lee.JPG",
+        "credit": "Unknown / Wikimedia Commons (CC BY-SA 2.5)",
+        "license": "CC BY-SA 2.5"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 ब्रेट ली ने न्यूजीलैंड दौरे की टेस्ट सीरीज में मौका न मिलने पर सिराज का समर्थन किया है। क्या सिराज को आगामी मुकाबलों में मौका मिलना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-11_1430/eb857b73e96c.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सिराज पर ब्रेट ली का बड़ा बयान! ऑस्ट्रेलिया के पूर्व तेज गेंदबाज ब्रेट ली ने भारतीय गेंदबाज मोहम्मद सिराज को प्लेइंग इलेवन में लगातार मौके न मिलने पर अपना समर्थन दिया है। उन्होंने सिराज को धैर्य रखने की सलाह दी।",
+    "cost_usd": 0.013674,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAICOGsbvA9t5J5nk_H_XLPQpeAIjyQVAAI6KAACsDThVKPzUpRLmWIxPQQ",
+    "tg_msg": 568
   }
 ]
