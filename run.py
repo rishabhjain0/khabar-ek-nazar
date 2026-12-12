@@ -725,7 +725,7 @@ def _post_slot(a):
     approved = [e for e in q if e["status"] == "approved"]
     ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
     if ids:   # manual re-post of specific approved items, right now (workflow mode=ids)
-        picked = [e for e in approved if e["id"] in ids]
+        picked = [e for e in q if e["id"] in ids and e["status"] != "posted"]   # explicit request: also failed/expired
         print(f"Posting {len(picked)} of {len(ids)} requested id(s) now")
         for e in picked:
             _publish(e, now, a.dry_run)
