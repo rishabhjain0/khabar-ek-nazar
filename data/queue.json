@@ -4157,7 +4157,7 @@
   },
   {
     "id": "bf77441f6e2d",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-12T12:08:11.181385+05:30",
     "image": "output/2026-12-12_1208/bf77441f6e2d.jpg",
     "caption": "🏏 एक ओवर में 6 छक्के लगाने वाले युवराज सिंह के जीवन की खास कहानी\n📍 चंडीगढ़, भारत\n\nपूर्व भारतीय क्रिकेटर युवराज सिंह (Yuvraj Singh) के जीवन और क्रिकेट करियर पर एक विशेष आलेख प्रकाशित किया गया है। जन्मदिन के अवसर पर उनके संघर्ष, एक ओवर में 6 छक्के लगाने और कैंसर से जंग जीतने की कहानी को याद किया गया है। रिपोर्ट में बताया गया है कि कैसे उन्होंने तमाम मुश्किलों को पार कर दो वर्ल्ड कप में भारत की जीत में अहम भूमिका निभाई। यह कहानी साधारण परिवारों और युवाओं को कड़े संघर्ष के बीच कभी हार न मानने की प्रेरणा देती है। आपकी इस शानदार सफर पर क्या राय है?\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: lensbug.chandru / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#YuvrajSingh #युवराजसिंह #Cricket #क्रिकेट #TeamIndia #WorldCup #HindiNews #ख़बरएकनज़र #खबरएकनजर",
@@ -4190,6 +4190,112 @@
     ],
     "cost_usd": 0.012103,
     "tg_file": "BAACAgUAAxkDAAICemsc7A7_IqYusIssgfMJ_SX6ixe5AAKZIQACJKXpVFv8rA1BUCWCPQQ",
-    "tg_msg": 634
+    "tg_msg": 634,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1bi5x9FRfffIdf4VDYyRZJ\"}}"
+  },
+  {
+    "id": "921c57127200",
+    "status": "pending",
+    "created": "2026-12-12T13:08:30.578020+05:30",
+    "image": "output/2026-12-12_1308/921c57127200.jpg",
+    "caption": "🎬 कॉफ़ी विद करण 9 में हनी सिंह और बादशाह?\n\nरैपर यो यो हनी सिंह (Yo Yo Honey Singh) और बादशाह (Badshah) के करण जौहर के चैट शो 'कॉफी विद करण 9' में एक साथ आने की अटकलों को खारिज कर दिया गया है। सोशल मीडिया पर वायरल हुए विकिपीडिया स्क्रीनशॉट में दोनों का नाम 10वें एपिसोड के मेहमानों में लिखा था। हनी सिंह ने खुद सामने आकर इंस्टाग्राम पर इसे फर्जी करार दिया है। दोनों रैपर्स के बीच पुराने ग्रुप 'माफिया मुंडीर' के समय से अनबन चली आ रही है, जिससे फैंस की एक मंच पर देखने की उम्मीदों पर पानी फिर गया है। आपकी इस पर क्या राय है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HoneySingh #Badshah #KoffeeWithKaran #হनीसिंह #Bollywood #EntertainmentNews #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPS3pSdHN0R3RmYl8tQUlXMVdWa1otT3BfZjhYd1ZOc0RNY0VUNnVHVUV2bDV5bEowRml0NXlTLXBpM3BaWmlES1FrNWhNbHZwbFF5cExMcHAweVo3amlmcURIQ1VVZmtNRVFGbjZuZm9kOFZNVjQ0UG1XbVktaTE5RGZCbTRFakVGTGpUbXhBXzhQNE84R3loc19XOXdXcWg3UGUtYXFuXzUwUmRDUDlzejQ3MnhpMkpMUXRxYXZDOG1fVlpYcWJxZXVkdlprT29KNnZ2Yzg1aWZmd2V6dmNvMXhiRnBYeTlpX0UwZXI5VEc0dXlEZWpVSUVpNF95WEMzMXFYYtIBigJBVV95cUxOZ3E3TjA4cjdlMTczOFdBSV8zalIwQ3VsX1VySXVsLWNpMVNESGJBMkEzbkNYNUhJU3VwTEJxTUtqc2xZcEdYMS1PN0J6ckcySVppQ1NIak9HODhmcUY2UWZyR0NOZ3dSZG51VkNUR21EZUtFQjdNV25Dc0xwUEIwVXZKQ2tOTFNiSmN3NFpYMHE4Sl9IWVN0eDgwVDExbE02azhPT1ozUUtSMU0xdVc3TXBYZGNlOFh4Mzlia3pkLWNKS0N5MlpudVg0SUx5VVRmTGNmMWRmYzZRZTJFck8zNUxVMGF5enZkelNSZEkwRERhUlJBTTltLVk2LWlhd3RRMFNXQjFYUmtZZw?oc=5",
+    "category": "entertainment",
+    "headline": "कॉफ़ी विद करण 9 में हनी सिंह और बादशाह?",
+    "score": 16,
+    "rank": 5,
+    "rank_why": "लोकप्रिय गायकों से जुड़ी खबर पर फैंस की दिलचस्पी।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-122750/",
+        "credit": "blackmarketmusic",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 हनी सिंह ने 12 दिसंबर 2026 को इंस्टाग्राम स्टोरी के जरिए इस वायरल खबर को पूरी तरह फर्जी बताया था। क्या आप इन दोनों को कभी साथ देखना चाहते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-12_1308/921c57127200.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कॉफ़ी विद करण नौ में हनी सिंह और बादशाह! रैपर यो यो हनी सिंह ने चैट शो में एक साथ आने की खबरों को खारिज कर दिया है। उन्होंने इंस्टाग्राम पर पोस्ट साझा कर इसे फर्जी करार दिया है।",
+    "cost_usd": 0.017997,
+    "tg_file": "BAACAgUAAxkDAAICfWsc-mPk6df6Vn-AUtPduYxKvAnJAALtIQACJKXpVHVdGMifYhE4PQQ",
+    "tg_msg": 637
+  },
+  {
+    "id": "6eed49fa31a0",
+    "status": "pending",
+    "created": "2026-12-12T13:08:30.578020+05:30",
+    "image": "output/2026-12-12_1308/6eed49fa31a0.jpg",
+    "caption": "🏏 रोहित-रीतिका की सालगिरह पर फिर श्रीलंका से मैच?\n📍 विशाखापट्टनम, आंध्र प्रदेश\n\nभारतीय क्रिकेटर रोहित शर्मा (Rohit Sharma) और रीतिका सजदेह की शादी की सालगिरह 13 दिसंबर को है और इसी दिन श्रीलंका के खिलाफ वनडे सीरीज का पहला मैच खेला जाना है। भारत और श्रीलंका के बीच पहला वनडे मैच 13 दिसंबर 2026 को विशाखापट्टनम के एसीए-व्हीडीसीए क्रिकेट स्टेडियम में खेला जाना है। मीडिया रिपोर्ट्स में इस बात की चर्चा है कि क्या रोहित 2017 की तरह इस बार भी अपनी सालगिरह और श्रीलंका के खिलाफ मैच के खास मौके पर कोई बड़ी पारी खेलकर पत्नी को तोहफा देंगे। रोहित शर्मा ने 13 दिसंबर 2017 को श्रीलंका के खिलाफ मोहाली में नाबाद 208 रन बनाए थे। यह क्रिकेटप्रेमियों और खेल परिवारों के लिए एक दिलचस्प संयोग है कि एक महत्वपूर्ण मैच और निजी सालगिरह की तारीख एक ही दिन पड़ रही है। क्या इस बार भी रोहित मैदान पर कोई बड़ा कारनामा कर पाएंगे?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RohitSharma #रोहितशर्मा #RitikaSajdeh #TeamIndia #Cricket #क्रिकेट #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPR2VCZXU1ODB6YWJMb2JCbG11UlEwcnlYeUk5aXpyN3VLeVFKdnVCWllUV3V4MXBmQV9qRFZqeUVCZDBIQ3JfVV9hQVVsSFhOU1FzNTAtNEYwem5fTEg3ZzZ0a3hxY1hkTHl0c1BoSVNySm1NcFdZbklycVcwZlF3OEFQVEpkQ0JXYklMeDBpMTFnQkhwbzlJdUw5azNWSE80SnNqeTg0cHpaNHNPTGRxYXV5cmlPd1kwMTg5Tk1Mc3FEbEFYanE1STQ3OTdlUm0wNmtyWENaY2ttdkVXNTNJLWxsVUpNOGhjZl9DUkZpVUVkZHBUMTFSelJRcVl4QXZReGJVX0wxQ21hSUVyZW94atIBlgJBVV95cUxOV1JDeEpwa1UzX3BHU1Z3S1JJSTBtd0IwZjNwRmlXODM4bl96UkhiSDdUTHg2SEd1RktMeWVfQ2hzeHJYNGt0bGlWbzNXRGhvWF9JWlNqcXROTXYwXzlmdmowYU9NT0dJekpiUkJTNlJTMHhtWUZUeWFWY1EzcktBX2VRU2h1cEVuUEhlZGpCOFFpQzJfYTROa0t0aUt4dVc3TFdiUnRPT1ZJbS13UDI5Y3FBeWtBN0NRei1rTDhrZ3FpbjIzRDBSOGxPZjlaLXBXODYzQmhnVy1pLUR5dXo2THlZNWFjalctZ1FEMmE0dTg4WVdKNjdkQWt4S1oyUERmak8tZUY2dkhmZ18zMGFRbzk5bTlBQQ?oc=5",
+    "category": "sports",
+    "headline": "रोहित-रीतिका की सालगिरह पर फिर श्रीलंका से मैच?",
+    "score": 15,
+    "rank": 6,
+    "rank_why": "रोहित शर्मा से जुड़ा दिलचस्प संयोग क्रिकेटप्रेमियों के बीच चर्चा में है।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-50109/",
+        "credit": "xat-ch",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 रोहित शर्मा और रीतिका सजदेह की शादी 13 दिसंबर 2015 को हुई थी। क्या आपको लगता है कि इस बार के मैच में रोहित बड़ा स्कोर बना पाएंगे?",
+    "format": "reel",
+    "video": "output/2026-12-12_1308/6eed49fa31a0.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सालगिरह पर फिर श्रीलंका से मुकाबला! रोहित शर्मा की शादी की सालगिरह तेरह दिसंबर को है और इसी दिन श्रीलंका के खिलाफ पहला वनडे मैच खेला जाना है। क्या रोहित दो हज़ार सत्रह की तरह इस बार भी बड़ा तोहफा देंगे?",
+    "cost_usd": 0.013664,
+    "tg_file": "BAACAgUAAxkDAAICfmsc-s25diM7Z-0NY2_31tnzg606AALuIQACJKXpVJA09QGiMHNxPQQ",
+    "tg_msg": 638
+  },
+  {
+    "id": "3789031fd61a",
+    "status": "pending",
+    "created": "2026-12-12T13:08:30.578020+05:30",
+    "image": "output/2026-12-12_1308/3789031fd61a.jpg",
+    "caption": "📱 फ्लिपकार्ट सेल में 55 इंच का स्मार्ट टीवी ₹13,999 में!\n📍 भारत\n\nफ्लिपकार्ट (Flipkart) पर जीआरडब्ल्यूएम सेल शुरू हो गई है, जिसमें चुनिंदा प्रोडक्ट्स पर 90% तक की भारी छूट दी जा रही है। इस सेल में ग्राहकों को स्मार्टफोन, होम अप्लायंसेज और किचन के सामान पर आकर्षक डील्स मिल रही हैं। सेल के दौरान 55 इंच का स्मार्ट टीवी ₹13,999 में उपलब्ध है, जबकि रूम हीटर ₹299 और किचन अप्लायंसेज ₹399 की शुरुआती कीमत से मिल रहे हैं। इस सेल की मदद से आम भारतीय परिवार कम बजट में बड़े स्क्रीन के स्मार्ट टीवी और घरेलू जरूरत का सामान किफायती दामों पर खरीद सकते हैं। आपको इनमें से कौन सा सामान खरीदना है?\n\nस्रोत: Navbharat Live\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Flipkart #फ्लिपकार्ट #FlipkartSale #SmartTV #OnlineShopping #ShoppingDeals #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaTNqV29IMGZGa3BIc09lZlhWMWdqVkFlVU1JS0dsRVV0VFdEbkc1dHRKbi1nSlNIUExLaEZfeGZLb1RFWHhHenhaTHJPbmVUVkhnbWNkX2l4bzRQUTU2SmRxcmRMOFhLTUNDTkZzZWN3UExQVVJTblRDQk1tVG9OTS0zanZLdTE2WnNyczJBeXRBVnkwYm5PSms3WkQwSWVxRUplQ0poX3YyX2o5NHlJVG5KREN2eUkta1JQam11bGlMdDJk0gHSAUFVX3lxTE9ZNWRuUm9CSmx0RzZzVzBhNEthdmFxN0pSUFBJdEE0cmx4UW11ZzNJVHUwZVJOQ1QtMVZndmI1VWFLSTQ3QThibnRQRHp5LU1PT1RxRWN3TW9ub0kwSURFRWdTQzV1UFBwbEdsS3d4cE10WVNJTFYtSFBWUGhWazl0N2ZMN1ZMYnZjcDZqYVFJVFdHclFXNGxLdXhNQXZNUGlYdXVBVnRDZ1Vzd1ZWeE96LVcwXzhTbDVQb1RXdDVyS1c5eEdndVcwZGd1eWxHbUc1QQ?oc=5",
+    "category": "tech",
+    "headline": "फ्लिपकार्ट सेल में 55 इंच का स्मार्ट टीवी ₹13,999 में!",
+    "score": 12,
+    "rank": 7,
+    "rank_why": "बड़ी ई-कॉमर्स सेल और भारी छूट की जानकारी।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + shopping_market",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-138500/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस सेल में रूम हीटर की शुरुआती कीमत ₹299 और किचन अप्लायंसेज ₹399 से शुरू हैं। क्या आप इस सेल से कुछ खरीद रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-12_1308/3789031fd61a.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "55 इंच का स्मार्ट टीवी तेरह हज़ार नौ सौ নিরানवे रुपये में! फ्लिपकार्ट पर जीआरडब्ल्यूएम सेल शुरू हो चुकी है, जिसमें चुनिंदा प्रोडक्ट्स पर नब्बे प्रतिशत तक की भारी छूट दी जा रही है।",
+    "cost_usd": 0.010069,
+    "tg_file": "BAACAgUAAxkDAAICf2sc-xxTbYbKIvgliQaINSepLScrAALvIQACJKXpVOnceLbW2wqhPQQ",
+    "tg_msg": 639
   }
 ]
