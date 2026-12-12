@@ -1,6 +1,6 @@
 {
   "stock_market_1.jpg": 1,
-  "_n": 72,
+  "_n": 74,
   "cricket_1.jpg": 36,
   "space_rocket_1.jpg": 3,
   "ai_robot_1.jpg": 4,
@@ -32,7 +32,7 @@
   "music_concert_1.jpg": 31,
   "government_documents_1.jpg": 68,
   "military_defence_2.jpg": 33,
-  "education_exam_2.jpg": 34,
+  "education_exam_2.jpg": 74,
   "electric_vehicle_1.jpg": 35,
   "cinema_movie_4.jpg": 38,
   "military_defence_3.jpg": 39,
@@ -56,5 +56,6 @@
   "music_concert_2.jpg": 63,
   "weather_cold_1.jpg": 66,
   "government_documents_3.jpg": 67,
-  "office_jobs_4.jpg": 69
+  "office_jobs_4.jpg": 69,
+  "health_medical_3.jpg": 73
 }
