@@ -3987,17 +3987,6 @@
     ]
   },
   {
-    "id": "q20261212",
-    "status": "rejected",
-    "created": "2026-12-12T10:11:02.376900+05:30",
-    "category": "quiz",
-    "headline": "❓ (सवाल नहीं बन पाया)",
-    "caption": "",
-    "image": "",
-    "placeholder": true,
-    "tries": 1
-  },
-  {
     "id": "4c2c18bb133f",
     "status": "pending",
     "created": "2026-12-12T10:21:25.779029+05:30",
@@ -4038,5 +4027,34 @@
     "cost_usd": 0.012966,
     "tg_file": "BAACAgUAAxkDAAICcGsc0xSU7ZwJw7Psxa_qgqZapTxLAAJgIQACJKXpVMKCCVUVEJFDPQQ",
     "tg_msg": 624
+  },
+  {
+    "id": "q20261212",
+    "status": "pending",
+    "created": "2026-12-12T10:30:48.369553+05:30",
+    "image": "output/2026-12-12_1030/q20261212.jpg",
+    "caption": "❓ आज का सवाल\n\nचलो आज देखते हैं किस-किस का जीके पक्का है 😄\n\nभारत में पहली मेट्रो किस शहर में चली थी?\n\nदेखते हैं कौन सबसे पहले कमेंट बॉक्स में सही लिखता है 🏆\nसही जवाब कल बताएँगे।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#Bachpan #बचपन #90sKids #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ भारत में पहली मेट्रो किस शहर में चली थी?",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.008439,
+    "quiz": {
+      "question": "भारत में पहली मेट्रो किस शहर में चली थी?",
+      "options": [],
+      "answer": "कोलकाता",
+      "explain": "कोलकाता मेट्रो की शुरुआत 24 अक्टूबर 1984 को हुई थी।",
+      "kind": "bachpan"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: कोलकाता",
+      "🔎 जाँच: यह तथ्य बिल्कुल सही है कि भारत की पहली मेट्रो कोलकाता में (24 अक्टूबर 1984 को) चली थी, और यह सवाल स्पष्ट तथा सामान्य ज्ञान के लिए उपयुक्त है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAICcmsc1Sq7J27w49wSWgl1h3mozAVDAAIZFmsbJKXpVPuyF1QqMXRzAQADAgADdwADPQQ",
+    "tg_msg": 626
   }
 ]
