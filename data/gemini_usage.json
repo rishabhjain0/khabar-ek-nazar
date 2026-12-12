@@ -226,15 +226,15 @@
   },
   "2026-12-12": {
     "research": {
-      "calls": 1,
-      "in": 746,
-      "out": 486,
-      "searches": 2,
-      "usd": 0.001439
+      "calls": 2,
+      "in": 1500,
+      "out": 762,
+      "searches": 3,
+      "usd": 0.002355
     },
     "_skipped": {
-      "n": 1,
-      "usd": 0.001439
+      "n": 2,
+      "usd": 0.002355
     },
     "reply": {
       "calls": 1,
