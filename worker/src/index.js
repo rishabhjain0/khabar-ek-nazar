@@ -21,9 +21,10 @@ const LABEL = { approved: "✅ Approved — will post at next slot", rejected: "
 const DAY = 60 * 60 * 24;
 const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
-// news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 10 slots, the BEST approved post each
-const POST_SLOTS = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"];   // 12 slots, still max DAILY_POST_LIMIT posts
-const DAILY_POST_LIMIT = 12;   // run.py DAILY_POST_LIMIT
+// news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 8 slots, the BEST approved post each
+// (owner 2026-12-12: max 8 a day; past 8 every ✅/🚀/⏫ asks for a second confirmation — see onCallback)
+const POST_SLOTS = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"];   // kn/config.py POST_SLOTS_IST
+const DAILY_POST_LIMIT = 8;   // run.py DAILY_POST_LIMIT
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
@@ -133,7 +134,7 @@ function nextText(s) {
   if (s.postingNow.length) lines.push(`🚀 अभी पोस्ट हो रही: ${s.postingNow.map((r) => r.headline).join(" · ")}`);
   lines.push(`⏰ अगली पोस्ट: ${nextSlot(POST_SLOTS)} ${DELAY_NOTE}`);
   if (s.postedToday.length >= DAILY_POST_LIMIT) {
-    lines.push(`🛑 आज की ${DAILY_POST_LIMIT} पोस्ट पूरी — बाकी slots खाली जाएँगे (🚀 Post now फिर भी चलेगा)`);
+    lines.push(`🛑 आज की ${DAILY_POST_LIMIT} पोस्ट पूरी — बाकी slots खाली जाएँगे (इसके बाद हर ✅/🚀 पर दोबारा पूछा जाएगा)`);
   } else if (s.approved.length) {
     lines.push(`📰 जाएगी: ${s.approved[0].headline}`);
     if (s.approved.length > 1) lines.push(`(उसके बाद ${s.approved.length - 1} और लाइन में)`);
@@ -222,8 +223,9 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
-At 12 post slots a day (max 12 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
-waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped.
+At 8 post slots a day (10:00-20:30, max 8 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
+waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped. After 8 posts in a day, every ✅/🚀/⏫ tap
+asks for a second confirmation ('हाँ, फिर भी पोस्ट करो' posts it right away as an extra post).
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
@@ -501,11 +503,22 @@ async function onCallback(env, cb) {
     if (parts[1] === "c") return say(env, chat, await costText(env));
     return tg(env, "sendMessage", { chat_id: chat, ...queueView(await snapshot(env)) });
   }
+  if (parts[0] === "n") {   // second confirmation declined: nothing changes
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "ठीक है, पोस्ट नहीं होगी" });
+    return tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+  }
+  const confirmed = parts[0] === "c";   // "हाँ, फिर भी पोस्ट करो" on the second confirmation = 🚀 post now
+  let msg = cb.message;                 // the message whose buttons are updated afterwards
+  if (confirmed) {
+    await tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+    msg = cb.message.reply_to_message || cb.message;
+    parts.splice(0, 2, ...(parts[1] === "q" ? ["q", "p"] : ["p"]));   // c:q:<id> (from /queue) or c:m:<id>
+  }
   const fromList = parts[0] === "q";
   const [action, id] = fromList ? parts.slice(1) : parts;
   const redraw = async () => {
     const v = queueView(await snapshot(env));
-    return tg(env, "editMessageText", { chat_id: cb.message.chat.id, message_id: cb.message.message_id, ...v });
+    return tg(env, "editMessageText", { chat_id: msg.chat.id, message_id: msg.message_id, ...v });
   };
   if (fromList && action === "x") {
     await redraw();
@@ -526,6 +539,19 @@ async function onCallback(env, cb) {
   }
   const old = JSON.parse((await env.KV.get(`decision:${id}`)) || "{}");
   const decision = action === "r" ? "rejected" : "approved";
+  if (decision === "approved" && !confirmed && !isQuiz(id)) {   // daily limit reached: ask a second time
+    const done = (await snapshot(env)).postedToday.length;
+    if (done >= DAILY_POST_LIMIT) {
+      if (retry) await env.KV.put(`posted:${id}`, prev.value, { metadata: prev.metadata });   // keep its old state
+      await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `⚠️ आज ${done} पोस्ट हो चुकी हैं — दोबारा पुष्टि करें` });
+      return tg(env, "sendMessage", {
+        chat_id: msg.chat.id, reply_to_message_id: msg.message_id,
+        text: `⚠️ आज Facebook पर ${done} पोस्ट हो चुकी हैं (रोज़ की सीमा ${DAILY_POST_LIMIT})।\nज़्यादा पोस्ट से हर पोस्ट की reach घटती है। फिर भी यह ख़बर अभी पोस्ट करें?`,
+        reply_markup: { inline_keyboard: [[{ text: "✅ हाँ, फिर भी पोस्ट करो", callback_data: `c:${fromList ? "q" : "m"}:${id}` },
+          { text: "❌ नहीं", callback_data: `n:${id}` }]] },
+      });
+    }
+  }
   // 🚀, your own news (tips) and retries post immediately; normal news waits for its slot
   const now = decision === "approved" && (action === "p" || (action === "a" && (isTip(id) || retry)));
   // ⏫ puts it first in line (the latest ⏫ wins); an earlier ⏫ is kept when re-approving
@@ -540,12 +566,12 @@ async function onCallback(env, cb) {
   await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: note });
   if (fromList) { await redraw(); return refreshDashboard(env); }
   if (decision === "rejected") {   // a rejected preview just leaves the chat
-    await tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
+    await tg(env, "deleteMessage", { chat_id: msg.chat.id, message_id: msg.message_id });
     return refreshDashboard(env);
   }
   const snap = await snapshot(env);   // one snapshot for the "#2 · ~18:30" label AND the dashboard
   await tg(env, "editMessageReplyMarkup", {
-    chat_id: cb.message.chat.id, message_id: cb.message.message_id,
+    chat_id: msg.chat.id, message_id: msg.message_id,
     reply_markup: keyboard(id, decision, now, now ? "" : placeLabel(snap, id)),
   });
   return refreshDashboard(env, false, snap);

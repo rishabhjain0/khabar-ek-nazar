@@ -756,19 +756,19 @@ def _post_slot(a):
         telegram.notify_posted(lid, "", "failed")   # clears its 🚀 so the bot stops showing it as "posting now"
         now_ids.discard(lid)
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
-    todo = list(urgent)
+    todo = list(urgent)   # 🚀 post-now: past the daily limit the bot already asked for a second confirmation
     brk = sorted((e for e in approved if e.get("breaking") and e not in stale and e["id"] not in now_ids),
                  key=lambda e: e["created"])
+    today = now.strftime("%Y-%m-%d")
+    done_today = sum(1 for v in store.load("posts_log", {}).values()
+                     if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
+    if not urgent and not a.now_only and done_today >= DAILY_POST_LIMIT:
+        print(f"Daily limit reached ({done_today}/{DAILY_POST_LIMIT} posts today) — slot skipped (breaking too).")
+        return
     if not urgent and not a.now_only and brk:
-        todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (also past the daily limit)
+        todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (counts toward the daily limit)
         print(f"🚨 breaking first: {brk[0]['headline']}")
     elif not urgent and not a.now_only:
-        today = now.strftime("%Y-%m-%d")
-        done_today = sum(1 for v in store.load("posts_log", {}).values()
-                         if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
-        if done_today >= DAILY_POST_LIMIT:
-            print(f"Daily limit reached ({done_today}/{DAILY_POST_LIMIT} posts today) — slot skipped.")
-            return
         posted_log = store.load("posts_log", {})
         quiz_today = any(k.startswith("q") and v.get("status") == "posted" and (v.get("posted") or "").startswith(today)
                          for k, v in posted_log.items())

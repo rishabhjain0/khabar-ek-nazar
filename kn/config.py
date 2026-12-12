@@ -124,10 +124,12 @@ BLOCKED_KEYWORDS = [
 ]
 
 # Facebook posting slots (IST) — used only for documentation; schedule lives in .github/workflows
-# Facebook: at most 12 posts a day (owner 2026-12-11), the BEST approved one at each of the 12 slots
-# (news lists every hour, 06:30-23:30)
-POST_SLOTS_IST = ["08:00", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30", "21:30", "22:30", "23:30"]
-DAILY_POST_LIMIT = 12
+# Facebook: at most 8 posts a day (owner 2026-12-12: reach per post fell with 12-17 a day; night 21-23 posts did
+# worst, evening 18-21 best), the BEST approved one at each of the 8 slots. Breaking news also counts.
+# Past 8, the Telegram bot asks for a second confirmation before anything is posted (worker/src/index.js).
+# (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
+POST_SLOTS_IST = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"]
+DAILY_POST_LIMIT = 8
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
 # APPROVED BY ITSELF (owner's decision 2026-12-10) and posted at the very next slot, before everything else.
@@ -147,12 +149,12 @@ MAX_REPLIES_PER_RUN = 25
 REPLY_GAP_SECONDS = 4
 # YouTube: only the best reels go up as Shorts — at most YT_DAILY_LIMIT a day, at these slots, YT_MIN_GAP_HOURS apart.
 # At each YouTube slot the highest-'rank' reel posted (on FB/IG) in the last 12 hours that isn't on YouTube yet is uploaded.
-YT_SLOTS_IST = ["10:00", "13:30", "17:00", "19:30", "21:30"]
+YT_SLOTS_IST = ["10:00", "12:00", "15:00", "17:00", "19:30"]   # must be post slots (they run in the slot job)
 YT_DAILY_LIMIT = 5
 YT_MIN_GAP_HOURS = 2
 # Stories (Facebook + Instagram, kn/stories.py): the best-ranked post of the last 12 hours that isn't a Story yet is
 # shared again as a 24-hour Story at these slots (photo posts on a 9:16 blurred canvas; reels as they are).
-STORY_SLOTS_IST = ["10:00", "13:30", "18:30", "21:30"]
+STORY_SLOTS_IST = ["10:00", "13:30", "17:00", "20:30"]   # must be post slots
 STORY_DAILY_LIMIT = 4
 STORY_MIN_GAP_HOURS = 2
 # Voice-over on reels (kn/voice.py): Gemini TTS reads post['voice'] (spoken hook first, then a short description)
