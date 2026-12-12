@@ -21,7 +21,7 @@ from pathlib import Path
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories, voice
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
-                       DAILY_POST_LIMIT, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
+                       DAILY_POST_LIMIT, ALL_SLOTS_IST, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
@@ -555,7 +555,7 @@ def _slot_key(now, back_min=75, ahead_min=10):
     """The posting slot this run belongs to: the latest slot from back_min minutes ago up to ahead_min from now."""
     cur = now.hour * 60 + now.minute
     best = None
-    for s in POST_SLOTS_IST:
+    for s in ALL_SLOTS_IST:
         m = int(s[:2]) * 60 + int(s[3:])
         if -ahead_min <= cur - m <= back_min:
             best = s
@@ -756,15 +756,16 @@ def _post_slot(a):
         telegram.notify_posted(lid, "", "failed")   # clears its 🚀 so the bot stops showing it as "posting now"
         now_ids.discard(lid)
     urgent = sorted((e for e in approved if e["id"] in now_ids), key=lambda e: e["created"])
-    todo = list(urgent)   # 🚀 post-now: past the daily limit the bot already asked for a second confirmation
+    todo = list(urgent)   # 🚀 post-now: past Facebook's 8 the bot asked a second time; then Instagram only
     brk = sorted((e for e in approved if e.get("breaking") and e not in stale and e["id"] not in now_ids),
                  key=lambda e: e["created"])
     today = now.strftime("%Y-%m-%d")
-    done_today = sum(1 for v in store.load("posts_log", {}).values()
-                     if v.get("status") == "posted" and (v.get("posted") or "").startswith(today))
-    if not urgent and not a.now_only and done_today >= DAILY_POST_LIMIT:
-        print(f"Daily limit reached ({done_today}/{DAILY_POST_LIMIT} posts today) — slot skipped (breaking too).")
-        return
+    done_today = _fb_done_today(now)
+    key = _slot_key(now)
+    fb_slot = bool(key) and key[-5:] in POST_SLOTS_IST
+    fb = done_today < DAILY_POST_LIMIT and (fb_slot or bool(urgent) or a.now_only)
+    if not fb:
+        print(f"Facebook: {done_today}/{DAILY_POST_LIMIT} today{'' if fb_slot else ', Instagram-only slot'} — Instagram only")
     if not urgent and not a.now_only and brk:
         todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (counts toward the daily limit)
         print(f"🚨 breaking first: {brk[0]['headline']}")
@@ -776,7 +777,7 @@ def _post_slot(a):
         quizzes = sorted((e for e in approved if e.get("category") == "quiz"), key=lambda e: e["created"], reverse=True)
         late = now.hour * 60 + now.minute - (h * 60 + m)   # GitHub can start a slot run a few minutes late
         if quizzes and not quiz_today and -15 <= late <= 40:
-            _publish(quizzes[0], now, a.dry_run)   # the question slot: the newest approved question
+            _publish(quizzes[0], now, a.dry_run, fb=fb)   # the question slot: the newest approved question
             return
         regular = [e for e in approved if e not in stale and e.get("category") != "quiz"]
         # ⏫ "post first" items (latest tap first), then the BEST: trending score minus 1 point per hour waited
@@ -784,13 +785,13 @@ def _post_slot(a):
         regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now)), reverse=True)
         todo = regular[:1]
     if not todo:
-        if not a.now_only:
-            _autofill(now, a.dry_run)   # a slot is never left empty
+        if not a.now_only and fb:
+            _autofill(now, a.dry_run)   # a Facebook slot is never left empty
         else:
             print("Nothing to post.")
         return
-    for entry in todo:
-        _publish(entry, now, a.dry_run)
+    for i, entry in enumerate(todo):   # several 🚀 at once: Facebook only while it has room
+        _publish(entry, now, a.dry_run, fb=fb and done_today + i < DAILY_POST_LIMIT)
 
 
 AUTO_SKIP = {"politics"}   # never posted without your ✅
@@ -885,9 +886,45 @@ def cmd_summary(a):
         telegram.send_text(text)
 
 
-def _publish(entry, now, dry_run):
+def _fb_done_today(now):
+    today = now.strftime("%Y-%m-%d")
+    return sum(1 for v in store.load("posts_log", {}).values()
+               if v.get("status") == "posted" and v.get("fb_post_id") and (v.get("posted") or "").startswith(today))
+
+
+def _publish_ig_only(entry, now):
+    """Facebook's daily 8 are used up (or an Instagram-only slot): the post goes to Instagram only."""
+    try:
+        if entry.get("format") == "reel":
+            ig_id = instagram.post_reel(_media(entry, "video"), entry["caption"])
+        else:   # Instagram fetches the image from a public url: a hidden (unpublished) Facebook copy
+            ig_id = instagram.post_photo(facebook.photo_url(facebook.post_photo_unpublished(_media(entry, "image"))),
+                                         entry["caption"])
+        store.log_post(entry["id"], status="posted", ig_id=ig_id, ig_only=True, posted=now.isoformat(),
+                       format=entry.get("format", "photo"))
+        telegram.notify_posted(entry["id"], entry["headline"], fb=False)
+        if entry.get("first_comment"):
+            try:
+                cid = instagram.comment(ig_id, entry["first_comment"])
+                store.log_post(entry["id"], ig_commented=True, own_comments=[cid])
+            except Exception as e:
+                print(f"  Instagram first comment failed: {e}")
+        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · IG ✓ (सिर्फ़ Instagram — FB की आज की {DAILY_POST_LIMIT} पूरी)")
+        print(f"Posted on Instagram only: {entry['headline']}  -> {ig_id}")
+    except Exception as e:
+        store.log_post(entry["id"], status="failed", error=str(e)[:500])
+        telegram.notify_posted(entry["id"], entry["headline"], "failed")
+        telegram.mark_preview(entry, "⚠️ Instagram पर नहीं गई — दोबारा ✅ दबाएँ")
+        print(f"FAILED (Instagram only): {e}")
+
+
+def _publish(entry, now, dry_run, fb=True):
     if dry_run or not facebook.enabled():
-        print(f"[dry-run] would post: {entry['headline']}  ({entry['image']})")
+        print(f"[dry-run] would post{'' if fb else ' (Instagram only)'}: {entry['headline']}  ({entry['image']})")
+        return
+    if not fb:
+        if instagram.enabled():
+            _publish_ig_only(entry, now)
         return
     try:
         if entry.get("format") == "reel":

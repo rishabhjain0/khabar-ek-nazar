@@ -130,6 +130,11 @@ BLOCKED_KEYWORDS = [
 # (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
 POST_SLOTS_IST = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"]
 DAILY_POST_LIMIT = 8
+# OWNER'S RULES (2026-12-12): YouTube max 5 a day · Facebook max 8 a day · Instagram as many as we have · Stories often.
+# Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
+# Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
+IG_ONLY_SLOTS_IST = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"]
+ALL_SLOTS_IST = sorted(POST_SLOTS_IST + IG_ONLY_SLOTS_IST)
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
 # APPROVED BY ITSELF (owner's decision 2026-12-10) and posted at the very next slot, before everything else.
@@ -154,9 +159,9 @@ YT_DAILY_LIMIT = 5
 YT_MIN_GAP_HOURS = 2
 # Stories (Facebook + Instagram, kn/stories.py): the best-ranked post of the last 12 hours that isn't a Story yet is
 # shared again as a 24-hour Story at these slots (photo posts on a 9:16 blurred canvas; reels as they are).
-STORY_SLOTS_IST = ["10:00", "13:30", "17:00", "20:30"]   # must be post slots
-STORY_DAILY_LIMIT = 4
-STORY_MIN_GAP_HOURS = 2
+STORY_SLOTS_IST = ALL_SLOTS_IST   # owner 2026-12-12: Stories more often — every slot, at most 12 a day, 1 h apart
+STORY_DAILY_LIMIT = 12
+STORY_MIN_GAP_HOURS = 1
 # Voice-over on reels (kn/voice.py): Gemini TTS reads post['voice'] (spoken hook first, then a short description)
 # in one fixed female voice, with the mood set per story. The reel is as long as the voice. KN_VOICE=0 turns it off.
 VOICE_ON = os.environ.get("KN_VOICE", "1") != "0"

@@ -25,6 +25,10 @@ const IST_MS = 5.5 * 3600 * 1000;
 // (owner 2026-12-12: max 8 a day; past 8 every ✅/🚀/⏫ asks for a second confirmation — see onCallback)
 const POST_SLOTS = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"];   // kn/config.py POST_SLOTS_IST
 const DAILY_POST_LIMIT = 8;   // run.py DAILY_POST_LIMIT
+// OWNER'S RULES (2026-12-12): YouTube max 5 · Facebook max 8 · Instagram as many as we have · Stories often.
+// Instagram-only slots (kn/config.py IG_ONLY_SLOTS_IST): the post job runs and posts the best approved one to Instagram only.
+const IG_SLOTS = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"];
+const ALL_SLOTS = [...POST_SLOTS, ...IG_SLOTS].sort();
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
@@ -116,7 +120,8 @@ async function snapshot(env) {
   const weekAgo = Date.now() - 7 * DAY * 1000;
   return {
     approved, quiz, postingNow, expiring, pending, rejected, posted,
-    postedToday: posted.filter((p) => istDay(p.at) === today),
+    postedToday: posted.filter((p) => istDay(p.at) === today && p.fb !== false),   // Facebook only (max 8)
+    igOnlyToday: posted.filter((p) => istDay(p.at) === today && p.fb === false),
     postedWeek: posted.filter((p) => p.at > weekAgo).length,
     tipsWaiting: reqKeys.length,
   };
@@ -134,7 +139,7 @@ function nextText(s) {
   if (s.postingNow.length) lines.push(`🚀 अभी पोस्ट हो रही: ${s.postingNow.map((r) => r.headline).join(" · ")}`);
   lines.push(`⏰ अगली पोस्ट: ${nextSlot(POST_SLOTS)} ${DELAY_NOTE}`);
   if (s.postedToday.length >= DAILY_POST_LIMIT) {
-    lines.push(`🛑 आज की ${DAILY_POST_LIMIT} पोस्ट पूरी — बाकी slots खाली जाएँगे (इसके बाद हर ✅/🚀 पर दोबारा पूछा जाएगा)`);
+    lines.push(`🛑 आज की ${DAILY_POST_LIMIT} पोस्ट पूरी — बाकी slots खाली जाएँगे (अब approved ख़बरें सिर्फ़ Instagram पर जाएँगी)`);
   } else if (s.approved.length) {
     lines.push(`📰 जाएगी: ${s.approved[0].headline}`);
     if (s.approved.length > 1) lines.push(`(उसके बाद ${s.approved.length - 1} और लाइन में)`);
@@ -166,7 +171,7 @@ function scheduleText(s) {
     "🚀 Post now: किसी भी preview पर — ~1–2 मिनट में Facebook पर",
     `⌛ Approved ख़बर ${EXPIRE_HOURS} घंटे में पोस्ट न हो तो skip (सबसे ताज़ा पहले जाती है)`,
     "",
-    `आज: ${s.postedToday.length} पोस्ट गईं · ${s.approved.length} approved लाइन में · ${s.pending.length} आपके फ़ैसले का इंतज़ार`,
+    `आज: FB ${s.postedToday.length}/${DAILY_POST_LIMIT} पोस्ट + सिर्फ़ Instagram ${s.igOnlyToday.length} · ${s.approved.length} approved लाइन में · ${s.pending.length} आपके फ़ैसले का इंतज़ार`,
     DELAY_NOTE,
   ].join("\n");
 }
@@ -223,9 +228,11 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
-At 8 post slots a day (10:00-20:30, max 8 posts/day) the BEST approved post (highest trending score, minus 1 point per hour
+Rules: YouTube max 5 Shorts a day; Facebook max 8 posts a day; Instagram as many as there are; Stories (FB+IG) at every slot,
+max 12 a day. At 8 Facebook slots (10:00-20:30) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped. After 8 posts in a day, every ✅/🚀/⏫ tap
-asks for a second confirmation ('हाँ, फिर भी पोस्ट करो' posts it right away as an extra post).
+asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
+08:00, 09:00, 11:00, 14:00, 16:00, 21:30, 22:30, 23:30 (and Facebook slots after Facebook's 8) post the best approved post to Instagram only.
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
@@ -546,8 +553,8 @@ async function onCallback(env, cb) {
       await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `⚠️ आज ${done} पोस्ट हो चुकी हैं — दोबारा पुष्टि करें` });
       return tg(env, "sendMessage", {
         chat_id: msg.chat.id, reply_to_message_id: msg.message_id,
-        text: `⚠️ आज Facebook पर ${done} पोस्ट हो चुकी हैं (रोज़ की सीमा ${DAILY_POST_LIMIT})।\nज़्यादा पोस्ट से हर पोस्ट की reach घटती है। फिर भी यह ख़बर अभी पोस्ट करें?`,
-        reply_markup: { inline_keyboard: [[{ text: "✅ हाँ, फिर भी पोस्ट करो", callback_data: `c:${fromList ? "q" : "m"}:${id}` },
+        text: `⚠️ आज Facebook पर ${done} पोस्ट हो चुकी हैं (रोज़ की सीमा ${DAILY_POST_LIMIT})।\nयह ख़बर अब सिर्फ़ Instagram पर जाएगी (Facebook पर नहीं)। अभी Instagram पर पोस्ट करें?`,
+        reply_markup: { inline_keyboard: [[{ text: "📸 हाँ, Instagram पर पोस्ट करो", callback_data: `c:${fromList ? "q" : "m"}:${id}` },
           { text: "❌ नहीं", callback_data: `n:${id}` }]] },
       });
     }
@@ -580,9 +587,9 @@ async function onCallback(env, cb) {
 // "✅ लाइन में #2 · ~18:30" — where an approved post sits and roughly when it goes out
 function laterSlots(s) {
   const n = istDate(); const cur = n.getUTCHours() * 60 + n.getUTCMinutes();
-  let later = POST_SLOTS.filter((x) => toMin(x) > cur);
+  let later = ALL_SLOTS.filter((x) => toMin(x) > cur);   // after Facebook's 8, the rest go to Instagram only
   if (s.quiz.length) later = later.filter((x) => x !== QUIZ_SLOT);
-  return later.slice(0, Math.max(0, DAILY_POST_LIMIT - s.postedToday.length));
+  return later;
 }
 
 function placeLabel(s, id) {
@@ -605,7 +612,7 @@ async function dashText(env, s) {
   const quiz = s.quiz.length ? `✅ ${QUIZ_SLOT} पर जाएगा` : quizPending ? "⏳ आपके ✅ का इंतज़ार" : "—";
   const L = [
     `📊 आज · ${istDay()}   (${istTime(Date.now())} पर अपडेट)`,
-    `📤 ${s.postedToday.length}/${DAILY_POST_LIMIT} पोस्ट गईं   ⏰ अगली: ${nextSlot(POST_SLOTS)}`,
+    `📤 FB ${s.postedToday.length}/${DAILY_POST_LIMIT} · सिर्फ़ IG ${s.igOnlyToday.length}   ⏰ अगली: ${nextSlot(ALL_SLOTS)}`,
     `📋 लाइन में ${s.approved.length} · ${free > 0 ? `🟢 ${free} जगह बची` : "🟡 जगह नहीं"}  (${slots.length} slots बचे)`,
   ];
   if (s.pending.filter((r) => !isQuiz(r.id)).length) L.push(`⏳ आपके फ़ैसले का इंतज़ार: ${s.pending.filter((r) => !isQuiz(r.id)).length} preview`);
@@ -886,11 +893,11 @@ export default {
         return json(Object.fromEntries(Object.entries(d).map(([k, v]) => [k, v.decision])));
       }
       if (url.pathname === "/api/posted" && request.method === "POST") {
-        const { id, headline, status } = await request.json();   // status: posted | failed | expired
+        const { id, headline, status, fb } = await request.json();   // status: posted | failed | expired; fb=false: Instagram only
         await env.KV.delete(`decision:${id}`);
         await env.KV.put(`posted:${id}`, "1", {
           expirationTtl: DAY * 30,
-          metadata: { at: Date.now(), headline: (headline || "").slice(0, 150), status: status || "posted" },
+          metadata: { at: Date.now(), headline: (headline || "").slice(0, 150), status: status || "posted", ...(fb === false ? { fb: false } : {}) },
         });
         await refreshDashboard(env);
         return json({ ok: true });
@@ -939,7 +946,7 @@ export default {
     const half = 30 * 60 * 1000;
     const t = istTime(Math.round(event.scheduledTime / half) * half);   // "HH:MM" IST
     const jobs = [];
-    const isPost = POST_SLOTS.includes(t), isNews = NEWS_SLOTS.includes(t);
+    const isPost = ALL_SLOTS.includes(t), isNews = NEWS_SLOTS.includes(t);   // Instagram-only slots run the post job too
     if (isPost && isNews) jobs.push(startWorkflow(env, "generate.yml", { post: "slot" }));   // one run does both
     else {
       if (isPost) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));

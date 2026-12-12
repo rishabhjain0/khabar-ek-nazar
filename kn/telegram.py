@@ -120,10 +120,10 @@ def send_usage(day, totals, posted_by_day):
         _worker("POST", "/api/usage", json={"day": day, "totals": totals, "posted_by_day": posted_by_day})
 
 
-def notify_posted(item_id, headline="", status="posted"):
-    """status: posted | failed | expired"""
+def notify_posted(item_id, headline="", status="posted", fb=True):
+    """status: posted | failed | expired; fb=False: posted on Instagram only (not counted in Facebook's daily 8)"""
     if worker_enabled():
-        _worker("POST", "/api/posted", json={"id": item_id, "headline": headline, "status": status})
+        _worker("POST", "/api/posted", json={"id": item_id, "headline": headline, "status": status, "fb": fb})
 
 
 def mark_preview(entry, text, links=None, actions=None):

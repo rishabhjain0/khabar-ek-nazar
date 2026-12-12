@@ -91,14 +91,14 @@ def main():
     yt_ids = [v["yt_id"] for v in log.values() if v.get("yt_id")]
     yt, subs = yt_numbers(yt_ids) if yt_ids else ({}, None)
     for pid, v in log.items():
-        if v.get("status") != "posted" or not v.get("fb_post_id"):
+        if v.get("status") != "posted" or not (v.get("fb_post_id") or v.get("ig_id")):
             continue
         e = q.get(pid, {})
         fmt = v.get("format") or ("reel" if pid.startswith("q") is False and e.get("reel") else "photo")
         r = {"id": pid, "headline": e.get("headline", "")[:70], "category": e.get("category", "?"),
              "posted": v["posted"], "format": v.get("format", "photo"), "breaking": bool(e.get("breaking")),
-             "auto": bool(e.get("auto")), "tip": bool(e.get("tip")),
-             "fb": fb_numbers(v["fb_post_id"], v.get("format", "photo")),
+             "auto": bool(e.get("auto")), "tip": bool(e.get("tip")), "style": e.get("reel_style", ""),
+             "fb": fb_numbers(v["fb_post_id"], v.get("format", "photo")) if v.get("fb_post_id") else {},
              "ig": ig_numbers(v["ig_id"]) if v.get("ig_id") else None,
              "yt": yt.get(v.get("yt_id")) if v.get("yt_id") else None}
         rows.append(r)
