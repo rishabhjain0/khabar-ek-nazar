@@ -195,7 +195,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "rank": post.get("rank", 5), "rank_why": post.get("rank_why", ""),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
-            **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/")} if video else {}),
+            **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"),
+                "reel_style": reels.LAST_STYLE} if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
