@@ -1037,8 +1037,18 @@
     ]
   },
   "bf77441f6e2d": {
-    "status": "failed",
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1bi5x9FRfffIdf4VDYyRZJ\"}}"
+    "status": "posted",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1bi5x9FRfffIdf4VDYyRZJ\"}}",
+    "fb_post_id": "1719216189738078",
+    "posted": "2026-12-12T13:28:41.279493+05:30",
+    "format": "reel",
+    "ig_id": "17974063169966355",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1719216189738078_2194737214476660",
+      "18135796120762819"
+    ]
   },
   "921c57127200": {
     "status": "failed",
@@ -1055,6 +1065,19 @@
     "own_comments": [
       "986580904288140_29088095857557830",
       "18123070279785917"
+    ]
+  },
+  "26544678d057": {
+    "status": "posted",
+    "fb_post_id": "4656442757901812",
+    "posted": "2026-12-12T13:28:41.279493+05:30",
+    "format": "reel",
+    "ig_id": "17952904002068396",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "4656442757901812_4781233142118873",
+      "17978257032189937"
     ]
   }
 }
