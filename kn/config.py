@@ -174,3 +174,10 @@ QUIZ_CHECK_MODEL = "gemini-flash-latest"
 QUIZ_CHECK_PRICE = (1.00 / 1_000_000, 6.00 / 1_000_000)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
 
 KEEP_OUTPUT_DAYS = 7
+
+
+# Hashtag experiment (owner, 2026-12-12): for a few days every new post also gets 2 very widely used, trending tags
+# (common, but huge volume), picked in rotation so we can later compare reach per tag. Ends automatically.
+HASHTAG_TEST_UNTIL = "2026-12-16"          # IST date; no extra tags after this day
+HASHTAG_TEST_POOL = ["#viral", "#trending", "#news", "#breakingnews", "#india", "#trendingnow", "#viralnews",
+                     "#latestnews"]

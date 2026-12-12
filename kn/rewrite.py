@@ -426,9 +426,23 @@ def rewrite(item, tip=False, picked=False) -> dict:
     return post
 
 
+def test_tags(post) -> list:
+    """Hashtag experiment: 2 widely used trending tags from the pool, rotating by headline, until the end date."""
+    import hashlib
+    from datetime import datetime, timedelta, timezone
+    from .config import HASHTAG_TEST_POOL, HASHTAG_TEST_UNTIL
+    today = (datetime.now(timezone.utc) + timedelta(hours=5, minutes=30)).strftime("%Y-%m-%d")
+    if today > HASHTAG_TEST_UNTIL or not HASHTAG_TEST_POOL:
+        return []
+    have = {h.lower() for h in post.get("hashtags", [])}
+    pool = [h for h in HASHTAG_TEST_POOL if h.lower() not in have]
+    i = int(hashlib.md5(post.get("headline", "").encode("utf-8")).hexdigest(), 16) % len(pool)
+    return [pool[i], pool[(i + len(pool) // 2) % len(pool)]]
+
+
 def build_caption(item, post) -> str:
     _, emoji, _ = CATEGORIES.get(item["category"], ("ख़बर", "📰", ""))
-    tags = " ".join(dict.fromkeys(post.get("hashtags", []) + ["#ख़बरएकनज़र", "#खबरएकनजर"]))
+    tags = " ".join(dict.fromkeys(post.get("hashtags", []) + test_tags(post) + ["#ख़बरएकनज़र", "#खबरएकनजर"]))
     parts = [
         f"{emoji} {post['headline']}",
         *([f"📍 {post['location']}"] if post.get("location") else []),
