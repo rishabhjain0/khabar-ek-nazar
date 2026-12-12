@@ -566,7 +566,8 @@ def cmd_post(a):
     --catch-up (from the hourly list job): GitHub sometimes CANCELS a queued slot run (only one run can wait per
     queue); then the next hourly job does that slot's work — posting, YouTube, Story — if it is less than 75 min old."""
     now = store.now_ist()
-    key = None if a.now_only else _slot_key(now)
+    ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
+    key = None if (a.now_only or ids) else _slot_key(now)
     runs = store.load("slot_runs", {})
     if getattr(a, "catch_up", False):
         if not key or key in runs:
@@ -581,7 +582,7 @@ def cmd_post(a):
         runs = {k: v for k, v in store.load("slot_runs", {}).items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
         runs[key] = now.isoformat()
         store.save("slot_runs", runs)
-    if not a.now_only:
+    if not a.now_only and not ids:
         try:
             _youtube_turn(store.now_ist(), a.dry_run)
         except Exception as e:
@@ -722,6 +723,13 @@ def _post_slot(a):
     now_ids = telegram.sync_approvals(q)
     now = store.now_ist()
     approved = [e for e in q if e["status"] == "approved"]
+    ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
+    if ids:   # manual re-post of specific approved items, right now (workflow mode=ids)
+        picked = [e for e in approved if e["id"] in ids]
+        print(f"Posting {len(picked)} of {len(ids)} requested id(s) now")
+        for e in picked:
+            _publish(e, now, a.dry_run)
+        return
 
     stale = [e for e in approved if e["id"] not in now_ids and not e.get("tip") and not e.get("_pri")
              and e.get("category") != "quiz" and _age_hours(e, now) > EXPIRE_APPROVED_HOURS]
@@ -1031,6 +1039,7 @@ def main():
     p.add_argument("--dry-run", action="store_true")
     p.add_argument("--now-only", action="store_true", help="only post 🚀 post-now items (Worker trigger)")
     p.add_argument("--catch-up", action="store_true", help="do a slot whose own run was cancelled (hourly job)")
+    p.add_argument("--ids", default="", help="comma-separated APPROVED queue ids to post right now (manual re-post)")
     dg = sub.add_parser("digest")
     dg.add_argument("--dry-run", action="store_true")
     dg.add_argument("--count", type=int, default=5)

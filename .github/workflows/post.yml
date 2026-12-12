@@ -8,6 +8,9 @@ on:
       mode:
         description: "slot = scheduled post (auto-fills an empty slot), now = only 🚀 items, summary = evening report"
         default: slot
+      ids:
+        description: "mode=ids only: comma-separated queue ids of APPROVED items to post right now (manual re-post)"
+        default: ""
 
 concurrency:
   group: khabar-state       # shared lane: auto-fill also writes queue/seen/usage, so never beside the other jobs
@@ -52,6 +55,7 @@ jobs:
         run: |
           if [ "${{ inputs.mode }}" = "summary" ]; then python run.py summary
           elif [ "${{ inputs.mode }}" = "now" ]; then python run.py post --now-only
+          elif [ "${{ inputs.mode }}" = "ids" ]; then python run.py post --ids "${{ inputs.ids }}"
           else python run.py post; python run.py replies || echo "replies failed (posts are fine)"; fi
       - name: Save queue
         if: always()
