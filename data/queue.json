@@ -4056,5 +4056,46 @@
     ],
     "tg_file": "AgACAgUAAxkDAAICcmsc1Sq7J27w49wSWgl1h3mozAVDAAIZFmsbJKXpVPuyF1QqMXRzAQADAgADdwADPQQ",
     "tg_msg": 626
+  },
+  {
+    "id": "582a200cbd3a",
+    "status": "approved",
+    "created": "2026-12-12T11:30:52.673674+05:30",
+    "image": "output/2026-12-12_1130/582a200cbd3a.jpg",
+    "caption": "🗞️ केमिकल फैक्ट्री में एसिड रिसाव, 5 मजदूरों की मौत\n📍 छत्रपति संभाजीनगर, महाराष्ट्र\n\nमहाराष्ट्र (Maharashtra) के छत्रपति संभाजीनगर में चिकलठाणा एमआईडीसी इलाके की एक केमिकल फैक्ट्री में नाइट्रिक एसिड का रिसाव होने से बड़ा हादसा हो गया। इस दुर्घटना में 5 मजदूरों की मौत हो गई और 8 अन्य लोग घायल हो गए। प्रशासन और पुलिस की टीमें मौके पर राहत एवं बचाव कार्य में जुटी हैं। यह घटना औद्योगिक इकाइयों में सुरक्षा मानकों की अनदेखी और कामकाजी मजदूरों की सुरक्षा पर गंभीर सवाल खड़े करती है। घायलों का इलाज और हादसे के कारणों की जांच जारी है, प्रशासन आगे की कार्रवाई कर रहा है। आपकी क्या राय है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChhatrapatiSambhajiNagar #Maharashtra #ChhatrapatiSambhajiNagarNews #BreakingNews #Accident #Maharashtranews #HindiNews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNRno2Z0dwM18zSEpDbDVaM1REUElNTXZ5bmlJdGZqRTA4Zm5TSk16enpoVXNyTE0tbjB5T3pMUWFGbHVJT3NTdWhGNDM2ekx0TFM1bXlxbkRrQ1N3OHh4VmVpZGd6dEFJM043MXkxYjBoMXZnSDczZXFQMmNZZkNVd0lxRkRmTEhrSnZqSGtMMURDLWV5ZXZpanBlQkpHcm9NdGJCR3MxSDhnQnhKd3Jfc1Y0YUl5WkgxbFBsTUZJdHlVWTNKN2NRZVo3OHFzbU95NTluaVR5MlNNeUppWkJaYnFHMzlERmFKYWh2TW5PYjZvajlNTDNxaEtsdjNDV1IxQTIxOdIBigJBVV95cUxNOEplelRweHhWcnNSSHF3ckZGUjFFTnhoWjBxWDExb3M1U3YtMTZmTVhYODgwLXluR0xXTndfcnBFX2FKV21mMnpCeVcyUkZrQXJ6V3NyOXBXMEFJdHVKY180c3E5dW5PUlFCMmlhdk9yT0tZUm91bVN1SkhyOW5mWm5iUjgtclZWZk1oRUNDWmJxWWwwc29sQnJKY056b3A5UkxyOUV5NE5XeTRINzducm44VTlBRUF3bVhLME1TeDl5T1U2R0FEcmF2a3pZajIwalJLVm5YYmhfOFgzRktmbDdXX0RjWS02dGR1aUQ4TmZuZUliZEF3am1SNUpFRTdTUG4yRFQyU0Vwdw?oc=5",
+    "category": "india",
+    "headline": "केमिकल फैक्ट्री में एसिड रिसाव, 5 मजदूरों की मौत",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "बड़ा औद्योगिक हादसा और पांच मौतें.",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + health_medical",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-88240/",
+        "credit": "Digital_Expert",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह दुर्घटना 12 दिसंबर 2026 को हरमन फिनोकेम लिमिटेड में हुई। औद्योगिक सुरक्षा को लेकर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-12_1130/582a200cbd3a.mp4",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "छत्रपति संभाजीनगर में केमिकल फैक्ट्री में नाइट्रिक एसिड का रिसाव हुआ। हरमन फिनोकेम लिमिटेड में हुए इस बड़े हादसे में पाँच मजदूरों की मौत हो गई और आठ अन्य लोग घायल हो गए। प्रशासन और पुलिस मौके पर राहत कार्य में जुटे हैं।",
+    "cost_usd": 0.013664,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAICc2sc420eIAngL0bjDqm53rh3mvVYAAJzIQACJKXpVAABLs4D6myzGT0E",
+    "tg_msg": 627
   }
 ]
