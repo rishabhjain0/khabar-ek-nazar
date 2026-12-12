@@ -181,3 +181,4 @@ KEEP_OUTPUT_DAYS = 7
 HASHTAG_TEST_UNTIL = "2026-12-16"          # IST date; no extra tags after this day
 HASHTAG_TEST_POOL = ["#viral", "#trending", "#news", "#breakingnews", "#india", "#trendingnow", "#viralnews",
                      "#latestnews"]
+HASHTAG_TEST_POOL_2 = ["#1mviews", "#creator", "#foryoupage", "#originalcreator"]   # owner's tags: +1 per post
