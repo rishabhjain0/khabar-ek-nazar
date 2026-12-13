@@ -20,8 +20,8 @@ in a no-repeat rotation (+ 'alert' for breaking news).
 **Freeze override 2026-12-13 (owner insisted after the reminder): real event footage experiment.** Reels may use
 real footage from official Instagram accounts (DD News/DD India/AIR under the owner's Prasar Bharati permission;
 PIB, MyGov, Railways etc.; leaders' own accounts only for stories about their side) — `kn/official.py`, switch
-`FOOTAGE_ENABLED` (GitHub variable). Such reels use only the moving looks (story/cards), carry a credit, and go to
-YouTube as PRIVATE first (owner checks copyright in Studio). Queue entries record `footage`/`footage_source`.
+`FOOTAGE_ENABLED` (GitHub variable). Such reels use only the moving looks (story/cards), carry a credit, and never go to
+YouTube (owner 2026-12-13: YouTube stays as before, stock reels only). Queue entries record `footage`/`footage_source`.
 Test without posting: `python tools/footage_probe.py --build 2`.
 
 ## Review on 8 Jan 2027

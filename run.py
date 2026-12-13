@@ -689,6 +689,7 @@ def _youtube_turn(now, dry_run=False):
         return
     cands = [e for e in store.queue() if e.get("status") == "posted" and e.get("format") == "reel"
              and not e.get("yt_id") and not e.get("yt_error") and e.get("posted")
+             and not e.get("footage")   # owner 2026-12-13: YouTube gets no real-footage reels (stock only)
              and (now - datetime.fromisoformat(e["posted"])).total_seconds() < 12 * 3600]
     if not cands:
         print("YouTube: no new reel to upload")
