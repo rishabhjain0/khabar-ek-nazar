@@ -1,0 +1,26 @@
+name: Sarkari Shorts dry run (TEST ONLY, posts nothing)
+on:
+  push:
+    branches: [sarkari-dryrun]
+jobs:
+  dryrun:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt pymupdf
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-hin fonts-noto-color-emoji
+      - name: Dry run
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
+        run: python sarkari_dryrun/dryrun.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sarkari-dryrun
+          path: output/sarkari_dryrun
