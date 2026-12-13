@@ -134,35 +134,73 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
     img = folder / f"{item['id']}.jpg"
     used = []   # where every picture/clip came from + its licence (kept with the post)
+    photo_query = (post.get("photo_search") or "").strip()
+    video_query = (post.get("broll") or photo_query).strip()
     # 0) a real photo of the event from today's government release (PIB, only when PIB_ENABLED=1)
-    bg, info = media.pib_photo(post["headline"], post.get("photo_search", ""), folder / f"{item['id']}_pib.jpg")
-    found = None
+    bg, info = media.pib_photo(post["headline"], photo_query, folder / f"{item['id']}_pib.jpg")
+    found, bg_src = None, ""
     if bg:
         used.append(info)
         post["_photo_credit"] = "फोटो: PIB"
         bg_src = "PIB"
-    # 1) a real free-licence photo from Wikimedia Commons (checked by Gemini), 2) our own library
-    else:
-        bg, found = commons.photo_for(post.get("photo_search", ""), post["headline"],
-                                      folder / f"{item['id']}_photo.jpg", remember=remember,
-                                      person=post.get("photo_person", ""))
-    if bg and found:
-        post["_photo_credit"] = commons.credit(found)
-        post["_calls"] = post.get("_calls", 0) + 1
-        bg_src = f"commons: {found['title'][5:60]}"
-        used.append({"type": "photo", "source": "Wikimedia Commons", "url": found.get("page", ""),
-                     "credit": post["_photo_credit"], "license": found.get("license", "free licence (Commons)")})
-    elif not bg:
+    # 1) gather photo + video candidates, then verify both in ONE merged Gemini Vision call
+    photo_cands = []
+    if not bg and GEMINI_API_KEY:
+        if photo_query:
+            try:
+                photo_cands = commons.photo_candidates(photo_query, person=post.get("photo_person", ""), limit=3)
+            except Exception as e:
+                print(f"    commons photo search skipped ({photo_query}): {str(e)[:120]}")
+        og_cand = media.og_image_candidate(item.get("link", ""), item.get("source", ""))
+        if og_cand:
+            photo_cands.append(og_cand)
+    video_cands = media.video_candidates(video_query, photo_query=photo_query) if (reel and video_query) else []
+    best_p, best_v = -1, -1
+    if (photo_cands or video_cands) and GEMINI_API_KEY:
+        try:
+            best_p, best_v = commons.pick_media(post["headline"], photo_query=photo_query, photo_cands=photo_cands,
+                                                video_query=video_query, video_cands=video_cands)
+            post["_calls"] = post.get("_calls", 0) + 1
+        except Exception as e:
+            print(f"    media check skipped: {str(e)[:120]}")
+    if not bg and best_p >= 0:
+        try:
+            found = photo_cands[best_p]
+            if found.get("is_og"):
+                ext = {"image/png": ".png", "image/webp": ".webp"}.get(found.get("mime", ""), ".jpg")
+                bg = folder / f"{item['id']}_photo{ext}"
+                bg.parent.mkdir(parents=True, exist_ok=True)
+                bg.write_bytes(found["bytes"])
+                src_name = found.get("source") or item.get("source") or "Publisher"
+                post["_photo_credit"] = f"फोटो: {src_name}"
+                bg_src = f"og_image: {src_name}"
+                used.append({"type": "photo", "source": src_name, "url": found.get("page", ""),
+                             "credit": post["_photo_credit"], "license": "editorial og:image (no watermark)"})
+            else:
+                bg = commons.download_photo(found, folder / f"{item['id']}_photo.jpg", remember=remember)
+                post["_photo_credit"] = commons.credit(found)
+                bg_src = f"commons: {found['title'][5:60]}"
+                used.append({"type": "photo", "source": "Wikimedia Commons", "url": found.get("page", ""),
+                             "credit": post["_photo_credit"], "license": found.get("license", "free licence (Commons)")})
+        except Exception as e:
+            print(f"    photo download skipped: {str(e)[:120]}")
+            found, bg = None, None
+    if not bg:
         bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
-    video, clip = None, None
-    # reels: moving stock footage of the scene — unless we have a real photo of the person / the event itself
-    real_photo = bg_src == "PIB" or (found and post.get("photo_person"))
-    if reel and post.get("broll") and media.stock_enabled() and not real_photo:
-        clip, info = media.stock_video(post["broll"], folder / f"{item['id']}_clip.mp4")
+    video, clip, clip_repr = None, None, False
+    if reel and best_v >= 0:
+        clip, vinfo = media.download_candidate(video_cands[best_v], folder / f"{item['id']}_clip.mp4", remember=remember)
         if clip:
-            used.append(info)
-            bg_src = f"{info['source']} video + {bg_src}"
+            used.append(vinfo)
+            clip_repr = bool(vinfo.get("representative", True))
+            bg_src = f"{vinfo['source']} video + {bg_src}"
+    elif reel and not GEMINI_API_KEY and video_query and media.stock_enabled():
+        clip, vinfo = media.stock_video(video_query, folder / f"{item['id']}_clip.mp4")
+        if clip:
+            used.append(vinfo)
+            clip_repr = bool(vinfo.get("representative", True))
+            bg_src = f"{vinfo['source']} video + {bg_src}"
     vo, vo_secs, vo_name = None, 0.0, ""
     if reel and (bg or clip) and voice.enabled() and str(post.get("voice") or "").strip():
         try:   # the anchor's voice-over; the reel is made as long as it
@@ -179,7 +217,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             from kn import reel as reels
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
-                                      representative=bool(clip), voice=vo, voice_secs=vo_secs)
+                                      representative=clip_repr, voice=vo, voice_secs=vo_secs)
         except Exception as e:   # no reel this time: it goes out as a photo post
             print(f"  reel failed, photo post instead: {e}")
     if vo:

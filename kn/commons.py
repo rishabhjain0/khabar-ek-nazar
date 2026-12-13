@@ -28,19 +28,14 @@ FREE = ("cc0", "public domain", "pd", "cc by", "cc-by", "godl")          # CC BY
 REUSE_DAYS = 5
 _TAG = re.compile(r"<[^>]+>")
 
-CHECK_PROMPT = """These {n} photos (numbered 0 to {last}, in order) are candidates for a Hindi Facebook news post.
+MEDIA_CHECK_PROMPT = """Evaluate these candidate media for a Hindi news post/reel.
 News headline: {headline}
-Photo search used: {query}
-What each file says it shows (from Wikimedia):
-{captions}
-
-Pick the photo that best and truthfully shows the subject of the news (the actual person, place, team, object or
-event type). For a person, the file title/description must name THAT person — never pick a photo of someone else
-(e.g. a teammate) even if it looks similar. Reject: logos, maps, charts, documents, screenshots, drawings, collages, blurry or tiny subjects,
-a different person, anything misleading, violent, or embarrassing for the person shown, and museum objects,
-antiques, old paintings or historical photos unless the news is about that exact object or history.
-A reader should look at it and think "yes, that is what this news is about"; if not, return -1.
-Return ONLY JSON: {{"best": index or -1 if none fits, "why": "few words"}}"""
+{sections}
+Rules:
+- For PHOTOS (if any): pick the photo that best and truthfully shows the subject (actual person, place, team, object or event type). For a person, the file description must name THAT person — never pick a different person. REJECT any photo with a visible TV channel logo/bug (Aaj Tak, ABP, Zee, NDTV, News18, Republic, TV9, BBC, etc.), publisher watermark/text banner, or news-agency watermark (ANI, PTI, Getty, Reuters, AP, AFP). Also reject logos, maps, charts, screenshots, drawings, collages, blurry/tiny subjects, anything misleading, violent, or embarrassing. If a clean Wikimedia Commons photo and an article og:image both fit, prefer Wikimedia Commons.
+- For VIDEOS (if any): pick the video clip whose preview thumbnail best matches the news scene/subject (e.g. parliament/politician for politics, stadium/cricket for sports, rain/flood for weather, market/money for business, hospital/tech/police/etc. as relevant). Reject anything clearly unrelated, misleading, animated/cartoon, or off-topic.
+If none fit in a category, return -1 for that category.
+Return ONLY JSON: {{"best_photo": index or -1, "best_video": index or -1, "why": "few words"}}"""
 
 
 def _clean(t: str) -> str:
@@ -49,6 +44,18 @@ def _clean(t: str) -> str:
 
 def _meta(info, key):
     return _clean((info.get("extmetadata", {}).get(key) or {}).get("value", ""))
+
+
+def _recent_titles() -> set[str]:
+    u = store.load("commons_usage", {})
+    cutoff = store.now_ist().toordinal() - REUSE_DAYS
+    return {k for k, v in u.items() if v >= cutoff}
+
+
+def _remember_title(title: str):
+    u = store.load("commons_usage", {})
+    u[title] = store.now_ist().toordinal()
+    store.save("commons_usage", dict(list(u.items())[-500:]))
 
 
 def search(query: str, limit=12) -> list[dict]:
@@ -60,8 +67,7 @@ def search(query: str, limit=12) -> list[dict]:
     r = requests.get(API, params=params, headers=HEADERS, timeout=30)
     r.raise_for_status()
     pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
-    usage = store.load("commons_usage", {})
-    recent = {k for k, v in usage.items() if v >= (store.now_ist().toordinal() - REUSE_DAYS)}
+    recent = _recent_titles()
     out = []
     for p in pages:
         info = (p.get("imageinfo") or [{}])[0]
@@ -77,6 +83,40 @@ def search(query: str, limit=12) -> list[dict]:
             "license": lic, "artist": artist[:60],
             "about": (p["title"][5:].rsplit(".", 1)[0] + " — " + _meta(info, "ImageDescription"))[:300],
             "attribution": _meta(info, "AttributionRequired").lower() != "false",
+        })
+    return out
+
+
+def search_videos(query: str, limit=8) -> list[dict]:
+    """Search Wikimedia Commons for free-licence video clips with preview thumbnails."""
+    if not (query or "").strip():
+        return []
+    params = {
+        "action": "query", "format": "json", "generator": "search", "gsrnamespace": 6, "gsrlimit": limit,
+        "gsrsearch": f"{query} filetype:video", "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata|mediatype", "iiurlwidth": 640,
+    }
+    r = requests.get(API, params=params, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    pages = sorted((r.json().get("query") or {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    recent = _recent_titles()
+    out = []
+    for p in pages:
+        info = (p.get("imageinfo") or [{}])[0]
+        lic = _meta(info, "LicenseShortName")
+        restrictions = _meta(info, "Restrictions").lower()
+        thumb = info.get("thumburl") or ""
+        if (info.get("mediatype") != "VIDEO" or not thumb or not info.get("url")
+                or info.get("size", 0) > 60 * 1024 * 1024 or not lic.lower().startswith(FREE)
+                or "trademark" in restrictions or p["title"] in recent):
+            continue
+        artist = _meta(info, "Artist") or _meta(info, "Credit") or "Unknown"
+        out.append({
+            "source": "Wikimedia Commons",
+            "title": p["title"], "url": info["url"], "thumb": thumb, "page": info.get("descriptionurl", ""),
+            "license": lic, "artist": artist[:60],
+            "about": (p["title"][5:].rsplit(".", 1)[0] + " — " + _meta(info, "ImageDescription"))[:300],
+            "representative": False,
         })
     return out
 
@@ -102,16 +142,54 @@ def _thumb(url: str, width: int) -> str:
 
 
 def _small(url: str) -> bytes:
-    return _get(_thumb(url, 500))   # small copy for the Gemini check (cheap)
+    if "wikimedia.org" in url:
+        return _get(_thumb(url, 500))   # small copy for the Gemini check (cheap)
+    r = requests.get(url, headers=HEADERS, timeout=30)
+    r.raise_for_status()
+    return r.content
 
 
-def _pick(cands: list[dict], headline: str, query: str) -> int:
-    parts = []
-    for c in cands:
-        parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(_small(c["thumb"])).decode()}})
-    captions = "\n".join(f"{i}: {c['about']}" for i, c in enumerate(cands))
-    parts.append({"text": CHECK_PROMPT.format(n=len(cands), last=len(cands) - 1, headline=headline, query=query,
-                                              captions=captions)})
+def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (),
+               video_query: str = "", video_cands: list[dict] = ()) -> tuple[int, int]:
+    """One merged Gemini Vision call to pick the best photo and/or video from candidates. Returns (photo_idx, video_idx)."""
+    if not GEMINI_API_KEY or (not photo_cands and not video_cands):
+        return -1, -1
+    parts, sections = [], []
+    p_map, v_map = [], []
+    if photo_cands:
+        lines = []
+        for idx, c in enumerate(photo_cands):
+            try:
+                img_bytes = c["bytes"] if c.get("bytes") else _small(c["thumb"])
+                mime = c.get("mime") or "image/jpeg"
+                if mime not in ("image/jpeg", "image/png", "image/webp"):
+                    mime = "image/jpeg"
+            except Exception:
+                continue
+            p_idx = len(p_map)
+            p_map.append(idx)
+            parts.append({"inline_data": {"mime_type": mime, "data": base64.b64encode(img_bytes).decode()}})
+            lines.append(f"PHOTO {p_idx}: {c.get('about', '')}")
+        if lines:
+            sections.append(f"Photo search used: {photo_query}\n" + "\n".join(lines))
+    if video_cands:
+        lines = []
+        for idx, c in enumerate(video_cands):
+            if not c.get("thumb"):
+                continue
+            try:
+                img_bytes = _small(c["thumb"])
+            except Exception:
+                continue
+            v_idx = len(v_map)
+            v_map.append(idx)
+            parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}})
+            lines.append(f"VIDEO {v_idx}: ({c.get('source', 'Stock')}) {c.get('about', '')}")
+        if lines:
+            sections.append(f"Video search used: {video_query}\n" + "\n".join(lines))
+    if not sections:
+        return -1, -1
+    parts.append({"text": MEDIA_CHECK_PROMPT.format(headline=headline, sections="\n\n".join(sections))})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
@@ -119,8 +197,11 @@ def _pick(cands: list[dict], headline: str, query: str) -> int:
     r.raise_for_status()
     usage.add("photo_check", r.json())
     text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", []))
-    best = json.loads(text.strip().strip("`").removeprefix("json")).get("best", -1)
-    return best if isinstance(best, int) and 0 <= best < len(cands) else -1
+    res = json.loads(text.strip().strip("`").removeprefix("json"))
+    bp, bv = res.get("best_photo", -1), res.get("best_video", -1)
+    best_p = p_map[bp] if isinstance(bp, int) and 0 <= bp < len(p_map) else -1
+    best_v = v_map[bv] if isinstance(bv, int) and 0 <= bv < len(v_map) else -1
+    return best_p, best_v
 
 
 def credit(c: dict) -> str:
@@ -135,30 +216,52 @@ def _names(person: str, text: str) -> bool:
     return bool(parts) and all(any(difflib.SequenceMatcher(None, p, w).ratio() >= 0.8 for w in words) for p in parts)
 
 
+def photo_candidates(query: str, person: str = "", limit: int = 4) -> list[dict]:
+    query = (query or "").strip()
+    if not query:
+        return []
+    cands = search(query)
+    if person:
+        cands = [c for c in cands if _names(person, c["about"])]
+    return cands[:limit]
+
+
+def download_photo(c: dict, dest: Path, remember: bool = True) -> Path:
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_bytes(_get(_thumb(c["thumb"], 960)))   # card photo area is 1080 wide; 960 is a standard size
+    if remember:
+        _remember_title(c["title"])
+    return dest
+
+
+def download_video(c: dict, dest: Path, remember: bool = True) -> tuple[Path, dict]:
+    ext = Path(c["url"].split("?")[0]).suffix.lower() or ".webm"
+    out = dest.with_suffix(ext)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(_get(c["url"]))
+    if remember:
+        _remember_title(c["title"])
+    info = {
+        "type": "video", "source": "Wikimedia Commons", "url": c.get("page", ""),
+        "credit": credit(c), "license": c.get("license", "free licence (Commons)"), "representative": False,
+    }
+    return out, info
+
+
 def photo_for(query: str, headline: str, dest: Path, remember=True, person: str = "") -> tuple[Path | None, dict | None]:
     """Returns (downloaded photo, candidate info) or (None, None). Never raises.
     person: if the photo should show a specific person, only files that name that person are allowed."""
-    query = (query or "").strip()
-    if not query or not GEMINI_API_KEY:
+    if not (query or "").strip() or not GEMINI_API_KEY:
         return None, None
     try:
-        cands = search(query)
-        if person:
-            cands = [c for c in cands if _names(person, c["about"])]
-        cands = cands[:4]
+        cands = photo_candidates(query, person=person)
         if not cands:
             return None, None
-        best = _pick(cands, headline, query)
+        best, _ = pick_media(headline, photo_query=query, photo_cands=cands)
         if best < 0:
             return None, None
         c = cands[best]
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_bytes(_get(_thumb(c["thumb"], 960)))   # card photo area is 1080 wide; 960 is a standard size
-        if remember:
-            usage = store.load("commons_usage", {})
-            usage[c["title"]] = store.now_ist().toordinal()
-            store.save("commons_usage", dict(list(usage.items())[-500:]))
-        return dest, c
+        return download_photo(c, dest, remember=remember), c
     except Exception as e:   # network / API / parsing: fall back to the library
         print(f"    commons photo skipped ({query}): {str(e)[:120]}")
         return None, None

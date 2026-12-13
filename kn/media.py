@@ -27,84 +27,128 @@ def pexels_enabled() -> bool:
     return bool(PEXELS_API_KEY)
 
 
-def pexels_video(query: str, dest: Path, seed: str = "", min_seconds: int = 8):
-    """Download a vertical HD clip for the search words; returns (path, info) or (None, None)."""
+def _pexels_search(query: str, orientation: str | None, min_seconds: int) -> list[dict]:
     if not (PEXELS_API_KEY and query.strip()):
-        return None, None
+        return []
+    params = {"query": query, "size": "medium", "per_page": 15}
+    if orientation:
+        params["orientation"] = orientation
     try:
-        r = requests.get("https://api.pexels.com/videos/search", timeout=30, headers={"Authorization": PEXELS_API_KEY},
-                         params={"query": query, "orientation": "portrait", "size": "medium", "per_page": 15})
+        r = requests.get("https://api.pexels.com/videos/search", timeout=30,
+                         headers={"Authorization": PEXELS_API_KEY}, params=params)
         r.raise_for_status()
         vids = [v for v in r.json().get("videos", []) if v.get("duration", 0) >= min_seconds]
     except Exception as e:
         print(f"  pexels search failed: {e}")
-        return None, None
+        return []
     used = _used()
-    vids.sort(key=lambda v: v["id"] in used)   # keep Pexels' relevance order; unused clips first
-    for v in vids[:5]:
+    vids.sort(key=lambda v: v["id"] in used)
+    out = []
+    for v in vids:
         files = [f for f in v.get("video_files", []) if f.get("height") and f.get("width")
-                 and f["height"] > f["width"] and 1280 <= f["height"] <= 2160 and f.get("file_type") == "video/mp4"]
+                 and f.get("file_type") == "video/mp4"
+                 and ((f["height"] > f["width"] and 1280 <= f["height"] <= 2160)
+                      or (not orientation and 720 <= f["height"] <= 2160))]
         if not files:
             continue
-        f = min(files, key=lambda f: abs(f["height"] - 1920))
-        try:
-            data = requests.get(f["link"], timeout=120, headers=UA)
-            data.raise_for_status()
-            if len(data.content) > 60 * 1024 * 1024:
-                continue
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(data.content)
-        except Exception as e:
-            print(f"  pexels download failed: {e}")
-            continue
-        _remember(v["id"])
-        return dest, {"type": "video", "source": "Pexels", "url": v.get("url", ""),
-                      "credit": (v.get("user") or {}).get("name", ""), "license": "Pexels License (free use)",
-                      "representative": True}
-    return None, None
+        f = min(files, key=lambda f: abs(f["height"] - 1920 if f["height"] > f["width"] else f["height"] - 1080))
+        slug = (v.get("url") or "").rstrip("/").rsplit("/", 1)[-1].replace("-", " ")
+        out.append({
+            "source": "Pexels", "id": v["id"], "download_url": f["link"], "thumb": v.get("image", ""),
+            "url": v.get("url", ""), "credit": (v.get("user") or {}).get("name", ""),
+            "license": "Pexels License (free use)", "about": slug[:200], "representative": True,
+        })
+    return out
+
+
+def pexels_candidates(query: str, limit: int = 3, min_seconds: int = 8) -> list[dict]:
+    """Portrait Pexels clips first, falling back to landscape HD if needed (reel.py crops any aspect)."""
+    out = _pexels_search(query, "portrait", min_seconds)
+    if len(out) < limit:
+        seen = {c["id"] for c in out}
+        out += [c for c in _pexels_search(query, None, min_seconds) if c["id"] not in seen]
+    return out[:limit]
 
 
 PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
 
 
-def pixabay_video(query: str, dest: Path, min_seconds: int = 8):
-    """Pixabay stock video (Pixabay Content License: free for commercial use, no credit needed).
-    Most clips are landscape; the reel crops them into its photo boxes."""
+def pixabay_candidates(query: str, limit: int = 3, min_seconds: int = 8) -> list[dict]:
+    """Pixabay stock video candidates (real camera footage only, no AI-generated clips)."""
     if not (PIXABAY_API_KEY and query.strip()):
-        return None, None
+        return []
     try:
         r = requests.get("https://pixabay.com/api/videos/", timeout=30, params={
             "key": PIXABAY_API_KEY, "q": query[:100], "safesearch": "true", "per_page": 30, "order": "popular",
             "video_type": "film"})
         r.raise_for_status()
-        # real camera footage only: no AI-generated or animated clips (fake-looking in a news reel)
         hits = [h for h in r.json().get("hits", []) if h.get("duration", 0) >= min_seconds
                 and h.get("type") == "film" and not h.get("isAiGenerated") and not h.get("isLowQuality")
                 and "ai generated" not in (h.get("tags") or "").lower()]
     except Exception as e:
         print(f"  pixabay search failed: {e}")
-        return None, None
+        return []
     used = _used()
-    hits.sort(key=lambda h: f"px{h['id']}" in used)   # keep Pixabay's relevance order; unused clips first
-    for h in hits[:5]:
+    hits.sort(key=lambda h: f"px{h['id']}" in used)
+    out = []
+    for h in hits:
         vids = h.get("videos") or {}
-        f = next((vids[k] for k in ("medium", "large") if (vids.get(k) or {}).get("url") and vids[k].get("height", 0) >= 720), None)
+        f = next((vids[k] for k in ("medium", "large")
+                  if (vids.get(k) or {}).get("url") and vids[k].get("height", 0) >= 720), None)
         if not f:
             continue
+        out.append({
+            "source": "Pixabay", "id": f"px{h['id']}", "download_url": f["url"],
+            "thumb": f.get("thumbnail") or "", "url": h.get("pageURL", ""),
+            "credit": h.get("user", ""), "license": "Pixabay Content License (free use)",
+            "about": (h.get("tags") or "")[:200], "representative": True,
+        })
+        if len(out) >= limit:
+            break
+    return out
+
+
+def download_candidate(cand: dict, dest: Path, remember: bool = True):
+    """Download one chosen video candidate (Commons, Pexels, or Pixabay) -> (path, info) or (None, None)."""
+    if cand.get("source") == "Wikimedia Commons":
+        from . import commons
         try:
-            data = requests.get(f["url"], timeout=120, headers=UA)
-            data.raise_for_status()
-            if len(data.content) > 60 * 1024 * 1024:
-                continue
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            dest.write_bytes(data.content)
+            return commons.download_video(cand, dest, remember=remember)
         except Exception as e:
-            print(f"  pixabay download failed: {e}")
-            continue
-        _remember(f"px{h['id']}")
-        return dest, {"type": "video", "source": "Pixabay", "url": h.get("pageURL", ""), "credit": h.get("user", ""),
-                      "license": "Pixabay Content License (free use)", "representative": True}
-    return None, None
+            print(f"  commons video download failed: {e}")
+            return None, None
+    try:
+        data = requests.get(cand["download_url"], timeout=120, headers=UA)
+        data.raise_for_status()
+        if len(data.content) > 60 * 1024 * 1024:
+            return None, None
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_bytes(data.content)
+    except Exception as e:
+        print(f"  {cand.get('source', 'video')} download failed: {e}")
+        return None, None
+    if remember and cand.get("id") is not None:
+        _remember(cand["id"])
+    return dest, {
+        "type": "video", "source": cand["source"], "url": cand.get("url", ""),
+        "credit": cand.get("credit", ""), "license": cand.get("license", ""),
+        "representative": cand.get("representative", True),
+    }
+
+
+def video_candidates(query: str, photo_query: str = "", limit: int = 5) -> list[dict]:
+    """Collect video candidates with thumbnails from Wikimedia Commons, Pexels, and Pixabay."""
+    from . import commons
+    out = []
+    if photo_query or query:
+        try:
+            out += commons.search_videos(photo_query or query, limit=2)
+        except Exception as e:
+            print(f"  commons video search failed: {e}")
+    if query:
+        out += pexels_candidates(query, limit=3)
+        out += pixabay_candidates(query, limit=2)
+    return [c for c in out if c.get("thumb")][:limit]
 
 
 def stock_enabled() -> bool:
@@ -112,11 +156,12 @@ def stock_enabled() -> bool:
 
 
 def stock_video(query: str, dest: Path):
-    """Pexels first (vertical clips), then Pixabay."""
-    path, info = pexels_video(query, dest)
-    if not path:
-        path, info = pixabay_video(query, dest)
-    return path, info
+    """Fallback: download first matching Pexels or Pixabay clip without Gemini verification."""
+    for c in pexels_candidates(query, limit=3) + pixabay_candidates(query, limit=3):
+        path, info = download_candidate(c, dest)
+        if path:
+            return path, info
+    return None, None
 
 
 def _used():
@@ -172,3 +217,68 @@ def pib_photo(headline: str, english_hint: str, dest: Path):
         return None, None
     return dest, {"type": "photo", "source": "PIB", "url": best[1], "credit": "PIB",
                   "license": "Government of India (PIB) — reused with credit", "representative": False}
+
+
+def _decode_gnews(url: str) -> str:
+    """Resolve a news.google.com RSS article link to the publisher's URL."""
+    if "news.google.com" not in (url or ""):
+        return url
+    import json
+    import urllib.parse
+    try:
+        r = requests.get(url, headers=UA, timeout=15, allow_redirects=True)
+        if "news.google.com" not in r.url:
+            return r.url
+        ts_m = re.search(r'data-n-a-ts="([^"]+)"', r.text)
+        sg_m = re.search(r'data-n-a-sg="([^"]+)"', r.text)
+        id_m = re.search(r"/articles/([^?]+)", url)
+        if not (ts_m and sg_m and id_m):
+            return url
+        inner = (f'["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+                 f'"X","X",1,[1,1,1],1,1,null,0,0,null,0],"{id_m.group(1)}","{ts_m.group(1)}","{sg_m.group(1)}"]')
+        # Note: timestamp is unquoted in Google News batchexecute payload
+        inner = inner.replace(f'"{ts_m.group(1)}"', ts_m.group(1), 1)
+        req = json.dumps([[["Fbv4je", inner, None, "generic"]]])
+        res = requests.post(
+            "https://news.google.com/_/DotsSplashUi/data/batchexecute",
+            headers={**UA, "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"},
+            data="f.req=" + urllib.parse.quote(req), timeout=15,
+        )
+        m = re.search(r'\["garturlres","(https?://[^"]+)"', res.text.replace('\\"', '"'))
+        if m:
+            return m.group(1).encode("utf-8").decode("unicode_escape")
+    except Exception:
+        pass
+    return url
+
+
+def og_image_candidate(url: str, source: str = "") -> dict | None:
+    """Fetch the publisher's og:image as a candidate for Gemini watermark/relevance verification."""
+    if not url:
+        return None
+    import urllib.parse
+    real_url = _decode_gnews(url)
+    if "news.google.com" in real_url:
+        return None
+    try:
+        r = requests.get(real_url, headers=UA, timeout=15, allow_redirects=True)
+        html_text = r.text[:120000]
+        m = (re.search(r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', html_text, re.I)
+             or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']og:image["\']', html_text, re.I))
+        if not m:
+            return None
+        og = urllib.parse.urljoin(r.url, m.group(1).strip())
+        if any(h in og for h in ("google.com", "gstatic.com")):
+            return None
+        img_r = requests.get(og, headers=UA, timeout=15)
+        ctype = img_r.headers.get("content-type", "").split(";")[0].strip().lower()
+        if img_r.status_code != 200 or ctype not in ("image/jpeg", "image/png", "image/webp") or len(img_r.content) < 8000:
+            return None
+        return {
+            "source": source or "Publisher", "title": "og:image", "thumb": og, "page": r.url,
+            "bytes": img_r.content, "mime": ctype, "is_og": True,
+            "about": f"Article og:image from {source or r.url} — reject if it has any TV logo, publisher banner, or agency watermark",
+        }
+    except Exception:
+        return None
+

@@ -102,22 +102,16 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    हर बिंदु अपने आप में पूरी बात हो, बिना पूर्ण विराम के। जैसे ["RBI ने रेपो रेट 0.25% घटाया", "नई दर 5.25%, आज से लागू",
    "होम-कार लोन की EMI होगी कम"]।
    subline — "" छोड़ दो (अब इस्तेमाल नहीं होता)।
-4. description — Facebook caption, 4-6 छोटे पूरे वाक्य: क्या हुआ → मुख्य तथ्य/संख्या → आम आदमी पर असर → आगे क्या।
-   पहला वाक्य सबसे दिलचस्प हो (Facebook "See more" से पहले बस वही दिखता है)। फोटो के points से ज़्यादा जानकारी दो।
-   अगर आम आदमी पर कोई असर नहीं है तो "कोई असर नहीं" जैसा वाक्य मत लिखो, बस वह हिस्सा छोड़ दो।
-   हर वाक्य पूर्ण विराम (।) से ख़त्म हो। पहले वाक्य में मुख्य नाम + सबसे अहम तथ्य हो (जवाब छुपाकर पहेली नहीं)।
-   पहले वाक्य में मुख्य व्यक्ति/संस्था/योजना का नाम पहली बार आए तो उसके बाद कोष्ठक में English में भी लिखो
-   (जैसे "विनोद कांबली (Vinod Kambli)", "उत्तर प्रदेश लोक सेवा आयोग (UPPSC)") — सिर्फ़ एक बार, सिर्फ़ मुख्य नाम के लिए।
-   जो नाम पहले से English अक्षरों में है (जैसे HCL, ISRO) उसे दोबारा मत लिखो।
-   आख़िर में एक सच्चा राय वाला सवाल पूछो (जैसे "आपकी क्या राय है?", "आपके शहर में क्या हाल है?")।
-   "कमेंट करें", "लाइक/शेयर करें", "YES लिखें", "टैग करें" जैसी माँग कभी नहीं — Facebook ऐसी पोस्ट की पहुँच घटा देता है।
-   Emoji ज़्यादा से ज़्यादा 1, कोई लिंक नहीं।
+4. description — बहुत छोटा, सिर्फ़ algorithm को सही audience समझाने के लिए (कुल 2 छोटी पंक्तियाँ):
+   - 1 छोटी पंक्ति हिंदी में (8-14 शब्द, सटीक नाम/विषय/दाम/जगह के keywords के साथ, '।' से ख़त्म)
+   - 1 छोटी पंक्ति English में (8-14 शब्द, वही exact searchable keywords, '.' से ख़त्म)
+   कोई लंबी कहानी या सवाल नहीं। Emoji नहीं, लिंक नहीं।
 5. photo_topic — नीचे दी गई सूची में से ख़बर से सबसे मेल खाने वाला एक key (बिल्कुल वैसा ही लिखो):
 {topics}
-6. hashtags — 6-8, हिंदी और अंग्रेज़ी दोनों, # के साथ, बिना space, सब ख़बर से जुड़े हुए:
-   मुख्य व्यक्ति/संस्था/योजना का नाम (जैसे #ViratKohli #विराटकोहली), विषय (#Cricket #क्रिकेट #SarkariNaukri),
-   जगह हो तो जगह (#Lucknow #लखनऊ), और 1-2 आम पर जुड़े हुए (#HindiNews #TeamIndia)। ख़बर से असंबंधित टैग नहीं।
-   पेज का नाम हैशटैग में मत डालो।
+6. hashtags — ठीक 4 हैशटैग (# के साथ, बिना space):
+   - पहले 3: ख़बर से सीधे जुड़े सटीक विषय/व्यक्ति/स्थान/योजना टैग (जैसे #FlipkartSale #SmartTV #TechDeals या #NipahVirus #Haryana #HealthAlert)
+   - 4था 1: एक बड़ा वायरल/डिस्कवरी टैग (जैसे #TrendingIndia या #BreakingNews या #ViralNews या #HindiNews)
+   ख़बर से असंबंधित टैग नहीं। पेज का नाम (#ख़बरएकनज़र / #KhabarEkNazar) कभी मत डालो।
 7. location — ख़बर कहाँ की है, तथ्यों के "location" से (या दावे में लिखी जगह से): "शहर, राज्य" (जैसे "इंदौर, मध्य प्रदेश"),
    राज्य-भर की ख़बर हो तो राज्य, पूरे देश पर लागू हो (दाम, नियम, मौसम) तो "भारत", विदेश की हो तो देश का नाम। अधिकतम 4 शब्द।
    ख़बर किसी जगह की न हो (फ़िल्म कमाई, इंटरव्यू, राय, गैजेट, ऐप, रिकॉर्ड) या जगह पता न हो तो "" ।
@@ -317,8 +311,8 @@ def check(post: dict) -> list[str]:
     if not hl or hl not in h:
         problems.append("highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं")
     d = post.get("description", "").strip()
-    if d.count("।") + d.count("?") < 3:
-        problems.append("description में कम से कम 4 पूरे वाक्य चाहिए, हर वाक्य । या ? पर ख़त्म हो")
+    if (d.count("।") + d.count("?") < 1) or not re.search(r"[A-Za-z]{4,}.*[.?]", d):
+        problems.append("description में पहले 2 छोटे वाक्य हिंदी में (। से ख़त्म) और फिर 1-2 छोटे वाक्य English में (. से ख़त्म) होने चाहिए")
     pts = post.get("points")
     if not isinstance(pts, list) or len([p for p in pts if str(p).strip()]) < 2:
         problems.append("points में 3 छोटे बिंदु (list) चाहिए")
@@ -398,7 +392,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
 
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t.replace(" ", "") for t in tags
-                        if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:8]
+                        if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:4]
     loc = str(post.get("location") or "").strip().strip("।.📍 ")
     post["location"] = loc if 0 < len(loc) <= 40 else ""
     try:
@@ -442,7 +436,7 @@ def test_tags(post) -> list:
 
 def build_caption(item, post) -> str:
     _, emoji, _ = CATEGORIES.get(item["category"], ("ख़बर", "📰", ""))
-    tags = " ".join(dict.fromkeys(post.get("hashtags", []) + test_tags(post) + ["#ख़बरएकनज़र", "#खबरएकनजर"]))
+    tags = " ".join(list(dict.fromkeys(post.get("hashtags", [])))[:4])
     parts = [
         f"{emoji} {post['headline']}",
         *([f"📍 {post['location']}"] if post.get("location") else []),
