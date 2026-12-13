@@ -63,7 +63,7 @@ def add_cost(tag, usage, price=PRICE):
 
 
 # ---------------------------------------------------------------- Gemini
-def gemini(prompt, tag, images=(), want_json=True, temp=0.2):
+def gemini(prompt, tag, images=(), want_json=True, temp=0.2):  # noqa: C901
     parts = [{"inline_data": {"mime_type": "image/png", "data": base64.b64encode(b).decode()}} for b in images]
     parts.append({"text": prompt})
     cfg = {"temperature": temp}
@@ -267,6 +267,13 @@ def probe_sources():
                 elif kind == "pib":
                     import feedparser
                     f = feedparser.parse(r.content)
+                    (OUT / "raw_pib.txt").write_bytes(r.content[:3000])
+                    for alt in ["https://www.pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+                                "https://news.google.com/rss/search?q=site:pib.gov.in&hl=hi&gl=IN&ceid=IN:hi"]:
+                        if f.entries:
+                            break
+                        f = feedparser.parse(get(alt).content)
+                        res += f" → fallback {alt.split('/')[2]}: {len(f.entries)} items"
                     pib = [{"title": e.get("title", ""), "link": e.get("link", ""),
                             "text": re.sub(r"<[^>]+>", " ", e.get("summary", ""))} for e in f.entries[:25]]
                     items = pib
@@ -303,7 +310,7 @@ def text_quality(t):
     return "english" if en > 0.04 else "garbled (old Hindi font?)"
 
 
-def ocr_pages(doc, n=6):
+def ocr_pages(doc, n=40):
     if not shutil.which("tesseract"):
         return "", "tesseract not installed"
     texts = []
@@ -330,11 +337,15 @@ def pdf_text(url, name):
     pages = [p.get_text() for p in doc]
     full = "".join(f"\n[page {i + 1}]\n{t}" for i, t in enumerate(pages))
     q = text_quality(full)
-    info = {"pages": len(pages), "kb": len(r.content) // 1024, "quality": q, "method": "PyMuPDF text"}
-    if q in ("empty", "garbled (old Hindi font?)"):
+    if len(full) / max(1, len(pages)) < 250:
+        q = "scanned (pictures of pages)"
+    info = {"pages": len(pages), "kb": len(r.content) // 1024, "quality": q, "method": "PyMuPDF text",
+            "path": str(path), "scanned": q != "english" and q != "hindi-unicode"}
+    if info["scanned"]:
         t = time.time()
         ocr, st = ocr_pages(doc)
-        info["method"] = f"OCR (Tesseract hin+eng, first 6 pages, {time.time() - t:.0f}s): {st}"
+        info["method"] = (f"OCR (Tesseract, {min(40, len(pages))} pages, {time.time() - t:.0f}s) to find the right pages, "
+                          f"then Gemini reads those page IMAGES: {st}")
         if ocr.strip():
             full = ocr
             info["quality_after"] = text_quality(ocr)
@@ -370,13 +381,35 @@ TEXT:
 REQUIRED = ["post_name", "last_date", "total_vacancies"]
 
 
+DEV_DIGITS = str.maketrans("०१२३४५६७८९", "0123456789")
+
+
 def norm(s):
-    s = str(s).lower().replace("–", "-").replace("—", "-")
+    s = str(s).lower().translate(DEV_DIGITS).replace("–", "-").replace("—", "-")
     return re.sub(r"\s+", " ", s).strip()
 
 
 def digits(s):
-    return re.findall(r"\d+", str(s))
+    return [str(int(x)) for x in re.findall(r"\d+", str(s).translate(DEV_DIGITS))]
+
+
+def fuzzy_find(q, text, need=0.85):
+    """Best matching window of the text for quote q (OCR text has small errors). Returns (ratio, window)."""
+    from difflib import SequenceMatcher
+    if not q:
+        return 0, ""
+    if q in text:
+        return 1.0, q
+    n, best = len(q), (0, "")
+    step = max(1, n // 6)
+    for i in range(0, max(1, len(text) - n + 1), step):
+        w = text[i:i + n]
+        r = SequenceMatcher(None, q, w, autojunk=False).quick_ratio()
+        if r > best[0] and r >= need - 0.1:
+            r = SequenceMatcher(None, q, w, autojunk=False).ratio()
+            if r > best[0]:
+                best = (r, w)
+    return best
 
 
 def verify(data, text):
@@ -384,21 +417,53 @@ def verify(data, text):
     nt = norm(text)
     nt_nospace = nt.replace(" ", "")
     res = {}
+    all_digits = set(digits(text))
     for field, quote in (data.get("proofs") or {}).items():
         val = data.get(field, "")
         if not val:
             continue
         q = norm(quote)
-        found = bool(q) and (q in nt or q.replace(" ", "") in nt_nospace)
+        ratio, window = fuzzy_find(q, nt) if not (q and q.replace(" ", "") in nt_nospace) else (1.0, q)
+        found = ratio >= 0.85
         nums = digits(val)
-        qd = digits(quote)
-        # dates: 05-01-2027 must match 05/01/2027, 5.1.2027 or 05 January 2027 in the quote
-        nums_ok = all(str(int(n)) in [str(int(x)) for x in qd] for n in nums) if nums else True
-        res[field] = "✅" if found and nums_ok else ("❌ quote not in PDF" if not found else "❌ number not in quote")
+        # the value's numbers must be in the PDF's own words (not only in Gemini's copy of them)
+        # critical fields: the numbers must be in the quoted line itself; others (age 18-25 is often two lines):
+        # anywhere in the PDF text
+        pool = digits(window) if field in ("total_vacancies", "last_date") else all_digits
+        nums_ok = all(n in pool for n in nums) if nums else True
+        tag = "✅" if ratio == 1.0 else f"✅ (~{ratio:.0%} match, OCR)"
+        res[field] = tag if found and nums_ok else ("❌ quote not in PDF" if not found else "❌ number not in PDF text")
     return res
 
 
-def extract(full, pages, tag):
+CRITICAL = ["total_vacancies", "last_date"]
+
+
+def page_images(path, idx, dpi=110):
+    import pymupdf as fitz
+    doc = fitz.open(path)
+    return [doc[i].get_pixmap(dpi=dpi).tobytes("png") for i in idx if i < len(doc)]
+
+
+def extract_scanned(full, pages, info, tag):
+    idx = [i for i, t in enumerate(pages) if i < 2 or any(k in t.lower() for k in KEYWORDS)][:8]
+    imgs = page_images(info["path"], idx)
+    prompt = EXTRACT.replace("TEXT:", "The notification pages are the IMAGES above (pages " +
+                             ", ".join(str(i + 1) for i in idx) + "). Proof quotes: copy from the images.")
+    data = gemini(prompt, tag, images=imgs)
+    checks = verify(data, full)
+    bad = [f for f in CRITICAL if data.get(f) and not checks.get(f, "").startswith("✅")]
+    if bad:   # OCR could not confirm a critical number: a 2nd independent read of the images decides
+        d2 = gemini(prompt, tag, images=imgs, temp=0.0)
+        for f in bad:
+            same = digits(d2.get(f)) == digits(data.get(f)) and digits(data.get(f))
+            checks[f] = "✅ (2 image reads agree)" if same else f"❌ reads disagree ({data.get(f)} vs {d2.get(f)})"
+    return data, checks, f"page images {[i + 1 for i in idx]}", sum(len(pages[i]) for i in idx), len(full)
+
+
+def extract(full, pages, tag, info=None):
+    if info and info.get("scanned"):
+        return extract_scanned(full, pages, info, tag)
     trimmed = trim(pages)
     data = gemini(EXTRACT + trimmed, tag)
     used = "trimmed"
@@ -413,8 +478,9 @@ def extract(full, pages, tag):
 
 
 # ---------------------------------------------------------------- 5. scripts
-SCRIPTS = """You write YouTube Shorts scripts in simple Hindi (Devanagari) for a faceless government-job update channel for
-students in UP, Bihar, MP and Rajasthan. Use ONLY the facts in DATA. Never promise jobs, never say "guaranteed",
+SCRIPTS = """You write YouTube Shorts scripts in simple Hindi (Devanagari) for a faceless government-job update channel.
+Use ONLY the facts in DATA. If a fact is not in DATA, do not mention it (do NOT say which states' candidates can apply
+unless DATA says so; do not guess age, fee or dates). Never promise jobs, never say "guaranteed",
 never ask for money, never invent dates or numbers. Numbers as digits. Mention the official website once.
 Voice scripts are read by an AI voice: no emoji, no hashtags, no English instructions. Last sentence of every voice:
 "ऐसी ही सरकारी नौकरी अपडेट के लिए चैनल सब्सक्राइब करें।"
@@ -448,7 +514,10 @@ NAV = """You control a browser on an Indian government recruitment website. GOAL
 {goal}. Below are the clickable elements visible now (index: text). Pick the ONE element to click next.
 If the current page already IS that page (it shows a login/registration number/roll number form or the list of
 admit cards/results), answer done=true.
-Return JSON {{"done": false, "index": 0, "why": "short", "hindi_step": "short Hindi instruction for viewers, e.g. 'होमपेज पर Admit Card पर क्लिक करें'"}}
+Never pick an element listed under ALREADY TRIED. If a menu opened, pick the matching item inside it.
+Return JSON {{"done": false, "index": 0, "why": "short", "hindi_step": "short instruction for viewers in Devanagari Hindi (English button names may stay in English), e.g. 'होमपेज पर Admit Card पर क्लिक करें'"}}
+
+ALREADY TRIED (page did not change): {tried}
 
 PAGE TITLE: {title}
 ELEMENTS:
@@ -456,9 +525,10 @@ ELEMENTS:
 
 
 # ---------------------------------------------------------------- admit card walkthrough (real screenshots)
-def walkthrough(site, goal, tag, steps=4):
+def walkthrough(site, goal, tag, steps=6):
     from playwright.sync_api import sync_playwright
-    shots = []
+    import hashlib
+    shots, tried = [], []
     chrome = shutil.which("google-chrome") or os.environ.get("CHROME_PATH") or shutil.which("chromium")
     with sync_playwright() as pw:
         b = pw.chromium.launch(executable_path=chrome, args=["--no-sandbox"])
@@ -481,7 +551,7 @@ def walkthrough(site, goal, tag, steps=4):
             png.parent.mkdir(parents=True, exist_ok=True)
             pg.screenshot(path=str(png))
             listing = "\n".join(f"{i}: {e['t']}" for i, e in enumerate(els))
-            ans = gemini(NAV.format(goal=goal, title=pg.title(), elements=listing), tag)
+            ans = gemini(NAV.format(goal=goal, title=pg.title(), elements=listing, tried=", ".join(tried) or "none"), tag)
             if ans.get("done") or not els:
                 shots.append({"png": png, "box": None, "step": ans.get("hindi_step") or "यहाँ अपना विवरण भरें", "done": True})
                 break
@@ -489,8 +559,9 @@ def walkthrough(site, goal, tag, steps=4):
             if not 0 <= i < len(els):
                 break
             e = els[i]
-            shots.append({"png": png, "box": e, "step": ans.get("hindi_step", ""), "clicked": e["t"]})
-            log(f"    step {step + 1}: click «{e['t']}» — {ans.get('why', '')}")
+            if e["t"] in tried:
+                break
+            before = (pg.url, hashlib.md5(png.read_bytes()).hexdigest())
             pages_before = len(ctx.pages)
             try:
                 pg.mouse.click(e["x"] + e["w"] / 2, e["y"] + e["h"] / 2)
@@ -501,6 +572,13 @@ def walkthrough(site, goal, tag, steps=4):
             if len(ctx.pages) > pages_before:   # opened in a new tab
                 pg = ctx.pages[-1]
                 pg.wait_for_timeout(4000)
+            after = (pg.url, hashlib.md5(pg.screenshot()).hexdigest())
+            if after == before:
+                tried.append(e["t"])
+                log(f"    step {step + 1}: «{e['t']}» changed nothing — trying something else")
+                continue
+            shots.append({"png": png, "box": e, "step": ans.get("hindi_step", ""), "clicked": e["t"]})
+            log(f"    step {step + 1}: click «{e['t']}» — {ans.get('why', '')}")
         b.close()
     return shots
 
@@ -680,7 +758,8 @@ def main():
         listing = "\n".join(f"{i}: [{c['src']}] {c['title']} {c.get('date', '')}" for i, c in enumerate(cands))
         ans = gemini("Below are recent notices from Indian government recruitment websites. Pick up to 4 that are most "
                      "likely a NEW recruitment advertisement/notification (vacancies, apply online) — NOT results, "
-                     "answer keys, admit cards, interview lists or corrigenda. Prefer different websites.\n"
+                     "answer keys, admit cards, interview lists or corrigenda. Prefer BIG popular recruitments (police, "
+                     "constable, SSC, railway, teacher, clerk — many posts) and different websites.\n"
                      'Return JSON {"picks": [index, ...]}\n\n' + listing, "picking")
         picks = [cands[i] for i in ans.get("picks", []) if isinstance(i, int) and 0 <= i < len(cands)]
     results = []
@@ -694,7 +773,7 @@ def main():
             if OFFLINE:
                 log(f"- trimmed: {len(trim(pages)):,} of {len(full):,} characters\n")
                 continue
-            data, checks, used, tlen, flen = extract(full, pages, f"reading pdf{n + 1}")
+            data, checks, used, tlen, flen = extract(full, pages, f"reading pdf{n + 1}", info)
             log(f"- trimmed to {tlen:,} of {flen:,} characters ({100 - 100 * tlen // max(1, flen)}% cut) · used: {used}")
             log(f"- fresh recruitment: {data.get('is_fresh_recruitment')} · post: {data.get('post_name')} · "
                 f"vacancies: {data.get('total_vacancies')} · last date: {data.get('last_date')}")
@@ -715,14 +794,21 @@ def main():
 
     def score(r):
         c, d, ch = r
-        return (bool(d.get("is_fresh_recruitment")), all(d.get(f) for f in REQUIRED),
-                sum(v == "✅" for v in ch.values()))
+        proven = all(d.get(f) and ch.get(f, "").startswith("✅") for f in CRITICAL)
+        try:
+            vac = int((digits(d.get("total_vacancies")) or ["0"])[0])
+        except ValueError:
+            vac = 0
+        return (bool(d.get("is_fresh_recruitment")), proven, vac)
     results.sort(key=score, reverse=True)
     if not results:
         log("No notification could be read — videos 1-4 skipped.")
     else:
         c, data, checks = results[0]
         bad = [k for k, v in checks.items() if not v.startswith("✅")]
+        if any(f in bad for f in CRITICAL):
+            log("**No notification had proven vacancies AND last date — the real bot would SKIP. "
+                "Dry run continues with the best one so you can see the videos.**")
         log(f"## 3. Videos\nNotification used: **{data.get('post_name')}** ({c['src']}). "
             f"Unproven fields left out of the scripts: {', '.join(bad) or 'none'}\n")
         safe = {k: v for k, v in data.items() if k not in bad and k != "proofs"}
@@ -749,8 +835,9 @@ def main():
             v = gemini("Write a Hindi YouTube Shorts voice script (60-90 words) that walks students through these steps "
                        f"to download an admit card on {site} (official website). Steps seen on the real site:\n"
                        + "\n".join(f"{i + 1}. {s}" for i, s in enumerate(steps)) +
-                       "\nStart with a hook like 'Admit card कैसे डाउनलोड करें? बस इतने स्टेप'. Say the website name. "
-                       "No emoji. End with 'ऐसी ही जानकारी के लिए चैनल सब्सक्राइब करें।' "
+                       "\nWrite in Devanagari Hindi (button names like Admit Card may stay in English letters). "
+                       "Start with a hook like 'Admit card कैसे डाउनलोड करें? बस इतने स्टेप'. Say the website name. "
+                       "Do not repeat a step. No emoji. End with 'ऐसी ही जानकारी के लिए चैनल सब्सक्राइब करें।' "
                        'Return JSON {"title": "max 90 chars", "voice": ""}', "admit_card")
             slides = [{"head": "Admit Card कैसे डाउनलोड करें?", "lines": [re.sub(r"^https?://|/$", "", site)]}]
             slides += [{"shot": s, "head": f"Step {i + 1}: {s['step']}"} for i, s in enumerate(shots)]
