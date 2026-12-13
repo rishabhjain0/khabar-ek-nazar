@@ -4835,5 +4835,44 @@
     ],
     "tg_file": "BAACAgUAAxkDAAICxWseGLtI49L29vwLT4r-GbzSa997AAJ3JwACdR74VOzfz6lONdAjPQQ",
     "tg_msg": 709
+  },
+  {
+    "id": "8d5b127e8c39",
+    "status": "pending",
+    "created": "2026-12-13T09:32:27.694574+05:30",
+    "image": "output/2026-12-13_0932/8d5b127e8c39.jpg",
+    "caption": "🏛️ पीएम मोदी और मार्क कार्नी की ओटावा में अहम बैठक\n📍 ओटावा, कनाडा\n\nप्रधानमंत्री नरेंद्र मोदी (Narendra Modi) ने कनाडा की राजधानी ओटावा में पार्लियामेंट हिल पर कनाडा के प्रधानमंत्री मार्क कार्नी (Mark Carney) से द्विपक्षीय वार्ता की। इस दौरान पीएम मोदी ने कहा कि दोनों देशों और उनके नेतृत्व की सोच एक जैसी है तथा 11 वर्षों बाद यह अहम द्विपक्षीय बैठक हो रही है। दोनों नेताओं के बीच व्यापार, ऊर्जा, महत्वपूर्ण खनिज, रक्षा-सुरक्षा और शिक्षा सहित कई अहम क्षेत्रों में सहयोग बढ़ाने पर सहमति बनी है। इसके अलावा भारत-कनाडा व्यापक आर्थिक साझेदारी समझौते की बातचीत पूरी हो चुकी है और 95% से अधिक व्यापारिक वस्तुओं पर टैरिफ घटाने या समाप्त करने का समझौता हुआ है। दोनों देश द्विपक्षीय व्यापार समझौते को अपनी संसदों से मंजूरी दिलाकर औपचारिक रूप से लागू करेंगे। आपकी क्या राय है?\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #नरेंद्रमोदी #Canada #कनाडा #Ottawa #ओटावा #HindiNews #Politics #news #viralnews #foryoupage #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMGtUNEM3cEJIWGdvaUszQi1helRUcDJmWEk3MlFQQmU4WUhZbGpDamZscWNxcElxLXhZZV9vVTVWTHdFNEVuR1RHaGdvS2x4cVBzNk9aQmlaQnRnV2cyeFZoZWVxWExFbThkdHQ2b1lkLW95OVQ1ZXNPTHJUbUg2NmxEajRWdVpXTmloaWlYUzdMWUVwVk5YdGJzYnBzazlOMUZkV3BNZE1lN1UxMjZtc1hTWDdqbDRKQ0pzakVITk1GMVhlb0NaUnRlclk?oc=5",
+    "category": "politics",
+    "headline": "पीएम मोदी और मार्क कार्नी की ओटावा में अहम बैठक",
+    "score": 16,
+    "rank": 6,
+    "rank_why": "अंतरराष्ट्रीय कूटनीति और व्यापार समझौते से जुड़ा बड़ा अपडेट।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-168415/",
+        "credit": "AttilaPergel",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह वर्ष 2015 के बाद किसी भारतीय प्रधानमंत्री की पहली द्विपक्षीय कनाडा यात्रा है। क्या इस समझौते से व्यापार में तेजी आएगी?",
+    "format": "reel",
+    "video": "output/2026-12-13_0932/8d5b127e8c39.mp4",
+    "reel_style": "glass",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ग्यारह साल बाद ओटावा में हुई भारत और कनाडा के बीच द्विपक्षीय बैठक! प्रधानमंत्री नरेंद्र मोदी और मार्क कार्नी ने व्यापार और रक्षा जैसे अहम क्षेत्रों में सहयोग बढ़ाने पर सहमति जताई है।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.022188,
+    "tg_file": "BAACAgUAAxkDAAICx2seGWEM-CNyvyMzfNjj9VrV0SAUAAJ6JwACdR74VPX-Z7DS2FwLPQQ",
+    "tg_msg": 711
   }
 ]
