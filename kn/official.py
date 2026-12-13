@@ -84,6 +84,8 @@ CHANNELS = [
 
 # Instagram usernames, checked 2026-12-13 with Business Discovery from GitHub. Accounts whose reels come without a
 # file link today (PIB, Sansad TV, Navy, NHAI, AIR) are kept: that can change post by post.
+# DD regional accounts (DD Bihar, DD Jharkhand, DD National, DD Kisan…) exist but give no file links (checked 2026-12-13).
+# Big TV/news brand pages: no file links or their logo on every clip; not usable (checked 2026-12-13).
 # Party accounts (BJP, Congress, AAP) are left out on purpose: mostly attack edits and memes, not event footage.
 # Leaders' own accounts mostly show their own events and are used only for stories about that side.
 IG_ACCOUNTS = [
@@ -96,6 +98,8 @@ IG_ACCOUNTS = [
     {"name": "Indian Navy", "ig": "indiannavy", "kind": "gov"},
     {"name": "Ministry of Railways", "ig": "railminindia", "kind": "gov"},
     {"name": "NHAI", "ig": "nhai_official", "kind": "gov"},
+    {"name": "MEA India", "ig": "meaindia", "kind": "gov"},
+    {"name": "Defence Ministry", "ig": "defenceminindia", "kind": "gov"},
     {"name": "Narendra Modi", "ig": "narendramodi", "kind": "party", "side": "bjp",
      "about": ["modi", "मोदी", "प्रधानमंत्री"]},
     {"name": "Amit Shah", "ig": "amitshahofficial", "kind": "party", "side": "bjp", "about": ["amit shah", "अमित शाह"]},
