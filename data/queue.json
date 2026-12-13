@@ -5418,5 +5418,46 @@
     "cost_usd": 0.01199,
     "tg_file": "BAACAgUAAxkDAAIC4mseZqK4TczPNeMSMkjDAAEdiqXlCAACwSgAAnUe-FTGd4Jj-NY09z0E",
     "tg_msg": 738
+  },
+  {
+    "id": "t30931814be7",
+    "status": "pending",
+    "created": "2026-12-13T15:14:59.546811+05:30",
+    "image": "output/2026-12-13_1514/t30931814be7.jpg",
+    "caption": "🎬 रील में पलक सिधवानी की बीच लुक फोटो जोड़ने का सुझाव!\n📍 भारत\n\nसोशल मीडिया पर वायरल एक संदेश के मुताबिक किसी रील में अभिनेत्री पलक सिधवानी (Palak Sindhwani) की बीच लुक वाली फोटो को जोड़ने का सुझाव दिया गया है। पेज ओनर द्वारा भेजी गई इस न्यूज टिप में अभिनेत्री के बीच लुक की फोटो को शामिल करने की बात कही गई है। हालांकि, जांच में सामने आया है कि यह कोई प्रामाणिक समाचार नहीं बल्कि आंतरिक सोशल मीडिया या ड्राफ्ट निर्देश जैसा संदेश है। इस मामले में अभी तक किसी आधिकारिक पुष्टि का इंतज़ार है। आपकी इस दावे पर क्या राय है?\n\nस्रोत: सोशल मीडिया दावा\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PalakSindhwani #पलकसिधवानी #SocialMedia #Viral #Bollywood #News #breakingnews #viralnews #creator #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "",
+    "category": "entertainment",
+    "headline": "रील में पलक सिधवानी की बीच लुक फोटो जोड़ने का सुझाव!",
+    "score": 0,
+    "rank": 3,
+    "rank_why": "आंतरिक सोशल मीडिया संदेश, कोई प्रामाणिक खबर नहीं।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + cinema_movie",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-134872/",
+        "credit": "anijom",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह संदेश सिर्फ एक आंतरिक ड्राफ्ट निर्देश जैसा है। क्या आपने सोशल मीडिया पर ऐसा संदेश देखा है?",
+    "format": "reel",
+    "video": "output/2026-12-13_1514/t30931814be7.mp4",
+    "reel_style": "paper",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "रील में पलक सिधवानी की बीच लुक फोटो जोड़ने का सुझाव! सोशल मीडिया टिप के अनुसार अभिनेत्री पलक सिधवानी के बीच लुक की फोटो को किसी रील में शामिल करने की बात कही गई है। हालांकि यह प्रामाणिक समाचार नहीं बल्कि आंतरिक ड्राफ्ट निर्देश जैसा संदेश है।",
+    "tip": "u744",
+    "flags": [
+      "🔴 संभवतः गलत / पुराना: यह कोई प्रामाणिक समाचार नहीं बल्कि आंतरिक सोशल मीडिया या ड्राफ्ट निर्देश जैसा संदेश है।",
+      "🕰️ पुरानी ख़बर — पहली बार unknown को आई थी"
+    ],
+    "cost_usd": 0.02079,
+    "tg_file": "BAACAgUAAxkDAAIC6mseaWA3B8QSq8odTjk3CGTldaM5AALMKAACdR74VIQTNYVfmAuRPQQ",
+    "tg_msg": 746
   }
 ]
