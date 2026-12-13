@@ -37,6 +37,8 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PIB_ENABLED: ${{ vars.PIB_ENABLED }}
+          FOOTAGE_ENABLED: ${{ vars.FOOTAGE_ENABLED }}
+          PB_PERMISSION_UNTIL: ${{ vars.PB_PERMISSION_UNTIL }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}

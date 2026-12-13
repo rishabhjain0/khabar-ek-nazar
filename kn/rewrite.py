@@ -445,6 +445,7 @@ def build_caption(item, post) -> str:
         "",
         f"स्रोत: {item['source']}",
         *([f"📷 फ़ाइल फोटो: {post['_photo_credit']}"] if post.get("_photo_credit") else []),
+        *([f"🎥 वीडियो सौजन्य: {post['_video_credit']}"] if post.get("_video_credit") else []),
         "",
         "ऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔",
         "",

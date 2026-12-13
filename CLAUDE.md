@@ -17,8 +17,15 @@ Current rules being measured: YouTube max 5 Shorts/day · Facebook max 8 posts/d
 as there are (Instagram-only slots + everything past Facebook's 8) · Stories at every slot (max 12/day) · 6 reel looks
 in a no-repeat rotation (+ 'alert' for breaking news).
 
+**Freeze override 2026-12-13 (owner insisted after the reminder): real event footage experiment.** Reels may use
+real footage from official Instagram accounts (DD News/DD India/AIR under the owner's Prasar Bharati permission;
+PIB, MyGov, Railways etc.; leaders' own accounts only for stories about their side) — `kn/official.py`, switch
+`FOOTAGE_ENABLED` (GitHub variable). Such reels use only the moving looks (story/cards), carry a credit, and go to
+YouTube as PRIVATE first (owner checks copyright in Studio). Queue entries record `footage`/`footage_source`.
+Test without posting: `python tools/footage_probe.py --build 2`.
+
 ## Review on 8 Jan 2027
-Compare: reel looks (`reel_style`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
+Compare: reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.
 Parked ideas for the review: Follow/Subscribe tap animation in the 5 new looks (left out when they were built),
 Google Trends boost, tighter list filter, the PIB email.

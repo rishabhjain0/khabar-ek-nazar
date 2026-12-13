@@ -789,13 +789,16 @@ def styles_for(post):
     return ok
 
 
-def pick_style(item, post, remember=True):
-    """Breaking news → 'alert'. Otherwise the least recently used look that isn't one of the last NO_REPEAT."""
+def pick_style(item, post, remember=True, moving=False):
+    """Breaking news → 'alert'. Otherwise the least recently used look that isn't one of the last NO_REPEAT.
+    moving=True (real event footage): only looks that show the footage moving, not as a still."""
     if (post.get("_facts") or {}).get("breaking") or item.get("breaking"):
         return "alert"
     from . import store
     hist = store.load("reel_styles", [])
     ok = styles_for(post)
+    if moving:
+        ok = [s for s in ok if s not in OWN_OPENING and s != "compare"] or ok
     fresh = [s for s in ok if s not in hist[-NO_REPEAT:]] or ok
     last_use = {s: max((i for i, h in enumerate(hist) if h == s), default=-1) for s in fresh}
     oldest = min(last_use.values())
@@ -862,14 +865,16 @@ def _audio(track, events, first, voice=None):
 
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
-                representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0) -> Path:
+                representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0,
+                credit: str = "") -> Path:
     """video = moving footage for the photo areas (frames are then drawn see-through and laid over it).
+    credit = on-screen credit for real event footage (e.g. 'वीडियो: DD News'), shown where 'प्रतीकात्मक' would be.
     voice = the anchor's voice-over (.wav, starts at 0 s); the reel is then as long as the voice (min 12 s)."""
     global SECONDS
     SECONDS = max(12.0, round(voice_secs + 0.9, 2)) if voice else 12.0
     from playwright.sync_api import sync_playwright
     global LAST_STYLE
-    style = style or pick_style(item, post)
+    style = style or pick_style(item, post, moving=bool(video and credit))
     LAST_STYLE = style
     if video and style == "compare":
         style = "story"   # compare has no photo area
@@ -885,6 +890,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     v["video"], v["representative"] = bool(video), bool(video and representative) or representative == "photo"
     if representative == "photo":
         v["rep_text"] = "प्रतीकात्मक तस्वीर"
+    if credit:   # real footage of the event: name the channel instead of 'symbolic'
+        v["representative"], v["rep_text"] = True, html.escape(credit)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
     kind = hook_kind(post)
     if style == "bignum" and hook_number(post):

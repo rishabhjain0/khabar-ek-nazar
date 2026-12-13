@@ -34,8 +34,13 @@ News headline: {headline}
 Rules:
 - For PHOTOS (if any): pick the photo that best and truthfully shows the subject (actual person, place, team, object or event type). For a person, the file description must name THAT person — never pick a different person. REJECT any photo with a visible TV channel logo/bug (Aaj Tak, ABP, Zee, NDTV, News18, Republic, TV9, BBC, etc.), publisher watermark/text banner, or news-agency watermark (ANI, PTI, Getty, Reuters, AP, AFP). Also reject logos, maps, charts, screenshots, drawings, collages, blurry/tiny subjects, anything misleading, violent, or embarrassing. If a clean Wikimedia Commons photo and an article og:image both fit, prefer Wikimedia Commons.
 - For VIDEOS (if any): pick the video clip whose preview thumbnail best matches the news scene/subject (e.g. parliament/politician for politics, stadium/cricket for sports, rain/flood for weather, market/money for business, hospital/tech/police/etc. as relevant). Reject anything clearly unrelated, misleading, animated/cartoon, or off-topic.
-If none fit in a category, return -1 for that category.
-Return ONLY JSON: {{"best_photo": index or -1, "best_video": index or -1, "why": "few words"}}"""
+{official_rule}If none fit in a category, return -1 for that category.
+Return ONLY JSON: {{"best_photo": index or -1, "best_video": index or -1, {backup_field}"why": "few words"}}"""
+OFFICIAL_RULE = """- VIDEOS marked OFFICIAL are real footage from official channels. Pick an OFFICIAL video as best_video ONLY if its title AND thumbnail show THE SAME event as the headline (same occasion and place, not just the same person or topic). Never pick one that is a studio/anchor/debate/graphic thumbnail. If an OFFICIAL video fits, prefer it over stock.
+- backup_video: the best NON-official video (stock) for this news, or -1. It is used if the official clip fails later checks.
+"""
+LAST_BACKUP_VIDEO = -1   # pick_media's backup (non-official) video index from the last call
+LAST_PICK_WHY = ""       # Gemini's few-word reason from the last pick_media call (logged when official clips were offered)
 
 
 def _clean(t: str) -> str:
@@ -152,6 +157,8 @@ def _small(url: str) -> bytes:
 def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (),
                video_query: str = "", video_cands: list[dict] = ()) -> tuple[int, int]:
     """One merged Gemini Vision call to pick the best photo and/or video from candidates. Returns (photo_idx, video_idx)."""
+    global LAST_BACKUP_VIDEO
+    LAST_BACKUP_VIDEO = -1
     if not GEMINI_API_KEY or (not photo_cands and not video_cands):
         return -1, -1
     parts, sections = [], []
@@ -184,12 +191,16 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
             v_idx = len(v_map)
             v_map.append(idx)
             parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(img_bytes).decode()}})
-            lines.append(f"VIDEO {v_idx}: ({c.get('source', 'Stock')}) {c.get('about', '')}")
+            tag = "OFFICIAL " if c.get("official") else ""
+            lines.append(f"VIDEO {v_idx}: {tag}({c.get('source', 'Stock')}) {c.get('about', '')}")
         if lines:
             sections.append(f"Video search used: {video_query}\n" + "\n".join(lines))
     if not sections:
         return -1, -1
-    parts.append({"text": MEDIA_CHECK_PROMPT.format(headline=headline, sections="\n\n".join(sections))})
+    has_official = any(video_cands[i].get("official") for i in v_map)
+    parts.append({"text": MEDIA_CHECK_PROMPT.format(
+        headline=headline, sections="\n\n".join(sections), official_rule=OFFICIAL_RULE if has_official else "",
+        backup_field='"backup_video": index or -1, ' if has_official else "")})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
@@ -201,6 +212,12 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
     bp, bv = res.get("best_photo", -1), res.get("best_video", -1)
     best_p = p_map[bp] if isinstance(bp, int) and 0 <= bp < len(p_map) else -1
     best_v = v_map[bv] if isinstance(bv, int) and 0 <= bv < len(v_map) else -1
+    global LAST_PICK_WHY
+    LAST_PICK_WHY = str(res.get("why", ""))[:160]
+    bk = res.get("backup_video", -1)
+    LAST_BACKUP_VIDEO = v_map[bk] if isinstance(bk, int) and 0 <= bk < len(v_map) else -1
+    if LAST_BACKUP_VIDEO >= 0 and video_cands[LAST_BACKUP_VIDEO].get("official"):
+        LAST_BACKUP_VIDEO = -1   # the backup must be stock
     return best_p, best_v
 
 

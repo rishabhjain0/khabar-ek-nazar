@@ -19,7 +19,7 @@ from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories, voice
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, quiz, instagram, youtube, media, comments, stories, voice, official
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, QUIZ_SLOT_IST, QUIZ_MAKE_FROM_HOUR, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
@@ -155,6 +155,11 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         if og_cand:
             photo_cands.append(og_cand)
     video_cands = media.video_candidates(video_query, photo_query=photo_query) if (reel and video_query) else []
+    if reel and official.enabled():   # real footage of the event from official channels, offered to Gemini first
+        try:
+            video_cands = official.candidates(item, post) + video_cands
+        except Exception as e:
+            print(f"    official footage search skipped: {str(e)[:120]}")
     best_p, best_v = -1, -1
     if (photo_cands or video_cands) and GEMINI_API_KEY:
         try:
@@ -163,6 +168,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             post["_calls"] = post.get("_calls", 0) + 1
         except Exception as e:
             print(f"    media check skipped: {str(e)[:120]}")
+    n_off = sum(1 for c in video_cands if c.get("official"))
+    if n_off:
+        pick = video_cands[best_v]["source"] if best_v >= 0 else "none"
+        print(f"  official clips offered: {n_off}, Gemini picked video: {pick} ({commons.LAST_PICK_WHY})")
     if not bg and best_p >= 0:
         try:
             found = photo_cands[best_p]
@@ -188,13 +197,35 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     if not bg:
         bg, bg_src = photos.for_story(post.get("photo_topic", ""), item["category"], item["id"], remember=remember)
     render.render(item, post, tpl, img, date_hi(now), photo=bg)
-    video, clip, clip_repr = None, None, False
+    video, clip, clip_repr, clip_credit, footage = None, None, False, "", {}
     if reel and best_v >= 0:
-        clip, vinfo = media.download_candidate(video_cands[best_v], folder / f"{item['id']}_clip.mp4", remember=remember)
-        if clip:
-            used.append(vinfo)
-            clip_repr = bool(vinfo.get("representative", True))
-            bg_src = f"{vinfo['source']} video + {bg_src}"
+        tries = [best_v]
+        if video_cands[best_v].get("official") and commons.LAST_BACKUP_VIDEO >= 0:
+            tries.append(commons.LAST_BACKUP_VIDEO)   # stock clip if the official one fails its checks
+        for i in tries:
+            cand = video_cands[i]
+            if cand.get("official"):
+                clip, vinfo = official.download(cand, folder / f"{item['id']}_clip.mp4")
+                if clip:
+                    ok, why = official.frames_ok(clip, cand, post["headline"])
+                    post["_calls"] = post.get("_calls", 0) + 1
+                    print(f"  official footage {'OK' if ok else 'rejected'} ({cand['source']}: {cand['title'][:60]}): {why}")
+                    if not ok:
+                        clip.unlink(missing_ok=True)
+                        clip = None
+                        continue
+                    if remember:
+                        media._remember(cand["id"])
+                    clip_credit = cand["credit"]
+                    footage = {"footage": "official", "footage_source": cand["source"], "footage_kind": cand["kind"],
+                               "footage_title": cand["title"][:120], "footage_url": cand["url"]}
+            else:
+                clip, vinfo = media.download_candidate(cand, folder / f"{item['id']}_clip.mp4", remember=remember)
+            if clip:
+                used.append(vinfo)
+                clip_repr = bool(vinfo.get("representative", True))
+                bg_src = f"{vinfo['source']} video + {bg_src}"
+                break
     elif reel and not GEMINI_API_KEY and video_query and media.stock_enabled():
         clip, vinfo = media.stock_video(video_query, folder / f"{item['id']}_clip.mp4")
         if clip:
@@ -217,9 +248,14 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             from kn import reel as reels
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
-                                      representative=clip_repr, voice=vo, voice_secs=vo_secs)
+                                      representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit)
         except Exception as e:   # no reel this time: it goes out as a photo post
             print(f"  reel failed, photo post instead: {e}")
+    if video and footage:   # credit in the caption + a note in the Telegram preview (only if the reel was made)
+        post["_video_credit"] = footage["footage_source"]
+        post.setdefault("_flags", []).append(f"🎥 असली फ़ुटेज: {footage['footage_source']} — {footage['footage_title'][:70]}")
+    elif not video:
+        footage = {}
     if vo:
         vo.unlink(missing_ok=True)
     if clip:
@@ -236,6 +272,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"),
                 "reel_style": reels.LAST_STYLE} if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
+            **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
 
@@ -662,9 +699,15 @@ def _youtube_turn(now, dry_run=False):
         return
     if _post_youtube(best):
         store.log_post(best["id"], yt_at=now.isoformat())
-        yt = store.load("posts_log", {}).get(best["id"], {}).get("yt_id", "")
-        telegram.send_text(f"▶️ YouTube Short ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
-                           f"https://youtube.com/shorts/{yt}", silent=True)
+        logged = store.load("posts_log", {}).get(best["id"], {})
+        yt = logged.get("yt_id", "")
+        if logged.get("yt_private"):   # real footage: owner checks copyright in Studio, then makes it public
+            telegram.send_text(f"🔒 YouTube Short PRIVATE गई (असली फ़ुटेज: {best.get('footage_source', '')}): {best['headline']}\n"
+                               f"Studio में 'Checks' देखें — कोई copyright दिक्कत नहीं तो Public करें:\n"
+                               f"https://studio.youtube.com/video/{yt}/edit")
+        else:
+            telegram.send_text(f"▶️ YouTube Short ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
+                               f"https://youtube.com/shorts/{yt}", silent=True)
 
 
 def _story_turn(now, dry_run=False):
@@ -1053,8 +1096,9 @@ def _post_instagram(entry):
 
 def _yt_links(entry):
     """While Shorts upload as private (API audit pending): a button that opens the Short in YouTube Studio."""
-    yt_id = store.load("posts_log", {}).get(entry["id"], {}).get("yt_id")
-    if not yt_id or youtube.YT_PRIVACY != "private":
+    logged = store.load("posts_log", {}).get(entry["id"], {})
+    yt_id = logged.get("yt_id")
+    if not yt_id or not (youtube.YT_PRIVACY == "private" or logged.get("yt_private")):
         return []
     return [("▶️ YouTube पर Public करें", f"https://studio.youtube.com/video/{yt_id}/edit")]
 
@@ -1064,10 +1108,12 @@ def _post_youtube(entry):
     if not youtube.enabled():
         return None
     try:
+        # real event footage: private first, so the owner checks YouTube's copyright 'Checks' in Studio
+        privacy = "private" if entry.get("footage") == "official" else youtube.YT_PRIVACY
         yt_id = youtube.post_short(_media(entry, "video"), entry["headline"], entry["caption"],
-                                   synthetic=entry.get("voiced", False))
-        store.log_post(entry["id"], yt_id=yt_id)
-        print(f"  YouTube: {yt_id} ({youtube.YT_PRIVACY})")
+                                   synthetic=entry.get("voiced", False), privacy=privacy)
+        store.log_post(entry["id"], yt_id=yt_id, **({"yt_private": True} if privacy == "private" else {}))
+        print(f"  YouTube: {yt_id} ({privacy})")
         return True
     except Exception as e:
         store.log_post(entry["id"], yt_error=str(e)[:300])
