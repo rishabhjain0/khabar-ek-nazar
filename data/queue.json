@@ -4963,5 +4963,46 @@
     "image": "",
     "placeholder": true,
     "tries": 1
+  },
+  {
+    "id": "t5ff53b38110",
+    "status": "pending",
+    "created": "2026-12-13T10:46:10.252903+05:30",
+    "image": "output/2026-12-13_1046/t5ff53b38110.jpg",
+    "caption": "📱 एआई को नियंत्रित करने के लिए केवल एक साल बचा!\n📍 वाशिंगटन डीसी, अमेरिका\n\n'एआई के गॉडफादर' डॉ. जेफ्री हिंटन (Dr. Geoffrey Hinton) ने अमेरिकी कांग्रेस को चेतावनी दी है कि आर्टिफिशियल इंटेलिजेंस को नियंत्रित करने के लिए केवल एक साल का समय बचा है। सीनेटर बर्नी सैंडर्स (Bernie Sanders) द्वारा आयोजित एक बंद कमरे की ब्रीफिंग के बाद उन्होंने यह बात कही। उन्होंने कहा कि जब तक हमें यह न पता हो कि इसे कैसे रोकना है, तब तक ऐसी तकनीक विकसित नहीं करनी चाहिए जो इंसानों के लिए खतरा बन सके। एआई तकनीक के तेजी से विकास से पूरी दुनिया की तकनीकी सुरक्षा प्रभावित हो सकती है। आपकी क्या राय है?\n\nस्रोत: NBC News\n📷 फ़ाइल फोटो: Jennifer 8. Lee / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AI #ArtificialIntelligence #DrGeoffreyHinton #BernieSanders #USCongress #TechNews #TechSafety #News #trendingnow #viral #1mviews #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "",
+    "category": "tech",
+    "headline": "एआई को नियंत्रित करने के लिए केवल एक साल बचा!",
+    "score": 0,
+    "rank": 7,
+    "rank_why": "एआई के भविष्य और सुरक्षा से जुड़ी बड़ी चेतावनी।",
+    "gemini_calls": 3,
+    "photo": "commons: Geoffrey Hinton at 2024 Nobel Prize Conference 2.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_at_2024_Nobel_Prize_Conference_2.jpg",
+        "credit": "Jennifer 8. Lee / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह ब्रीफिंग सीनेटर बर्नी सैंडर्स द्वारा आयोजित की गई थी। क्या आपको लगता है कि एआई तकनीक इंसानों के लिए बड़ा खतरा बन सकती है?",
+    "format": "reel",
+    "video": "output/2026-12-13_1046/t5ff53b38110.mp4",
+    "reel_style": "story",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "एआई के लिए केवल एक साल बचा! डॉ. जेफ्री हिंटन ने अमेरिकी कांग्रेस को चेतावनी दी है कि आर्टिफिशियल इंटेलिजेंस को नियंत्रित करने के लिए केवल एक साल का समय बचा है। जब तक रोकना न आए, ऐसी तकनीक न बनाएं जो इंसानों के लिए खतरा बने।",
+    "tip": "u715",
+    "flags": [
+      "✅ पुष्टि हुई: इसे विश्वसनीय समाचार रिपोर्टों द्वारा पूरी तरह से पुष्ट किया गया है।",
+      "🕰️ पुरानी ख़बर — पहली बार 2026-09-16 को आई थी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.016463,
+    "tg_file": "BAACAgUAAxkDAAICzWseKm408oc98cNbedwJO8QsgW5HAALCJwACdR74VBSg4S6M-YXwPQQ",
+    "tg_msg": 717
   }
 ]
