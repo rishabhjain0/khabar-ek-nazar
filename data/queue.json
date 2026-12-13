@@ -5542,5 +5542,44 @@
     "cost_usd": 0.017949,
     "tg_file": "BAACAgUAAxkDAAIC82seds7ovdjufzB8h6ERtpslGIAQAALjKAACdR74VMz3_dfH44JmPQQ",
     "tg_msg": 755
+  },
+  {
+    "id": "tb4fa6a22df0",
+    "status": "pending",
+    "created": "2026-12-13T16:14:24.700219+05:30",
+    "image": "output/2026-12-13_1614/tb4fa6a22df0.jpg",
+    "caption": "🏏 विराट कोहली ने लिस्ट ए क्रिकेट में जड़े सबसे ज़्यादा 61 शतक!\n📍 विशाखापट्टनम, आंध्र प्रदेश\n\nभारतीय बल्लेबाज विराट कोहली (Virat Kohli) ने श्रीलंका के खिलाफ पहले वनडे मैच के दौरान लिस्ट ए क्रिकेट में इतिहास रच दिया है। उन्होंने अपने करियर का 61वां शतक लगाकर लिस्ट ए क्रिकेट में सबसे ज्यादा शतक बनाने के मामले में सचिन तेंदुलकर (Sachin Tendulkar) को पीछे छोड़ दिया है। इस सूची में सचिन तेंदुलकर 60 शतकों के साथ दूसरे नंबर पर हैं। यह भारतीय क्रिकेट और खेल प्रेमियों के लिए गौरव का क्षण है, क्योंकि एक भारतीय खिलाड़ी ने वैश्विक स्तर पर एक नया रिकॉर्ड अपने नाम किया है। आपकी इस ऐतिहासिक उपलब्धि पर क्या राय है?\n\nस्रोत: द इंडियन एक्सप्रेस\n📷 फ़ाइल फोटो: Anand Anil / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #विराटकोहली #SachinTendulkar #सचिनतेंदुलकर #Cricket #क्रिकेट #TeamIndia #HindiNews #viralnews #news #foryoupage #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "",
+    "category": "sports",
+    "headline": "विराट कोहली ने लिस्ट ए क्रिकेट में जड़े सबसे ज़्यादा 61 शतक!",
+    "score": 0,
+    "rank": 9,
+    "rank_why": "विराट कोहली का विश्व रिकॉर्ड टूटने से देश भर में भारी चर्चा।",
+    "gemini_calls": 3,
+    "photo": "commons: Virat Kohli portrait.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
+        "credit": "Anand Anil / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 विराट कोहली ने 345 पारियों में यह रिकॉर्ड बनाया है, जबकि सचिन तेंदुलकर ने 60 शतकों के लिए 538 पारियां खेली थीं। क्या आने वाले समय में कोई खिलाड़ी इस रिकॉर्ड को तोड़ पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-13_1614/tb4fa6a22df0.mp4",
+    "reel_style": "alert",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "विराट कोहली बने नंबर वन! भारतीय बल्लेबाज विराट कोहली ने श्रीलंका के खिलाफ पहले वनडे मैच में इतिहास रचते हुए लिस्ट ए क्रिकेट में अपने इकसठ शतक पूरे कर लिए हैं। उन्होंने सचिन तेंदुलकर को पीछे छोड़ते हुए यह बड़ा मुकाम हासिल किया है।",
+    "tip": "u756",
+    "flags": [
+      "✅ पुष्टि हुई: विश्वसनीय समाचार रिपोर्टों ने विराट द्वारा लिस्ट ए में 61 शतक बनाकर शीर्ष पर पहुंचने की पुष्टि की है।"
+    ],
+    "cost_usd": 0.013961,
+    "tg_file": "BAACAgUAAxkDAAIC9msed2TIjhLKbUxJKQ4TUAx1IHPpAALkKAACdR74VFyOU1XDrVQIPQQ",
+    "tg_msg": 758
   }
 ]
