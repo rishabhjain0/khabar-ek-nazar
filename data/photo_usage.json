@@ -1,10 +1,10 @@
 {
   "stock_market_1.jpg": 1,
-  "_n": 99,
+  "_n": 101,
   "cricket_1.jpg": 97,
   "space_rocket_1.jpg": 3,
   "ai_robot_1.jpg": 4,
-  "cricket_2.jpg": 37,
+  "cricket_2.jpg": 100,
   "astronomy_sky_1.jpg": 6,
   "smartphone_2.jpg": 21,
   "tourism_monument_1.jpg": 8,
@@ -66,5 +66,6 @@
   "nature_wildlife_1.jpg": 93,
   "tv_streaming_3.jpg": 94,
   "internet_apps_2.jpg": 96,
-  "athletics_olympics_2.jpg": 99
+  "athletics_olympics_2.jpg": 99,
+  "car_bike_auto_4.jpg": 101
 }
