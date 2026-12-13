@@ -5459,5 +5459,41 @@
     "cost_usd": 0.02079,
     "tg_file": "BAACAgUAAxkDAAIC6mseaWA3B8QSq8odTjk3CGTldaM5AALMKAACdR74VIQTNYVfmAuRPQQ",
     "tg_msg": 746
+  },
+  {
+    "id": "b55f8f75e6f3",
+    "status": "pending",
+    "created": "2026-12-13T15:18:05.649818+05:30",
+    "image": "output/2026-12-13_1518/b55f8f75e6f3.jpg",
+    "caption": "💰 सैमसंग पर साइबर अटैक! लीक हुईं हजारों फाइलें\n📍 सियोल, दक्षिण कोरिया\n\nसैमसंग (Samsung) के एक घरेलू क्लाउड आउटसोर्सिंग पार्टनर पर साइबर अटैक होने के कारण हजारों इंटरनल फाइलें और डॉक्यूमेंट्स लीक हो गए हैं। इस सेंधमारी में 10 जीबी से ज्यादा डेटा प्रभावित होने की आशंका है। हालांकि यह अभी स्पष्ट नहीं है कि इसमें ग्राहकों का निजी डेटा शामिल है या नहीं। बड़ी टेक्नोलॉजी कंपनियों में होने वाले ऐसे साइबर हमलों से ग्राहकों की गोपनीय जानकारी और डिजिटल सुरक्षा पर सवाल खड़े होते हैं। सैमसंग द्वारा इस पूरे मामले की जांच की जा रही है। आपकी क्या राय है?\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Samsung #सैमसंग #CyberAttack #साइबरहमला #TechNews #HindiNews #breakingnews #latestnews #originalcreator #ख़बरएकनज़र #खबरएकनजर",
+    "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQNWszN1Q5cE1xRTR3VUR5XzRhWWkwZVpOSDVmUU1UZWlyNTZPZHJYWmtqOE9td3ZkMUN5UlhlUWkwblpQWUlCZWZEMWxaR2ZPd2hUQjUwNDc4OUFfQXkzVW1SMkxLaUo4MkVsRkRLNG5VUWR4M21uYl9aTXJveS1SRll5TDltRDJFMGZ1RE55bWpwX0VFX2QtVl9EbjRPVU5CVWd0eHBNRWNHVUdGUXAxbTI5VVQzbzFUWnNxVUo5SE11aVF0eFRUZ25LWUNTdnJTZFhDM05uNnFybmtnT1p5aUVwdExaWGxKdXF0VHBjUDhaVzBCY0xGY05mREMxci1ZMWsyRFlvSdIBjAJBVV95cUxQMkhrSjROVkhjZl9pYmRVNHB0UjhSZzB0aS04cjZBd0llaGk3TWNnY0FEMWFZbzFXZndVRmg0Vk1EWnlTYVVYeUVjX1Z3MUFzdDF3VDhySXpqQ0p3NDVONU5hM3hFeGRMcDh1eDh1NUtQZTNFc0dtTVpXbjBUWVRKaU84Q01YWnBya2U0Ql9lcE03bm8xR2Q4SmxRdDNmVzhzbUswWTBDNXl3RHJTWXkyQzd3LWxtd3o1aTV0NEJOMk1jTXc3T0tQOHo4VTd2WmdrX0tfcmdrODA5ZENHQkFCOGVkWlpMZ1pDYmVtS2FlbEdLemRDVjBlNDc0cDZOczJuYUdSNzhwYTQyV2Fk?oc=5",
+    "category": "business",
+    "headline": "सैमसंग पर साइबर अटैक! लीक हुईं हजारों फाइलें",
+    "score": 16,
+    "rank": 6,
+    "rank_why": "बड़ी टेक कंपनी पर साइबर हमला और डेटा लीक की बड़ी खबर।",
+    "gemini_calls": 2,
+    "photo": "Pixabay video + internet_apps",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-44927/",
+        "credit": "MingMedia",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस साइबर अटैक में 10 जीबी से ज्यादा डेटा प्रभावित होने की आशंका है। क्या आप अपने डिजिटल डेटा की सुरक्षा को लेकर चिंतित रहते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-13_1518/b55f8f75e6f3.mp4",
+    "reel_style": "live",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सैमसंग पर साइबर अटैक! सैमसंग के क्लाउड आउटसोर्सिंग पार्टनर पर साइबर हमला होने से हजारों फाइलें लीक हो गईं हैं। इस सेंधमारी में दस जीबी से ज्यादा डेटा प्रभावित होने की आशंका है, और सैमसंग मामले की जांच कर रहा है।",
+    "cost_usd": 0.012619,
+    "tg_file": "BAACAgUAAxkDAAIC62seai1WOHvFI25CszhCwXlGeoovAALPKAACdR74VDSyS_St0BuzPQQ",
+    "tg_msg": 747
   }
 ]
