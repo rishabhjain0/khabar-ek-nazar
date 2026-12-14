@@ -1420,5 +1420,9 @@
     "story_ig": "18042959543890502",
     "yt_id": "w46tqtfk8JU",
     "yt_at": "2026-12-14T10:01:08.429627+05:30"
+  },
+  "d2d46b5d1741": {
+    "status": "failed",
+    "error": "Reel upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
