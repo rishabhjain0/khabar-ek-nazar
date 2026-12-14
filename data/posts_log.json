@@ -1428,5 +1428,9 @@
   "e2579a0536ef": {
     "status": "failed",
     "error": "Instagram 500: {'message': 'An unknown error has occurred.', 'type': 'OAuthException', 'code': 1, 'fbtrace_id': 'A0cPQR1ju_0ZXsMxL9WG4ac'}"
+  },
+  "0b0d9772105f": {
+    "status": "failed",
+    "error": "Reel upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
