@@ -6367,7 +6367,7 @@
   },
   {
     "id": "2284b78513e9",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-14T13:31:27.075652+05:30",
     "image": "output/2026-12-14_1331/2284b78513e9.jpg",
     "caption": "💰 मेटा के ऐप्स हुए ठप, यूजर्स परेशान\n📍 भारत\n\nWhatsApp, Instagram और Facebook में तकनीकी खराबी आने से लाखों यूजर्स हुए परेशान। Meta services faced technical outage affecting users in India.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WhatsAppDown #InstagramDown #Meta #BreakingNews",
@@ -6401,6 +6401,15 @@
     "voice_text": "व्हाट्सएप और इंस्टाग्राम बंद! चौदह दिसंबर की सुबह मेटा के प्रमुख प्लेटफॉर्म व्हाट्सएप, इंस्टाग्राम और फेसबुक में तकनीकी खराबी आ गई। भारत में व्हाट्सएप से जुड़ी दस हजार से अधिक शिकायतें दर्ज हुईं। मेटा ने बाधा स्वीकार करते हुए सेवाएं जल्द बहाल करने का आश्वासन दिया है।",
     "cost_usd": 0.024008,
     "tg_file": "BAACAgUAAxkDAAIDRGsfoqF_LvEQZ90DEoyosh_KWGcVAAINJAACdR4AAVWwp8-Nx8dyGj0E",
-    "tg_msg": 836
+    "tg_msg": 836,
+    "fb_post_id": "1674484317481216",
+    "posted": "2026-12-14T13:33:51.902965+05:30",
+    "ig_id": "17981033619177184",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1674484317481216_1446447547700149",
+      "18418761172091470"
+    ]
   }
 ]
