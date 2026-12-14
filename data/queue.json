@@ -6193,7 +6193,7 @@
   },
   {
     "id": "0b0d9772105f",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-14T11:30:50.891505+05:30",
     "image": "output/2026-12-14_1130/0b0d9772105f.jpg",
     "caption": "💰 व्हाट्सएप, इंस्टाग्राम और फेसबुक की सेवाएं ठप!\n📍 भारत\n\nमेटा के सोशल मीडिया प्लेटफॉर्म्स व्हाट्सएप, इंस्टाग्राम और फेसबुक की सेवाएं ठप होने से यूजर्स को दिक्कत आई।\nMeta platforms WhatsApp, Instagram and Facebook faced outages causing user difficulties.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WhatsApp #Instagram #Facebook #BreakingNews",
@@ -6230,11 +6230,12 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIDLmsfhpp8y_KSmrh1A8RdBtOSV1WhAAKHIwACdR4AAVWrE5zylh4e1D0E",
-    "tg_msg": 814
+    "tg_msg": 814,
+    "error": "Reel upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "e2f508a855a2",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-14T11:33:31.006334+05:30",
     "image": "output/2026-12-14_1133/e2f508a855a2.jpg",
     "caption": "🏏 श्रीलंका से हार पर भड़के कप्तान शुभमन गिल\n📍 विशाखापत्तनम, आंध्र प्रदेश\n\nश्रीलंका के खिलाफ हार के बाद कप्तान शुभमन गिल ने जताई नाराजगी।-\nShubman Gill expressed anger after the defeat against Sri Lanka.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShubmanGill #TeamIndia #CricketNews #BreakingNews",
@@ -6257,6 +6258,20 @@
     "voice_text": "श्रीलंका से हार पर भड़के कप्तान शुभमन गिल! विराट और रोहित के शतकों के बावजूद भारतीय टीम तीन सौ चालीस रन पर सिमट गई। कप्तान ने गेंदबाजों के महंगे प्रदर्शन पर कड़ी आपत्ति जताई है।",
     "cost_usd": 0.011797,
     "tg_file": "BAACAgUAAxkDAAIDMGsfhu87qB0yVX6GomU-iUqEDDP8AAKKIwACdR4AAVU9osqbcvYURT0E",
-    "tg_msg": 816
+    "tg_msg": 816,
+    "fb_post_id": "1333506592244817",
+    "posted": "2026-12-14T12:00:52.540964+05:30",
+    "ig_id": "18114621920184982",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1333506592244817_1969795727719072",
+      "18130653820903475"
+    ],
+    "yt_id": "No-LrAneUW8",
+    "yt_at": "2026-12-14T12:01:46.281423+05:30",
+    "story_at": "2026-12-14T12:01:48.380539+05:30",
+    "story_fb": "",
+    "story_ig": "18449452045177448"
   }
 ]
