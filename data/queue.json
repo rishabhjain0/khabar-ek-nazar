@@ -6499,5 +6499,41 @@
       "122112106443563196_4169804663313311",
       "17933198343186604"
     ]
+  },
+  {
+    "id": "13ae35fdc364",
+    "status": "pending",
+    "created": "2026-12-14T18:37:41.930821+05:30",
+    "image": "output/2026-12-14_1837/13ae35fdc364.jpg",
+    "caption": "🗞️ माइक्रोसॉफ्ट सर्वर ठप: इंडिगो उड़ानें और किराया ₹59,000 पार!\n📍 नई दिल्ली, भारत\n\nमाइक्रोसॉफ्ट सर्वर आउटेज से इंडिगो उड़ानें और डिजिटल सेवाएं प्रभावित हुईं।\nMicrosoft server outage affected IndiGo flights and digital services across India.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MicrosoftOutage #IndigoAirlines #NewDelhi #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONFFtWV9TMkVpMUNYTThqU0NNNElZU090UFVVc01peHhyR1BfYlBzRGtjSXVRTE1SbzFNVkNBaDBhSjN2TWR2czZOMG0tY01xWnMtZE8xRTh4OThfbmxZV09rTUg5QmR4MVFwTGJZOHhRdmZVOGF1VzRWNTBuSDN6NTU2REY3TmlxcTFlOWNZQXJKY1o5Xy1qSDhGOFRqMzhQTWpxZTFSMEhwdVBUUE5qSGVpRmowdw?oc=5",
+    "category": "india",
+    "headline": "माइक्रोसॉफ्ट सर्वर ठप: इंडिगो उड़ानें और किराया ₹59,000 पार!",
+    "score": 19,
+    "rank": 8,
+    "rank_why": "बड़ी तकनीकी खराबी और महंगा हवाई किराया सीधा असर",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + flight_airport",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-30872/",
+        "credit": "Expatsiam",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 14 दिसंबर 2026 की इस तकनीकी खराबी के कारण किन अन्य एयरलाइंस को सबसे ज्यादा नुकसान हुआ होगा?",
+    "format": "reel",
+    "video": "output/2026-12-14_1837/13ae35fdc364.mp4",
+    "reel_style": "alert",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "हवाई किराया उनसठ हजार रुपये तक पहुँचा! माइक्रोसॉफ्ट के सर्वर और एज्योर में तकनीकी खराबी के चलते भारत की बड़ी एयरलाइन इंडिगो का चेक-इन सिस्टम ठप हो गया। इस आउटेज से देश भर में सैकड़ों उड़ानें प्रभावित हुईं, जिससे यात्रियों को भारी परेशानी और आर्थिक बोझ का सामना करना पड़ा।",
+    "cost_usd": 0.015046,
+    "tg_file": "BAACAgUAAxkDAAIDVWsf6mhhz1J7eLfX_fgE0L9L0PwGAAL3JAACdR4AAVVlOj55Gi_Cmj0E",
+    "tg_msg": 853
   }
 ]
