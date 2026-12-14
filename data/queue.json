@@ -6636,5 +6636,46 @@
     "story_at": "2026-12-14T22:30:54.070337+05:30",
     "story_fb": "1196116192931733",
     "story_ig": "18131285750294605"
+  },
+  {
+    "id": "ba7a5b09333c",
+    "status": "pending",
+    "created": "2026-12-14T22:41:41.383339+05:30",
+    "image": "output/2026-12-14_2241/ba7a5b09333c.jpg",
+    "caption": "🗞️ हाफिज सईद की पार्टी पाकिस्तान में लड़ेगी चुनाव\n📍 पाकिस्तान\n\nपाकिस्तान के पंजाब प्रांत में 7 फरवरी 2027 से होने वाले स्थानीय निकाय चुनाव में हाफिज सईद की पार्टी PMML उतरेगी।\nHafiz Saeed's party PMML will contest local body elections in Punjab province of Pakistan starting from 7 February 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HafizSaeed #PakistanElections #Punjab #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZlo5ZzB2aDJ0V3NJa0JtNEhkUU95b1YyYUx1SUd4RE1RdFNBWmJEUUx3djNYbkxTTzZ1blZmUTU2ZW4yaHhSeGl6WEFfNkpHaWx2bWlTdjE1MHdoek1pNkdyajVBaWV4b05ZS2JLcjZpM2pZVHJmTTl0MUFMcGpPQjZETG80OXEzckp3NW1Wd29LS29jb3k1YXIySFB4Z3AzLXRTZUI0UUhjRGdpaklMajZGdUJLaHNoc2Y2dDdINHhtU18tVVk4ODdYUUZpZEJKZldV0gHYAUFVX3lxTE1nc01IOHdiT0Vob0hpX0NPQXZDbHp5dm1uMHROMWVkNFFnY2JOTzF4dmp0OHdQd3JkN28xVHVzdVI4STdPNmdEZzlRS0Zja25QLUxxc0Rfb2Q5dGxnNERYcHNjQWVPM3Y3WXZnMWM2UlVpWkFKTjloUWNGN3A0TVRVNkxITUJ2aWZEN19BSmpNdk5lWm5ldDU4NDFXR1NjdzVfU2k2QzNuN1dmMnp3NXhWRjFsUW9jREVTS3hYcld3RDRPMmtrLWYzX05CTGxtakF2ZmxNQUVONQ?oc=5",
+    "category": "india",
+    "headline": "हाफिज सईद की पार्टी पाकिस्तान में लड़ेगी चुनाव",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "आतंकी संगठन की राजनीतिक एंट्री से जुड़ी बड़ी अंतरराष्ट्रीय ख़बर",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/world/story/hafiz-saeed-party-pakistan-punjab-local-elections-mumbai-terror-attack-ntc-mnrd-smsr-2721603-2026-12-14",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 चुनाव के पहले चरण में पंजाब प्रांत के 21 जिलों में हर यूनियन काउंसिल से उम्मीदवार उतारे जाएंगे। क्या ऐसी पार्टियों को चुनाव लड़ने की अनुमति मिलनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-14_2241/ba7a5b09333c.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "like",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "हाफिज सईद की पार्टी का ऐलान! | पाकिस्तान मरकजी मुस्लिम लीग | स्थानीय निकाय चुनाव लड़ेगी। | पंजाब प्रांत में चुनाव | सात फरवरी दो हज़ार सत्ताीस से शुरू होंगे, | पहले चरण में اکیس जिलों में उम्मीदवार उतरेंगे।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.0354,
+    "tg_file": "BAACAgUAAxkDAAIDmGsgI6mBP341gd8CRvO4UKIIcx-eAAIILgAC8VsAAVXg5zD3RRF7Kj0E",
+    "tg_msg": 920
   }
 ]
