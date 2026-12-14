@@ -6372,7 +6372,10 @@
     "own_comments": [
       "1759304965610239_1827673048511926",
       "18034194260745679"
-    ]
+    ],
+    "story_at": "2026-12-14T18:31:58.892453+05:30",
+    "story_fb": "1161500143267466",
+    "story_ig": "18400893217224607"
   },
   {
     "id": "2284b78513e9",
@@ -6466,5 +6469,35 @@
     "story_at": "2026-12-14T17:01:31.903613+05:30",
     "story_fb": "1831857071349411",
     "story_ig": "17903152689393977"
+  },
+  {
+    "id": "bb32bf9ae0b6",
+    "status": "posted",
+    "created": "2026-12-14T18:30:55.000908+05:30",
+    "image": "output/2026-12-14_1830/bb32bf9ae0b6.jpg",
+    "caption": "🎬 गुरु रंधावा का कॉन्सर्ट में विदेशी नागरिकता वालों पर निशाना\n📍 नई दिल्ली, भारत\n\nगुरु रंधावा ने दिल्ली कॉन्सर्ट में विदेशी नागरिकता पर निशाना साधा। Guru Randhawa targets foreign citizenship at Delhi concert.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GuruRandhawa #NewDelhi #DiljitDosanjh #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNNXh2RFNvYXRUNHFPMXQxeXVmUXhRM3RsdzhRMDRfWnM4ZFl0X1FiQ0ExdGdxSDZsMDl6eHlnTlVrYkhDYWpoM2dKQjVhcUZXa1h6ZlVmTXVfYXppOHdsc3ZvUUR1NlpfM0VlNWlkYWJucmF5dkhEM1RtOW5JX09WUXp5aVBGM1FCVUViSGg3cUR0ek4tcU1WbEJKLUpIOEhhQXZ0VGdfbU9aVFJ2RHNfS3dpbzVILWtMbG5fTlVCS2RmbzVlcHVhMEZFNFBCNHhhLTlNb2QtbzdmVFVvY0ZUVThrWlBzYXBveWJ1WmY1cXBHcDRoVE5KVG9YTGxwaXZlQTZLaE5XOWllYUhKNDh6QVY2dmEzNzdzdklBeEdIekY?oc=5",
+    "category": "entertainment",
+    "headline": "गुरु रंधावा का कॉन्सर्ट में विदेशी नागरिकता वालों पर निशाना",
+    "score": 21,
+    "rank": 5,
+    "rank_why": "गायक के बयान पर सोशल मीडिया चर्चा से जुड़ा विषय है।",
+    "gemini_calls": 2,
+    "photo": "music_concert",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 इस कॉन्सर्ट का नाम 'सिरा एरा: लाइव इन कॉन्सर्ट' था। क्या आपको लगता है कि कलाकारों को ऐसे बयान देने चाहिए?",
+    "auto": true,
+    "cost_usd": 0.003955,
+    "fb_post_id": "1430398736830534_122112106443563196",
+    "posted": "2026-12-14T18:30:55.000908+05:30",
+    "format": "photo",
+    "ig_id": "17939695644143285",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112106443563196_4169804663313311",
+      "17933198343186604"
+    ]
   }
 ]
