@@ -6072,7 +6072,7 @@
   },
   {
     "id": "d2d46b5d1741",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-14T10:34:42.880064+05:30",
     "image": "output/2026-12-14_1034/d2d46b5d1741.jpg",
     "caption": "🗞️ शतकों के बावजूद श्रीलंका से 6 विकेट हारी टीम इंडिया\n📍 विशाखापत्तनम, आंध्र प्रदेश\n\nविशाखापत्तनम में खेले गए पहले वनडे मुकाबले में भारतीय टीम को श्रीलंका के खिलाफ 6 विकेट से हार का सामना करना पड़ा।\nIndia lost by 6 wickets against Sri Lanka in the first ODI match played in Visakhapatnam.\n\nस्रोत: BBC हिंदी\n📷 फ़ाइल फोटो: फोटो: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #ViratKohli #RohitSharma #CricketNews",
@@ -6106,6 +6106,48 @@
     ],
     "cost_usd": 0.016015,
     "tg_file": "BAACAgUAAxkDAAIDJ2sfeSgB7dy_nKk905FBCCvhBjY5AAJcIwACdR4AAVVKU1l2veWMZj0E",
-    "tg_msg": 807
+    "tg_msg": 807,
+    "error": "Reel upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+    "id": "e2579a0536ef",
+    "status": "approved",
+    "created": "2026-12-14T10:43:16.241632+05:30",
+    "image": "output/2026-12-14_1043/e2579a0536ef.jpg",
+    "caption": "🗞️ व्हाट्सऐप, इंस्टाग्राम और फेसबुक अचानक ठप!\n📍 भारत\n\nमेटा सर्वर में तकनीकी खराबी आने से व्हाट्सऐप, इंस्टाग्राम और फेसबुक की सेवाएं ठप हुईं।\nMeta servers technical glitch caused WhatsApp, Instagram and Facebook outages globally including India.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WhatsAppDown #InstagramDown #FacebookDown #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPS3J6dnE4UjQxSUpWMDRFME1TRkI1clNwb2l6LUlDUDRpdEg4RlZoMWZMaU9MdTlxVDZjbmNOaFZsRDJBUFp5SURCRzFFV0FheUpaZTF2LUFfX25pc1JDSzNscktuV1RGTmVLUWdRS3dDT1NWQm9kaHJ0WnloUnJYcmstSGpCNGJNTUxWa3Bfd0NWYUQ1UFlERzBweFpIN0xsZFpiZjdtUzhRcUpKUjgyNVpmN3F4R3FlM2ZjU3BxVlhhUDVqZTZESzU3aEduTTlHVER6V2xGbmpwODBkWWsw0gHkAUFVX3lxTE1Oal93MFZIVTU0SVg5SjI2SUpqYW5MTDdreHZxSHowVzg4dlI1SWNPX3JaQWJvSk5OT3pEaUlBdzB6cjNxemVqek85dHFFaG1GS2pIV2ViX1NGMEMtb1FwWUFXcDdSX3VRZTB4QzJva0ZsUW56RzNYaXhUMWNpNDRMTExPdUxoTi0yVzc5WHMxX2VKLV9RWnlLc3dWMENHQUIwZXhvQWx3NldCR2QwY0pyaV94aGNLY2Q4ckp0dk13LVhJMEZIYXREYUthdFU2U3hfQXR3ZENkSDB0dThINEV6Q09qcg?oc=5",
+    "category": "india",
+    "headline": "व्हाट्सऐप, इंस्टाग्राम और फेसबुक अचानक ठप!",
+    "score": 21,
+    "rank": 9,
+    "rank_why": "तीनों बड़े सोशल मीडिया ऐप्स एक साथ ठप",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + internet_apps",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1360/",
+        "credit": "Activedia",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह तकनीकी खराबी 14 दिसंबर 2026 को सामने आई, जिससे डाउनडिटेक्टर पर शिकायतों में भारी उछाल देखा गया। क्या आपके ऐप्स ठीक से चल रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-14_1043/e2579a0536ef.mp4",
+    "reel_style": "alert",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "व्हाट्सऐप और इंस्टाग्राम अचानक ठप! मेटा के सर्वर में तकनीकी खराबी आने के कारण व्हाट्सऐप, इंस्टाग्राम और फेसबुक जैसी सेवाएं ठप हो गईं। भारत और दुनिया भर के यूजर्स को मैसेज भेजने में भारी परेशानी हुई।",
+    "cost_usd": 0.012672,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDK2sfe1fgRXwf0JKDwc0maXU0dzEmAAJhIwACdR4AAVXtaaSdM4msuj0E",
+    "tg_msg": 811
   }
 ]
