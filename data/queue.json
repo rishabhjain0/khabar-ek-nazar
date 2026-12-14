@@ -6364,5 +6364,43 @@
     "cost_usd": 0.012959,
     "tg_file": "BAACAgUAAxkDAAIDO2sfnESDSTJ5W2mvOYBxi_8GsUgQAAL5IwACdR4AAVVlB7ajhgX4HD0E",
     "tg_msg": 827
+  },
+  {
+    "id": "2284b78513e9",
+    "status": "pending",
+    "created": "2026-12-14T13:31:27.075652+05:30",
+    "image": "output/2026-12-14_1331/2284b78513e9.jpg",
+    "caption": "💰 मेटा के ऐप्स हुए ठप, यूजर्स परेशान\n📍 भारत\n\nWhatsApp, Instagram और Facebook में तकनीकी खराबी आने से लाखों यूजर्स हुए परेशान। Meta services faced technical outage affecting users in India.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WhatsAppDown #InstagramDown #Meta #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOcmhnUnNwdl9aY1hqczRqajhEdlVYTlhNaDQ1OWZQLU1oZzB2eTA1ZFExM2xHMHFRWEh4MDJETTE1ekZjYmhPcHdJSXUxR1RmaGxMZDlldWhIMlJHWWRVZFFldjRYX19VVC1ET3dMRjk3dy1wRzJCWkV6VWllUjVuOVlhbFRkR3BlMDNqS2Zaa3dHd3pkM0xXZ2tMYlpzWVRsYXBxaVFWRXAycTRZX3d4UUp5M09hNXl6ZGRDWC11UXRFakhGaDhEMGs0NlBmR0VEYkREVnF0WUI?oc=5",
+    "category": "business",
+    "headline": "मेटा के ऐप्स हुए ठप, यूजर्स परेशान",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "लोकप्रिय सोशल मीडिया ऐप्स बंद होने से लाखों यूजर्स प्रभावित हुए।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + internet_apps",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-130650/",
+        "credit": "SYG_Anime",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 मेटा ने तकनीकी बाधा को स्वीकार करते हुए यूजर्स से माफी मांगी है। क्या आपको भी आज ऐप चलाने में दिक्कत आई?",
+    "format": "reel",
+    "video": "output/2026-12-14_1331/2284b78513e9.mp4",
+    "reel_style": "live",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "व्हाट्सएप और इंस्टाग्राम बंद! चौदह दिसंबर की सुबह मेटा के प्रमुख प्लेटफॉर्म व्हाट्सएप, इंस्टाग्राम और फेसबुक में तकनीकी खराबी आ गई। भारत में व्हाट्सएप से जुड़ी दस हजार से अधिक शिकायतें दर्ज हुईं। मेटा ने बाधा स्वीकार करते हुए सेवाएं जल्द बहाल करने का आश्वासन दिया है।",
+    "cost_usd": 0.024008,
+    "tg_file": "BAACAgUAAxkDAAIDRGsfoqF_LvEQZ90DEoyosh_KWGcVAAINJAACdR4AAVWwp8-Nx8dyGj0E",
+    "tg_msg": 836
   }
 ]
