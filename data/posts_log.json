@@ -1432,5 +1432,23 @@
   "0b0d9772105f": {
     "status": "failed",
     "error": "Reel upload failed (400): {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "e2f508a855a2": {
+    "status": "posted",
+    "fb_post_id": "1333506592244817",
+    "posted": "2026-12-14T12:00:52.540964+05:30",
+    "format": "reel",
+    "ig_id": "18114621920184982",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1333506592244817_1969795727719072",
+      "18130653820903475"
+    ],
+    "yt_id": "No-LrAneUW8",
+    "yt_at": "2026-12-14T12:01:46.281423+05:30",
+    "story_at": "2026-12-14T12:01:48.380539+05:30",
+    "story_fb": "",
+    "story_ig": "18449452045177448"
   }
 }
