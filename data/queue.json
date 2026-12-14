@@ -6069,5 +6069,43 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIDI2sfeFTQwNLv1J4kp5TqAYNKDOefAALIK2sbdR4AAVXQ7ImlWrRpPgEAAwIAA3kAAz0E",
     "tg_msg": 803
+  },
+  {
+    "id": "d2d46b5d1741",
+    "status": "pending",
+    "created": "2026-12-14T10:34:42.880064+05:30",
+    "image": "output/2026-12-14_1034/d2d46b5d1741.jpg",
+    "caption": "🗞️ शतकों के बावजूद श्रीलंका से 6 विकेट हारी टीम इंडिया\n📍 विशाखापत्तनम, आंध्र प्रदेश\n\nविशाखापत्तनम में खेले गए पहले वनडे मुकाबले में भारतीय टीम को श्रीलंका के खिलाफ 6 विकेट से हार का सामना करना पड़ा।\nIndia lost by 6 wickets against Sri Lanka in the first ODI match played in Visakhapatnam.\n\nस्रोत: BBC हिंदी\n📷 फ़ाइल फोटो: फोटो: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #ViratKohli #RohitSharma #CricketNews",
+    "source_link": "https://www.bbc.com/hindi/articles/c6x2wzkj24dwo?at_medium=RSS&at_campaign=rss",
+    "category": "india",
+    "headline": "शतकों के बावजूद श्रीलंका से 6 विकेट हारी टीम इंडिया",
+    "score": 17,
+    "rank": 9,
+    "rank_why": "टीम इंडिया की हार और दिग्गजों के शतक पर बड़ी चर्चा।",
+    "gemini_calls": 3,
+    "photo": "og_image: BBC हिंदी",
+    "media": [
+      {
+        "type": "photo",
+        "source": "BBC हिंदी",
+        "url": "https://www.bbc.com/hindi/articles/c6x2wzkj24dwo?at_medium=RSS&at_campaign=rss",
+        "credit": "फोटो: BBC हिंदी",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 भारत ने पहले बल्लेबाजी करते हुए 340 रन बनाए थे, जिसे श्रीलंका ने 42.1 ओवर में हासिल किया। क्या टीम इंडिया अगले मैच में वापसी कर पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-14_1034/d2d46b5d1741.mp4",
+    "reel_style": "story",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शतकों के बावजूद भारत की हार! विशाखापत्तनम वनडे में विराट कोहली और रोहित शर्मा के शतकों के बाद भी भारतीय टीम को श्रीलंका के खिलाफ छह विकेट से हार का सामना करना पड़ा। श्रीलंका ने तीन मैचों की इस सीरीज में एक-शून्य की बढ़त बना ली है।",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-13) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.016015,
+    "tg_file": "BAACAgUAAxkDAAIDJ2sfeSgB7dy_nKk905FBCCvhBjY5AAJcIwACdR4AAVVKU1l2veWMZj0E",
+    "tg_msg": 807
   }
 ]
