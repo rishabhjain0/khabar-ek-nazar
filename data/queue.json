@@ -5161,7 +5161,10 @@
     "ig_id": "18034494851880583",
     "ig_only": true,
     "posted": "2026-12-13T20:30:48.657632+05:30",
-    "format": "photo"
+    "format": "photo",
+    "story_at": "2026-12-14T08:00:55.468699+05:30",
+    "story_fb": "1179535204450379",
+    "story_ig": "18102015263672901"
   },
   {
     "id": "b2bec3fd4c08",
@@ -5939,5 +5942,91 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIDEmsewdpqJwcNumY8S4MGqOsnXO71AAKpKQACdR74VG4PCAxrtxyAPQQ",
     "tg_msg": 786
+  },
+  {
+    "id": "927924101f14",
+    "status": "approved",
+    "created": "2026-12-14T08:31:00.410876+05:30",
+    "image": "output/2026-12-14_0831/927924101f14.jpg",
+    "caption": "🗞️ माइक्रोसॉफ्ट आउटेज से इंडिगो की 260 से ज़्यादा उड़ानें रद्द\n📍 नई दिल्ली, भारत\n\nमाइक्रोसॉफ्ट आउटेज के कारण इंडिगो की उड़ानें रद्द और रिफंड की सुविधा। Microsoft Azure outage disrupts Indigo flights with full refund option.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: This Photo was taken by Timothy A. Gonsalves. Feel free to u / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndigoAirlines #MicrosoftAzure #FlightDelay #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZTY0aWdyQlhFRC1ZNDVmVkNwUzFlS0E0Tjh6eW1EckFtVjV6NnQ4ZDFEbGR0TnNfVEhrY3JLSEp6VUNrb2JmUmRtdmg1am04SEZYN3B1c3U0aGZRTHpIVlo2Rmo3a3lWRjU0MzdPMmdmOXVZVXJxeHpiRUNaX3lRczJEQkN1LVRjcFRoWlNpNjJJdjctU3BVZHltVE1kbDFMdjc3SWtFNzZYRVVfWFl4Zw?oc=5",
+    "category": "india",
+    "headline": "माइक्रोसॉफ्ट आउटेज से इंडिगो की 260 से ज़्यादा उड़ानें रद्द",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "बड़ी एयरलाइन और माइक्रोसॉफ्ट आउटेज से आम यात्रियों पर असर",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: Indigo ATR72 VT-IYG Approach Chennai Aug22 A7C 02270.jp",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Indigo_ATR72_VT-IYG_Approach_Chennai_Aug22_A7C_02270.jpg",
+        "credit": "This Photo was taken by Timothy A. Gonsalves. Feel free to u / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-10874/",
+        "credit": "Life-Of-Vids",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 14 दिसंबर 2026 को तकनीकी खराबी के चलते देश भर के एयरपोर्ट्स पर यात्रियों को परेशानी का सामना करना पड़ा। क्या आपको कभी फ्लाइट रद्द होने की समस्या का सामना करना पड़ा है?",
+    "format": "reel",
+    "video": "output/2026-12-14_0831/927924101f14.mp4",
+    "reel_style": "alert",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दो सौ साठ से ज़्यादा उड़ानें रद्द! ग्लोबल माइक्रोसॉफ्ट एज्योर आउटेज के कारण इंडिगो एयरलाइन की उड़ानें बड़े पैमाने पर बाधित हुईं। देश भर के एयरपोर्ट्स पर यात्रियों को परेशानी का सामना करना पड़ा। एयरलाइन प्रभावित यात्रियों को पूरा रिफंड और मुफ्त री-शेड्यूलिंग की सुविधा दे रही है।",
+    "cost_usd": 0.014511,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 10:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDHGsfXEPa-bSu_5J57M5Ua7StTRmcAAL9IgACdR4AAVVTx0KDMvzZIz0E",
+    "tg_msg": 796
+  },
+  {
+    "id": "04552f925371",
+    "status": "pending",
+    "created": "2026-12-14T08:31:00.410876+05:30",
+    "image": "output/2026-12-14_0831/04552f925371.jpg",
+    "caption": "💰 अगले हफ्ते शेयर बाजार में आएंगे 8 नए IPO!\n📍 भारत\n\nअगले हफ्ते शेयर बाजार में आठ कंपनियों के आईपीओ आएंगे। Eight companies are launching IPOs next week.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: फोटो: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IPO #ShareMarket #StockMarketIndia #BusinessNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYnFTbTNTa2hETXFKYkJoS29YOFhPTGhCeXRvZFVOaXhFdHlydmRhNkJmSHlYNVhPVWY3cFdQWmhlVkFZbThaLThCdmVwLXV0dk5uOVlERFhqQWRET2xnRnFmZXVWNDJ5Q3dIZ2Rucjh0WG9wSDJuOS1DX09pRXFjMjBua2g1eHozUHNwa3dWTUpvRWhpN3ZRODI0TWozNGdCSmZDaDUzbEk2Y2Nxb3VLQlZuT2dRVTZ6MHfSAb8BQVVfeXFMUFg5QXplY19QX3pSNGhsVUVMWUk0Rm5DTnpXTXFBM05LUjJfbmZPcVp2cHJOcEljLUpsWlB6NG5odG13Z3pxRGhNOENmSHppMmRnVkxZd3FQVmpLUklvVkpRZGhDN21xaTNKQ2g5Y1otRHdjd09tVk1BeDN1S3FmeGxqYW5iT2U1RDJhLXVNdFNUYndySjlTbHE3dlFuVU1PSGt4WkFaQ1o5enM0SFRWVGNDendxZU9iSG10MmZwWEE?oc=5",
+    "category": "business",
+    "headline": "अगले हफ्ते शेयर बाजार में आएंगे 8 नए IPO!",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "निवेशकों के लिए आईपीओ से जुड़ी उपयोगी वित्तीय जानकारी।",
+    "gemini_calls": 3,
+    "photo": "og_image: Dainik Bhaskar",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Dainik Bhaskar",
+        "url": "https://www.bhaskar.com/g/business/news/carlsberg-india-ananya-birla-svatantra-microfin-ipo-list-update-139974785.html",
+        "credit": "फोटो: Dainik Bhaskar",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 स्वतंत्र माइक्रोफिन का आईपीओ 16 दिसंबर को खुलेगा और 18 दिसंबर को बंद होगा। क्या आप इस हफ्ते किसी आईपीओ में निवेश करने की सोच रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-14_0831/04552f925371.mp4",
+    "reel_style": "cards",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "आठ नए आईपीओ आ रहे हैं! शेयर बाजार में अगले हफ्ते शराब, होटल, फार्मा और पेपर सेक्टर से जुड़ी आठ कंपनियां अपने आईपीओ लेकर आ रही हैं। स्वतंत्र माइक्रोफिन का आईपीओ 2115 करोड़ रुपए और सिल्वरटन इंडस्ट्रीज का आईपीओ 425 करोड़ रुपए का है। इस महीने अब तक कुल 24 आईपीओ आ चुके हैं।",
+    "cost_usd": 0.018678,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDHWsfXJ31DTwgIe4eOHLfCis9wPaVAAIBIwACdR4AAVU43s3M_6xM8T0E",
+    "tg_msg": 797
   }
 ]
