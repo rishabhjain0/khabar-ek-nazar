@@ -6580,5 +6580,51 @@
     "story_at": "2026-12-14T20:31:08.816266+05:30",
     "story_fb": "1995296628514366",
     "story_ig": "18405254158207810"
+  },
+  {
+    "id": "a29ba32e0a50",
+    "status": "pending",
+    "created": "2026-12-14T22:06:58.802177+05:30",
+    "image": "output/2026-12-14_2206/a29ba32e0a50.jpg",
+    "caption": "🗞️ राजकोट में फुटपाथ पर बैठी बच्ची को कुत्ते ने घसीटा\n📍 राजकोट, गुजरात\n\nराजकोट के धोराजी में फुटपाथ पर बैठी बच्ची पर कुत्ते ने हमला किया। Stray dog attacks child on pavement in Rajkot.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Rajkot #GujaratNews #StrayDogAttack #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOdjBRWGNaZGd4Q3liYXVSb1ptV0dGZ3AtY2lsR0FWYnRocmIwQjNlVWVTUUFFSkFYVkVsMW55MkZ0Tml1cTdQTHVsNkp0QTZZaEtQd3BESUs3VkllN1l6bS1KcU12bEpYUGgzVC1UaWp6YUNxNFhPNFJfVlRDREZqRnJUWS0zZndPRWk4Q2NZOFhEQ1ZaLTZIS0xTay1KdUZNcUcyb1h0X0FfMk1scUZWU2xOU1pwQThvMlVyWmRHd3gwbkYxVElKQkhwTHFVeVJTbnBkSXNGWFPSAd4BQVVfeXFMT3dua0NtQ05EaTZDLWNRX2x1dDFONERZeGl1V2tKTlJscjRVWU5jVWFfanpNLU5TaFUwenhnYjRxMGpSM0EtT293RXMwemRJTFc5MmNyR3V6NWxOcGNlNWQxN2ZUVy1ib1NYc0ZrdWxnQVhWVk9KTTVzS2lENlZFMXRlU2VnMGVHVEhtYTlpMUU4d2R2QlloYXR4Yy1fZDRqOWdtQWVxenNvSEE0SWd6TU5hZDdLcXNEekVpaWtfM0NkTWFQZFZWQlVGUHVBZl9uLW9mSmpUeUFId1RscXZn?oc=5",
+    "category": "india",
+    "headline": "राजकोट में फुटपाथ पर बैठी बच्ची को कुत्ते ने घसीटा",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "आवारा कुत्तों के आतंक से जुड़ी गंभीर घटना।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/gujarat/story/rajkot-stray-dog-bites-drags-girl-cctv-video-family-saves-children-ntc-mnrd-smsr-2721616-2026-12-14",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8698/",
+        "credit": "surendrabhati",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह घटना 13 दिसंबर 2026 को दोपहर 1 बजे हुई थी। क्या आपके इलाके में आवारा कुत्तों का आतंक बढ़ रहा है?",
+    "format": "reel",
+    "video": "output/2026-12-14_2206/a29ba32e0a50.mp4",
+    "reel_style": "glass",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "गुजरात के राजकोट में फुटपाथ पर बैठी बच्ची पर आवारा कुत्ते ने हमला किया। कुत्ते ने सिर और गर्दन को दबोचकर घसीटा। लोगों ने बचाकर अस्पताल में भर्ती कराया।",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.010463,
+    "tg_file": "BAACAgUAAxkDAAIDimsgG5DAVJpWP4wrWhfiA-mI-7D1AAL6LQAC8VsAAVVcrmkS21hDxD0E",
+    "tg_msg": 906
   }
 ]
