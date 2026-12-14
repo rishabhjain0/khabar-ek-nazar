@@ -238,7 +238,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             vo = folder / f"{item['id']}_voice.wav"
             facts = post.get("_facts") or {}   # political / crime stories filed under 'india' also get Charon
             vo_name = voice.pick(item["category"], bool(facts.get("crime") or facts.get("politics")))
-            vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo, name=vo_name)
+            from kn import reel as reels
+            vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo, name=vo_name,
+                                  outro=reels.end_cta(item)["say"])
             print(f"  voice {vo_name}: {vo_secs:.1f}s ({post.get('voice_tone', '')}): {post['voice']}")
         except Exception as e:   # the reel still goes out, just without the voice
             print(f"  voice failed, silent reel: {e}")
@@ -248,7 +250,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             from kn import reel as reels
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
-                                      representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit)
+                                      representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit,
+                                      cta_at=voice.LAST_OUTRO_AT if vo else 0.0)
         except Exception as e:   # no reel this time: it goes out as a photo post
             print(f"  reel failed, photo post instead: {e}")
     if video and footage:   # credit in the caption + a note in the Telegram preview (only if the reel was made)
@@ -270,7 +273,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"),
-                "reel_style": reels.LAST_STYLE} if video else {}),
+                "reel_style": reels.LAST_STYLE, "opening": reels.LAST_OPENING, "end_cta": reels.LAST_CTA,
+                "reel_format": reels.LAST_FORMAT} if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}

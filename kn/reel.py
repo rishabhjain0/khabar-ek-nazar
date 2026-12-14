@@ -12,7 +12,9 @@ Every frame is drawn by setT(t) in headless Chrome (Playwright); ffmpeg joins fr
 Facebook's Reels buttons/caption cover the right edge and the bottom ~25%, so text stays above y≈1450.
 """
 
+import hashlib
 import html
+import os
 import json
 import random
 import re
@@ -32,19 +34,48 @@ SFX = ROOT / "assets" / "sfx"   # Mixkit sound effects (free licence, see assets
 # 'compare' is added when the story has a before/after.
 # Rotation (owner 2026-12-12: all new looks approved, don't repeat too often): the least recently used look is
 # picked and none of the last NO_REPEAT looks comes back. 'alert' is only for real breaking news.
-STYLES = ["story", "cards", "live", "paper", "split", "glass"]
+STYLES = ["story", "cards", "live", "split", "glass"]   # "paper" removed 2026-12-14 (owner: looks odd)
 NO_REPEAT = 4
 LAST_STYLE = ""   # the look of the last rendered reel (run.py stores it on the queue entry)
+# FORMAT A/B TEST (owner 2026-12-14, freeze override after the reminder): "A" = the looks as before; "B" = the
+# new clean split formats (question / number / you / three / plain, chosen per story by Gemini and checked in
+# reel_format()). Split by story id, so a re-render keeps its side. OPENING_AB=0 -> everything "A".
+OPENING_AB = os.environ.get("OPENING_AB", "1") != "0"
+LAST_OPENING = ""
+# End card (owner 2026-12-14): the anchor SAYS one call to action as her last line, and the screen shows it with a
+# matching visual at that moment. One per reel, rotating by story id (queue entries record end_cta).
+END_CTAS = [
+    {"key": "follow", "text": "ऐसी ही और ख़बरों के लिए", "say": "ऐसी ही और ख़बरों के लिए फ़ॉलो और सब्सक्राइब कीजिए।"},
+    {"key": "share", "icon": "📤", "text": "ये ख़बर उन्हें भेजिए जिन्हें जाननी चाहिए",
+     "say": "ये ख़बर उन्हें भेजिए, जिन्हें ये जाननी चाहिए।"},
+    {"key": "daily", "icon": "🔔", "text": "रोज़ की बड़ी ख़बरें, एक नज़र में — Follow करें",
+     "say": "रोज़ की बड़ी ख़बरों के लिए, फ़ॉलो कीजिए ख़बर एक नज़र।"},
+    {"key": "like", "icon": "❤️", "text": "ख़बर काम की लगी? Like और Share करें", "say": "ख़बर काम की लगी? लाइक और शेयर कीजिए।"},
+]
+COMMENT_BADGE = "कमेंट में बताइए — आपकी क्या राय है?"   # blinks in mid-reel on every reel (owner 2026-12-14)
+MAX_REEL = 17.5   # owner 2026-12-14: no reel longer than ~17-18 s
+LAST_CTA = ""
+
+
+def end_cta(item):
+    """The call to action for this story (dict with key / icon / text on screen / say = the anchor's last line)."""
+    return END_CTAS[int(hashlib.md5((str(item["id"]) + "cta").encode()).hexdigest(), 16) % len(END_CTAS)]
+
+
+def opening_variant(item):
+    if not OPENING_AB:
+        return "A"
+    return "B" if int(hashlib.md5(str(item["id"]).encode()).hexdigest(), 16) % 2 else "A"
 # Follow + Subscribe prompt (seconds from the start): slides in, a finger taps both, slides away
 CTA_IN, TAP1, TAP2, CTA_OUT = 4.0, 4.7, 5.25, 6.3
 # (classic, ticker, cinematic and marker still work via style=..., just not in the rotation)
 
 COMMON_CSS = """
 body { background: #0b0b0b; color: #fff; position: relative; }
-.logo { position: absolute; top: 120px; left: 50px; display: flex; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.4); z-index: 5; }
+.logo { position: absolute; top: 120px; left: 90px; display: flex; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.4); z-index: 5; }
 .logo .a { background: #e11d2a; padding: 10px 22px 4px; font-size: 46px; font-weight: 800; }
 .logo .b { background: #fff; color: #e11d2a; padding: 10px 20px 4px; font-size: 46px; font-weight: 800; }
-.tag { position: absolute; top: 128px; right: 50px; background: rgba(0,0,0,.6); border: 2px solid rgba(255,255,255,.75);
+.tag { position: absolute; top: 128px; right: 90px; background: rgba(0,0,0,.6); border: 2px solid rgba(255,255,255,.75);
        padding: 6px 24px 0; border-radius: 40px; font-size: 34px; font-weight: 600; z-index: 5; }
 .prog { position: absolute; left: 0; top: 0; height: 10px; background: #e11d2a; z-index: 9; }
 .cta { display: inline-block; background: #e11d2a; color: #fff; font-size: 40px; font-weight: 800; padding: 10px 30px 4px; border-radius: 50px; }
@@ -57,8 +88,8 @@ body { background: #0b0b0b; color: #fff; position: relative; }
              background-position: center 22%; filter: saturate(1.15); }
 #hook .hbg.whole { background-size: contain; background-repeat: no-repeat; background-color: #0b0b0b; }
 #hook .hfade { position: absolute; left: 0; right: 0; top: 640px; bottom: 0; background: linear-gradient(rgba(11,11,11,0), #0b0b0b 520px); }
-#hook .hlogo { position: absolute; top: 120px; left: 50px; z-index: 3; }
-#hook .hin { position: absolute; left: 64px; right: 110px; top: 860px; bottom: 470px; display: flex; flex-direction: column;
+#hook .hlogo { position: absolute; top: 120px; left: 90px; z-index: 3; }
+#hook .hin { position: absolute; left: 96px; right: 140px; top: 860px; bottom: 470px; display: flex; flex-direction: column;
              justify-content: flex-end; align-items: flex-start; }
 #hook .kick { font-size: 40px; font-weight: 800; background: #e11d2a; padding: 8px 26px 2px; border-radius: 10px; margin-bottom: 26px; }
 #hook .knum { font-size: 190px; font-weight: 800; color: #ffd400; line-height: 1; margin-bottom: 10px; text-shadow: 0 10px 40px rgba(0,0,0,.6); }
@@ -75,7 +106,7 @@ body { background: #0b0b0b; color: #fff; position: relative; }
 #fcta .f1 { background: #fff; color: #111; } #fcta .f2 { background: #e11d2a; color: #fff; }
 #fcta .fb.done { background: #3b3b3b; color: #e6e6e6; }
 #fcta .finger { position: absolute; font-size: 130px; line-height: 1; left: 0; top: 0; opacity: 0; filter: drop-shadow(0 8px 20px rgba(0,0,0,.6)); }
-.repr { position: absolute; top: 205px; right: 50px; font-size: 26px; color: #fff; background: rgba(0,0,0,.55);
+.repr { position: absolute; top: 205px; right: 90px; font-size: 26px; color: #fff; background: rgba(0,0,0,.55);
         padding: 4px 16px 0; border-radius: 8px; z-index: 5; }
 body.cover > *:not(#hook):not(#prog) { visibility: hidden; }   /* nothing of the story peeks through the cover */
 .blur { position: absolute; inset: -60px; background-size: cover; background-position: center; filter: blur(30px) brightness(.5); }
@@ -143,7 +174,7 @@ def classic(v):
     css = f"""
 #phwrap, #img.photo {{ left: 0; top: 0; width: 1080px; height: 1000px; }}
 .shade {{ position: absolute; left: 0; right: 0; top: 640px; height: 380px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
-.panel {{ position: absolute; top: 900px; left: 60px; right: 120px; }}
+.panel {{ position: absolute; top: 900px; left: 96px; right: 140px; }}
 .loc {{ font-size: 36px; font-weight: 600; color: #ffd400; margin-bottom: 14px; }}
 .bar {{ width: 130px; height: 10px; background: #e11d2a; border-radius: 6px; margin-bottom: 20px; }}
 .head {{ font-size: {v['hsize']}px; font-weight: 800; line-height: 1.25; }}
@@ -184,7 +215,7 @@ def ticker(v):
 .tick {{ position: absolute; top: 1290px; left: 0; right: 0; height: 84px; background: #ffd400; color: #111; overflow: hidden; }}
 .tick .lbl {{ position: absolute; left: 0; top: 0; bottom: 0; background: #e11d2a; color: #fff; font-size: 34px; font-weight: 800; padding: 22px 26px 0; z-index: 2; }}
 .tick .run {{ position: absolute; top: 18px; white-space: nowrap; font-size: 40px; font-weight: 600; }}
-.foot {{ position: absolute; top: 1396px; left: 60px; right: 120px; display: flex; gap: 26px; align-items: center; }}"""
+.foot {{ position: absolute; top: 1396px; left: 96px; right: 140px; display: flex; gap: 26px; align-items: center; }}"""
     body = f"""{_photo(v, "")}{_brand(v)}
 <div class="live" id="live"><div class="r">बड़ी ख़बर</div><div class="d">{v['location'] or v['date']}</div></div>
 <div class="box" id="box"><div class="head" id="head"></div></div>
@@ -211,7 +242,7 @@ def story(v):
     css = f"""
 #phwrap, #img.photo {{ left: 0; top: 0; width: 1080px; height: 720px; }} #img {{ background-position: center 22%; }}
 .shade {{ position: absolute; left: 0; right: 0; top: 430px; height: 300px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
-.panel {{ position: absolute; top: 650px; left: 60px; right: 110px; bottom: 470px; }}
+.panel {{ position: absolute; top: 650px; left: 96px; right: 140px; bottom: 470px; }}
 .loc {{ font-size: 34px; font-weight: 600; color: #ffd400; margin-bottom: 12px; }}
 .head {{ font-size: {v['hsize'] - 8}px; font-weight: 800; line-height: 1.22; }}
 .head .mk {{ background-image: linear-gradient(#ffd400, #ffd400); background-repeat: no-repeat; background-position: 0 85%;
@@ -221,7 +252,7 @@ def story(v):
             color: #fff; transition: none; }}
 .lines li::before {{ content: ""; position: absolute; left: 0; top: 8px; bottom: 6px; width: 10px; background: #e11d2a; border-radius: 5px; }}
 .lines li.old {{ color: #a9a9a9; }} .lines li.old::before {{ background: #4a4a4a; }}
-#cta {{ position: absolute; top: 560px; left: 60px; z-index: 6; }}"""
+#cta {{ position: absolute; top: 560px; left: 96px; z-index: 6; }}"""
     body = f"""{_photo(v, "")}<div class="shade"></div>{_brand(v)}
 <div class="cta" id="cta"><span class="emoji">👇</span> पूरी ख़बर कैप्शन में</div>
 <div class="panel" id="panel">{f'<div class="loc" id="loc"><span class="emoji">📍</span> {v["location"]}</div>' if v["location"] else ''}
@@ -250,13 +281,13 @@ def cards(v):
                   f'<div class="follow">Follow करें <span class="emoji">🔔</span> ख़बर एक नज़र</div>')
     css = f"""
 #phwrap, #img.photo {{ inset: 0; }} #img {{ filter: brightness(.38) blur(2px); }}
-.s {{ position: absolute; top: 300px; bottom: 470px; left: 70px; right: 130px; display: flex; flex-direction: column; justify-content: center; }}
+.s {{ position: absolute; top: 300px; bottom: 470px; left: 100px; right: 140px; display: flex; flex-direction: column; justify-content: center; }}
 .kick {{ font-size: 38px; font-weight: 600; color: #ffd400; margin-bottom: 24px; }}
 .big {{ font-size: {v['hsize'] + 12}px; font-weight: 800; line-height: 1.25; }}
 .num {{ font-size: 44px; font-weight: 800; color: #111; background: #ffd400; align-self: flex-start; padding: 6px 22px 0; border-radius: 12px; margin-bottom: 26px; }}
 .mid {{ font-size: 68px; font-weight: 800; line-height: 1.28; }}
 .follow {{ margin-top: 34px; font-size: 40px; color: #ddd; }}
-.dots {{ position: absolute; top: 1430px; left: 70px; display: flex; gap: 14px; }}
+.dots {{ position: absolute; top: 1430px; left: 100px; display: flex; gap: 14px; }}
 .dots i {{ width: 22px; height: 22px; border-radius: 11px; background: rgba(255,255,255,.35); }}
 .dots i.on {{ background: #ffd400; width: 54px; }}"""
     body = (_photo(v, "") + _brand(v) + "".join(f'<div class="s" id="s{i}">{s}</div>' for i, s in enumerate(slides))
@@ -294,8 +325,8 @@ def cinematic(v):
     css = f"""
 #phwrap, #img.photo {{ inset: 0; }} #img {{ transform-origin: 30% 50%; }}
 .grad {{ position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.30) 0, rgba(0,0,0,.35) 22%, rgba(0,0,0,.88) 48%, rgba(0,0,0,.95) 100%); }}
-.loc {{ position: absolute; top: 650px; left: 60px; font-size: 38px; font-weight: 600; color: #ffd400; }}
-.head {{ position: absolute; top: 710px; left: 60px; right: 120px; font-size: {v['hsize'] + 6}px; font-weight: 800; line-height: 1.22;
+.loc {{ position: absolute; top: 650px; left: 96px; font-size: 38px; font-weight: 600; color: #ffd400; }}
+.head {{ position: absolute; top: 710px; left: 96px; right: 140px; font-size: {v['hsize'] + 6}px; font-weight: 800; line-height: 1.22;
         text-shadow: 0 4px 24px rgba(0,0,0,.7); }}
 .panel {{ position: absolute; left: 0; right: 0; top: 1040px; height: 900px; background: rgba(16,16,16,.94); border-radius: 44px 44px 0 0;
          border-top: 6px solid #e11d2a; padding: 40px 120px 0 60px; }}
@@ -322,7 +353,7 @@ def marker(v):
     css = f"""
 #phwrap, #img.photo {{ left: 0; top: 0; width: 1080px; height: 860px; }}
 .shade {{ position: absolute; left: 0; right: 0; top: 560px; height: 320px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
-.panel {{ position: absolute; top: 820px; left: 60px; right: 120px; }}
+.panel {{ position: absolute; top: 820px; left: 96px; right: 140px; }}
 .loc {{ font-size: 36px; font-weight: 600; color: #bbb; margin-bottom: 16px; }}
 .head {{ font-size: {v['hsize']}px; font-weight: 800; line-height: 1.3; }}
 .head .mk {{ background-image: linear-gradient(#ffd400, #ffd400); background-repeat: no-repeat; background-position: 0 85%;
@@ -354,15 +385,15 @@ window.setT = (t) => { ($('phwrap') || $('img')).style.opacity = ease(t / 0.8); 
 def compare(v):
     c = v["compare"]
     css = """
-.ttl { position: absolute; top: 280px; left: 60px; right: 120px; font-size: 62px; font-weight: 800; line-height: 1.25; }
-.card { position: absolute; left: 60px; right: 120px; border-radius: 30px; padding: 30px 40px 24px; }
+.ttl { position: absolute; top: 280px; left: 96px; right: 140px; font-size: 62px; font-weight: 800; line-height: 1.25; }
+.card { position: absolute; left: 96px; right: 140px; border-radius: 30px; padding: 30px 40px 24px; }
 .card .l { font-size: 40px; font-weight: 600; } .card .n { font-size: 130px; font-weight: 800; line-height: 1.1; }
 .card .u { font-size: 38px; }
 #before { top: 560px; background: #262626; color: #ccc; }
 #after { top: 1010px; background: #ffd400; color: #111; }
-.chg { position: absolute; top: 915px; left: 60px; right: 120px; text-align: center; font-size: 46px; font-weight: 800; }
+.chg { position: absolute; top: 915px; left: 96px; right: 140px; text-align: center; font-size: 46px; font-weight: 800; }
 .chg span { background: #e11d2a; color: #fff; border-radius: 40px; padding: 6px 30px 0; }
-.foot { position: absolute; top: 1370px; left: 60px; display: flex; gap: 26px; align-items: center; }"""
+.foot { position: absolute; top: 1370px; left: 96px; display: flex; gap: 26px; align-items: center; }"""
     body = f"""{_brand(v)}<div class="ttl" id="ttl">{_head_html(v)}</div>
 <div class="card" id="before"><div class="l">{html.escape(c['before_label'])}</div><div class="n">{html.escape(c['before'])}</div><div class="u">{html.escape(c.get('unit', ''))}</div></div>
 <div class="chg" id="chg"><span>{html.escape(c['change'])}</span></div>
@@ -432,12 +463,13 @@ def sfx_events(kind):
     return ev
 
 
-def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top"):
+def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top", cta=True):
     """The first 2 s, made to stop the scroll: picture pushing in fast, a white flash, the hook slamming in with a
     shake + sound (number: counts up then slams; breaking: flashing red bar; you: talks to the viewer).
     Frame 0 shows the finished hook — it is also the reel's thumbnail. Then the story, and at ~4 s the
     Follow + Subscribe buttons slide in and a finger taps both."""
-    bg = ('<div class="hbg" style="background:none"></div>' if v.get("video") else
+    bg = ('<div class="hbg" style="background:#0b0b0b"></div>' if v.get("hook_black") else
+          '<div class="hbg" style="background:none"></div>' if v.get("video") else
           f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
     kick = ("" if kind == "breaking" else
@@ -449,7 +481,7 @@ def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top"):
              f'<div class="logo hlogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
              f'<div class="hin" id="hin">{kick}{numdiv}'
              f'<div class="htx{" q" if kind == "question" else ""}" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div></div></div>'
-             f'<div id="fcta" class="{cta_pos}"><div class="fb f1" id="fb1"><span class="emoji">👤</span> <b id="fb1t">Follow</b></div>'
+             f'<div id="fcta" class="{cta_pos}"{"" if cta else " style=\'display:none\'"}><div class="fb f1" id="fb1"><span class="emoji">👤</span> <b id="fb1t">Follow</b></div>'
              f'<div class="fb f2" id="fb2"><span class="emoji">🔔</span> <b id="fb2t">Subscribe</b></div>'
              f'<div class="finger" id="fing"><span class="emoji">👆</span></div></div>')
     js += """
@@ -532,9 +564,9 @@ def _alert_family(v, theme):
 #bar .d {{ width: 36px; height: 36px; border-radius: 18px; background: {fg}; }}
 #bar .shine {{ position: absolute; top: 0; bottom: 0; width: 160px; background: linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,.45), rgba(255,255,255,0)); }}
 .logo {{ top: 370px; }} .tag {{ top: 378px; }}
-#hd {{ position: absolute; left: 50px; right: 110px; top: 560px; background: #fff; color: #111; font-size: {v['hsize'] - 10}px;
+#hd {{ position: absolute; left: 90px; right: 140px; top: 560px; background: #fff; color: #111; font-size: {v['hsize'] - 10}px;
        font-weight: 800; line-height: 1.2; padding: 22px 28px 12px; border-left: 18px solid {col}; border-radius: 8px; }}
-#al {{ position: absolute; left: 50px; right: 110px; top: 860px; }}
+#al {{ position: absolute; left: 90px; right: 140px; top: 860px; }}
 .al {{ background: {col}; color: {fg}; font-size: 50px; font-weight: 600; line-height: 1.28; padding: 14px 22px 6px;
        border-radius: 10px; margin-bottom: 14px; opacity: 0; box-shadow: 0 8px 24px rgba(0,0,0,.4); }}
 #tk {{ position: absolute; left: 0; right: 0; top: 1470px; height: 90px; background: #111; overflow: hidden; z-index: 6;
@@ -580,7 +612,7 @@ def live(v):
     css = f"""
 #phwrap, #img.photo {{ inset: 0; }} #img {{ background-position: center 25%; }}
 .tint {{ position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,0) 25%, rgba(0,0,0,.15) 45%, rgba(0,0,0,.85) 80%); }}
-#live {{ position: absolute; top: 230px; left: 50px; display: flex; align-items: center; gap: 16px; z-index: 6; }}
+#live {{ position: absolute; top: 230px; left: 90px; display: flex; align-items: center; gap: 16px; z-index: 6; }}
 #live .b {{ background: #e11d2a; padding: 8px 24px 2px; border-radius: 8px; font-size: 52px; font-weight: 800; display: flex; align-items: center; gap: 14px; }}
 #live .d {{ width: 26px; height: 26px; border-radius: 13px; background: #fff; }}
 #live .c {{ background: rgba(0,0,0,.65); padding: 8px 20px 2px; border-radius: 8px; font-size: 44px; font-weight: 700; }}
@@ -589,7 +621,7 @@ def live(v):
 #lt .h {{ background: linear-gradient(90deg, #0b1f5e, #1d4ed8); border-top: 6px solid #ffd400; padding: 24px 110px 14px 50px;
           font-size: {v['hsize'] - 12}px; font-weight: 800; line-height: 1.2; }}
 #strip {{ position: relative; background: rgba(255,255,255,.96); color: #111; min-height: 150px; }}
-.lv {{ position: absolute; left: 50px; right: 110px; top: 18px; font-size: 48px; font-weight: 600; line-height: 1.28; opacity: 0; }}
+.lv {{ position: absolute; left: 90px; right: 140px; top: 18px; font-size: 48px; font-weight: 600; line-height: 1.28; opacity: 0; }}
 #tk {{ position: absolute; left: 0; right: 0; top: 1470px; height: 90px; background: #111; overflow: hidden; z-index: 6; border-top: 6px solid #ffd400; }}
 #tk .lab {{ position: absolute; left: 0; top: 0; bottom: 0; background: #ffd400; color: #111; padding: 16px 26px 0; font-size: 44px; font-weight: 800; z-index: 2; }}
 #tk .run {{ position: absolute; top: 14px; white-space: nowrap; font-size: 46px; font-weight: 600; }}"""
@@ -624,16 +656,16 @@ def paper(v):
     css = f"""
 body {{ background: #f3ede1; color: #161616; }}
 .grain {{ position: absolute; inset: 0; background: repeating-linear-gradient(0deg, rgba(0,0,0,.025) 0 2px, rgba(0,0,0,0) 2px 5px); }}
-#mast {{ position: absolute; top: 120px; left: 50px; right: 50px; text-align: center; border-bottom: 6px double #161616; padding-bottom: 8px; }}
+#mast {{ position: absolute; top: 120px; left: 90px; right: 90px; text-align: center; border-bottom: 6px double #161616; padding-bottom: 8px; }}
 #mast .n {{ font-size: 92px; font-weight: 800; letter-spacing: 2px; line-height: 1.1; }}
 #mast .d {{ display: flex; justify-content: space-between; font-size: 30px; font-weight: 600; border-top: 2px solid #161616; padding-top: 8px; margin-top: 4px; }}
 .logo, .tag, .prog {{ display: none; }}
-#stamp {{ position: absolute; top: 318px; left: 60px; z-index: 6; border: 8px solid #c8102e; color: #c8102e; font-size: 46px; font-weight: 800;
+#stamp {{ position: absolute; top: 318px; left: 96px; z-index: 6; border: 8px solid #c8102e; color: #c8102e; font-size: 46px; font-weight: 800;
           padding: 10px 22px 2px; border-radius: 10px; background: rgba(243,237,225,.85); transform-origin: center; }}
-#hd {{ position: absolute; top: 430px; left: 50px; right: 110px; font-size: {v['hsize']}px; font-weight: 800; line-height: 1.15; }}
+#hd {{ position: absolute; top: 430px; left: 90px; right: 140px; font-size: {v['hsize']}px; font-weight: 800; line-height: 1.15; }}
 #phwrap, #img.photo {{ left: 50px; right: 50px; width: auto; height: 470px; top: 760px; filter: grayscale(.15) sepia(.15); border: 3px solid #161616; }}
 #cap {{ position: absolute; left: 50px; right: 50px; font-size: 28px; color: #555; border-bottom: 2px solid #161616; padding-bottom: 6px; }}
-#pls {{ position: absolute; left: 50px; right: 110px; }}
+#pls {{ position: absolute; left: 90px; right: 140px; }}
 .pl {{ font-size: 44px; font-weight: 600; line-height: 1.3; margin-bottom: 12px; opacity: 0; }}
 .pl b {{ color: #c8102e; }}"""
     body = f"""<div class="grain"></div>{_brand(v)}
@@ -672,7 +704,7 @@ body {{ background: #101010; }}
 #band {{ position: absolute; left: -40px; right: -40px; top: 640px; transform: rotate(-4deg); background: #ffd400; color: #111;
          padding: 26px 150px 16px 90px; font-size: {v['hsize'] - 14}px; font-weight: 800; line-height: 1.18; z-index: 5;
          box-shadow: 0 16px 40px rgba(0,0,0,.5); border-top: 10px solid #111; }}
-#sfs {{ position: absolute; left: 50px; right: 110px; top: 1000px; }}
+#sfs {{ position: absolute; left: 90px; right: 140px; top: 1000px; }}
 .sf {{ display: flex; gap: 26px; align-items: flex-start; margin-bottom: 22px; opacity: 0; }}
 .sf .no {{ flex: 0 0 86px; height: 86px; border-radius: 43px; background: #e11d2a; font-size: 56px; font-weight: 800;
            display: flex; align-items: center; justify-content: center; padding-top: 6px; box-sizing: border-box; }}
@@ -707,9 +739,9 @@ body {{ background: #0b0b14; }}
 #g1 {{ left: -250px; top: 1000px; background: #7c3aed; }} #g2 {{ right: -250px; top: 200px; background: #06b6d4; }}
 #phwrap, #img.photo {{ left: 120px; top: 225px; width: 840px; height: 430px; border-radius: 36px; box-shadow: 0 30px 70px rgba(0,0,0,.6);
                        border: 3px solid rgba(255,255,255,.35); }}
-#hd {{ position: absolute; left: 70px; right: 110px; top: 690px; font-size: {v['hsize'] - 8}px; font-weight: 800; line-height: 1.18; }}
-#ul {{ position: absolute; left: 70px; height: 10px; width: 0; border-radius: 5px; background: linear-gradient(90deg, #06b6d4, #a855f7, #f43f5e); }}
-#gp {{ position: absolute; left: 60px; right: 100px; padding: 26px 30px 10px; border-radius: 30px; background: rgba(255,255,255,.12);
+#hd {{ position: absolute; left: 100px; right: 140px; top: 690px; font-size: {v['hsize'] - 8}px; font-weight: 800; line-height: 1.18; }}
+#ul {{ position: absolute; left: 100px; height: 10px; width: 0; border-radius: 5px; background: linear-gradient(90deg, #06b6d4, #a855f7, #f43f5e); }}
+#gp {{ position: absolute; left: 96px; right: 130px; padding: 26px 30px 10px; border-radius: 30px; background: rgba(255,255,255,.12);
        border: 2px solid rgba(255,255,255,.28); backdrop-filter: blur(14px); box-shadow: 0 20px 50px rgba(0,0,0,.35); }}
 .gl {{ font-size: 48px; font-weight: 600; line-height: 1.3; margin-bottom: 16px; padding-left: 40px; position: relative; opacity: 0; }}
 .gl::before {{ content: ""; position: absolute; left: 0; top: 16px; width: 20px; height: 20px; border-radius: 10px; background: linear-gradient(#06b6d4, #a855f7); }}"""
@@ -738,13 +770,234 @@ window.setT = (t0) => { const t = t0 === 0 ? 1.2 : t0;
     return css, body, js
 
 
+
+# ------------------------------------------------------------------ CLEAN formats (owner 2026-12-14: less TV clutter)
+# One big visual (moving), big captions of what the anchor is saying (one short phrase at a time), small logo.
+# No ticker / LIVE / date / tags. v["caps"] = [[start s, end s, text], ...] on the reel's own clock (see captions()).
+CLEAN = {"clean_sub", "clean_chip", "clean_split", "clean_three"}
+CLEAN_JS = """
+const CAPS = %(CAPS)s, CHD = %(H)s;
+function capAt(T) { for (let i = 0; i < CAPS.length; i++) if (T >= CAPS[i][0] && T < CAPS[i][1]) return i; return -1; }
+let _ci = -2;
+function caption(T, el, pop) { const i = capAt(T);
+  if (i !== _ci) { el.innerHTML = i < 0 ? '' : esc(CAPS[i][2]); _ci = i; }
+  if (i < 0) { el.style.opacity = 0; return; }
+  const a = ease((T - CAPS[i][0]) / 0.14);   // quick pop in, no fade out: the next phrase simply replaces it
+  el.style.opacity = Math.min(1, 0.35 + a); el.style.transform = pop(a); }"""
+
+
+def _clean_js(v, body_js):
+    return (CLEAN_JS % {"CAPS": json.dumps(v.get("caps") or [], ensure_ascii=False), "H": HOOK}) + body_js
+
+
+def clean_sub(v):
+    """1 · Subtitle: the visual fills the screen and slowly pushes in; the anchor's words appear as big white
+    subtitles in the middle-low part of the screen (yellow bar under the current phrase)."""
+    css = """
+#phwrap, #img.photo { inset: 0; } #img { background-position: center 30%; }
+.sh { position: absolute; left: 0; right: 0; top: 760px; bottom: 0; background: linear-gradient(rgba(0,0,0,0), rgba(0,0,0,.72) 45%, rgba(0,0,0,.85)); }
+.logo { transform: scale(.82); transform-origin: 0 0; }
+#cap { position: absolute; left: 90px; right: 140px; top: 1020px; min-height: 300px; display: flex; flex-direction: column;
+       align-items: center; justify-content: center; text-align: center; font-size: 84px; font-weight: 800; line-height: 1.22;
+       text-shadow: 0 4px 0 #000, 0 0 30px rgba(0,0,0,.9); }
+#bar { position: absolute; left: 50%; top: 1350px; width: 160px; height: 10px; margin-left: -80px; border-radius: 5px; background: #ffd400; }"""
+    body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div><div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+            f'<div id="cap"></div><div id="bar"></div>')
+    js = _clean_js(v, """
+window.setT = (t) => { const T = t + CHD;
+  $('img').style.transform = `scale(${1.04 + 0.1 * T / REEL_S})`;
+  caption(T, $('cap'), (a) => `scale(${0.86 + 0.14 * a})`);
+  const i = capAt(T); $('bar').style.transform = `scaleX(${i < 0 ? 0 : ease((T - CAPS[i][0]) / 0.4)})`; };""")
+    return css, body, js
+
+
+def clean_chip(v):
+    """2 · Headline + chips: full-screen visual, the headline in a small dark pill at the top all the time, and the
+    anchor's words as white text boxes (black letters) sliding up in the lower third, like creator videos."""
+    css = f"""
+#phwrap, #img.photo {{ inset: 0; }} #img {{ background-position: center 30%; }}
+.sh {{ position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.45), rgba(0,0,0,0) 30%, rgba(0,0,0,0) 60%, rgba(0,0,0,.45)); }}
+.logo {{ transform: scale(.82); transform-origin: 0 0; }}
+#hl {{ position: absolute; left: 90px; right: 140px; top: 230px; background: rgba(0,0,0,.62); border-left: 10px solid #e11d2a;
+       border-radius: 16px; padding: 18px 26px 10px; font-size: {max(v['hsize'] - 30, 44)}px; font-weight: 800; line-height: 1.22; }}
+#cap {{ position: absolute; left: 90px; right: 140px; top: 1080px; text-align: center; }}
+#cap span.c {{ display: inline; background: #fff; color: #111; font-size: 70px; font-weight: 800; line-height: 1.5;
+       padding: 6px 18px 0; border-radius: 14px; box-decoration-break: clone; -webkit-box-decoration-break: clone;
+       box-shadow: 0 10px 30px rgba(0,0,0,.35); }}"""
+    body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div><div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+            f'<div id="hl">{_head_html(v)}</div><div id="cap"></div>')
+    js = _clean_js(v, """
+const _cap = caption;
+caption = (T, el, pop) => { _cap(T, el, pop); const i = capAt(T);
+  if (i >= 0 && !el.firstElementChild) el.innerHTML = `<span class="c">${esc(CAPS[i][2])}</span>`; };
+window.setT = (t) => { const T = t + CHD;
+  $('img').style.transform = `scale(${1.04 + 0.1 * T / REEL_S})`;
+  show($('hl'), (t + 0.1) / 0.4, 0, -40);
+  caption(T, $('cap'), (a) => `translateY(${(1 - a) * 70}px)`); };""")
+    return css, body, js
+
+
+def clean_split(v):
+    """3 · Split: the visual in the top half, a clean dark bottom half with the anchor's words in very big letters
+    (left-aligned, red accent line), and the headline as a small label above them."""
+    css = f"""
+#phwrap, #img.photo {{ left: 0; top: 0; width: 1080px; height: 1000px; }} #img {{ background-position: center 30%; }}
+.sh {{ position: absolute; left: 0; right: 0; top: 760px; height: 240px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }}
+.logo {{ transform: scale(.82); transform-origin: 0 0; }}
+#lab {{ position: absolute; left: 96px; right: 140px; top: 1010px; font-size: 38px; font-weight: 700; color: #ffd400; line-height: 1.25; }}
+#acc {{ position: absolute; left: 96px; top: 1110px; width: 12px; height: 300px; border-radius: 6px; background: #e11d2a; }}
+#cap {{ position: absolute; left: 136px; right: 140px; top: 1110px; height: 300px; display: flex; align-items: center;
+        font-size: 80px; font-weight: 800; line-height: 1.2; }}"""
+    lab = html.escape(v["hl"] or v["headline"])
+    body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div><div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+            f'<div id="lab">{lab}</div><div id="acc"></div><div id="cap"></div>')
+    js = _clean_js(v, """
+window.setT = (t) => { const T = t + CHD;
+  $('img').style.transform = `scale(${1.03 + 0.1 * T / REEL_S})`;
+  show($('lab'), (t + 0.1) / 0.4, -40, 0); $('acc').style.transform = `scaleY(${ease((t + 0.1) / 0.4)})`;
+  caption(T, $('cap'), (a) => `translateX(${(1 - a) * 60}px)`); };""")
+    return css, body, js
+
+
+def clean_three(v):
+    """'3 बातें': the visual on top (a new framing + white flash for every fact, like a cut), and below it the three
+    facts popping in one by one as big numbered rows (current one bright, earlier ones dimmed). Facts come from
+    post['three'] and appear when the anchor says 'पहली / दूसरी / तीसरी' (three_times())."""
+    facts = [html.escape(str(x)) for x in (v.get("three") or [])][:3]
+    rows = "".join(f'<div class="r" id="r{i}"><div class="n">{i + 1}</div><div class="f">{x}</div></div>' for i, x in enumerate(facts))
+    css = """
+#phwrap, #img.photo { left: 0; top: 0; width: 1080px; height: 900px; } #img { background-position: center 30%; }
+.sh { position: absolute; left: 0; right: 0; top: 680px; height: 220px; background: linear-gradient(rgba(11,11,11,0), #0b0b0b); }
+.logo { transform: scale(.82); transform-origin: 0 0; }
+#ttl { position: absolute; left: 96px; right: 140px; top: 900px; font-size: 52px; font-weight: 800; color: #ffd400; }
+#rows { position: absolute; left: 96px; right: 140px; top: 990px; display: flex; flex-direction: column; gap: 44px; }
+.r { display: flex; align-items: center; gap: 28px; opacity: 0; }
+.r .n { flex: none; width: 124px; height: 124px; border-radius: 62px; background: #e11d2a; font-size: 74px; font-weight: 800;
+        display: flex; align-items: center; justify-content: center; padding-top: 8px; }
+.r .f { font-size: 72px; font-weight: 800; line-height: 1.18; }
+.r.old .n { background: #3a3a3a; } .r.old .f { color: #9a9a9a; }
+#fl { position: absolute; left: 0; top: 0; width: 1080px; height: 900px; background: #fff; opacity: 0; z-index: 4; }"""
+    body = (f'{_photo(v, "")}<div class="sh"></div><div id="fl"></div><div class="prog" id="prog" style="display:none"></div>'
+            f'<div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
+            f'<div id="ttl">{html.escape(v.get("three_title") or "3 बातें जो जाननी ज़रूरी हैं")}</div><div id="rows">{rows}</div>')
+    js = _clean_js(v, """
+const FT = """ + json.dumps(v.get("three_t") or []) + """, FRAMES = [[1.12, 0, 0], [1.25, -90, 40], [1.2, 80, -30], [1.3, 0, 60]];
+window.setT = (t) => { const T = t + CHD;
+  let k = 0; FT.forEach((s, i) => { if (T >= s) k = i + 1; });
+  const fr = FRAMES[Math.min(k, 3)], since = k ? T - FT[k - 1] : t;
+  $('img').style.transform = `scale(${fr[0] + 0.03 * since}) translate(${fr[1]}px, ${fr[2]}px)`;
+  $('fl').style.opacity = k && since < 0.18 ? 0.55 * (1 - since / 0.18) : 0;
+  show($('ttl'), (t + 0.1) / 0.4, 0, 30);
+  document.querySelectorAll('.r').forEach((r, i) => { show(r, (T - FT[i]) / 0.25, -60, 0, 0.9);
+    r.classList.toggle('old', FT[i + 1] !== undefined && T >= FT[i + 1]); }); };""")
+    return css, body, js
+
+
+FORMATS = ("number", "you", "three", "question", "plain")
+FORMAT_KIND = {"number": "number", "you": "you", "three": "question", "question": "question", "plain": "question"}
+LAST_FORMAT = ""
+
+
+def pick_format(post, remember=True):
+    """The format for a B reel: Gemini's first choice, unless that format was used in 2 of the last 3 B reels —
+    then its second choice (reel_format_2), if that passes the checks. Keeps the page from repeating one format."""
+    from . import store
+    hist = store.load("reel_formats", [])
+    first = reel_format(post)
+    fmt = first
+    if first != "plain" and hist[-3:].count(first) >= 2:
+        second = reel_format(post, key="reel_format_2")
+        if second not in (first, "plain") or (second == "plain" and str(post.get("reel_format_2", "")).strip() == "plain"):
+            fmt = second
+    if remember:
+        store.save("reel_formats", (hist + [fmt])[-30:])
+    return fmt
+
+
+def reel_format(post, key="reel_format"):
+    """Gemini's reel_format (or reel_format_2), double-checked: serious news is always 'plain'; 'number' needs a real
+    number; 'three' needs exactly 3 facts and the anchor saying पहली/दूसरी/तीसरी; unknown -> 'plain'."""
+    f = str(post.get(key) or "").strip().lower()
+    facts = post.get("_facts") or {}
+    serious = bool(facts.get("crime") or facts.get("sensitive") or "serious" in str(post.get("voice_tone", "")).lower())
+    voice = str(post.get("voice") or "")
+    if f not in FORMATS or serious:
+        return "plain"
+    if f == "number" and not hook_number(post):
+        return "plain"
+    if f == "question" and "?" not in str(post.get("reel_hook") or "") + voice.split("|")[0]:
+        return "plain"   # a question format needs an actual question
+    if f == "three" and not (len([x for x in (post.get("three") or []) if str(x).strip()]) == 3
+                             and all(any(w in voice for w in ws) for ws in (("पहली", "पहला", "पहले"), ("दूसरी", "दूसरा", "दूसरे"),
+                                                                             ("तीसरी", "तीसरा", "तीसरे")))):
+        return "plain"
+    return f
+
+
+def three_times(post, voice_secs, outro, cta_at):
+    """When the anchor starts each of the 3 facts: where 'पहली/पहला', 'दूसरी/दूसरा', 'तीसरी/तीसरा' fall in her script
+    (share of the spoken characters). Without those words: spread evenly between the hook and the call to action."""
+    text = " ".join(str(post.get("voice") or "").replace("|", " ").split())
+    end = cta_at or SECONDS - 2.6
+    if voice_secs and text:
+        full = (text + " " + outro) if outro else text
+        out = []
+        for words in (("पहली", "पहला", "पहले"), ("दूसरी", "दूसरा", "दूसरे"), ("तीसरी", "तीसरा", "तीसरे")):
+            i = min((full.find(w) for w in words if full.find(w) >= 0), default=-1)
+            out.append(round(max(i / len(full) * voice_secs, HOOK), 2) if i >= 0 else None)
+        if all(out) and out == sorted(out):
+            return out
+    span = (end - HOOK) / 3
+    return [round(HOOK + i * span, 2) for i in range(3)]
+
+
+def captions(post, voice_secs, outro, cta_at):
+    """[[start, end, phrase]] for the clean formats: the voice script (without the call to action, which is the end
+    card) cut into short phrases (max 6 words), timed by their share of the spoken characters. Phrases spoken during
+    the 2 s hook are skipped (the hook shows them big). Silent reel: the story lines, spread evenly."""
+    marked = " ".join(str(post.get("voice") or "").split())
+    text = " ".join(marked.replace("|", " ").split())
+    if voice_secs and text:
+        full = (text + " " + outro) if outro else text
+        sents = [s for s in re.split(r"(?<=[।!?,])\s+", text) if s.strip()]
+        glue = {"के", "की", "का", "में", "से", "को", "पर", "और", "ने", "तक", "लिए", "एक", "है", "हैं", "भी", "ही", "या"}
+
+        def cut(w):   # a whole sentence if it is short; else halves near the middle, not after a joining word
+            if len(w) <= 8:
+                return [" ".join(w)]
+            mid = len(w) / 2
+            best = min(range(3, len(w) - 2), key=lambda i: abs(i - mid) + (6 if w[i - 1] in glue else 0)
+                       + (2 if w[i] in glue else 0))
+            return cut(w[:best]) + cut(w[best:])
+        phrases = [ph for s in sents for ph in cut(s.split())]
+        if "|" in marked:   # Gemini's own subtitle breaks (they keep word pairs together); long pieces still cut
+            phrases = [ph for piece in marked.split("|") if piece.strip() for ph in cut(piece.split())]
+        out, pos = [], 0
+        for ph in phrases:
+            i = full.find(ph, pos)
+            i = pos if i < 0 else i
+            a, b = i / len(full) * voice_secs, (i + len(ph)) / len(full) * voice_secs
+            pos = i + len(ph)
+            if b < HOOK + 0.3:
+                continue
+            out.append([round(max(a, HOOK), 2), round(min(b + 0.15, cta_at or SECONDS), 2), ph.rstrip("।,")])
+        for j in range(len(out) - 1):           # no gaps: a phrase stays until the next one starts
+            out[j][1] = out[j + 1][0]
+        return out
+    lines = [str(x).strip() for x in (post.get("reel_lines") or post.get("points") or []) if str(x).strip()][:3]
+    if not lines:
+        return []
+    span = (SECONDS - 2.6 - HOOK) / len(lines)
+    return [[round(HOOK + i * span, 2), round(HOOK + (i + 1) * span, 2), x] for i, x in enumerate(lines)]
+
+
 VIDEO_CSS = """
 html, body { background: transparent !important; }
 #hook { background: transparent; }
 #img { filter: none !important; transform: none !important; }
 """
 # where the footage shows, per layout: (cover height, story height); the rest of the frame is #0b0b0b
-VIDEO_BOX = {"story": 720, "bignum": 720, "cards": H, "classic": 1000, "ticker": 960, "cinematic": H, "marker": 860}
+VIDEO_BOX = {"clean_three": 900, "clean_sub": H, "clean_chip": H, "clean_split": 1000, "story": 720, "bignum": 720, "cards": H, "classic": 1000, "ticker": 960, "cinematic": H, "marker": 860}
 COVER_BOX = 1160
 
 
@@ -761,7 +1014,7 @@ def _composite(frames_glob, video, style, out_args, track_args):
     return (["-stream_loop", "-1", "-i", str(video), "-framerate", str(FPS), "-i", frames_glob] + track_args[0]
             + ["-filter_complex", fc + track_args[1], "-map", "[v]"] + track_args[2] + out_args)
 
-BUILDERS = {"story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
+BUILDERS = {"clean_three": clean_three, "clean_sub": clean_sub, "clean_chip": clean_chip, "clean_split": clean_split, "story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
             "marker": marker, "compare": compare, "alert": alert, "live": live, "paper": paper,
             "split": split, "glass": glass}
 
@@ -824,6 +1077,8 @@ def _vars(item, post, photo, tall, date_text):
             "source": html.escape(item.get("source", "")), "date": html.escape(date_text),
             "hsize": 86 if n <= 35 else 78 if n <= 50 else 70, "keynum": kn, "keylabel": html.escape(kl),
             "compare": post.get("compare") or {}, "hook": (post.get("reel_hook") or "").strip(),
+            "three": post.get("three") or [], "three_title": post.get("three_title") or "",
+
 }
 
 
@@ -866,14 +1121,21 @@ def _audio(track, events, first, voice=None):
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
                 representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0,
-                credit: str = "") -> Path:
+                credit: str = "", opening: str | None = None, cta_at: float = 0.0) -> Path:
     """video = moving footage for the photo areas (frames are then drawn see-through and laid over it).
     credit = on-screen credit for real event footage (e.g. 'वीडियो: DD News'), shown where 'प्रतीकात्मक' would be.
     voice = the anchor's voice-over (.wav, starts at 0 s); the reel is then as long as the voice (min 12 s)."""
     global SECONDS
-    SECONDS = max(12.0, round(voice_secs + 0.9, 2)) if voice else 12.0
+    SECONDS = min(MAX_REEL, max(12.0, round(voice_secs + 0.9, 2))) if voice else 12.0
     from playwright.sync_api import sync_playwright
-    global LAST_STYLE
+    global LAST_STYLE, LAST_OPENING, LAST_CTA
+    variant = opening or opening_variant(item)
+    LAST_OPENING = variant
+    global LAST_FORMAT
+    fmt = pick_format(post, remember=not style) if variant == "B" else reel_format(post)
+    LAST_FORMAT = fmt if variant == "B" else ""
+    if not style and variant == "B":   # B = the clean split formats, the reel's format chosen by Gemini (checked)
+        style = "clean_three" if fmt == "three" else "clean_split"
     style = style or pick_style(item, post, moving=bool(video and credit))
     LAST_STYLE = style
     if video and style == "compare":
@@ -892,15 +1154,99 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         v["rep_text"] = "प्रतीकात्मक तस्वीर"
     if credit:   # real footage of the event: name the channel instead of 'symbolic'
         v["representative"], v["rep_text"] = True, html.escape(credit)
+    if style in CLEAN:
+        v["caps"] = captions(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
+        v["three_t"] = three_times(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
     kind = hook_kind(post)
     if style == "bignum" and hook_number(post):
         kind = "number"
-    if style in OWN_OPENING:   # their own opening: no shared hook cover, no follow/subscribe animation
+    if style in CLEAN:   # the opening follows the format; breaking news keeps its breaking bar
+        kind = "breaking" if (fmt == "plain" and kind == "breaking") else FORMAT_KIND[fmt]
+        v["hook_black"] = fmt == "number"
+        if kind == "number" and not hook_number(post):
+            kind = "question"
+    if style in OWN_OPENING and variant == "B":   # B: the big hook cover here too (no follow/subscribe taps)
+        kind = "breaking" if style == "alert" else kind
+        js = js.replace("(REEL_S - 1.2) / 10", f"(REEL_S - 1.2 - {HOOK}) / 10")   # story starts after the hook
+        css, body, js = _with_hook(v, css, body, js, kind=kind, num=hook_number(post) if kind == "number" else None,
+                                   cta_pos="low", cta=False)
+    elif style in OWN_OPENING:   # their own opening: no shared hook cover, no follow/subscribe animation
         kind = "breaking" if style == "alert" else "question"
     else:
         css, body, js = _with_hook(v, css, body, js, kind=kind, num=hook_number(post) if kind == "number" else None,
-                                   cta_pos="top" if style in ("story", "bignum") else "low")
+                                   cta_pos="top" if style in ("story", "bignum") else "low", cta=style not in CLEAN)
+    cta = end_cta(item)
+    LAST_CTA = cta["key"]
+    at = cta_at - 0.15 if voice and cta_at else SECONDS - 2.6   # the moment she starts saying it
+    if cta["key"] == "follow":
+        visual = ('<div class="ebtn"><div class="eb b1" id="eb1"><span class="emoji">👤</span> <b id="eb1t">Follow</b></div>'
+                  '<div class="eb b2" id="eb2"><span class="emoji">🔔</span> <b id="eb2t">Subscribe</b></div></div>')
+    else:
+        visual = f'<div class="eicon" id="eicon">{_emoji_spans(cta["icon"])}</div>'
+    badge_at = round(max(HOOK + 1.6, SECONDS * 0.42), 2)   # mid-reel comment badge, clear of the hook and the end card
+    css += """
+/* full branded end card: red wipe up, logo, big animated icon / buttons, the line she is saying */
+#endcta { position: absolute; inset: 0; z-index: 30; overflow: hidden; pointer-events: none; visibility: hidden; }
+#endcta .ebg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 38%, #b3121d 0, #6d0a12 45%, #0b0b0b 92%); }
+#endcta .eray { position: absolute; left: 50%; top: 38%; width: 2400px; height: 2400px; margin: -1200px 0 0 -1200px;
+  background: repeating-conic-gradient(rgba(255,255,255,.06) 0 8deg, transparent 8deg 22deg); }
+#endcta .ein { position: absolute; left: 100px; right: 140px; top: 260px; bottom: 380px; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 46px; text-align: center; }
+#endcta .elogo { position: static; transform: scale(1.7); margin-bottom: 40px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+#endcta .eicon { font-size: 230px; line-height: 1; filter: drop-shadow(0 16px 36px rgba(0,0,0,.55)); }
+#endcta .ec { color: #fff; font-size: 74px; font-weight: 800; line-height: 1.24; text-shadow: 0 6px 26px rgba(0,0,0,.6); }
+#endcta .ebar { width: 220px; height: 10px; border-radius: 5px; background: #ffd400; }
+#endcta .ebtn { display: flex; gap: 28px; }
+#endcta .eb { white-space: nowrap; min-width: 380px; text-align: center; padding: 28px 36px 18px; border-radius: 70px; font-size: 54px; font-weight: 800; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
+#endcta .b1 { background: #fff; color: #111; } #endcta .b2 { background: #ffd400; color: #111; }
+#endcta .eb.done { background: #2b2b2b; color: #e6e6e6; }
+/* mid-reel comment badge: red pill near the top blinks twice, then opens with the line */
+#cbadge { position: absolute; top: 330px; left: 90px; z-index: 25; display: flex; align-items: center; gap: 16px;
+  background: #e11d2a; color: #fff; border-radius: 60px; padding: 16px 30px 8px 22px; font-size: 46px; font-weight: 800;
+  box-shadow: 0 8px 30px rgba(0,0,0,.5), 0 0 0 0 rgba(255,255,255,.7); opacity: 0; white-space: nowrap; overflow: hidden; }
+#cbadge .cd { width: 26px; height: 26px; border-radius: 13px; background: #fff; flex: none; }
+#cbadge .ct { overflow: hidden; }"""
+    body += (f'<div id="endcta"><div class="ebg"></div><div class="eray" id="eray"></div><div class="ein">'
+             f'<div class="logo elogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>{visual}'
+             f'<div class="ebar" id="ebar"></div><div class="ec" id="ectx">{_emoji_spans(html.escape(cta["text"]))}</div>'
+             f'</div></div>'
+             f'<div id="cbadge"><div class="cd" id="cbd"></div><span class="emoji">💬</span>'
+             f'<div class="ct" id="cbt">{html.escape(COMMENT_BADGE)}</div></div>')
+    js += """
+const _endT = window.setT, EAT = %(AT)s, EKEY = '%(K)s', BAT = %(BAT)s;
+window.setT = (t0) => { _endT(t0);
+  // comment badge: blink, blink, open, hold, close
+  const cb = $('cbadge'), b = t0 - BAT;
+  if (t0 === 0 || b < 0 || b > 3.4) cb.style.opacity = 0; else {
+    const blink = b < 0.7 ? (Math.floor(b / 0.175) %% 2 === 0 ? 1 : 0.15) : 1, out = ease((b - 3.0) / 0.3);
+    cb.style.opacity = blink * (1 - out);
+    const open = ease((b - 0.75) / 0.35); $('cbt').style.maxWidth = (open * 900) + 'px';
+    cb.style.boxShadow = `0 8px 30px rgba(0,0,0,.5), 0 0 0 ${b < 0.9 ? 18 * (b / 0.9) : 0}px rgba(255,255,255,${b < 0.9 ? 0.5 * (1 - b / 0.9) : 0})`;
+    $('cbd').style.opacity = Math.floor(b * 3) %% 2 ? 0.3 : 1;
+    cb.style.transform = `translateX(${(1 - ease(b / 0.2)) * -60}px)`; }
+  // end card: red wipe from the bottom, then logo, icon/buttons and the line
+  const u = t0 - EAT, e = $('endcta');
+  if (t0 === 0 || u < 0) { e.style.visibility = 'hidden'; return; }
+  e.style.visibility = 'visible';
+  const w = ease(u / 0.35); e.style.clipPath = `inset(${(1 - w) * 100}%% 0 0 0)`;
+  $('eray').style.transform = `rotate(${u * 14}deg)`;
+  show(e.querySelector('.elogo'), (u - 0.15) / 0.3, 0, -50, 1.4);
+  e.querySelector('.elogo').style.transform += ' scale(1.7)';
+  const ln = ease((u - 0.45) / 0.35); $('ectx').style.opacity = ln; $('ectx').style.transform = `translateY(${(1 - ln) * 60}px)`;
+  $('ebar').style.transform = `scaleX(${ease((u - 0.35) / 0.4)})`;
+  const ic = $('eicon');
+  if (ic) { const pop = ease((u - 0.25) / 0.3); let tr = `scale(${(0.2 + 0.8 * pop) * (u < 0.55 ? 1 : 1)})`;
+    if (u > 0.6) { const k = u - 0.6;
+      if (EKEY === 'share') tr += ` translate(${22 * Math.sin(k * 6)}px, ${-22 * Math.sin(k * 6)}px)`;
+      if (EKEY === 'daily') tr += ` rotate(${18 * Math.sin(k * 18) * Math.max(0, 1 - (k %% 1.2) / 0.6)}deg)`;
+      if (EKEY === 'like') tr += ` scale(${1 + 0.16 * Math.max(0, Math.sin(k * 8))})`; }
+    ic.style.transform = tr; ic.style.opacity = pop; }
+  if (EKEY === 'follow') [['eb1', 'Following ✓', 1.0], ['eb2', 'Subscribed ✓', 1.6]].forEach(([id, done, tp], i) => {
+    const bb = $(id), p = ease((u - 0.25 - i * 0.12) / 0.3), press = Math.abs(u - tp) < 0.08;
+    bb.style.opacity = p; bb.style.transform = `scale(${(0.5 + 0.5 * p) * (press ? 0.9 : 1)})`;
+    bb.classList.toggle('done', u >= tp); $(id + 't').textContent = u >= tp ? done : (i ? 'Subscribe' : 'Follow'); }); };""" % {
+        "AT": round(at, 2), "K": cta["key"], "BAT": badge_at}
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
@@ -935,14 +1281,20 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
         events = sfx_events(kind)
-        if style in OWN_OPENING:   # no follow/subscribe taps in these looks
+        if style in OWN_OPENING or style in CLEAN:   # no follow/subscribe taps in these looks
             events = [e for e in events if e[1] < CTA_IN - 0.1]
         if voice:   # the anchor's first word is on frame 1: opening sounds stay under it
             events = [(n, at, round(vol * (0.4 if at < HOOK else 0.7), 2)) for n, at, vol in events]
-        if video:   # inputs: 0 footage, 1 frames, 2… music + sound effects
-            ins, fc, maps = _audio(track, events, 2, voice)
-            cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(str(tmp / "f%04d.png"), video, style, out_args,
-                                                                      [ins, ";" + fc, maps])
+        if video:   # inputs: 0 footage (looped), 1 frames, 2 the finished sound track
+            # The sound is mixed into its own file first: mixed in the same ffmpeg run as the looping footage, the
+            # audio skipped 0.1-0.8 s where the clip looped, which cut off the anchor's last words.
+            ins, fc, maps = _audio(track, events, 0, voice)
+            mix = tmp / "mix.wav"
+            subprocess.run([_ffmpeg(), "-y", "-loglevel", "error"] + ins + ["-filter_complex", fc, "-map", "[a]",
+                            "-t", str(SECONDS), str(mix)], check=True)
+            cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(
+                str(tmp / "f%04d.png"), video, style, out_args,
+                [["-i", str(mix)], "", ["-map", "2:a", "-c:a", "aac", "-b:a", "128k"]])
         else:
             ins, fc, maps = _audio(track, events, 1, voice)
             cmd = ([_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")] + ins
@@ -959,11 +1311,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
 
 
 def audio_seconds(path) -> float:
-    """Length of the audio stream of a media file (decoded, so a cut-off track shows up)."""
-    r = subprocess.run([_ffmpeg(), "-hide_banner", "-i", str(path), "-vn", "-f", "null", "-"],
-                       capture_output=True, text=True, encoding="utf-8", errors="ignore")
-    times = re.findall(r"time=(\d+):(\d+):([\d.]+)", r.stderr)
-    if not times:
-        return 0.0
-    h, m, s = times[-1]
-    return int(h) * 3600 + int(m) * 60 + float(s)
+    """Length of the audio stream of a media file, by decoding it and counting the samples (so a cut-off track shows
+    up). Counting beats reading ffmpeg's progress 'time=': for some footage reels that stops early (10.7 s of 17.2 s)."""
+    r = subprocess.run([_ffmpeg(), "-v", "error", "-i", str(path), "-vn", "-f", "s16le", "-ac", "1", "-ar", "8000", "-"],
+                       capture_output=True)
+    return round(len(r.stdout) / 2 / 8000, 2)

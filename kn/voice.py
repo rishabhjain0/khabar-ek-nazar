@@ -102,13 +102,19 @@ def heard_ok(wav: Path, script: str) -> tuple[bool, str]:
         return True, ""
 
 
-def speak(text, tone, out: Path, name: str = "") -> float:
+MAX_VOICE = 16.6        # owner 2026-12-14: reels max ~17.5 s, so the voice must end by then
+LAST_OUTRO_AT = 0.0     # second at which the last speak()'s outro (call to action) starts, roughly
+
+
+def speak(text, tone, out: Path, name: str = "", outro: str = "") -> float:
     """Write the voice to `out` (.wav, leading silence cut). Returns its length in seconds.
     Every try is checked twice: its length, and Gemini listening to it (whole script, nothing else)."""
     from .reel import _ffmpeg
-    text = " ".join(str(text).split())
-    if VOICE_OUTRO and VOICE_OUTRO.rstrip("।") not in text:   # the sign-off, added here so it never changes
-        text = text.rstrip() + " " + VOICE_OUTRO
+    global LAST_OUTRO_AT
+    text = " ".join(str(text).replace("|", " ").split())   # '|' only marks subtitle breaks
+    outro = outro or VOICE_OUTRO
+    if outro and outro.rstrip("।?") not in text:   # the sign-off / call to action, added here so it never changes
+        text = text.rstrip() + " " + outro
     words = len(text.split())
     # normal speech is ~3 words a second. Far longer = the style notes were read out; far shorter = it stopped early.
     longest, shortest = words / 2.0 + 2.5, words / 4.5
@@ -126,9 +132,23 @@ def speak(text, tone, out: Path, name: str = "") -> float:
     else:
         raw.unlink(missing_ok=True)
         raise RuntimeError(f"voice not right in 3 tries — reel goes without voice")
-    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(raw), "-af",
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                    "silenceremove=start_periods=1:start_threshold=-45dB,areverse",
+    trim = ("silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+            "silenceremove=start_periods=1:start_threshold=-45dB,areverse")
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(raw), "-af", trim,
                     "-ar", "44100", "-ac", "2", str(out)], check=True)
     raw.unlink(missing_ok=True)
-    return _seconds(out)
+    secs = _seconds(out)
+    if secs > MAX_VOICE:   # a little faster so the reel stays within ~17.5 s (at most 20 % faster)
+        speed = min(secs / MAX_VOICE, 1.2)
+        fast = out.with_name(out.stem + "_fast.wav")
+        subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(out), "-af", f"atempo={speed:.3f}",
+                        "-ar", "44100", "-ac", "2", str(fast)], check=True)
+        fast.replace(out)
+        print(f"    voice {secs:.1f}s -> {_seconds(out):.1f}s (x{speed:.2f} faster)")
+        secs = _seconds(out)
+        if secs > MAX_VOICE + 0.3:
+            out.unlink(missing_ok=True)
+            raise RuntimeError(f"voice {secs:.1f}s is longer than a reel may be — reel goes without voice")
+    # where the outro starts: by its share of the spoken characters (good to ~0.3 s)
+    LAST_OUTRO_AT = round(secs * (1 - len(outro) / max(len(text), 1)), 2) if outro else 0.0
+    return secs

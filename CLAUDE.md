@@ -24,8 +24,18 @@ PIB, MyGov, Railways etc.; leaders' own accounts only for stories about their si
 YouTube (owner 2026-12-13: YouTube stays as before, stock reels only). Queue entries record `footage`/`footage_source`.
 Test without posting: `python tools/footage_probe.py --build 2`.
 
+**Freeze override 2026-12-14 (owner insisted after the reminder): reel FORMAT A/B test.** Half the reels (by story id,
+`kn/reel.py opening_variant`, switch `OPENING_AB=0` = all A) are "B": the clean split formats — question / number /
+you (POV) / three (3 बातें) / plain — chosen per story by Gemini (`reel_format`, `reel_format_2`) and checked in
+`reel_format()`/`pick_format()` (serious news always plain; no repeat of one format in 2 of the last 3). "A" = the
+looks as before (paper look removed). All reels: the anchor's last line is a call to action with a matching red end
+card (`END_CTAS`), a mid-reel comment badge, wider side margins, max 17.5 s (shorter voice, at most 20 % faster).
+Queue entries record `opening`, `reel_format`, `end_cta`. Samples/dry run: `tools/format_samples.py`,
+`tools/format_probe.py --stories 8 --build 3 --send`. Also fixed: audio-length check misread video reels; voice cut
+at the end of video reels (audio now mixed separately).
+
 ## Review on 8 Jan 2027
-Compare: reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
+Compare: format A vs B (`opening`) and the B formats (`reel_format`), end cards (`end_cta`), reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.
 Parked ideas for the review: Follow/Subscribe tap animation in the 5 new looks (left out when they were built),
 Google Trends boost, tighter list filter, the PIB email.
