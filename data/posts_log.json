@@ -1556,6 +1556,13 @@
       "18489193081116237"
     ],
     "yt_id": "fekELjV34xk",
-    "yt_at": "2026-12-14T19:30:55.601271+05:30"
+    "yt_at": "2026-12-14T19:30:55.601271+05:30",
+    "story_at": "2026-12-14T20:31:08.816266+05:30",
+    "story_fb": "1995296628514366",
+    "story_ig": "18405254158207810"
+  },
+  "q20261214": {
+    "status": "failed",
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
 }
