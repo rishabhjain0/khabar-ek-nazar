@@ -7652,5 +7652,49 @@
     ],
     "tg_file": "BAACAgUAAxkDAAID0GshLMQ_ZJR-a-3_6QNzw1CvZ-qIAAJrIgAC8VsIVV7bwO__k4ktPQQ",
     "tg_msg": 976
+  },
+  {
+    "id": "2c22aa9ba3cd",
+    "status": "pending",
+    "created": "2026-12-15T17:39:15.776216+05:30",
+    "image": "output/2026-12-15_1739/2c22aa9ba3cd.jpg",
+    "caption": "🏛️ 2027 में यूपी में फिर बनेगी भाजपा सरकार: अमित शाह\n📍 वाराणसी, उत्तर प्रदेश\n\nकेंद्रीय गृह मंत्री अमित शाह ने वाराणसी में कहा कि 2027 के यूपी चुनाव में भाजपा की सरकार बनेगी।\nUnion Home Minister Amit Shah stated in Varanasi that BJP will form the government in UP in 2027.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmitShah #Varanasi #UPPolitics #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQeGxVU21rWTZ4ZVBOYUdtSnFLLTRsUzFKYkxfVTh5QkZ0cTZ3ZkVKZlJxSkhZZ2FmeVd2Qm1NSFpZRmIzVXhmSjRTSWdHNVFPWXhLTldGWmwwV1p0eTFUX0JEeFVZWU5nZWRrZXZmd0x2N3FnQWNQY1hibW1nSUdwM0k0NFd5S1RhZ05VY0RoekFWdk5aUGR0LVFNaUFhQzRIRERsOXhRT3VneFlJeXIybVlVNFFFdmhiSHZKZXc2UkNQdDAtbTNFR05RQ2loNFhIOHpWaGkxZFNBTnE4TnNVRTBhT3o0MXh4S0JDOERpakJLMHdNMGUyM3BEdEJ0eXVqUjk1WVpESQ?oc=5",
+    "category": "politics",
+    "headline": "2027 में यूपी में फिर बनेगी भाजपा सरकार: अमित शाह",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "बड़े नेता का आगामी चुनाव पर बड़ा राजनीतिक बयान।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-387491/",
+        "credit": "u_x477jyb5tc",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 केंद्रीय गृह मंत्री अमित शाह ने वाराणसी के बाबतपुर स्थित आशा महाविद्यालय में यह बयान दिया। क्या 2027 के चुनाव में राजनीतिक समीकरण बदलेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-15_1739/2c22aa9ba3cd.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उत्तर प्रदेश में भाजपा अंगद का पैर है! | केंद्रीय गृह मंत्री अमित शाह ने | वाराणसी में कहा कि | दो हज़ार सत्ताईस के चुनाव में | फिर भाजपा की सरकार बनेगी।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.023771,
+    "tg_file": "BAACAgUAAxkDAAID1GshLnkpG8XvhqsAAermp0NO04JlDwACbyIAAvFbCFWLKfMGPlPWXD0E",
+    "tg_msg": 980
   }
 ]
