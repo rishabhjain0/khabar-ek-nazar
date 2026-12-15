@@ -6824,7 +6824,10 @@
     "ig_commented": true,
     "own_comments": [
       "18032753261921672"
-    ]
+    ],
+    "story_at": "2026-12-15T13:32:05.508510+05:30",
+    "story_fb": "1187559020311808",
+    "story_ig": "17879702463593223"
   },
   {
     "id": "32688aa5e660",
@@ -7205,7 +7208,7 @@
   },
   {
     "id": "b480af229384",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T13:27:37.362565+05:30",
     "image": "output/2026-12-15_1327/b480af229384.jpg",
     "caption": "🏛️ ट्रेड डील पर राहुल गांधी के PM मोदी से 5 सवाल\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने भारत-अमेरिका ट्रेड डील को लेकर प्रधानमंत्री मोदी से पाँच तीखे सवाल पूछे हैं। उन्होंने सोशल मीडिया पर पोस्ट कर यह गंभीर सवाल उठाए हैं। Rahul Gandhi raised five sharp questions regarding the India-US trade deal. He asked the PM to clarify the terms of the agreement.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: Combination of File:CM Narendra Damodardas Modi.jpg (author  / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #TradeDeal #NarendraModi #TrendingIndia",
@@ -7242,6 +7245,45 @@
     ],
     "cost_usd": 0.012156,
     "tg_file": "BAACAgUAAxkDAAIDumsg8zOpMfnB3uByVWShmTuZx-b1AAKWIQAC8VsIVa0zY4Jl7wTvPQQ",
-    "tg_msg": 954
+    "tg_msg": 954,
+    "fb_post_id": "2169967070547836",
+    "posted": "2026-12-15T13:29:55.897440+05:30",
+    "ig_id": "18658121713045572",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2169967070547836_1884806735865958",
+      "18009646977007378"
+    ]
+  },
+  {
+    "id": "a35c02c1158d",
+    "status": "posted",
+    "created": "2026-12-15T13:31:15.440573+05:30",
+    "image": "output/2026-12-15_1331/a35c02c1158d.jpg",
+    "caption": "🎬 सलमान के परिवार संग कामाख्या मंदिर पहुंचीं नयनतारा\n📍 गुवाहाटी, असम\n\nसाउथ अभिनेत्री नयनतारा ने गुवाहाटी में सलमान खान के परिवार के साथ मां कामाख्या देवी के दर्शन किए।\nSouth actress Nayanthara visited Kamakhya temple in Guwahati with Salman Khan's family.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Nayanthara #KamakhyaTemple #SalmanKhan #BollywoodNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNUWFrRXA5WmFnOW93eXdfbzRSdEVMbWdpc2YtaUVpcmxUUkJmSmNrdWFIWFpQcnpXSHlXNFRLcEZpbEJfWW0tdXRpbzFHVFhjTG9OczdwYThRTnlvQ3BpTHBCVGp6Y0Vpd3pJS05WNDNoOTRnY3dDWXBwOG42X1F5STJ6TlpGTzFYMUc4cDBVLURmX0hKM1cwLWZKeU92cW1lRUZVVnNmRTc2Nmt0ZGhjQnNwZUNBUEhHTFJhVG9mVkpUOHpmNXV2QVF5REk4NzB0T0lsM3RFREh3YzNaU1NpMTdvNHA3TzcwbmFsMUhnTkNHRWp5a3VKS2x3V1l2SElMRUHSAYcCQVVfeXFMUG9xelZFSXhDdi1VVG91ZjREZUdtSURkYkVXSzRtY3RmV1FaVEZ5bUJtRllZSl9WWWJXT2J1NVYxSFktNTdsZXRqUnliS2c1Q3BlTGlpYzF5QjhjcGVhVFE5M3NUa3J4bDVMandfRDBJakdfNjFCYWtqdzdkMkVnMzFmMC1GZUo5bmI4NzR6dmlIeGZ0LUpxZ2ZWdWdMTW9wdFItMHFlNzh6cm13UFh2dk8zRjdPNEZqYUtqcjZ5YUF2STlONUU1Y0J0SDdQNEhBRkdyUl9QbUdVc1dNQ3Vici15UjdGdTM0TzZ0Y2F4cldTUmlQbzZjT3hTQTBoNVNoeUQ1aTNnNmc?oc=5",
+    "category": "entertainment",
+    "headline": "सलमान के परिवार संग कामाख्या मंदिर पहुंचीं नयनतारा",
+    "score": 16,
+    "rank": 5,
+    "rank_why": "प्रसिद्ध अभिनेत्री और सलमान खान के परिवार से जुड़ी खबर।",
+    "gemini_calls": 2,
+    "photo": "cinema_movie",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 नयनतारा अपनी आगामी फिल्म 'मॉन्स्टर' की शूटिंग के सिलसिले में असम पहुंची हैं। क्या आप कभी कामाख्या मंदिर गए हैं?",
+    "auto": true,
+    "cost_usd": 0.00411,
+    "fb_post_id": "1430398736830534_122112400719563196",
+    "posted": "2026-12-15T13:31:15.440573+05:30",
+    "format": "photo",
+    "ig_id": "18177319210460349",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112400719563196_1155921003871144",
+      "17896547898453603"
+    ]
   }
 ]
