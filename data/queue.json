@@ -3008,7 +3008,7 @@
   },
   {
     "id": "q20261211",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-11T10:02:10.758742+05:30",
     "image": "output/2026-12-11_1002/q20261211.jpg",
     "caption": "❓ आज का सवाल\n\nमहीप और राहुल, तुम लोग तो तुरंत बता दोगे यार! 🤔\n\nधोनी अपनी कप्तानी में भारत को कुल कितने वर्ल्ड कप जिताए हैं? 🏆\n\nकिसका दिमाग़ सबसे तेज़? कमेंट बॉक्स में दिखाओ ⚡\nसही जवाब कल बताएँगे।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#Cricket #क्रिकेट #TeamIndia #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
@@ -3033,7 +3033,11 @@
       "🔎 जाँच: यह जानकारी पूरी तरह सटीक है कि धोनी की कप्तानी में भारत ने 2 वर्ल्ड कप (2007 टी20 और 2011 वनडे) जीते हैं।"
     ],
     "tg_file": "AgACAgUAAxkDAAICE2sbfVtUXFqBq7qedAwtD5kEzPKTAAKbEmsbsDThVOFslr92-3EuAQADAgADeQADPQQ",
-    "tg_msg": 531
+    "tg_msg": 531,
+    "ig_id": "18200355655417872",
+    "ig_only": true,
+    "posted": "2026-12-15T20:30:53.697604+05:30",
+    "format": "photo"
   },
   {
     "id": "13a87fec7958",
@@ -7803,7 +7807,7 @@
   },
   {
     "id": "4e29c132ec16",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-15T19:31:38.471656+05:30",
     "image": "output/2026-12-15_1931/4e29c132ec16.jpg",
     "caption": "🗞️ रायपुर में सीएम दफ्तर में घुसे प्रदर्शनकारी, तोड़फोड़\n📍 रायपुर, छत्तीसगढ़\n\nरायपुर में सर्व आदिवासी समाज के प्रदर्शन के दौरान मुख्यमंत्री कार्यालय में तोड़फोड़ की गई। Protesters in Raipur damaged the CM office during tribal community demonstrations.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Raipur #ChhattisgarhNews #AdivasiSamaj #BreakingNews",
@@ -7844,6 +7848,18 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAID3mshSKK5egGHVVQdWh4wkxgoIZa7AAJdIQAC8VsQVaoX_JFfO3i2PQQ",
-    "tg_msg": 990
+    "tg_msg": 990,
+    "fb_post_id": "2274868220043743",
+    "posted": "2026-12-15T20:01:14.008811+05:30",
+    "ig_id": "18135960043827632",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2274868220043743_1706401174165259",
+      "17959339917360875"
+    ],
+    "story_at": "2026-12-15T20:31:09.378355+05:30",
+    "story_fb": "1511098117623444",
+    "story_ig": "17953909107360656"
   }
 ]
