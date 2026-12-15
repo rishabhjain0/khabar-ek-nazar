@@ -7518,5 +7518,49 @@
     "cost_usd": 0.013039,
     "tg_file": "BAACAgUAAxkDAAIDyWshF81ySVJgch2NO6gxzo8KUhknAAIOIgAC8VsIVZlsBpiCIyBWPQQ",
     "tg_msg": 969
+  },
+  {
+    "id": "5a7d3790c589",
+    "status": "approved",
+    "created": "2026-12-15T16:30:53.594772+05:30",
+    "image": "output/2026-12-15_1630/5a7d3790c589.jpg",
+    "caption": "🗞️ 500 अरब डॉलर के व्यापार के लिए भारत-अमेरिका की नई डील\n📍 मियामी, अमेरिका\n\nभारत और अमेरिका ने मियामी में 500 अरब डॉलर के व्यापार लक्ष्य के साथ अंतरिम समझौता किया है।\nIndia and US signed an interim trade deal in Miami targeting 500 billion dollars trade.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Ministry of Commerce and Industry (India) / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USIndia #TradeDeal #G20 #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wRHlvNHRZQWxBNm51b3NFTmlUbG1tUE5Zbmx2ck9rallpZXNITC1JUmxCSmgtN0JGVXRnSE43ZHN5MFQ2Yk4ybW1FTzY1eGJMMUk3X2xOdWtkN2hn0gFiQVVfeXFMUE53TUEtWWN4Q1lzVXpZN240NVVKM3E5NjdKaHZlTFNITHc1T1hnNWhPWk1qbGZ5dTdQVlc3eFlxYktmVTVndXRmRThqeVltZXRDaWdPUGdxSVBOYk5BdHpHUVE?oc=5",
+    "category": "india",
+    "headline": "500 अरब डॉलर के व्यापार के लिए भारत-अमेरिका की नई डील",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "अंतरराष्ट्रीय व्यापार और अर्थव्यवस्था से जुड़ी बड़ी खबर है।",
+    "gemini_calls": 4,
+    "photo": "commons: Nirmala Sitharaman and the United States Trade Represen",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Nirmala_Sitharaman_and_the_United_States_Trade_Representative,_Mr._Michael_Froman,_at_the_India-US_Trade_Policy_Forum_meeting,_in_New_Delhi_on_November_25,_2014.jpg",
+        "credit": "Ministry of Commerce and Industry (India) / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 विपक्ष ने सरकार से इस समझौते के विवरण सार्वजनिक करने की मांग की है। क्या इस डील से भारतीय किसानों को बड़ा फायदा मिलेगा?",
+    "format": "reel",
+    "video": "output/2026-12-15_1630/5a7d3790c589.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पाँच सौ अरब डॉलर की डील! | भारत और अमेरिका ने | मियामी में अंतरिम समझौता किया है। | इस डील से किसानों और निर्यातकों को | नए अवसर मिलने की उम्मीद है।",
+    "cost_usd": 0.013688,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 17:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDy2shHjuDWzHiZseBbA9afXfdThCTAAIWIgAC8VsIVXXu-0rsVaF6PQQ",
+    "tg_msg": 971
   }
 ]
