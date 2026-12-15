@@ -7066,5 +7066,46 @@
     "image": "",
     "placeholder": true,
     "tries": 2
+  },
+  {
+    "id": "51cf63f7c111",
+    "status": "pending",
+    "created": "2026-12-15T11:33:17.021118+05:30",
+    "image": "output/2026-12-15_1133/51cf63f7c111.jpg",
+    "caption": "🏛️ जी20 में ट्रंप बोले: 'पीएम मोदी के खिलाफ लड़ूंगा चुनाव'\n📍 मियामी, अमेरिका\n\nअमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने जी20 शिखर सम्मेलन में पीएम मोदी के खिलाफ चुनाव लड़ने की बात कही।\nUS President Donald Trump jokingly said he could run against PM Narendra Modi after his US term.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: The White House from Washington, DC / Wikimedia Commons (Public domain)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DonaldTrump #NarendraModi #G20Summit #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSkhmTno4MlZGZDJDNG1WaVBCX3UwRWhEb0JWUV9lb0QzYjFDLXBsRG91N1Q4YUFYZHBIMWVELVVOSEdZaVFBUng1VGhwV1VEdk8wZk5FTHJLX21uVWZzU1YtdGFnaVNxUTkwQ0NyaUlOVjM5aGtnUlJ6SEp2bnRCdllUNkJ3U2Ftb3E1Q3F0NVp4SGpmak11dGZtZEN4cTRSMk13a3o1Vks1Ry1MUmtnU2FxOXpTdUh1bTJOSEZZQmVKMUR3NXc?oc=5",
+    "category": "politics",
+    "headline": "जी20 में ट्रंप बोले: 'पीएम मोदी के खिलाफ लड़ूंगा चुनाव'",
+    "score": 17,
+    "rank": 7,
+    "rank_why": "बड़े नेताओं का मज़ाकिया बयान, सोशल मीडिया पर चर्चा।",
+    "gemini_calls": 4,
+    "photo": "commons: President Donald J. Trump at the G20 Summit (4607020199",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:President_Donald_J._Trump_at_the_G20_Summit_(46070201992).jpg",
+        "credit": "The White House from Washington, DC / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 डोनाल्ड ट्रंप ने यह भी स्पष्ट किया कि यह केवल एक मज़ाक था। क्या आपको ट्रंप का यह अंदाज़ पसंद आया?",
+    "format": "reel",
+    "video": "output/2026-12-15_1133/51cf63f7c111.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "like",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मोदी के खिलाफ चुनाव लड़ेंगे ट्रंप! | जी20 शिखर सम्मेलन में | डोनाल्ड ट्रंप ने मज़ाक करते हुए कहा कि | वह अपना अमेरिकी कार्यकाल पूरा होने के बाद | पीएम नरेंद्र मोदी के खिलाफ चुनाव लड़ सकते हैं।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.015572,
+    "tg_file": "BAACAgUAAxkDAAIDsGsg2I9QpKeLWAG9dmBM-dBed96HAAI1IQAC8VsIVUtHkEXzR-C2PQQ",
+    "tg_msg": 944
   }
 ]
