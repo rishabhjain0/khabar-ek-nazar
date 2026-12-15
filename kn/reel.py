@@ -927,6 +927,11 @@ def reel_format(post, key="reel_format"):
         return "plain"
     if f == "question" and "?" not in str(post.get("reel_hook") or "") + voice.split("|")[0]:
         return "plain"   # a question format needs an actual question
+    if facts.get("politics") and f in ("question", "you"):
+        return "plain"   # political stories: no leading questions, no 'this is for you'
+    opening = str(post.get("reel_hook") or "") + " " + voice.split("|")[0]
+    if f == "you" and not re.search(r"आप|वालों|वाले हैं|\?", opening):
+        return "plain"   # 'you' must actually talk to the viewer
     if f == "three" and not (len([x for x in (post.get("three") or []) if str(x).strip()]) == 3
                              and all(any(w in voice for w in ws) for ws in (("पहली", "पहला", "पहले"), ("दूसरी", "दूसरा", "दूसरे"),
                                                                              ("तीसरी", "तीसरा", "तीसरे")))):

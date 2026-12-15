@@ -123,6 +123,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
    एक आसान सवाल। कोई लिंक, हैशटैग या "Follow करें" नहीं। नई बात न हो तो सिर्फ़ एक सवाल।
 10. reel_hook, hook_type, hook_number — reel का पहला सेकंड, जो स्क्रॉल करते आदमी को रोक दे।
+   सबसे पहले नीचे #16 वाला reel_format तय करो (JSON में वह reel_hook से पहले है); फिर reel_hook, hook_type, three
+   और voice उसी ढंग से लिखो — question चुना है तो reel_hook सवाल ही हो ("?"), you चुना है तो दर्शक से बात, वगैरह।
    reel_hook: ज़्यादा से ज़्यादा 5 शब्द, 26 अक्षर से कम, एक नज़र में पढ़ने लायक। headline दोहराओ मत।
    पूरी तरह सच हो (तथ्यों से), झूठा डर/लालच नहीं। ज़्यादा से ज़्यादा 1 emoji।
    hook_type — इनमें से वो एक जो इस ख़बर पर सबसे ज़्यादा जमे:
@@ -170,7 +172,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    कोई नई संख्या, रिकॉर्ड या दावा मत जोड़ो जो ऊपर के तथ्यों में नहीं है (जैसे 'शतकीय साझेदारी' तभी जब तथ्यों में हो)।
    voice_tone — ENGLISH में 4-8 शब्द: इस ख़बर पर एंकर का भाव, जैसे "excited and energetic", "serious, concerned and calm",
    "urgent breaking news", "warm and positive". जीत/रिकॉर्ड/पैसे का मौका/बड़ा फ़ैसला → excited and energetic;
-   मौत/हादसा/बीमारी/अपराध → serious, concerned and calm (serious सिर्फ़ इन्हीं में — परीक्षा/नौकरी/योजना नहीं); राजनीति → confident but neutral; बाक़ी → confident and lively।
+   मौत/हादसा/बीमारी/अपराध → serious, concerned and calm (serious सिर्फ़ इन्हीं में — परीक्षा/नौकरी/योजना/मौसम-अलर्ट नहीं; मौसम → caring and alert); राजनीति → confident but neutral; बाक़ी → confident and lively।
 16. reel_format — इस ख़बर की reel किस ढंग से कही जाए। सोच-समझकर चुनो, हर ख़बर पर हर ढंग नहीं जमता:
    "number"   ख़बर की ताक़त एक बड़ी, साफ़ संख्या है (₹ रक़म, पदों/लोगों की गिनती, रिकॉर्ड, दाम) → hook_type "number",
               voice का पहला वाक्य वही संख्या ("छह हज़ार छह सौ बारह!")। मौतों/घायलों की गिनती पर कभी नहीं।
@@ -183,7 +185,11 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    "question" ऐसी ख़बर जिस पर लोगों की राय/जिज्ञासा हो (पैसा, ग्राहक, खेल, टेक, अनोखी बात) → hook_type "question",
               reel_hook भी सवाल हो ('?' के साथ, जैसे "IPL छोड़कर PSL क्यों गए मार्श?"), voice का पहला वाक्य दर्शक से
               वही सवाल, फिर ख़बर उसका जवाब। मौत, हादसे, बीमारी, अपराध पर कभी नहीं।
-   "plain"    गंभीर ख़बर (मौत, हादसा, आपदा, बीमारी, अपराध) या जब ऊपर का कोई ढंग साफ़ न जमे → सीधी, शांत बात।
+   "plain"    सिर्फ़ गंभीर ख़बर (मौत, हादसा, आपदा, बीमारी, अपराध, सांप्रदायिक तनाव) और राजनीतिक आरोप-बयान → सीधी, शांत बात।
+              बाक़ी हर ख़बर के लिए ऊपर के चार में से कोई एक चुनो — "plain" आसान रास्ता नहीं है:
+              मौसम-अलर्ट/कोहरा/ठंड, दाम, नौकरी, परीक्षा, नियम → "you" ("दिल्ली-NCR में रहते हैं? ये अलर्ट आपके लिए");
+              वायरल पल, सेलिब्रिटी, फ़िल्म, खेल, टेक → "question" ("मोदी-मेलोनी की सेल्फी पर इतना शोर क्यों?");
+              बड़ी संख्या वाली ख़बर → "number"; कई बातों वाली समझाने लायक ख़बर → "three"।
    "three" न हो तो three [] और three_title ""।
    "number" सिर्फ़ तब जब संख्या ही पूरी ख़बर हो — हर संख्या वाली ख़बर number नहीं है। फ़ोन/कार लॉन्च → "three" या "question";
    सोना-चांदी/पेट्रोल के दाम → "you" ("सोना ख़रीदने वाले हैं?"); खेल-डील/चौंकाने वाली बात → "question"।
@@ -194,7 +200,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": []}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
