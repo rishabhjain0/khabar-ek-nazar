@@ -6677,5 +6677,39 @@
     "cost_usd": 0.0354,
     "tg_file": "BAACAgUAAxkDAAIDmGsgI6mBP341gd8CRvO4UKIIcx-eAAIILgAC8VsAAVXg5zD3RRF7Kj0E",
     "tg_msg": 920
+  },
+  {
+    "id": "f49e4d6da522",
+    "status": "pending",
+    "created": "2026-12-15T08:30:50.273408+05:30",
+    "image": "output/2026-12-15_0830/f49e4d6da522.jpg",
+    "caption": "🎬 पब्लिक सर्वेंट कहे जाने पर भड़कीं सांसद कंगना रनौत\n📍 नई दिल्ली, भारत\n\nकंगना रनौत ने सोशल मीडिया पर पब्लिक सर्वेंट कहे जाने पर अपनी प्रतिक्रिया दी है। MP Kangana Ranaut reacted to being called a public servant on social media.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KanganaRanaut #BJP #Politicians #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOc0ZhSU93dU9nbVhIQWF0T2RMT0E1ckNsQ2lLdGd5VkZYZFJHWUgxR01GcllJV0pKalhBclJmYmFlZ2VGcUlUYXJzdkJZYVlkOHl5ZzJpQmdBLUUzckpxNHgxZGU5U3JIYmNTN2ZtbC1pV0VUdFYxaWJtNzNKeHBud2ltTmZZcnYzMUpGTWEwbjhlRzVsY29YOVQ4ZENmcHJSTkJsa1FkS1RVREVCX0FEQUZaRW9yVDYtWHJyVGYybVZDN1BuRlNwOXoxbUpZRmxBVmd5LXJhOXY1SEZKa3JTdlVBLUhlU3I1QVZWRE9QYUVfcGPSAfgBQVVfeXFMTXBoTXBlTlF1cG9XeXVZY2xFMkR2MmxqZUh1RkNhWFB4VWhBMWlUR0pHN245VnRGNjRCV2YwTXA5MUpVeUNsMS1xQXg1WjNLUmk4TFBJSy02TWxaU1FsNzRtTlRrWVp3Z2FhbjYtNXJvVXVQc184SkpWYklJZmFWemNhdWRLQm9nRmVPNHZ5Ym1OMERGeTQxQ3JIa1FNVkFLYmxWMnNWN2l4bjkwdDZ2QW1ON0tVWFgtNVM4bUloRk8xbjNwREZ4WUdtb2I5ODBYY2hzeGRJOWdvSEdGaDlKdThBOVl6RWlYcXA5eUcxMWFUV2VFLWtEVGw?oc=5",
+    "category": "entertainment",
+    "headline": "पब्लिक सर्वेंट कहे जाने पर भड़कीं सांसद कंगना रनौत",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "सेलिब्रिटी राजनेता का तीखा बयान, चर्चा में रहेगा।",
+    "gemini_calls": 3,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 सोशल मीडिया यूजर की टिप्पणी पर यह प्रतिक्रिया सामने आई है। क्या नेताओं और जनता के बीच की भाषा को लेकर ऐसी बहस सही है?",
+    "format": "reel",
+    "video": "output/2026-12-15_0830/f49e4d6da522.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मैं किसी की नौकर नहीं! | सोशल मीडिया यूजर की टिप्पणी पर | भड़कीं सांसद कंगना रनौत। | उन्होंने कहा कि उनके घर में | कोई किसी का नौकर नहीं है | और उनके पास अन्य करियर है।",
+    "cost_usd": 0.010272,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDnGsgrZy1-NEH93p8GyFrATLb0h6LAAKgIAAC8VsIVQVfxySYA89IPQQ",
+    "tg_msg": 924
   }
 ]
