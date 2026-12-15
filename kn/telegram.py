@@ -161,6 +161,7 @@ def sync_approvals(q) -> set:
             if d and e["status"] in ("pending", "approved", "rejected", "failed", "expired"):
                 e["status"] = d["decision"]
                 e["_pri"] = d.get("pri") or 0   # ⏫ "post first" tap time (latest first)
+                e["_fb_force"] = bool(d.get("fb"))   # "📘 Facebook + Instagram" past the daily limit
         return {k for k, d in data["decisions"].items() if d.get("now") and d["decision"] == "approved"}
     if not enabled():
         return set()

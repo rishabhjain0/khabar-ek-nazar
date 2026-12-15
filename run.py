@@ -881,7 +881,7 @@ def _post_slot(a):
             print("Nothing to post.")
         return
     for i, entry in enumerate(todo):   # several 🚀 at once: Facebook only while it has room
-        _publish(entry, now, a.dry_run, fb=fb and done_today + i < DAILY_POST_LIMIT)
+        _publish(entry, now, a.dry_run, fb=(fb and done_today + i < DAILY_POST_LIMIT) or bool(entry.get("_fb_force")))
 
 
 AUTO_SKIP = {"politics"}   # never posted without your ✅

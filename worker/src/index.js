@@ -514,7 +514,8 @@ async function onCallback(env, cb) {
     await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "ठीक है, पोस्ट नहीं होगी" });
     return tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
   }
-  const confirmed = parts[0] === "c";   // "हाँ, फिर भी पोस्ट करो" on the second confirmation = 🚀 post now
+  const confirmed = parts[0] === "c" || parts[0] === "cf";   // second confirmation = 🚀 post now
+  const fbForce = parts[0] === "cf";                            // ...and on Facebook too, past the daily limit
   let msg = cb.message;                 // the message whose buttons are updated afterwards
   if (confirmed) {
     await tg(env, "deleteMessage", { chat_id: cb.message.chat.id, message_id: cb.message.message_id });
@@ -553,9 +554,11 @@ async function onCallback(env, cb) {
       await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: `⚠️ आज ${done} पोस्ट हो चुकी हैं — दोबारा पुष्टि करें` });
       return tg(env, "sendMessage", {
         chat_id: msg.chat.id, reply_to_message_id: msg.message_id,
-        text: `⚠️ आज Facebook पर ${done} पोस्ट हो चुकी हैं (रोज़ की सीमा ${DAILY_POST_LIMIT})।\nयह ख़बर अब सिर्फ़ Instagram पर जाएगी (Facebook पर नहीं)। अभी Instagram पर पोस्ट करें?`,
-        reply_markup: { inline_keyboard: [[{ text: "📸 हाँ, Instagram पर पोस्ट करो", callback_data: `c:${fromList ? "q" : "m"}:${id}` },
-          { text: "❌ नहीं", callback_data: `n:${id}` }]] },
+        text: `⚠️ आज Facebook पर ${done} पोस्ट हो चुकी हैं (रोज़ की सीमा ${DAILY_POST_LIMIT})।\nअभी कहाँ पोस्ट करें?`,
+        // owner 2026-12-15: past the limit, Facebook can still be chosen on purpose
+        reply_markup: { inline_keyboard: [[{ text: "📸 सिर्फ़ Instagram", callback_data: `c:${fromList ? "q" : "m"}:${id}` },
+          { text: "📘 Facebook + Instagram", callback_data: `cf:${fromList ? "q" : "m"}:${id}` }],
+          [{ text: "❌ नहीं", callback_data: `n:${id}` }]] },
       });
     }
   }
@@ -563,7 +566,7 @@ async function onCallback(env, cb) {
   const now = decision === "approved" && (action === "p" || (action === "a" && (isTip(id) || retry)));
   // ⏫ puts it first in line (the latest ⏫ wins); an earlier ⏫ is kept when re-approving
   const pri = decision === "approved" ? (action === "u" ? Date.now() : old.pri || 0) : 0;
-  const meta = { decision, at: Date.now(), now, pri };
+  const meta = { decision, at: Date.now(), now, pri, ...(fbForce && decision === "approved" ? { fb: true } : {}) };
   await env.KV.put(`decision:${id}`, JSON.stringify(meta), { expirationTtl: DAY * 14, metadata: meta });
   let note = action === "u" ? "⏫ अगले slot में सबसे पहले जाएगी" : LABEL[decision];
   if (now) {
