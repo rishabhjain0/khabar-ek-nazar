@@ -7057,19 +7057,8 @@
     "tg_msg": 941
   },
   {
-    "id": "q20261215",
-    "status": "rejected",
-    "created": "2026-12-15T10:30:55.970097+05:30",
-    "category": "quiz",
-    "headline": "❓ (सवाल नहीं बन पाया)",
-    "caption": "",
-    "image": "",
-    "placeholder": true,
-    "tries": 2
-  },
-  {
     "id": "51cf63f7c111",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-15T11:33:17.021118+05:30",
     "image": "output/2026-12-15_1133/51cf63f7c111.jpg",
     "caption": "🏛️ जी20 में ट्रंप बोले: 'पीएम मोदी के खिलाफ लड़ूंगा चुनाव'\n📍 मियामी, अमेरिका\n\nअमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने जी20 शिखर सम्मेलन में पीएम मोदी के खिलाफ चुनाव लड़ने की बात कही।\nUS President Donald Trump jokingly said he could run against PM Narendra Modi after his US term.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: The White House from Washington, DC / Wikimedia Commons (Public domain)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DonaldTrump #NarendraModi #G20Summit #BreakingNews",
@@ -7106,11 +7095,12 @@
     ],
     "cost_usd": 0.015572,
     "tg_file": "BAACAgUAAxkDAAIDsGsg2I9QpKeLWAG9dmBM-dBed96HAAI1IQAC8VsIVUtHkEXzR-C2PQQ",
-    "tg_msg": 944
+    "tg_msg": 944,
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "id": "ca37ee06dee1",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-15T12:00:52.479137+05:30",
     "image": "output/2026-12-15_1200/ca37ee06dee1.jpg",
     "caption": "🎬 महेश बाबू बोले- राजामौली की वाराणसी RRR से 5-6 गुना बड़ी\n\nअभिनेता महेश बाबू ने एस.एस. राजामौली की फिल्म वाराणसी को आरआरआर से बड़ा बताया है।\nActor Mahesh Babu calls SS Rajamouli's Varanasi bigger than RRR in an interview.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MaheshBabu #SSRajamouli #VaranasiMovie #TrendingIndia",
@@ -7126,6 +7116,91 @@
     "warnings": [],
     "first_comment": "📌 महेश बाबू ने एक इंटरव्यू में बताया कि इस फिल्म में रोमांच के साथ एक गहरा भावनात्मक पहलू भी होगा। क्या आप इस फिल्म का इंतज़ार कर रहे हैं?",
     "auto": true,
-    "cost_usd": 0.003816
+    "cost_usd": 0.003816,
+    "fb_post_id": "1430398736830534_122112382989563196",
+    "posted": "2026-12-15T12:00:52.479137+05:30",
+    "format": "photo",
+    "ig_id": "17868269748692240",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112382989563196_30301566079441048",
+      "18441618634199053"
+    ],
+    "story_at": "2026-12-15T12:01:29.628849+05:30",
+    "story_fb": "2279790436309746",
+    "story_ig": "17986544181149424"
+  },
+  {
+    "id": "1b1ad302b226",
+    "status": "pending",
+    "created": "2026-12-15T12:21:05.598532+05:30",
+    "image": "output/2026-12-15_1221/1b1ad302b226.jpg",
+    "caption": "📋 कमल योजना: पात्र महिलाओं को ₹20,000 की मदद!\n📍 उत्तर प्रदेश\n\nउत्तर प्रदेश की महिलाओं के लिए कमल योजना के तहत ₹20,000 की वित्तीय मदद और ब्याज-मुक्त लोन की शुरुआत। Uttar Pradesh women to get financial aid and interest-free loans under Kamal Yojana.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KamalYojana #UttarPradesh #Womenselfare #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQUdJN3FPUXhWcHR2M2hnX1Z4aUFQNVFsQXNNYXVRRk5VT3JOOExYdDJzQzhXRmpFU2kySFZab0JTNFR6dXZ4anJPMnRReFVJN0dfaGl5aGE2elVYVldGbnhJNjVrMjZJQ1ZmRC1DWFZlX1hEYTJ6R0RwUmRMcExNYV9IRFN1aXZSd25nSWZyX0tybkNTODhrNS00ek1KcTBGanlVSnZtaGNyQWpiUTRUMXhzWmxOYXlDUXQxQUI5dVhpcm5ub0h6bnNBbVJOM0NyNEVTd3pSUQ?oc=5",
+    "category": "yojana",
+    "headline": "कमल योजना: पात्र महिलाओं को ₹20,000 की मदद!",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "महिलाओं के लिए वित्तीय सहायता से जुड़ी बड़ी सरकारी योजना",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + government_documents",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-27095/",
+        "credit": "chuduyen215",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 उत्तर प्रदेश की लगभग 3 करोड़ महिलाओं को इस योजना का लाभ देने का लक्ष्य रखा गया है। क्या आपने इस योजना के लिए आवेदन कर लिया है?",
+    "format": "reel",
+    "video": "output/2026-12-15_1221/1b1ad302b226.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "number",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बीस हज़ार रुपये की मदद! | उत्तर प्रदेश में | कमल योजना शुरू हुई है। | पच्चीस दिसंबर को | पहली किस्त आएगी खाते में।",
+    "cost_usd": 0.0241,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDtmsg5Ad0-9Ift_6WIx0DPwf1KmB7AAJjIQAC8VsIVUXBa9z-UW0kPQQ",
+    "tg_msg": 950
+  },
+  {
+    "id": "q20261215",
+    "status": "pending",
+    "created": "2026-12-15T12:21:05.598532+05:30",
+    "image": "output/2026-12-15_1221/q20261215.jpg",
+    "caption": "❓ आज का सवाल\n\nचलो भई, स्कूल वाला हिसाब फिर से लगाओ 🧮\n\n10 ÷ 2 + 3 × 4 = ?\n\nदोस्तों से पहले कमेंट बॉक्स में जवाब देकर दिखाओ 💪\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: नाइट्रोजन\nहवाई जहाज के टायरों में नाइट्रोजन भरी जाती है ताकि तापमान बदलने पर भी टायर सुरक्षित रहें।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#MathsPuzzle #BODMAS #दिमागलगाओ #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ 10 ÷ 2 + 3 × 4 = ?",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.041396,
+    "quiz": {
+      "question": "10 ÷ 2 + 3 × 4 = ?",
+      "options": [],
+      "answer": "17",
+      "explain": "पहले भाग (10÷2=5) और गुणा (3×4=12) हुआ, फिर दोनों जुड़ गए।",
+      "kind": "ganit"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: 17",
+      "🔎 जाँच: यह BODMAS नियम पर आधारित स्पष्ट और सही सवाल है, जिसका एकमात्र सही जवाब 17 है और दी गई जानकारी पूरी तरह सटीक है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAIDuGsg5ERk3NlcLfOiZlc9rFnKY93SAAJwE2sb8VsIVUm0vjRkVp9WAQADAgADeQADPQQ",
+    "tg_msg": 952
   }
 ]
