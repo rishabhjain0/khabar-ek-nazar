@@ -6905,7 +6905,7 @@
   },
   {
     "id": "f8278fbaa993",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T09:42:25.240320+05:30",
     "image": "output/2026-12-15_0942/f8278fbaa993.jpg",
     "caption": "🗞️ दिल्ली-NCR में अगले 5 दिन घना कोहरा, 5°C तक गिरेगा तापमान\n📍 दिल्ली\n\nदिल्ली-NCR और उत्तर-पश्चिम भारत में अगले 5 दिन घने कोहरे का अलर्ट और तापमान में गिरावट।\nDense fog alert in Delhi-NCR and northwest India for next 5 days with temperature drop.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiWeather #DenseFog #ColdWave #BreakingNews",
@@ -6940,6 +6940,57 @@
     "voice_text": "पाँच दिन घना कोहरा! | दिल्ली-एनसीआर में | तापमान गिरेगा | पाँच से सात डिग्री सेल्सियस तक। | मौसम विभाग ने | जारी किया अलर्ट।",
     "cost_usd": 0.018531,
     "tg_file": "BAACAgUAAxkDAAIDp2sgvphZjlkRuAZmzI6u7M392hl4AAK8IAAC8VsIVS6WDopExbQBPQQ",
-    "tg_msg": 935
+    "tg_msg": 935,
+    "fb_post_id": "41321213197469907",
+    "posted": "2026-12-15T09:47:16.832966+05:30",
+    "ig_id": "17994801978106608",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "41321213197469907_2618822331951229",
+      "18117803338874630"
+    ]
+  },
+  {
+    "id": "1fe49067056c",
+    "status": "pending",
+    "created": "2026-12-15T09:48:28.314788+05:30",
+    "image": "output/2026-12-15_0948/1fe49067056c.jpg",
+    "caption": "🏛️ कानपुर-बुंदेलखंड की 52 सीटों पर शाह का ब्लू-प्रिंट\n📍 कानपुर, उत्तर प्रदेश\n\nअमित शाह ने कानपुर-बुंदेलखंड की 52 सीटों के लिए 2027 चुनाव का ब्लू-प्रिंट तैयार किया।\nAmit Shah prepares blueprint for 52 seats in Kanpur-Bundelkhand for 2027 elections.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmitShah #YogiAdityanath #UttarPradesh #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUnVpNEV1bEkteDNjb25hUXZveGxwZ29xajQ2WGRhOEh1ZVZ5SjdNSTFGeGpjYlV1eUlHTjdNN1RIUzkzYTFSbTdoWW9ZbEFuZnBTcWlxZlBhUlBvVHNLYmh1ZFY3MkdfUmxSWnJIVFNpbU5wZEEzOTFianpCLVFhb3pGa2l5S2xxa3k5Q2c5YU5WYUFUSW80YmdLTzZIa2xqVVFvcUdLNFFKVHAydUw3RjF3QVcwNms5MF9DOU1LcFdVQVJ5MUh4XzdiSkdFYnFpNVRr0gHYAUFVX3lxTE0waFhNQmpHWDJ1TDdTSll3c3UzMXBtY1ozb2V4cmVBRGpwQkJWcjNxYjIzOG0yX2xLNDlzZ002VThNTzdUMWxnZi1FamJxbXVBVlZkYnpwX1dRTjlMcUk5MlNITElsSzBsemh5U2s5eHZ6ZVMwdVN5SjRYeWgteXZkNkIzaS1rUUc0SGJiSHRSRW1PNDF1dXJORFc3QkpIZV9tQnVsSnBUN2JiZjU3SHlpSjJDQ1ZSQ2hZaWJqLUdJMHczWnpTa0Z3REJ6V1ItQXVnd1l3QURHbw?oc=5",
+    "category": "politics",
+    "headline": "कानपुर-बुंदेलखंड की 52 सीटों पर शाह का ब्लू-प्रिंट",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "उत्तर प्रदेश चुनाव से जुड़ी बड़ी राजनीतिक रणनीति।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1191/",
+        "credit": "Vimeo-Free-Videos",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 बैठक में कमजोर बूथों पर कम से कम 100 वोट बढ़ाने का लक्ष्य रखा गया है। क्या आपको लगता है कि बूथ स्तर की ये रणनीति चुनाव में बड़ा असर डालेगी?",
+    "format": "reel",
+    "video": "output/2026-12-15_0948/1fe49067056c.mp4",
+    "reel_style": "live",
+    "opening": "A",
+    "end_cta": "share",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बावन सीटों का ब्लू-प्रिंट तैयार! | कानपुर में हुई बैठक में | अमित शाह और मुख्यमंत्री योगी आदित्यनाथ | की मौजूदगी रही। | कमजोर बूथों पर सौ वोट | बढ़ाने का लक्ष्य रखा गया है।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.014067,
+    "tg_file": "BAACAgUAAxkDAAIDqGsgv949kkLn8i2Po2ex2M-VXqcRAALPIAAC8VsIVUTQ475YLGl2PQQ",
+    "tg_msg": 936
   }
 ]
