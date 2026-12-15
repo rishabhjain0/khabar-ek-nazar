@@ -7417,7 +7417,12 @@
     "ig_commented": true,
     "own_comments": [
       "18115939439261584"
-    ]
+    ],
+    "yt_id": "iLLqxYm7j7A",
+    "yt_at": "2026-12-15T17:01:39.755236+05:30",
+    "story_at": "2026-12-15T17:01:44.593079+05:30",
+    "story_fb": "",
+    "story_ig": "18144146941634245"
   },
   {
     "id": "68e91584b879",
@@ -7521,7 +7526,7 @@
   },
   {
     "id": "5a7d3790c589",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-15T16:30:53.594772+05:30",
     "image": "output/2026-12-15_1630/5a7d3790c589.jpg",
     "caption": "🗞️ 500 अरब डॉलर के व्यापार के लिए भारत-अमेरिका की नई डील\n📍 मियामी, अमेरिका\n\nभारत और अमेरिका ने मियामी में 500 अरब डॉलर के व्यापार लक्ष्य के साथ अंतरिम समझौता किया है।\nIndia and US signed an interim trade deal in Miami targeting 500 billion dollars trade.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Ministry of Commerce and Industry (India) / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USIndia #TradeDeal #G20 #BreakingNews",
@@ -7561,6 +7566,91 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIDy2shHjuDWzHiZseBbA9afXfdThCTAAIWIgAC8VsIVXXu-0rsVaF6PQQ",
-    "tg_msg": 971
+    "tg_msg": 971,
+    "ig_id": "17989622409085935",
+    "ig_only": true,
+    "posted": "2026-12-15T17:00:54.336288+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18150033220597838"
+    ]
+  },
+  {
+    "id": "8a4522b195ed",
+    "status": "approved",
+    "created": "2026-12-15T17:30:51.548841+05:30",
+    "image": "output/2026-12-15_1730/8a4522b195ed.jpg",
+    "caption": "💰 स्पाइसजेट की उड़ानें 31 दिसंबर तक रद्द, संकट गहराया\n📍 भारत\n\nगंभीर आर्थिक संकट के चलते स्पाइसजेट ने 31 दिसंबर तक उड़ानें रद्द की हैं।\nSpiceJet flight cancellations extended to December 31 amid severe financial crisis.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SpiceJet #AviationNews #BusinessNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWWNfaEtsRktJb0drQXh0VzNQZ2R0b1E3Sml4bk5pOG90b1ZaaW15ZjVFbzJnMVVFQ2MzNXE3S3hrUXExdTZzczB1WGQ3TFdjRWFWaUNfa0QwWDNVcWNtRmdKaUdsbVdpRGE5NUh5TXlJZUJRQnRJLWVhU2UyVUw4eHdZd2JjVi1kT1QxZ1NMVEw2SjdzTFdGRlpkeUp0Rm9HYkJ5Z1ptMXlCYXA1UW1RMi1fSXlvSVdtcTV5ZWs1U3dHbV9s?oc=5",
+    "category": "business",
+    "headline": "स्पाइसजेट की उड़ानें 31 दिसंबर तक रद्द, संकट गहराया",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "यात्रियों और कर्मचारियों पर सीधा असर डालने वाली बड़ी खबर।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + flight_airport",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3586/",
+        "credit": "Life-Of-Vids",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 SAT ने स्पाइसजेट की ट्रेडिंग बैन हटाने की याचिका खारिज कर दी है। क्या इससे यात्रियों की मुश्किलें और बढ़ेंगी?",
+    "format": "reel",
+    "video": "output/2026-12-15_1730/8a4522b195ed.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "स्पाइसजेट संकट की तीन बातें | जो जाननी ज़रूरी हैं! | पहली, उड़ानें इकतीस दिसंबर तक रद्द, | दूसरी, छह महीने से वेतन नहीं, | और तीसरी, शेयरों की ट्रेडिंग सस्पेंड।",
+    "cost_usd": 0.013885,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 18:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDz2shLILW__N37Vc1quc-uJp4e3mwAAJqIgAC8VsIVaqsIbqfNkJJPQQ",
+    "tg_msg": 975
+  },
+  {
+    "id": "b7a31e29afd9",
+    "status": "pending",
+    "created": "2026-12-15T17:30:51.548841+05:30",
+    "image": "output/2026-12-15_1730/b7a31e29afd9.jpg",
+    "caption": "🗞️ छत्तीसगढ़ विधानसभा के अंदर हंगामा, प्रदर्शनकारी घुसे\n📍 रायपुर, छत्तीसगढ़\n\nछत्तीसगढ़ के रायपुर में सर्व आदिवासी समाज के प्रदर्शन के दौरान 32 प्रतिशत आरक्षण को लेकर बवाल।\nProtests in Raipur, Chhattisgarh over 32 percent reservation during Adivasi society demonstration.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chhattishgarh #Raipur #AdivasiSamaj #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPM2NJcG1OSjNSbDBNaDJ3ZWxfT2hSUkdLRkxKTkowX29oOTRlaXR3ZXBTMWNEMVNFSGdFSWlwX2h1RnA1N3ZURHhPV1otdVFrS3lNcEJZZHRPV1RyVVRoSDM1anVwYWk5UTJQQWlVcUQ4UmFlLWVqOFhGRHVMY3plOTdTWXpVM3FQZk8tUVBQZXZaZ2JTb2ZnejlCUnVIMFFvZExJeEpJWVlZMHdQLXBoRXpFWUZia0U3T09vek9wUTk1dw?oc=5",
+    "category": "india",
+    "headline": "छत्तीसगढ़ विधानसभा के अंदर हंगामा, प्रदर्शनकारी घुसे",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "विधानसभा के अंदर घुसने की बड़ी और सनसनीखेज घटना।",
+    "gemini_calls": 4,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 मुख्यमंत्री विष्णु देव साय ने आदिवासी समाज की मांगों के परीक्षण और समाधान के लिए एक कमेटी का गठन किया है। क्या इस कमेटी से विवाद सुलझ पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-15_1730/b7a31e29afd9.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "cost_usd": 0.019684,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAID0GshLMQ_ZJR-a-3_6QNzw1CvZ-qIAAJrIgAC8VsIVV7bwO__k4ktPQQ",
+    "tg_msg": 976
   }
 ]
