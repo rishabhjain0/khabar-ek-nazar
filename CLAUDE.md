@@ -13,7 +13,7 @@ Until 2027-01-08:
   (`python tools/analyze.py`), and the hashtag experiment ending on its own on 2026-12-16.
 - YouTube is working: don't touch it.
 
-Current rules being measured: YouTube max 5 Shorts/day · Facebook max 8 posts/day (10:00–20:30) · Instagram as many
+Current rules being measured: YouTube max 5 Shorts/day · Facebook max 10 posts/day (06:30–20:30; owner 2026-12-15: 06:30 and 07:30 are auto slots — best of 3 safe stories as a reel, posted at once, silent note) · Instagram as many
 as there are (Instagram-only slots + everything past Facebook's 8) · Stories at every slot (max 12/day) · 6 reel looks
 in a no-repeat rotation (+ 'alert' for breaking news).
 

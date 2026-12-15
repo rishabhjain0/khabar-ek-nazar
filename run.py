@@ -894,6 +894,7 @@ AUTO_SKIP = {"politics"}   # never posted without your ✅
 
 
 AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)
+EARLY_AUTO_SLOTS = ("06:30", "07:30")   # owner 2026-12-15: you are asleep — best reel, posted at once, silent note
 
 
 def _auto_due(now, dry_run=False):
@@ -937,6 +938,10 @@ def _autofill(now, dry_run=False):
             and v.get("status") == "posted"]
     want_reel = fmts.count("reel") < fmts.count("photo")
     folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+    early = now.strftime("%H:%M") in EARLY_AUTO_SLOTS
+    if early:   # owner 2026-12-15: early-morning slots post a reel, the best of up to 3 safe stories, no waiting
+        want_reel = True
+    picked = []   # (item, post) — normal slots stop at the first safe story; early slots compare up to 3
     for item in cands[:3]:
         usage.start_item()
         try:
@@ -948,13 +953,38 @@ def _autofill(now, dry_run=False):
             print(f"  auto: skipped (not safe to post without you): {item['title'][:60]}")
             usage.count("skipped", usd=usage.item_cost())
             continue
+        post["_cost"] = usage.item_cost()
+        picked.append((item, post))
+        if not early:
+            break
+    if early and len(picked) > 1:
+        picked.sort(key=lambda ip: int(str(ip[1].get("rank") or 5)) if str(ip[1].get("rank") or 5).isdigit() else 5, reverse=True)
+        print("  auto (early): ranks " + ", ".join(f"{p.get('rank')}/10 {p['headline'][:30]}" for _, p in picked))
+    for item, post in picked[:1]:
         entry = _build(item, post, 0, folder, now, reel=want_reel, remember=not dry_run)
         if entry["warnings"]:
             continue
-        entry.update(status="approved", auto=True, cost_usd=usage.item_cost())
+        entry.update(status="approved", auto=True, cost_usd=post["_cost"] + usage.item_cost())
         usage.count("previews", usd=entry["cost_usd"])
         print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
         if dry_run:
+            return
+        if early:   # you are asleep: post now, tell you quietly
+            _publish(entry, now, False)
+            ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
+            q.append(entry)
+            store.save_queue(q)
+            news.mark_seen([item["id"]])
+            news.remember_titles([item["title"]])
+            usage.save()
+            try:
+                reel = entry.get("format") == "reel"
+                telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
+                                    (f"🌅 सुबह की अपने-आप पोस्ट ({now.strftime('%H:%M')}, 🔥 {entry.get('rank', '?')}/10) — "
+                                     + ("✅ पोस्ट हो गई" if ok else "⚠️ पोस्ट नहीं हो पाई") + f"\n\n{entry['headline']}"
+                                     + "".join(f"\n{t}: {u}" for t, u in _yt_links(entry))), video=reel, silent=True)
+            except Exception as e:
+                print(f"  auto note failed: {e}")
             return
         # owner 2026-12-15: ask first. The preview has ✅/❌; no answer by the deadline = it posts by itself
         # (_auto_due() in the next job, at most ~30 min later — jobs run every half hour).

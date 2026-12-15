@@ -23,8 +23,8 @@ const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
 // news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 8 slots, the BEST approved post each
 // (owner 2026-12-12: max 8 a day; past 8 every ✅/🚀/⏫ asks for a second confirmation — see onCallback)
-const POST_SLOTS = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"];   // kn/config.py POST_SLOTS_IST
-const DAILY_POST_LIMIT = 8;   // run.py DAILY_POST_LIMIT
+const POST_SLOTS = ["06:30", "07:30", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"];   // kn/config.py POST_SLOTS_IST
+const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 // OWNER'S RULES (2026-12-12): YouTube max 5 · Facebook max 8 · Instagram as many as we have · Stories often.
 // Instagram-only slots (kn/config.py IG_ONLY_SLOTS_IST): the post job runs and posts the best approved one to Instagram only.
 const IG_SLOTS = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"];

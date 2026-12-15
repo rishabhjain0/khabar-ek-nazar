@@ -128,9 +128,9 @@ BLOCKED_KEYWORDS = [
 # worst, evening 18-21 best), the BEST approved one at each of the 8 slots. Breaking news also counts.
 # Past 8, the Telegram bot asks for a second confirmation before anything is posted (worker/src/index.js).
 # (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
-POST_SLOTS_IST = ["10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"]
-DAILY_POST_LIMIT = 8
-# OWNER'S RULES (2026-12-12): YouTube max 5 a day · Facebook max 8 a day · Instagram as many as we have · Stories often.
+POST_SLOTS_IST = ["06:30", "07:30", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"]   # 06:30/07:30 added 2026-12-15 (auto, early risers)
+DAILY_POST_LIMIT = 10   # 8 -> 10 on 2026-12-15 (the two early-morning slots)
+# OWNER'S RULES (2026-12-12, FB 8 -> 10 on 2026-12-15): YouTube max 5 a day · Facebook max 10 a day · Instagram as many as we have · Stories often.
 # Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
 # Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
 IG_ONLY_SLOTS_IST = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"]
