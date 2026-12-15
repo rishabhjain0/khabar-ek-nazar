@@ -7573,7 +7573,10 @@
     "ig_commented": true,
     "own_comments": [
       "18150033220597838"
-    ]
+    ],
+    "story_at": "2026-12-15T19:30:59.916453+05:30",
+    "story_fb": "",
+    "story_ig": "17898784704435981"
   },
   {
     "id": "8a4522b195ed",
@@ -7707,7 +7710,9 @@
     ],
     "story_at": "2026-12-15T18:30:55.234689+05:30",
     "story_fb": "1193999313163271",
-    "story_ig": "18172220959488623"
+    "story_ig": "18172220959488623",
+    "yt_id": "efsFFf4qFLU",
+    "yt_at": "2026-12-15T19:30:55.379352+05:30"
   },
   {
     "id": "cf43f7dc9b3a",
@@ -7761,7 +7766,7 @@
   },
   {
     "id": "a1dd7e3dfb95",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-15T18:51:51.607604+05:30",
     "image": "output/2026-12-15_1851/a1dd7e3dfb95.jpg",
     "caption": "🗞️ छत्तीसगढ़ विधानसभा में हंगामा, लाठी-डंडे लेकर घुसे प्रदर्शनकारी\n📍 रायपुर, छत्तीसगढ़\n\nछत्तीसगढ़ के रायपुर में सर्व आदिवासी समाज के प्रदर्शन के दौरान विधानसभा में तोड़फोड़। Chhattisgarh assembly vandalized by protesters in Raipur.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chhattisgarh #Raipur #AssemblyVandalism #BreakingNews",
@@ -7793,6 +7798,52 @@
     ],
     "cost_usd": 0.017392,
     "tg_file": "BAACAgUAAxkDAAID2WshPz5f7n4rZQoe2oZOFnSwixh_AAKfIgAC8VsIVSCPNdaA3EENPQQ",
-    "tg_msg": 985
+    "tg_msg": 985,
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  {
+    "id": "4e29c132ec16",
+    "status": "approved",
+    "created": "2026-12-15T19:31:38.471656+05:30",
+    "image": "output/2026-12-15_1931/4e29c132ec16.jpg",
+    "caption": "🗞️ रायपुर में सीएम दफ्तर में घुसे प्रदर्शनकारी, तोड़फोड़\n📍 रायपुर, छत्तीसगढ़\n\nरायपुर में सर्व आदिवासी समाज के प्रदर्शन के दौरान मुख्यमंत्री कार्यालय में तोड़फोड़ की गई। Protesters in Raipur damaged the CM office during tribal community demonstrations.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Raipur #ChhattisgarhNews #AdivasiSamaj #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRURLQjlsNWtvdnQ4cmZTQWd3UUV2Ny1xY3AwSXpDZElPeGhFYTRUR0UtcmdEM0xhLVNtZHJOMHZHQnM0VmZ1VkVaQTBpN0UyUDhOdnVmQ0RUaFdDYmFWNUlXaXhsb3VfRmU2U3hNU2ctZkptREZWbWxIN0lKMTlYNFZQcDV3YUMyUGxUbVVGdmVmcEsydzdRc3U3LW9uaFZaTTJaZjJmVXAxUUx3RmxxblBBZ01NNEV3cXlReDFhR1dhVmw2MnhScDhtTVRfZzc0V05N0gHYAUFVX3lxTE9ZSEdnZ3RjSGRCZUN3UlQ3NVE2Mk5Ba0dVcFhZSk8zNXdOYzFYNFh4b2hHT2x2eGVzSnNpQ3RfeWZTWm1YWlN2UlE2WFlCd3d5VWpJYklVT1Nhc3JyN2RPZWhtR3VFUDMwVFRHeEFtYjhWR19uSEhHdWZtR0t6R21WLVpiTk1SbVdUcWt0VmtZSWNlQWdzclJreHpjR1NMOWFmdFR5azhqTHFYR2ZYYUFsNmVwQk5FSnNMS2NOb2Z3NVlGTTl1YXp0ZmEtUWp6Q3hscmVIMEt4MA?oc=5",
+    "category": "india",
+    "headline": "रायपुर में सीएम दफ्तर में घुसे प्रदर्शनकारी, तोड़फोड़",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "राजधानी में सीएम दफ्तर और विधानसभा में तोड़फोड़ की बड़ी घटना।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/chhattisgarh/story/chhattisgarh-assembly-tribal-protest-barricades-vandalism-ntc-mnrd-smsr-2722465-2026-12-15",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह प्रदर्शन 15 दिसंबर 2026 को सर्व आदिवासी समाज की 15 सूत्रीय मांगों और 32 प्रतिशत आरक्षण की बहाली को लेकर हुआ था। क्या ऐसे प्रदर्शनों से कानून-व्यवस्था बनाए रखना प्रशासन के लिए बड़ी चुनौती बन गया है?",
+    "format": "reel",
+    "video": "output/2026-12-15_1931/4e29c132ec16.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "like",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "रायपुर में सीएम दफ्तर में बवाल! | छत्तीसगढ़ की राजधानी में | सर्व आदिवासी समाज के प्रदर्शन के दौरान | विधानसभा और सीएम कार्यालय में तोड़फोड़ की गई।",
+    "cost_usd": 0.012128,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 20:30 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAID3mshSKK5egGHVVQdWh4wkxgoIZa7AAJdIQAC8VsQVaoX_JFfO3i2PQQ",
+    "tg_msg": 990
   }
 ]
