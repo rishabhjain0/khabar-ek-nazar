@@ -7288,7 +7288,7 @@
   },
   {
     "id": "324214a21cd5",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T13:34:34.772323+05:30",
     "image": "output/2026-12-15_1334/324214a21cd5.jpg",
     "caption": "🗞️ जी-20 समिट में पीएम मोदी और मेलोनी की सेल्फी वायरल\n📍 मियामी, अमेरिका\n\nमियामी में जी-20 शिखर सम्मेलन के दौरान पीएम मोदी और जॉर्जिया मेलोनी की सेल्फी वायरल।\nPM Modi and Giorgia Meloni selfie goes viral during G20 summit in Miami.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GiorgiaMeloni #NarendraModi #G20Summit #ViralNews",
@@ -7325,6 +7325,13 @@
     ],
     "cost_usd": 0.016691,
     "tg_file": "BAACAgUAAxkDAAIDwGsg9MxFf42MkJ3PDvkS8tjx3qd0AAKZIQAC8VsIVemOrA99O3EyPQQ",
-    "tg_msg": 960
+    "tg_msg": 960,
+    "ig_id": "18081811703732936",
+    "ig_only": true,
+    "posted": "2026-12-15T14:00:50.859849+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18001252853859770"
+    ]
   }
 ]
