@@ -7202,5 +7202,46 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIDuGsg5ERk3NlcLfOiZlc9rFnKY93SAAJwE2sb8VsIVUm0vjRkVp9WAQADAgADeQADPQQ",
     "tg_msg": 952
+  },
+  {
+    "id": "b480af229384",
+    "status": "pending",
+    "created": "2026-12-15T13:27:37.362565+05:30",
+    "image": "output/2026-12-15_1327/b480af229384.jpg",
+    "caption": "🏛️ ट्रेड डील पर राहुल गांधी के PM मोदी से 5 सवाल\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने भारत-अमेरिका ट्रेड डील को लेकर प्रधानमंत्री मोदी से पाँच तीखे सवाल पूछे हैं। उन्होंने सोशल मीडिया पर पोस्ट कर यह गंभीर सवाल उठाए हैं। Rahul Gandhi raised five sharp questions regarding the India-US trade deal. He asked the PM to clarify the terms of the agreement.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: Combination of File:CM Narendra Damodardas Modi.jpg (author  / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #TradeDeal #NarendraModi #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3RMVG5CWG5oSmZZbUtNdlFGWVROUjZRSXFxdVpKTmZ1ai1NYXdTMFgzX0NKX21Vcy03LWhLZlp4dkl2SERsbkZ5dDgwdVVYMnRWZTRVeWRlMm1id2d5YUJXbnNZZHdyY1p0NEhrM3RmSGdiUGtmWU5namVLV0lNbjBPdmFfRk81NWYtX2lWdE44ZHBLTFk0N0ZOa0VxdTZGM1pnMk51Tzg3RWdoa3Q4YzFB0gG_AUFVX3lxTE9rbTFhT0xqdVZfRnE1M2ZOdUNZMXFtbzEwcF83LWVDM2oxeF9zcElQel9oTllGUkQ4dC0zSWFQOU16RjFWaUNYd1VPbkFYMTBla2FPa0h4dUw1TEJFWk8zRl81S0Y2amtWWkVaeE9LUndGZVN0bHBGTTVLbUwtQnlrWTFEYkxnaWFKcG9lSklSbmpkR0phc2xBYjFuN2NUUDZfZ2dKWW9PLXliZFNLZWRreTRPMVAtWFJaM09HNURj?oc=5",
+    "category": "politics",
+    "headline": "ट्रेड डील पर राहुल गांधी के PM मोदी से 5 सवाल",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "प्रमुख राजनीतिक नेता द्वारा ट्रेड डील पर सवाल उठाना।",
+    "gemini_calls": 4,
+    "photo": "commons: Modirahul.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Modirahul.jpg",
+        "credit": "Combination of File:CM Narendra Damodardas Modi.jpg (author  / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 राहुल गांधी ने सोशल मीडिया पर पोस्ट कर यह सवाल उठाए हैं। क्या सरकार को इस डील की शर्तें सार्वजनिक करनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-15_1327/b480af229384.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ट्रेड डील पर पाँच सवाल! | राहुल गांधी ने | प्रधानमंत्री मोदी से पूछा है। | कृषि और बोइंग विमान | पर जवाब मांगा गया है।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.012156,
+    "tg_file": "BAACAgUAAxkDAAIDumsg8zOpMfnB3uByVWShmTuZx-b1AAKWIQAC8VsIVa0zY4Jl7wTvPQQ",
+    "tg_msg": 954
   }
 ]
