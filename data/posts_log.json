@@ -1683,5 +1683,18 @@
   "51cf63f7c111": {
     "status": "failed",
     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "b480af229384": {
+    "status": "posted",
+    "fb_post_id": "2169967070547836",
+    "posted": "2026-12-15T13:29:55.897440+05:30",
+    "format": "reel",
+    "ig_id": "18658121713045572",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2169967070547836_1884806735865958",
+      "18009646977007378"
+    ]
   }
 }
