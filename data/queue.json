@@ -7758,5 +7758,41 @@
     ],
     "tg_file": "BAACAgUAAxkDAAID12shOoi521XS29ilmvw0x3-UkfjtAAKEIgAC8VsIVakd70mC5ngcPQQ",
     "tg_msg": 983
+  },
+  {
+    "id": "a1dd7e3dfb95",
+    "status": "pending",
+    "created": "2026-12-15T18:51:51.607604+05:30",
+    "image": "output/2026-12-15_1851/a1dd7e3dfb95.jpg",
+    "caption": "🗞️ छत्तीसगढ़ विधानसभा में हंगामा, लाठी-डंडे लेकर घुसे प्रदर्शनकारी\n📍 रायपुर, छत्तीसगढ़\n\nछत्तीसगढ़ के रायपुर में सर्व आदिवासी समाज के प्रदर्शन के दौरान विधानसभा में तोड़फोड़। Chhattisgarh assembly vandalized by protesters in Raipur.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chhattisgarh #Raipur #AssemblyVandalism #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQVTlxa1ljZWluTUhzMENFQkU3emVnbC0yQThCeHhHM3BWSHhRV2pMYTRqbzhxdHpQdGM0QVp1cEEwZ084TjB5Ty13WkYwWUF2SDl0UFZyUHQ0UU5aTmNJbVdJbWhtLWFNbmd2RnFyOE03U2pST0ZOaV9fLXBpZUJ2aUp4VzhXR0ZDVVhXbUs5NV9ybTFQczMxV1d1NlUtUEVjYTN2R3dWcEctdGlFNGJDaXlhdzMtT1NXM3NnWk9KV3VGaUd1QmdLYy12aVoyUlVnS1VhLVRiWW9va05IamlmNjBZY0V6bTViV0Zqaw?oc=5",
+    "category": "india",
+    "headline": "छत्तीसगढ़ विधानसभा में हंगामा, लाठी-डंडे लेकर घुसे प्रदर्शनकारी",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "विधानसभा परिसर में हिंसक तोड़फोड़ की बड़ी घटना।",
+    "gemini_calls": 4,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [
+      "headline की लंबाई 63 अक्षर है; 25-55 होनी चाहिए (छोटा और करारा)"
+    ],
+    "first_comment": "📌 यह घटना 15 दिसंबर 2026 को हुई। क्या इस तरह के प्रदर्शनों से कानून-व्यवस्था पर असर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-15_1851/a1dd7e3dfb95.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "विधानसभा के अंदर भारी तोड़फोड़! | छत्तीसगढ़ की राजधानी रायपुर में | सर्व आदिवासी समाज के प्रदर्शन के दौरान | प्रदर्शनकारी लाठी-डंडे लेकर घुसे | और मुख्यमंत्री कार्यालय में तोड़फोड़ की।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.017392,
+    "tg_file": "BAACAgUAAxkDAAID2WshPz5f7n4rZQoe2oZOFnSwixh_AAKfIgAC8VsIVSCPNdaA3EENPQQ",
+    "tg_msg": 985
   }
 ]
