@@ -7285,5 +7285,46 @@
       "122112400719563196_1155921003871144",
       "17896547898453603"
     ]
+  },
+  {
+    "id": "324214a21cd5",
+    "status": "pending",
+    "created": "2026-12-15T13:34:34.772323+05:30",
+    "image": "output/2026-12-15_1334/324214a21cd5.jpg",
+    "caption": "🗞️ जी-20 समिट में पीएम मोदी और मेलोनी की सेल्फी वायरल\n📍 मियामी, अमेरिका\n\nमियामी में जी-20 शिखर सम्मेलन के दौरान पीएम मोदी और जॉर्जिया मेलोनी की सेल्फी वायरल।\nPM Modi and Giorgia Meloni selfie goes viral during G20 summit in Miami.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GiorgiaMeloni #NarendraModi #G20Summit #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORjZFd0p5aWFzS0lZQ1ctbjJub290ejJjcDgxczlzeGhVMWI2MXZaWGVDLWxwM01ZNHJQSEFzT283REJoR3lBcUVWQk1XT0V6Vy11ZXA0Q2JacEpxSl9RdVQyWExGSGxDTzlmSnZGenJYVldwMVNUUEJzUkNtclA1WV81LWtqRXVDS3BFRmV1YUhtRm9hR0w4UGg2R1ltYm10Q3psOVA4ZktyNG04MC03Q0NOSUZqektteWI5dVJaaDN2OXB5LVcybXNiQTBydw?oc=5",
+    "category": "india",
+    "headline": "जी-20 समिट में पीएम मोदी और मेलोनी की सेल्फी वायरल",
+    "score": 17,
+    "rank": 5,
+    "rank_why": "सेल्फी वायरल होने की चर्चा, पर सीधा असर नहीं।",
+    "gemini_calls": 3,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/world/america-melodi-moment-g20-summit-pm-narendra-modi-italy-prime-minister-meloni-share-selfie-40469220.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह मुलाकात अमेरिका के मियामी में चल रहे जी-20 शिखर सम्मेलन के दौरान हुई। क्या आपने सोशल मीडिया पर यह 'मेलोडी' मोमेंट देखा?",
+    "format": "reel",
+    "video": "output/2026-12-15_1334/324214a21cd5.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मेलोनी और मोदी की नई सेल्फी! | मियामी में जी-20 शिखर सम्मेलन के दौरान | प्रधानमंत्री नरेंद्र मोदी और जॉर्जिया मेलोनी की मुलाकात हुई | दोनों की यह सेल्फी सोशल मीडिया पर वायरल हो रही है",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.016691,
+    "tg_file": "BAACAgUAAxkDAAIDwGsg9MxFf42MkJ3PDvkS8tjx3qd0AAKZIQAC8VsIVemOrA99O3EyPQQ",
+    "tg_msg": 960
   }
 ]
