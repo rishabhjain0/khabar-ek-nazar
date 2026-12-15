@@ -6827,7 +6827,9 @@
     ],
     "story_at": "2026-12-15T13:32:05.508510+05:30",
     "story_fb": "1187559020311808",
-    "story_ig": "17879702463593223"
+    "story_ig": "17879702463593223",
+    "yt_id": "8Is6XaJX7Oo",
+    "yt_at": "2026-12-15T15:01:24.946788+05:30"
   },
   {
     "id": "32688aa5e660",
@@ -7336,7 +7338,7 @@
   },
   {
     "id": "fc3df471f346",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-15T15:00:53.460806+05:30",
     "image": "output/2026-12-15_1500/fc3df471f346.jpg",
     "caption": "🎬 शाहरुख खान की फिल्म 'किंग' का ट्रेलर रिलीज!\n📍 मुंबई, महाराष्ट्र\n\nशाहरुख खान और सुहाना खान की फिल्म किंग का ट्रेलर रिलीज हुआ। Shah Rukh Khan film King trailer released for cinemas.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Steve Jurvetson / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #SiddharthAnand #BollywoodNews",
@@ -7360,6 +7362,96 @@
     "warnings": [],
     "first_comment": "📌 फिल्म में शाहरुख खान और सुहाना खान मुख्य भूमिकाओं में हैं। क्या आप इस फिल्म का इंतजार कर रहे हैं?",
     "auto": true,
-    "cost_usd": 0.00558
+    "cost_usd": 0.00558,
+    "fb_post_id": "1430398736830534_122112421299563196",
+    "posted": "2026-12-15T15:00:53.460806+05:30",
+    "format": "photo",
+    "ig_id": "18129551579293133",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112421299563196_1107862985634179",
+      "18239866294323422"
+    ],
+    "story_at": "2026-12-15T15:01:30.586918+05:30",
+    "story_fb": "1934941040643957",
+    "story_ig": "18042864650911230"
+  },
+  {
+    "id": "039f8cbc1638",
+    "status": "approved",
+    "created": "2026-12-15T15:30:49.456261+05:30",
+    "image": "output/2026-12-15_1530/039f8cbc1638.jpg",
+    "caption": "🏏 15 साल के वैभव सूर्यवंशी का लिस्ट-A में महाप्रहार!\n📍 राजकोट, गुजरात\n\nबिहार के कप्तान वैभव सूर्यवंशी ने लिस्ट-ए क्रिकेट में 42 गेंदों में 102 रन बनाए।\nBihar captain Vaibhav Suryavanshi scored 102 runs in 42 balls in List-A cricket.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #VijayHazareTrophy #CricketNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNenVTeXdLRmd4Vml5a1RjMU5DdHNuTUlod25WTGVKZ3l0T1ppaGR1NUNvRXM5WndTOU9zRXhJSkxFcFVpdWhfZ09JUHhGSG9VZjBOc2F0c0VLVUNfc2FEcGFKbWg4SURlLUExNzNOT2xoVVNXbHJLbUswdkgxNUdyb1UxWlJjeENjWmFrdmg2RHF5TnFQQ2dSZFROdzVEY2ZhendsTWo4R29HN3BWeTh0bXhDS1NFeWFjd3VUY08ydDVhZ1N0eFlNcnNneHBYSXhlbUUzV0IwbXp3TUHSAeABQVVfeXFMT2VlcTBYbXd0eTVXb3ZhUWFvLXEtU2JkMHRhS1oxTERnQVlLRmVKV2FvWHM5WU1EdTM5ZHFBbXo0aXU3cEdMU3dRODBpUWhDcnEwN0dSZUlfdXNXQ2d5MVI4aG9VWVBkMnQ2WWdXTEZEdkgyajhJbU9ucUlkb2s2T2dwaEEwUGpZckFveER6djh3czdnemYxOXhnY1lNeVZCUS1TclFCY2l0TjdqNjJTWGhNOVpIdWpPMWdNQjJ2eFVzR2RSdzY3ZDQ0QUNmRlFVUm43S0NwYjdoazJsOUdSQXM?oc=5",
+    "category": "sports",
+    "headline": "15 साल के वैभव सूर्यवंशी का लिस्ट-A में महाप्रहार!",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "युवा खिलाड़ी का अनोखा रिकॉर्ड खेल प्रेमियों को आकर्षित करेगा।",
+    "gemini_calls": 3,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 वैभव सूर्यवंशी इससे पहले यूएई के खिलाफ 53 गेंदों में नाबाद 204 रन और अरुणाचल प्रदेश के खिलाफ 84 गेंदों पर 190 रन बना चुके हैं। क्या वह जल्द ही भारतीय टीम में खेलेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-15_1530/039f8cbc1638.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पन्द्रह साल के वैभव का महाप्रहार! | विजय हजारे ट्रॉफी में | तमिलनाडु के खिलाफ मैच में | मात्र बयालीस गेंदों में बनाए | एक सौ दो रन! | लिस्ट-ए क्रिकेट में | तीनों शतक पचास से कम गेंदों में।",
+    "cost_usd": 0.012467,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 17:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDxWshECH3O3E8rWXQg-rS60o2Y1JJAALwIQAC8VsIVdUKVxYSzanAPQQ",
+    "tg_msg": 965
+  },
+  {
+    "id": "68e91584b879",
+    "status": "pending",
+    "created": "2026-12-15T15:30:49.456261+05:30",
+    "image": "output/2026-12-15_1530/68e91584b879.jpg",
+    "caption": "🎬 किंग फिल्म में पापा शाहरुख पर भारी पड़ीं सुहाना खान!\n\nशाहरुख खान की आने वाली फिल्म किंग का ट्रेलर रिलीज, सुहाना खान के एक्शन अवतार पर फैंस फिदा।\nSuhana Khan action avatar praised in Shah Rukh Khan King trailer releasing December 2026.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #SuhanaKhan #KingMovie #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPNzduQUpWZjdSaDh4S2pjdFI0MTd0dlkwRW1DRGJWeTRYdVhGczd3NFpvN1ZVbmxKbWdtVHIxcTlteU5jbW9XUEJWaVo5UDU3TjRiTjBlX3VsUzdrd2ZsYWdaNEJhNnQyNy1peHRac0puM1JHVGJXZXBOcGVNQlhfSHZ3Zzc0dl8zQ1dKOHJhMGg3SHczZnlEUjZXTU9jSWxWdVlDMHppQXowTGc1N3NBSUM2VkRFVkxFY1ZoQTdGR29yNW9CYUQ2SEcxR0d6emZzM3hhU1pNWW5NaVZFU01GVlpaN0k2T1NwbktHY09TM0N4UFRwYmFzcXpYdU1IMnc2eDJOVVNVN3d0UVZOdGFJcVJmYzVtNHpGTk9qYmpIMFHSAaYCQVVfeXFMUFJlMmVNQklDa3E4ZTZxSUhPM2VGM2s5SUNaMzJzZ2pJSy1rN0VteWlmNUFkS19iejlsbVJVcVdhYzBxN2htYW5HRjg0Z25DeEt5VWpjTVBzOU1EcUROUFFDTVVMUG42U0wzbW9xNmRFNlNBY21PRVdYMVo4c3BWNGp2M09iSlhENm9sNnd3NnJPMTE0RVM0U2ZHelJlLVZVTkZKaEdpRG1zWnRUSVRnQjlka1pieENwVzJlTHczVnNmQ1ZTMm1tM21sTTQ5NEU1VEpDaEk3S2lmUmEycVItdkR1OTE4Skh3S2NhYWxsRGkwXzZzVWlXdlozazJVTk15U0tFYnRhblB6UVRvRDdhR2RKUTE3b19WT0E5UF9TSUU4U1dBREFB?oc=5",
+    "category": "entertainment",
+    "headline": "किंग फिल्म में पापा शाहरुख पर भारी पड़ीं सुहाना खान!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "शाहरुख और सुहाना खान से जुड़ी बड़ी फिल्म अपडेट।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + cinema_movie",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-190117/",
+        "credit": "u_dtemfv9uhm",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस फिल्म के निर्देशक सिद्धार्थ आनंद हैं। क्या आपने ट्रेलर देखा?",
+    "format": "reel",
+    "video": "output/2026-12-15_1530/68e91584b879.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पापा शाहरुख पर भारी पड़ीं सुहाना खान! | किंग फिल्म का ट्रेलर रिलीज | शाहरुख और सुहाना के एक्शन अवतार की चर्चा | फिल्म चौबीस दिसंबर दो हज़ार छब्बीस को आएगी।",
+    "cost_usd": 0.012004,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIDxmshEIHnKtotHJ926u-lkWahYc7TAALyIQAC8VsIVc-HXj0LGlz9PQQ",
+    "tg_msg": 966
   }
 ]
