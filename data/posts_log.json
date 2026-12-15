@@ -1679,5 +1679,9 @@
     "story_at": "2026-12-15T12:01:29.628849+05:30",
     "story_fb": "2279790436309746",
     "story_ig": "17986544181149424"
+  },
+  "51cf63f7c111": {
+    "status": "failed",
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
 }
