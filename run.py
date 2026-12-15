@@ -779,15 +779,18 @@ def _share_story(best, now, dry_run=False):
         return
     fb = ig = None
     photo_id = None
-    try:
-        if reel:
+    # owner 2026-12-15: a Facebook Story only for a REEL that was posted on Facebook (no photo posts, no
+    # Instagram-only reels). Instagram Stories unchanged.
+    fb_reel = reel and bool(store.load("posts_log", {}).get(best["id"], {}).get("fb_post_id"))
+    if fb_reel:
+        try:
             fb = stories.fb_video_story(path)
-        else:
-            fb, photo_id = stories.fb_photo_story(path)
-        print(f"  FB story: {fb}")
-    except Exception as e:
-        print(f"  FB story failed: {e}")
-        fb = False
+            print(f"  FB story: {fb}")
+        except Exception as e:
+            print(f"  FB story failed: {e}")
+            fb = False
+    else:
+        print("  FB story: skipped (only for reels posted on Facebook)")
     if instagram.enabled():
         try:
             if reel:
@@ -803,7 +806,8 @@ def _share_story(best, now, dry_run=False):
     if fb or ig:
         store.log_post(best["id"], story_at=now.isoformat(), story_fb=fb or "", story_ig=ig or "")
     telegram.send_text(f"📲 Story ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
-                       f"FB {'✓' if fb else '✗'}" + ("" if ig is None else f"  IG {'✓' if ig else '✗'}"), silent=True)
+                       f"FB {'–' if fb is None else '✓' if fb else '✗'}" + ("" if ig is None else f"  IG {'✓' if ig else '✗'}"),
+                       silent=True)
 
 
 def _post_slot(a):
