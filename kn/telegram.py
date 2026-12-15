@@ -49,8 +49,10 @@ def refresh_dashboard(repost=False):
             print(f"    dashboard not refreshed: {e}")
 
 
-def send_preview(entry):
-    keyboard = {"inline_keyboard": [[
+def send_preview(entry, note="", buttons=None, silent=False):
+    """note = a line on top (e.g. the auto-fill countdown); buttons = rows of (text, action) instead of the usual 4."""
+    keyboard = {"inline_keyboard": [[{"text": tx, "callback_data": f"{act}:{entry['id']}"} for tx, act in row]
+                                    for row in buttons]} if buttons else {"inline_keyboard": [[
         {"text": "✅ Approve", "callback_data": f"a:{entry['id']}"},
         {"text": "❌ हटाओ", "callback_data": f"r:{entry['id']}"},
     ], [
@@ -66,18 +68,22 @@ def send_preview(entry):
         caption = f"🔥 {entry['rank']}/10" + (f" — {entry['rank_why']}" if entry.get("rank_why") else "") + "\n" + caption
     if entry.get("format") == "reel":
         caption = "🎬 REEL\n" + caption
+    if note:
+        caption = note + "\n" + "─" * 12 + "\n" + caption
     if len(caption) > 1000:  # Telegram photo caption limit is 1024
         caption = caption[:1000] + "…"
     if entry.get("format") == "reel":
         with open(entry["video"], "rb") as f:
             msg = _api("sendVideo", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption, "supports_streaming": "true",
-                                          "width": 1080, "height": 1920, "reply_markup": json.dumps(keyboard)},
+                                          "width": 1080, "height": 1920, "reply_markup": json.dumps(keyboard),
+                                          "disable_notification": "true" if silent else "false"},
                        files={"video": f})
         entry["tg_file"] = msg["video"]["file_id"]
     else:
         with open(entry["image"], "rb") as f:
             msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption,
-                                          "reply_markup": json.dumps(keyboard)},
+                                          "reply_markup": json.dumps(keyboard),
+                                          "disable_notification": "true" if silent else "false"},
                        files={"photo": f})
         entry["tg_file"] = msg["photo"][-1]["file_id"]   # largest size; the post job downloads it from here
     return msg["message_id"]

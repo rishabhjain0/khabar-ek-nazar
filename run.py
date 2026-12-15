@@ -646,6 +646,10 @@ def cmd_post(a):
     --catch-up (from the hourly list job): GitHub sometimes CANCELS a queued slot run (only one run can wait per
     queue); then the next hourly job does that slot's work — posting, YouTube, Story — if it is less than 75 min old."""
     now = store.now_ist()
+    try:
+        _auto_due(now, a.dry_run)
+    except Exception as e:
+        print(f"auto-fill check failed: {e}")
     ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
     key = None if (a.now_only or ids) else _slot_key(now)
     runs = store.load("slot_runs", {})
@@ -883,6 +887,33 @@ def _post_slot(a):
 AUTO_SKIP = {"politics"}   # never posted without your ✅
 
 
+AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)
+
+
+def _auto_due(now, dry_run=False):
+    """Auto-fill items waiting for you: ✅ -> post now; ❌ -> dropped; no answer and past the deadline -> post."""
+    q = store.queue()
+    waiting = [e for e in q if e.get("auto_wait") and e.get("status") in ("pending", "approved", "rejected")]
+    if not waiting:
+        return
+    telegram.sync_approvals(waiting)
+    for e in waiting:
+        late = now >= datetime.fromisoformat(e["auto_deadline"])
+        if e["status"] == "rejected":
+            print(f"  auto-fill ❌ by you: {e['headline']}")
+            if not dry_run:
+                store.log_post(e["id"], status="rejected")
+        elif e["status"] == "approved" or late:
+            print(f"  auto-fill {'✅ by you' if e['status'] == 'approved' else 'no answer, deadline passed'}: {e['headline']}")
+            if not dry_run:
+                e["status"] = "approved"
+                _publish(e, now, False, fb=_fb_done_today(now) < DAILY_POST_LIMIT)
+        else:
+            continue
+        if not dry_run:   # post jobs write only posts_log (overlaid on the queue by store.queue())
+            store.log_post(e["id"], auto_wait=False)
+
+
 def _autofill(now, dry_run=False):
     """Slot with nothing approved: the best SAFE story from the latest lists goes out without approval.
     Safe = not politics, not sensitive, no fact-check flag or warning. You get a silent note with the post."""
@@ -919,25 +950,25 @@ def _autofill(now, dry_run=False):
         print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
         if dry_run:
             return
-        reel = entry.get("format") == "reel"
-        try:   # owner 2026-12-15: keep auto-fill, but announce it on Telegram BEFORE it goes out
-            telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
-                                f"🤖 अपने-आप पोस्ट होने जा रही है ({now.strftime('%H:%M')} slot) — इस slot के लिए कोई "
-                                f"approved ख़बर नहीं थी\n\n{entry['headline']}", video=reel, silent=False)
+        # owner 2026-12-15: ask first. The preview has ✅/❌; no answer by the deadline = it posts by itself
+        # (_auto_due() in the next job, at most ~30 min later — jobs run every half hour).
+        due = now + timedelta(minutes=AUTO_WAIT_MIN)
+        entry.update(status="pending", auto_wait=True, auto_deadline=due.isoformat())
+        try:
+            entry["tg_msg"] = telegram.send_preview(
+                entry, note=f"🤖 इस slot ({now.strftime('%H:%M')}) के लिए कोई approved ख़बर नहीं थी — ये अपने-आप पोस्ट होगी।\n"
+                            f"⏰ {due.strftime('%H:%M')} तक जवाब नहीं मिला तो अगले run (~30 मिनट में) में पोस्ट हो जाएगी।",
+                buttons=[[("✅ हाँ, पोस्ट करो", "a"), ("❌ मत करो", "r")]])
         except Exception as e:
-            print(f"  auto pre-note failed: {e}")
-        _publish(entry, now, False)
-        ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
+            print(f"  auto: preview failed ({e}) — posting it straight away")
+            entry.update(status="approved", auto_wait=False)
+            _publish(entry, now, False)
         q.append(entry)
         store.save_queue(q)
         news.mark_seen([item["id"]])
         news.remember_titles([item["title"]])
         usage.save()
-        try:   # short follow-up: posted (with links) or failed
-            telegram.send_text((f"✅ पोस्ट हो गई: {entry['headline']}" + "".join(f"\n{t}: {u}" for t, u in _yt_links(entry)))
-                               if ok else f"⚠️ अपने-आप पोस्ट नहीं हो पाई: {entry['headline']}", silent=True)
-        except Exception as e:
-            print(f"  auto note failed: {e}")
+        print(f"  🤖 auto-fill waiting for ✅/❌ until {due.strftime('%H:%M')}: {entry['headline']}")
         return
     print("  auto: no safe story found — slot left empty")
 
