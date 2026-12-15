@@ -738,10 +738,11 @@ def _story_turn(now, dry_run=False):
         print("Stories: last Story was less than", STORY_MIN_GAP_HOURS, "hours ago")
         return
     cands = [e for e in store.queue() if e.get("status") == "posted" and e.get("posted")
+             and e.get("format") == "reel"   # owner 2026-12-15: Stories only for reels
              and not log.get(e["id"], {}).get("story_at")
              and (now - datetime.fromisoformat(e["posted"])).total_seconds() < 12 * 3600]
     if not cands:
-        print("Stories: nothing new to share")
+        print("Stories: no new reel to share")
         return
     best = max(cands, key=lambda e: (e.get("rank") or 5, e["posted"]))
     print(f"Story pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
@@ -751,6 +752,7 @@ def _story_turn(now, dry_run=False):
 def _story_candidates(now, hours=12):
     log = store.load("posts_log", {})
     return [e for e in store.queue() if e.get("status") == "posted" and e.get("posted")
+            and e.get("format") == "reel"   # owner 2026-12-15: Stories only for reels
             and not log.get(e["id"], {}).get("story_at")
             and (now - datetime.fromisoformat(e["posted"])).total_seconds() < hours * 3600]
 
@@ -779,9 +781,10 @@ def _share_story(best, now, dry_run=False):
         return
     fb = ig = None
     photo_id = None
-    # owner 2026-12-15: a Facebook Story only for a REEL that was posted on Facebook (no photo posts, no
-    # Instagram-only reels). Instagram Stories unchanged.
-    fb_reel = reel and bool(store.load("posts_log", {}).get(best["id"], {}).get("fb_post_id"))
+    # owner 2026-12-15: a Story on a platform only for a REEL that was posted on THAT platform
+    logged = store.load("posts_log", {}).get(best["id"], {})
+    fb_reel = reel and bool(logged.get("fb_post_id"))
+    ig_reel = reel and bool(logged.get("ig_id"))
     if fb_reel:
         try:
             fb = stories.fb_video_story(path)
@@ -791,22 +794,21 @@ def _share_story(best, now, dry_run=False):
             fb = False
     else:
         print("  FB story: skipped (only for reels posted on Facebook)")
-    if instagram.enabled():
+    if instagram.enabled() and ig_reel:
         try:
-            if reel:
-                ig = stories.ig_video_story(path)
-            else:
-                if not photo_id:   # Instagram fetches the image from a public url: use a hidden Facebook copy
-                    photo_id = facebook.post_photo_unpublished(path)
-                ig = stories.ig_photo_story(facebook.photo_url(photo_id))
+            ig = stories.ig_video_story(path)
             print(f"  IG story: {ig}")
         except Exception as e:
             print(f"  IG story failed: {e}")
             ig = False
+    elif instagram.enabled():
+        print("  IG story: skipped (only for reels posted on Instagram)")
+    if fb is None and ig is None:
+        return   # nothing was due on either platform
     if fb or ig:
         store.log_post(best["id"], story_at=now.isoformat(), story_fb=fb or "", story_ig=ig or "")
     telegram.send_text(f"📲 Story ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
-                       f"FB {'–' if fb is None else '✓' if fb else '✗'}" + ("" if ig is None else f"  IG {'✓' if ig else '✗'}"),
+                       f"FB {'–' if fb is None else '✓' if fb else '✗'}  IG {'–' if ig is None else '✓' if ig else '✗'}",
                        silent=True)
 
 
