@@ -1804,5 +1804,18 @@
   "a1dd7e3dfb95": {
     "status": "failed",
     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "4e29c132ec16": {
+    "status": "posted",
+    "fb_post_id": "2274868220043743",
+    "posted": "2026-12-15T20:01:14.008811+05:30",
+    "format": "reel",
+    "ig_id": "18135960043827632",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2274868220043743_1706401174165259",
+      "17959339917360875"
+    ]
   }
 }
