@@ -6854,7 +6854,7 @@
   },
   {
     "id": "873c45ae6c4b",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T09:34:03.072507+05:30",
     "image": "output/2026-12-15_0934/873c45ae6c4b.jpg",
     "caption": "🏛️ मिर्जापुर में राहुल गांधी के खिलाफ प्रदर्शन, फूंका पुतला\n📍 मिर्जापुर, उत्तर प्रदेश\n\nमिर्जापुर में भाजपा कार्यकर्ताओं ने राहुल गांधी का पुतला फूंका। BJP workers burnt effigy of Rahul Gandhi in Mirzapur.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: फोटो: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mirzapur #RahulGandhi #BJP #TrendingIndia",
@@ -6892,6 +6892,54 @@
     ],
     "cost_usd": 0.010665,
     "tg_file": "BAACAgUAAxkDAAIDpmsgvG2rzHGep3UU3xZ8xycvjlz8AAK4IAAC8VsIVWyK17SS7CY5PQQ",
-    "tg_msg": 934
+    "tg_msg": 934,
+    "fb_post_id": "1201904579507730",
+    "posted": "2026-12-15T09:41:14.184811+05:30",
+    "ig_id": "18006828333010243",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1201904579507730_1033606062480530",
+      "17983408527171123"
+    ]
+  },
+  {
+    "id": "f8278fbaa993",
+    "status": "pending",
+    "created": "2026-12-15T09:42:25.240320+05:30",
+    "image": "output/2026-12-15_0942/f8278fbaa993.jpg",
+    "caption": "🗞️ दिल्ली-NCR में अगले 5 दिन घना कोहरा, 5°C तक गिरेगा तापमान\n📍 दिल्ली\n\nदिल्ली-NCR और उत्तर-पश्चिम भारत में अगले 5 दिन घने कोहरे का अलर्ट और तापमान में गिरावट।\nDense fog alert in Delhi-NCR and northwest India for next 5 days with temperature drop.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiWeather #DenseFog #ColdWave #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLVFfaGRleWVPQW1mNVBRdGRDeGtjb3doa1NJWHlmd2F4RXo2ZnB1UG5FRjBVSGtHWDA1WlR4Mm0xNzdVX0lNM293V3M0QUthcE9FLW83UWtfQms4Mlp0Z3dQX0hDSUZOQ2tZTEJSSUF6R01JcWpXQWUyNElfWk1IemtEVXB1S2x0TmZjRk0ySjRhMXlFRHFFcGJ3NGRiem9jTHVLZXpzRGxQb0dUZVBWVVdwc3JWVXhLeHo2UzZyaG9qVknSAcgBQVVfeXFMTm93aXZSX1V2SEhvbzlnOU10YVpIXy1vMDlIYXVfb3UxNkFZMk1hOG5CcmtPSnctVW1rMXlXOE0tWWM3Vy1jWGFKaV9kR0ZaMnJPMVdaVzNTSHY0TFdqOFJhYWlYQTQ4aTFtZkxXWXF2emNsYzZRUEtjSFc0LUNkdVlXTEN1d0wwTUhpV1lXR0JlOUtRR2owZ0plNXEwOFVERUJYbTJiY3ZMYzloc3oxSE9PaVJoby1Oa2Nma05JMkJDd0huY0tkRnQ?oc=5",
+    "category": "india",
+    "headline": "दिल्ली-NCR में अगले 5 दिन घना कोहरा, 5°C तक गिरेगा तापमान",
+    "score": 16,
+    "rank": 7,
+    "rank_why": "दिल्ली-एनसीआर में कड़ाके की ठंड और कोहरे का व्यापक असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + weather_cold",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-19627/",
+        "credit": "JoteF",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 14 से 16 दिसंबर तक दिल्ली, पंजाब, हरियाणा और चंडीगढ़ में घना कोहरा छाए रहने की संभावना है। क्या आपके यहाँ भी ठंड बढ़ गई है?",
+    "format": "reel",
+    "video": "output/2026-12-15_0942/f8278fbaa993.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पाँच दिन घना कोहरा! | दिल्ली-एनसीआर में | तापमान गिरेगा | पाँच से सात डिग्री सेल्सियस तक। | मौसम विभाग ने | जारी किया अलर्ट।",
+    "cost_usd": 0.018531,
+    "tg_file": "BAACAgUAAxkDAAIDp2sgvphZjlkRuAZmzI6u7M392hl4AAK8IAAC8VsIVS6WDopExbQBPQQ",
+    "tg_msg": 935
   }
 ]
