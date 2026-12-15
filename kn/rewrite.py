@@ -193,6 +193,11 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    "three" न हो तो three [] और three_title ""।
    "number" सिर्फ़ तब जब संख्या ही पूरी ख़बर हो — हर संख्या वाली ख़बर number नहीं है। फ़ोन/कार लॉन्च → "three" या "question";
    सोना-चांदी/पेट्रोल के दाम → "you" ("सोना ख़रीदने वाले हैं?"); खेल-डील/चौंकाने वाली बात → "question"।
+   सूची वाली ख़बर (headline में "5 सवाल", "ये 5 कारें", "7 बदलाव" जैसा वादा): जो गिनती headline में है, वो पूरी दो —
+              description में सभी बातें नाम से (छोटी-छोटी, जैसे "1) … 2) …"), और reel_format "three": three में सबसे
+              बड़ी 3 बातें नाम से (जैसे "वैगनआर", "किसानों पर असर?"), three_title जैसे "राहुल के 5 सवाल: 3 सबसे बड़े",
+              voice में "पहला/पहली, …", "दूसरा/दूसरी, …", "तीसरा/तीसरी, …" से वही 3। बातें नाम से नहीं दे सकते तो
+              headline में गिनती का वादा मत करो।
    reel_format_2 — दूसरा सबसे अच्छा ढंग (ऊपर की ही सूची से, reel_format से अलग), ताकि लगातार एक ही ढंग न दोहराया जाए।
    अगर reel_format_2 "three" है, तो भी three और three_title भरो और voice को सामान्य रखो (हम ज़रूरत पड़ने पर ही उसे चुनेंगे)।
    संख्याएँ: voice, reel_hook, hook_number, headline और three में हर संख्या बिल्कुल एक ही हो (voice में सिर्फ़ शब्दों में लिखी)
@@ -346,6 +351,18 @@ def check(post: dict) -> list[str]:
         problems.append("points में 3 छोटे बिंदु (list) चाहिए")
     elif any(len(str(p)) > 60 for p in pts):
         problems.append("points का हर बिंदु 45 अक्षर से छोटा होना चाहिए")
+    n = re.search(r"(?<![\d,])([3-9]|10|तीन|चार|पाँच|पांच|छह|सात|आठ|नौ|दस)\s+(बड़े\s+|बड़ी\s+|अहम\s+)?"
+                  r"(सवाल|कारें|कारों|बाइक|फ़ोन|फोन|बातें|बदलाव|नियम|तरीक़े|तरीके|कारण|वजहें|फ़ैसले|फैसले|मांगें|शहर|खिलाड़ी)", h)
+    voice = str(post.get("voice") or "")
+    ordinals = all(any(w in voice for w in ws) for ws in (("पहला", "पहली", "पहले"), ("दूसरा", "दूसरी", "दूसरे"),
+                                                         ("तीसरा", "तीसरी", "तीसरे")))
+    listed = re.search(r"(1\)|१\)|पहला|पहली).*(2\)|२\)|दूसरा|दूसरी)", d) is not None
+    if n and (post.get("reel_format") != "three" or len([t for t in (post.get("three") or []) if str(t).strip()]) != 3
+              or not ordinals or not listed):
+        problems.append(f"headline में '{n.group(0)}' का वादा है, पर reel में वो बातें नहीं हैं: reel_format \"three\" चुनो, "
+                        "three में सबसे बड़ी 3 बातें नाम से, voice में 'पहला, … दूसरा, … तीसरा, …' (ये शब्द ज़रूर), और description में "
+                        "सभी बातें गिनकर '1) … 2) … 3) …' — "
+                        "या headline से गिनती हटा दो")
     if post.get("photo_topic") not in TOPICS:
         problems.append(f"photo_topic '{post.get('photo_topic')}' सूची में नहीं है; सूची में से ही एक key चुनो")
     return problems

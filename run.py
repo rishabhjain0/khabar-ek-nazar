@@ -919,6 +919,13 @@ def _autofill(now, dry_run=False):
         print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
         if dry_run:
             return
+        reel = entry.get("format") == "reel"
+        try:   # owner 2026-12-15: keep auto-fill, but announce it on Telegram BEFORE it goes out
+            telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
+                                f"🤖 अपने-आप पोस्ट होने जा रही है ({now.strftime('%H:%M')} slot) — इस slot के लिए कोई "
+                                f"approved ख़बर नहीं थी\n\n{entry['headline']}", video=reel, silent=False)
+        except Exception as e:
+            print(f"  auto pre-note failed: {e}")
         _publish(entry, now, False)
         ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
         q.append(entry)
@@ -926,15 +933,11 @@ def _autofill(now, dry_run=False):
         news.mark_seen([item["id"]])
         news.remember_titles([item["title"]])
         usage.save()
-        if ok:
-            reel = entry.get("format") == "reel"
-            try:
-                telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
-                                    f"🤖 अपने-आप पोस्ट हुई ({now.strftime('%H:%M')}) — इस slot के लिए कोई approved ख़बर "
-                                    f"नहीं थी\n\n{entry['headline']}" + "".join(f"\n\n{t}: {u}" for t, u in _yt_links(entry)),
-                                    video=reel)
-            except Exception as e:
-                print(f"  auto note failed: {e}")
+        try:   # short follow-up: posted (with links) or failed
+            telegram.send_text((f"✅ पोस्ट हो गई: {entry['headline']}" + "".join(f"\n{t}: {u}" for t, u in _yt_links(entry)))
+                               if ok else f"⚠️ अपने-आप पोस्ट नहीं हो पाई: {entry['headline']}", silent=True)
+        except Exception as e:
+            print(f"  auto note failed: {e}")
         return
     print("  auto: no safe story found — slot left empty")
 

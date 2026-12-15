@@ -34,7 +34,7 @@ SFX = ROOT / "assets" / "sfx"   # Mixkit sound effects (free licence, see assets
 # 'compare' is added when the story has a before/after.
 # Rotation (owner 2026-12-12: all new looks approved, don't repeat too often): the least recently used look is
 # picked and none of the last NO_REPEAT looks comes back. 'alert' is only for real breaking news.
-STYLES = ["story", "cards", "live", "split", "glass"]   # "paper" removed 2026-12-14 (owner: looks odd)
+STYLES = ["story", "cards", "live", "glass"]   # removed: "paper" 2026-12-14 (looks odd), "split" 2026-12-15 (long black screen)
 NO_REPEAT = 4
 LAST_STYLE = ""   # the look of the last rendered reel (run.py stores it on the queue entry)
 # FORMAT A/B TEST (owner 2026-12-14, freeze override after the reminder): "A" = the looks as before; "B" = the
