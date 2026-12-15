@@ -6851,5 +6851,47 @@
     "cost_usd": 0.012904,
     "tg_file": "BAACAgUAAxkDAAIDoGsgswT5Ab1OfZCfJocLiPnhS0eVAAKtIAAC8VsIVcwjE_VH9PY0PQQ",
     "tg_msg": 928
+  },
+  {
+    "id": "873c45ae6c4b",
+    "status": "pending",
+    "created": "2026-12-15T09:34:03.072507+05:30",
+    "image": "output/2026-12-15_0934/873c45ae6c4b.jpg",
+    "caption": "🏛️ मिर्जापुर में राहुल गांधी के खिलाफ प्रदर्शन, फूंका पुतला\n📍 मिर्जापुर, उत्तर प्रदेश\n\nमिर्जापुर में भाजपा कार्यकर्ताओं ने राहुल गांधी का पुतला फूंका। BJP workers burnt effigy of Rahul Gandhi in Mirzapur.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: फोटो: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mirzapur #RahulGandhi #BJP #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3NFZnpMUDV0ZEtoVjl3Vk0xYTdQNG1ObEQyQnQxVXQ1d3EyeUFUUkUxcl9nQUotby1Rc1I5ZFBxckQ5RFdMYmYxYlRuSllFcXhydjFEeDMyRHhXVVVmQkw4U1ZuSklPTGJBRHBoVXJ5Vm52dWNMeDgxTDVOb1RWa1U4S3VRNFlmbE53NElkZlZpQTBQdFFjOHg5ZDdqTHQzVDVKbi1fZE1ZOF9sXzFHb3BCME52bmhvb3NkR3plRElqTE1va3RTQ2d30gHPAUFVX3lxTFBSenVpU3FnV2tUbDRPTzBPMzFEMThCMnZfRVdOX0JURm55aUdJZThra3RfWDZwQmVLaUlhZ25lOFNWeFg3T24xN0lvLTBIMHVaeHgzWE56cFhiVWdzS1ZDVGhsb283WUhKTXFsR0xvbGV0VV82bHFNeERqaG1OQWU0S2VNNmhEOHM5MllCUWFCWENfRHEyV0NYMTJWckxtdkpCbXAzTVJINWxYZm0zSThJbnctd3FmeFplcXI5TU9vQl9VeUpfVW9LVGpCbjRncw?oc=5",
+    "category": "politics",
+    "headline": "मिर्जापुर में राहुल गांधी के खिलाफ प्रदर्शन, फूंका पुतला",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "राजनीतिक दल के प्रदर्शन से जुड़ा मामला।",
+    "gemini_calls": 3,
+    "photo": "og_image: Dainik Bhaskar",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Dainik Bhaskar",
+        "url": "https://www.bhaskar.com/local/uttar-pradesh/mirzapur/news/mirzapur-bjp-protest-rahul-gandhi-statement-mukeri-bazaar-139976552.html",
+        "credit": "फोटो: Dainik Bhaskar",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 मुकेरी बाजार चौराहे पर हुए इस प्रदर्शन के दौरान कार्यकर्ताओं ने राहुल गांधी के बयानों पर नाराजगी जताई। क्या राजनीतिक दलों को इस तरह के प्रदर्शन करने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-15_0934/873c45ae6c4b.mp4",
+    "reel_style": "split",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मिर्जापुर में राहुल गांधी का पुतला! | मुकेरी बाजार चौराहे पर प्रदर्शन हुआ। | भाजपा कार्यकर्ताओं ने पुतला फूंका | और बयानों पर नाराजगी जताई।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-13) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.010665,
+    "tg_file": "BAACAgUAAxkDAAIDpmsgvG2rzHGep3UU3xZ8xycvjlz8AAK4IAAC8VsIVWyK17SS7CY5PQQ",
+    "tg_msg": 934
   }
 ]
