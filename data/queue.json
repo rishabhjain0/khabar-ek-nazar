@@ -6648,7 +6648,7 @@
   },
   {
     "id": "ba7a5b09333c",
-    "status": "pending",
+    "status": "expired",
     "created": "2026-12-14T22:41:41.383339+05:30",
     "image": "output/2026-12-14_2241/ba7a5b09333c.jpg",
     "caption": "🗞️ हाफिज सईद की पार्टी पाकिस्तान में लड़ेगी चुनाव\n📍 पाकिस्तान\n\nपाकिस्तान के पंजाब प्रांत में 7 फरवरी 2027 से होने वाले स्थानीय निकाय चुनाव में हाफिज सईद की पार्टी PMML उतरेगी।\nHafiz Saeed's party PMML will contest local body elections in Punjab province of Pakistan starting from 7 February 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HafizSaeed #PakistanElections #Punjab #BreakingNews",
@@ -6779,7 +6779,7 @@
   },
   {
     "id": "daaa6b060897",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T08:50:04.358782+05:30",
     "image": "output/2026-12-15_0850/daaa6b060897.jpg",
     "caption": "🗞️ भारत-अमेरिका ट्रेड डील में किसानों के हित सुरक्षित\n📍 मियामी, अमेरिका / भारत\n\nभारत-अमेरिका अंतरिम ट्रेड डील में किसानों के हितों को पूरी तरह सुरक्षित रखा गया है।\nPiyush Goyal confirms farmers' interests are fully protected in India-US interim trade deal.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndiaUS #TradeDeal #PiyushGoyal #HindiNews",
@@ -6817,7 +6817,14 @@
     ],
     "cost_usd": 0.01301,
     "tg_file": "BAACAgUAAxkDAAIDn2sgsp9Tgo4XX0M_NUt5XYMOdrOKAAKsIAAC8VsIVebiDjk1PYP4PQQ",
-    "tg_msg": 927
+    "tg_msg": 927,
+    "ig_id": "18666590887001028",
+    "ig_only": true,
+    "posted": "2026-12-15T11:00:59.372233+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18032753261921672"
+    ]
   },
   {
     "id": "32688aa5e660",
@@ -7058,6 +7065,6 @@
     "caption": "",
     "image": "",
     "placeholder": true,
-    "tries": 1
+    "tries": 2
   }
 ]
