@@ -8259,7 +8259,7 @@
   },
   {
     "id": "672533fde93a",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-16T13:30:55.221316+05:30",
     "image": "output/2026-12-16_1330/672533fde93a.jpg",
     "caption": "🏏 लियाम लिविंगस्टोन का आईपीएल से संन्यास, सीएसके को झटका\n📍 गोवा, भारत\n\nलियाम लिविंगस्टोन ने आईपीएल से संन्यास लिया और सीएसके के पर्स में 6 करोड़ रुपये वापस आए।\nLiam Livingstone retired from IPL and 6 crore rupees returned to CSK purse.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#LiamLivingstone #IPL2026 #CSK #TrendingIndia",
@@ -8276,9 +8276,62 @@
     "first_comment": "📌 नीलामी से ठीक पहले लिएम लिविंगस्टोन के इस फैसले से चेन्नई सुपर किंग्स को बड़ा झटका लगा है। क्या आप मानते हैं कि सीएसके को इस रकम से किसी बेहतर खिलाड़ी को चुनना चाहिए?",
     "auto": true,
     "cost_usd": 0.009199,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-16T13:50:55.221316+05:30",
     "tg_file": "AgACAgUAAxkDAAIEH2siRUvejiZRpIQYi_4Uxd5QZnn9AAJxFGsbYuoQVfh8yQ4AAXntAgEAAwIAA3cAAz0E",
-    "tg_msg": 1055
+    "tg_msg": 1055,
+    "fb_post_id": "1430398736830534_122112744411563196",
+    "posted": "2026-12-16T14:00:54.114343+05:30",
+    "format": "photo",
+    "ig_id": "18159156331536087",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112744411563196_1173329228518443",
+      "17988752193424580"
+    ]
+  },
+  {
+    "id": "f84bc15d16ea",
+    "status": "approved",
+    "created": "2026-12-16T14:30:51.628032+05:30",
+    "image": "output/2026-12-16_1430/f84bc15d16ea.jpg",
+    "caption": "💰 महाराष्ट्र सूखा राहत का असर: SBI, PNB के शेयर 13% तक लुढ़के\n📍 महाराष्ट्र, भारत\n\nमहाराष्ट्र सूखा राहत के बाद शेयर बाजार में SBI, PNB के शेयर गिरे।\nMaharashtra drought relief package impacts SBI and PNB share prices.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#StockMarket #SBIShares #Maharashtra #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSWtpb2N6S25FcVBnWFdPTlFNNEFfYi1ZV1hEdUxwLUpzbFZZWmlza0tCZjlxNHJwS0gycm50U0h0OVJsYXItWWFvd2xhWmNTOGFkQkZEVk5UdFlocDVKTlJ6bUtQeXo4UHVxRHNEanFwNTVXYmdrLWdzTDlDZjdQQXRJeVFlYVFsbWpQWVhPTlZKTmxJT25LeHFHRFc5bHQ0SVREeUFzYksxVHpycER0TWNjOTFfQ0I3MHFXbTZ4RmJsTW81WGh1cWFsUERmYkhNNmh6TUdDZ0JWVWlmUVlhNm8xRXAxWHJvVVHSAe8BQVVfeXFMTlNGN0ROVFpIeWVjSHlUUHlTMU9JU1U4NXlfNlpiVXYxaExUT0J6OS1ockZnMHBTR042Z1pkamRqUk42SVg3TXBydmN4UHNWUUNIMG96MWxna1VnY2tDRm1hTlNsVnJZT0haZ2x3YVdfbWozUUNOQUw5V0lnd1I1SmZjTm15S0ZybEdsWEM0NWNubGdCV0RqWGhyUk5TN3pHZ2xWSmlHanA2WU1iVUd3dWVyM3FtSTBKT0NFZkYtNkRqYV9RVklBTHFwQ2J2N1hiMzJTTmd2NUtvSmhwemQxNmJMaWpxMkhybzc0enM3VFE?oc=5",
+    "category": "business",
+    "headline": "महाराष्ट्र सूखा राहत का असर: SBI, PNB के शेयर 13% तक लुढ़के",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "सरकारी बैंकों के शेयरों में भारी गिरावट से निवेशकों पर असर।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/business/news/story/maharashtra-government-relief-package-sbi-bom-pnb-union-bank-stocks-13-percent-down-tutd-dskc-2723120-2026-12-16",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 महाराष्ट्र सरकार द्वारा सूखा राहत पैकेज का ऐलान किए जाने के बाद सरकारी बैंकों के शेयरों में यह भारी गिरावट दर्ज की गई है। क्या इससे आम निवेशकों की बचत पर असर पड़ेगा?",
+    "format": "reel",
+    "video": "output/2026-12-16_1430/f84bc15d16ea.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सरकारी बैंकों के शेयर धड़ाम! | महाराष्ट्र सूखा राहत पैकेज के ऐलान के बाद | सरकारी बैंकों के शेयरों पर भारी दबाव देखा गया। | SBI, बैंक ऑफ महाराष्ट्र और PNB के शेयर तेरह प्रतिशत तक लुढ़के।",
+    "cost_usd": 0.012366,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEIWsiU4ULU5P96NUGEfd1TWIy66etAAIqIQACYuoQVZfVdvurN8MTPQQ",
+    "tg_msg": 1057
   }
 ]
