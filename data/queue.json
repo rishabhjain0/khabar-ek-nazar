@@ -7482,7 +7482,7 @@
   },
   {
     "id": "5e2e911d5e3b",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-15T16:02:44.676565+05:30",
     "image": "output/2026-12-15_1602/5e2e911d5e3b.jpg",
     "caption": "🗞️ सोनिया गांधी मामले में FIR क्यों नहीं? कोर्ट का सवाल\n📍 नई दिल्ली, दिल्ली\n\nसोनिया गांधी की नागरिकता और वोटर लिस्ट मामले में राउज एवेन्यू कोर्ट ने दिल्ली पुलिस से एफआईआर पर सवाल किए। \nSonia Gandhi citizenship and voter list case Rouse Avenue Court asks Delhi Police about FIR.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SoniaGandhi #RouseAvenueCourt #DelhiPolice #BreakingNews",
@@ -7529,7 +7529,19 @@
     ],
     "cost_usd": 0.013039,
     "tg_file": "BAACAgUAAxkDAAIDyWshF81ySVJgch2NO6gxzo8KUhknAAIOIgAC8VsIVZlsBpiCIyBWPQQ",
-    "tg_msg": 969
+    "tg_msg": 969,
+    "fb_post_id": "3101499846874650",
+    "posted": "2026-12-16T05:54:59.567782+05:30",
+    "ig_id": "17965867631998209",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "3101499846874650_1146894108151232",
+      "18670982689033300"
+    ],
+    "story_at": "2026-12-16T08:00:51.460914+05:30",
+    "story_fb": "1509454364440900",
+    "story_ig": "18031964579945558"
   },
   {
     "id": "5a7d3790c589",
@@ -7864,5 +7876,54 @@
     "story_at": "2026-12-15T20:31:09.378355+05:30",
     "story_fb": "1511098117623444",
     "story_ig": "17953909107360656"
+  },
+  {
+    "id": "23ded06a4854",
+    "status": "pending",
+    "created": "2026-12-16T09:47:56.005187+05:30",
+    "image": "output/2026-12-16_0947/23ded06a4854.jpg",
+    "caption": "🗞️ उत्तर भारत में कड़ाके की ठंड और घना कोहरा!\n📍 उत्तर भारत\n\nउत्तर भारत में घना कोहरा और शीतलहर से ट्रेन और फ्लाइट सेवाएं प्रभावित। Severe cold wave and dense fog disrupt travel across North India.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ColdWave #DenseFog #IMDAlert #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnpHUHBJdUZySEU3WWJHOERXRU8ydEZ0b2F5dDF5V2FHS3dmSUZJZnZXMUEyN0lPN2JWcTdjQVU5b1BscTBRa0gwZlhxdEFQY3pXVThDQ05kMWtkdVFOaFBfSk9GWnV6dUV6U21EN1RsVDNMdTJuTEh3T0RPQ2tHdm14XzY0aTBWM2NYZUZYUFplQkhxZmdtc2owV3kteGdFMGRtRG0xc29TbnZqMVkzWmVacVpwZUpERUthQkw3LU0wdXhnMjlEaWE3WTRtd3Y1LURocw?oc=5",
+    "category": "india",
+    "headline": "उत्तर भारत में कड़ाके की ठंड और घना कोहरा!",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "उत्तर भारत के मौसम और यात्रा पर सीधा असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/news/story/north-india-weather-fog-cold-wave-snowfall-imd-alert-december-2026-ntc-pvzs-rpti-2722770-2026-12-16",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-282995/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 पश्चिमी विक्षोभ के कारण जम्मू-कश्मीर, लद्दाख और हिमाचल प्रदेश में बर्फबारी के भी आसार हैं। क्या आपके शहर में भी कोहरा छाने लगा है?",
+    "format": "reel",
+    "video": "output/2026-12-16_0947/23ded06a4854.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कोहरे और ठंड से हाल बेहाल! | उत्तर भारत में | कड़ाके की ठंड और | घने कोहरे का दौर शुरू हुआ। | मौसम विभाग ने | पंद्रह से इक्कीस दिसंबर के बीच | अलर्ट जारी किया है। | कम विजिबिलिटी के कारण | फ्लाइट और ट्रेन सेवाएं प्रभावित हैं।",
+    "cost_usd": 0.01732,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEDmsiEYDDNPctxWH_1j8sdo9bzDOtAAJnIAACYuoQVaWQv-V_tTYaPQQ",
+    "tg_msg": 1038
   }
 ]
