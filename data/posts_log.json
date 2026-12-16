@@ -1987,5 +1987,18 @@
   "18b7b732fa4f": {
     "status": "rejected",
     "auto_wait": false
+  },
+  "c7b79d18aad4": {
+    "status": "posted",
+    "fb_post_id": "1486195840367228",
+    "posted": "2026-12-16T19:15:18.712155+05:30",
+    "format": "reel",
+    "ig_id": "18125746553072232",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1486195840367228_2390625018355866",
+      "18139906291756190"
+    ]
   }
 }
