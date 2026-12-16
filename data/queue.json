@@ -8502,5 +8502,47 @@
     "cost_usd": 0.022897,
     "tg_file": "BAACAgUAAxkDAAIENWsidbnCOt_GcOohcjxdYnIu86zFAAL3IQACYuoQVcm_dohlSzrwPQQ",
     "tg_msg": 1077
+  },
+  {
+    "id": "93262019edcb",
+    "status": "pending",
+    "created": "2026-12-16T17:58:56.975933+05:30",
+    "image": "output/2026-12-16_1758/93262019edcb.jpg",
+    "caption": "🗞️ राहुल गांधी पर चंद्रशेखर आजाद का मानहानि केस\n📍 नई दिल्ली, दिल्ली\n\nनगीना सांसद चंद्रशेखर आजाद ने राहुल गांधी और उदय भानु चिब के खिलाफ मानहानि की शिकायत दर्ज कराई। Chandrashekhar Azad filed a defamation complaint against Rahul Gandhi in Rouse Avenue Court.\n\nस्रोत: Amar Ujala\n📷 फ़ाइल फोटो: फोटो: Amar Ujala\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChandrashekharAzad #RahulGandhi #RouseAvenueCourt #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLV9KTGhSOFF0NEhEMVRNdC11VUQ3NnN4bnBBMVFyVVdYU0YybUtHdm0wQWpOVUVnLUxlWWZsMVBJSkRyT0I2TlpzUnRWcWxmUm5pV0hLbUFIdEJmdFQwYmc4QW1xX3Y4aFc3cGxLTW1jbXpPSXNuSTlJOC1DOWp2Zy1ONzV1VmZpMXJ0RTE1bVVRUkhCSTFLaFpOSDZzTDBucDh2cE5PclNQLVYxS1dPTTBodkE3VkdNMF9YWjRRcmRvTmctZUxHdFRzNUpzb2VURngzdVJ30gHbAUFVX3lxTE5ZOU5JVkc1WlRQUXBIaEhqYXZ0X1JRNmstTHVCSUZBRklQNDdYUXRyVkd0WjBqSUc5SUFaeDhzQTk3UWxBSWt3ZHdROXUtT2J0MEZNMVg3RWVoYlBlbzM1MFFPa05ZbVNkTS0zd1loVkRsUFFfQW9FY2RhSkktUTFTNzd1YUJsQjlsTTZwck9KaEVpcU1NalJLeVZHb3NmdUx1LW1EZFNlcHJEVDYtVVQ0ZXg5ckpkdWxrV2kyclJ2bUZuRlQ2SUswZWRoN0lPTW04aGkzY3BqdkVDZw?oc=5",
+    "category": "india",
+    "headline": "राहुल गांधी पर चंद्रशेखर आजाद का मानहानि केस",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "प्रमुख नेताओं के बीच मानहानि का यह मामला राजनीतिक चर्चा में है।",
+    "gemini_calls": 3,
+    "photo": "og_image: Amar Ujala",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Amar Ujala",
+        "url": "https://www.amarujala.com/india-news/chandrashekhar-azad-files-criminal-defamation-case-against-rahul-gandhi-over-traitor-remark-2026-12-16",
+        "credit": "फोटो: Amar Ujala",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अदालत इस मामले में 23 दिसंबर 2026 को चंद्रशेखर आजाद का बयान दर्ज करेगी। क्या नेताओं के ऐसे बयानों पर कानूनी कार्रवाई सही है?",
+    "format": "reel",
+    "video": "output/2026-12-16_1758/93262019edcb.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "राहुल गांधी पर मानहानि केस! | नगीना सांसद चंद्रशेखर आजाद ने | राहुल गांधी और उदय भानु चिब के खिलाफ | दिल्ली की राउज एवेन्यू कोर्ट में | आपराधिक मानहानि की शिकायत दर्ज कराई है। | अदालत इस मामले में | तेईस दिसंबर को | चंद्रशेखर आजाद का बयान दर्ज करेगी।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.023538,
+    "tg_file": "BAACAgUAAxkDAAIEOmsihFoFx17PjzTRQFD2az19bNUuAAIqIgACYuoQVZqSoma43zgfPQQ",
+    "tg_msg": 1082
   }
 ]
