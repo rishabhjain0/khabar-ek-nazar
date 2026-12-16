@@ -34,6 +34,9 @@ Queue entries record `opening`, `reel_format`, `end_cta`. Samples/dry run: `tool
 `tools/format_probe.py --stories 8 --build 3 --send`. Also fixed: audio-length check misread video reels; voice cut
 at the end of video reels (audio now mixed separately).
 
+**2026-12-16 (owner):** auto-posts (empty-slot auto-fill, incl. 06:30/07:30) no longer skip politics, crime or small
+quality notes; they still skip sensitive stories and ones Google could not confirm / that look old.
+
 ## Review on 8 Jan 2027
 Compare: format A vs B (`opening`) and the B formats (`reel_format`), end cards (`end_cta`), reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.

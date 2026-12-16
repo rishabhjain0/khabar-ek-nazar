@@ -890,7 +890,7 @@ def _post_slot(a):
         _publish(entry, now, a.dry_run, fb=(fb and done_today + i < DAILY_POST_LIMIT) or bool(entry.get("_fb_force")))
 
 
-AUTO_SKIP = {"politics"}   # never posted without your ✅
+AUTO_SKIP = set()   # owner 2026-12-16: politics may be auto-posted too (was {"politics"})
 
 
 AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)
@@ -922,8 +922,8 @@ def _auto_due(now, dry_run=False):
 
 
 def _autofill(now, dry_run=False):
-    """Slot with nothing approved: the best SAFE story from the latest lists goes out without approval.
-    Safe = not politics, not sensitive, no fact-check flag or warning. You get a silent note with the post."""
+    """Slot with nothing approved: the best story from the latest lists goes out (after the ✅/❌ wait; at once in
+    the early slots). Skipped only: sensitive stories and ones Google could not confirm / that look old."""
     q = store.queue()
     log = store.load("posts_log", {})
     have = {e["id"] for e in q} | set(log)
@@ -949,8 +949,11 @@ def _autofill(now, dry_run=False):
         except Exception as e:
             print(f"  auto: rewrite failed ({e})")
             continue
-        if post.get("sensitive") or post.get("_flags") or post.get("_problems"):
-            print(f"  auto: skipped (not safe to post without you): {item['title'][:60]}")
+        # owner 2026-12-16: no safety net for politics / crime / small quality notes. Still never auto-posted:
+        # stories the whole bot refuses (sensitive) and ones Google could not confirm or that look old (🔎 / 🕰️).
+        unsure = any(("🔎" in f) or ("🕰️" in f) for f in (post.get("_flags") or []))
+        if post.get("sensitive") or unsure:
+            print(f"  auto: skipped ({'unverified/old' if unsure else 'sensitive'}): {item['title'][:60]}")
             usage.count("skipped", usd=usage.item_cost())
             continue
         post["_cost"] = usage.item_cost()
@@ -962,8 +965,6 @@ def _autofill(now, dry_run=False):
         print("  auto (early): ranks " + ", ".join(f"{p.get('rank')}/10 {p['headline'][:30]}" for _, p in picked))
     for item, post in picked[:1]:
         entry = _build(item, post, 0, folder, now, reel=want_reel, remember=not dry_run)
-        if entry["warnings"]:
-            continue
         entry.update(status="approved", auto=True, cost_usd=post["_cost"] + usage.item_cost())
         usage.count("previews", usd=entry["cost_usd"])
         print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
