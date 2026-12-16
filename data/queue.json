@@ -7925,5 +7925,56 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIEDmsiEYDDNPctxWH_1j8sdo9bzDOtAAJnIAACYuoQVaWQv-V_tTYaPQQ",
     "tg_msg": 1038
+  },
+  {
+    "id": "9da476125864",
+    "status": "pending",
+    "created": "2026-12-16T09:50:46.317551+05:30",
+    "image": "output/2026-12-16_0950/9da476125864.jpg",
+    "caption": "🏏 रोहित-कोहली का बेंगलुरु में आखिरी वनडे?\n📍 बेंगलुरु, कर्नाटक\n\nरोहित शर्मा और विराट कोहली बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में खेल सकते हैं अपना आखिरी वनडे।\nRohit Sharma and Virat Kohli might play their last ODI at M. Chinnaswamy Stadium in Bengaluru.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RohitSharma #ViratKohli #INDvsSL #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2hZdlBXNEFQQm5peW9LQU1FbGhWTndONHkyRE9rdjZ0RHg0Z1RsZ0lYcXNtRnFyQThudGtwUFJZa3JIX0VmeWxrVnhhVnJlM2FjUy1OYWxUTnpidy1TSlZKUTJOOERkbkZyU0RQUXM3MmgxNkVZYXFkdkxIMnB1aGNpUTJIUEZtbUxvb0ViZzNFUUcxYUdWNkttZTNNSE9QM0lYTGVGVjdrdzY0b0Ffbk1KQ1ZsYTkxdnBWcdIBwgFBVV95cUxPM1lvOVdHYVJjU2tBUk53cVNSWWhDbHJ1Nk1GOTdJaGd5bEpHakRkaDJFZUpBTG9JaVBGRFZwaUcxTjBjTXdsVHcwX3R2d084dThPemF0ZUNGYVVSbFVJU1lnTFJZeDk5R2dvdVpNTlZXQWdUbEQ1RHV6eVJJT1pUTENGX0R4SlpyRVVtdERHN0hfcEREajdsZm1MZjNORzdxb1k5ZVlNaTk4ZkYxYjYzRmxlZFVBOWFMMWNvQmVXZDdjZw?oc=5",
+    "category": "sports",
+    "headline": "रोहित-कोहली का बेंगलुरु में आखिरी वनडे?",
+    "score": 18,
+    "rank": 7,
+    "rank_why": "दिग्गज खिलाड़ियों के संन्यास से जुड़ी बड़ी चर्चा है।",
+    "gemini_calls": 4,
+    "photo": "Wikimedia Commons video + commons: PM with Virat Kohli and Rohit Sharma during the India v",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:PM_with_Virat_Kohli_and_Rohit_Sharma_during_the_India_vs_Australia_4th_Test_match_at_Narendra_Modi_Stadium.jpg",
+        "credit": "Prime Minister's Office / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm",
+        "credit": "S A R E D D Y / Wikimedia Commons (CC BY 3.0)",
+        "license": "CC BY 3.0",
+        "representative": false
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 कर्नाटक राज्य क्रिकेट संघ के अधिकारियों ने इस मुकाबले को लेकर बड़ी बात कही है। क्या रोहित और कोहली के बिना वनडे टीम की कल्पना की जा सकती है?",
+    "format": "reel",
+    "video": "output/2026-12-16_0950/9da476125864.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "रोहित-कोहली का आखिरी मैच? | बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में | भारत और श्रीलंका के बीच | दूसरा वनडे मुकाबला खेला जा रहा है।",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-11) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.01334,
+    "tg_file": "BAACAgUAAxkDAAIEEGsiEhupNTspfP1uTjrZIqhZr3fGAAJuIAACYuoQVU_N_w66TEQ6PQQ",
+    "tg_msg": 1040
   }
 ]
