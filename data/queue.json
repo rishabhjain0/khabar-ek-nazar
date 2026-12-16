@@ -7541,7 +7541,9 @@
     ],
     "story_at": "2026-12-16T08:00:51.460914+05:30",
     "story_fb": "1509454364440900",
-    "story_ig": "18031964579945558"
+    "story_ig": "18031964579945558",
+    "yt_id": "jXh7nFhjDWY",
+    "yt_at": "2026-12-16T10:01:21.759079+05:30"
   },
   {
     "id": "5a7d3790c589",
@@ -7928,7 +7930,7 @@
   },
   {
     "id": "9da476125864",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-16T09:50:46.317551+05:30",
     "image": "output/2026-12-16_0950/9da476125864.jpg",
     "caption": "🏏 रोहित-कोहली का बेंगलुरु में आखिरी वनडे?\n📍 बेंगलुरु, कर्नाटक\n\nरोहित शर्मा और विराट कोहली बेंगलुरु के एम. चिन्नास्वामी स्टेडियम में खेल सकते हैं अपना आखिरी वनडे।\nRohit Sharma and Virat Kohli might play their last ODI at M. Chinnaswamy Stadium in Bengaluru.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RohitSharma #ViratKohli #INDvsSL #TrendingIndia",
@@ -7975,11 +7977,20 @@
     ],
     "cost_usd": 0.01334,
     "tg_file": "BAACAgUAAxkDAAIEEGsiEhupNTspfP1uTjrZIqhZr3fGAAJuIAACYuoQVU_N_w66TEQ6PQQ",
-    "tg_msg": 1040
+    "tg_msg": 1040,
+    "fb_post_id": "2935384460178192",
+    "posted": "2026-12-16T10:06:21.411581+05:30",
+    "ig_id": "17924894472524578",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2935384460178192_2390602444811779",
+      "17870842242680192"
+    ]
   },
   {
     "id": "f48643bba206",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-16T10:00:54.652891+05:30",
     "image": "output/2026-12-16_1000/f48643bba206.jpg",
     "caption": "🪖 भारत-अमेरिका की 500 अरब डॉलर डील पर पाकिस्तान परेशान\n📍 मियामी, अमेरिका\n\nमियामी में भारत-अमेरिका के बीच 500 अरब डॉलर की ट्रेड डील पर पाकिस्तानी एक्सपर्ट्स की प्रतिक्रिया।\nUS-India 500 billion trade deal in Miami draws sharp reaction from Pakistan.\n\nस्रोत: Navbharat Times\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USIndiaRelations #TradeDeal #PakistanNews #BreakingNews",
@@ -8004,9 +8015,98 @@
     "first_comment": "📌 दिसंबर 2026 में मियामी में हुए इस समझौते के बाद पाकिस्तानी विश्लेषक अपनी विदेश नीति की आलोचना कर रहे हैं। इस डील से दोनों देशों के आर्थिक संबंधों पर क्या असर पड़ेगा?",
     "auto": true,
     "cost_usd": 0.014297,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-16T10:20:54.652891+05:30",
     "tg_file": "AgACAgUAAxkDAAIEEWsiFBj9y14uj5ydX9J2NiikbTvFAALpE2sbYuoQVbXvxjw0X5x-AQADAgADdwADPQQ",
-    "tg_msg": 1041
+    "tg_msg": 1041,
+    "fb_post_id": "1430398736830534_122112696477563196",
+    "posted": "2026-12-16T10:31:01.590133+05:30",
+    "format": "photo",
+    "ig_id": "18056589161819824",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122112696477563196_2367249897394773",
+      "18125665562000154"
+    ]
+  },
+  {
+    "id": "241bb40c9239",
+    "status": "pending",
+    "created": "2026-12-16T10:31:28.131893+05:30",
+    "image": "output/2026-12-16_1031/241bb40c9239.jpg",
+    "caption": "🏛️ व्यापार समझौते पर संबित का राहुल पर हमला, भ्रम फैलाने का आरोप\n📍 भारत\n\nभारत और अमेरिका के व्यापार समझौते पर संबित पात्रा ने राहुल गांधी पर भ्रम फैलाने का आरोप लगाया है।\nBJP leader Sambit Patra accused Rahul Gandhi of spreading misinformation about the India-US trade deal.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: Government of Odisha / Wikimedia Commons (CC BY 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #SambitPatra #TradeDeal #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWVo0dC1rZm1lWFd6NlR0cVR4cnMxWVluR3c5dUx3WDI5aXppU3d1Q2UwdmNyR3U3V2hpa0c5ZGZVd3hlQ3BpTzY1cy0zZ0xCQVBSeUlkV18xM1BkTW1TNjZSX24yYjRqTHFEWEtpMnBMdklPbFRJZWpKQ1JGb1AzRjJ2R1JvT2lMcTZianZWSjY5LThmZUh1MzNyVG1tc1NiVnJ0NDVWcFlrdnZuUkF1MzM4N29CYXlkYlBkYWxneGZQUDNYZi1rVTFLOFVrMzV3YnfSAd8BQVVfeXFMTUZXSUZmMDdZMFI3VW5ObUU4T0I2SGNzSVl5aDZtaERDRy1fY3FkSDgyV2swMlYtUlFTQXk5bTUzaDRFbFpQUjBrV1J3QzdmZ1lJSkw1OW5DU3VDLVBESDE0My10ZTBmTGdxb1NhLXhmRWxjbUoweVY1TXlRdThsV19LTkkxZVFXN2xJZC1CczNlSHgxYmJsalJpbjhFekx4alBmLWJ3Nzg5eG0wSUVuN1MyalNsR19icFRxRVdUQUU5WXNpa1ZWSUhwcmg2UERHbnRteGM2Q1VnMmVMNHQ1TQ?oc=5",
+    "category": "politics",
+    "headline": "व्यापार समझौते पर संबित का राहुल पर हमला, भ्रम फैलाने का आरोप",
+    "score": 19,
+    "rank": 5,
+    "rank_why": "राजनीतिक बयानबाजी से जुड़ा मामला, मध्यम दर्शक रुचि।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + commons: Pratap Sarangi, Prabhati Parida, Mohan Charan Majhi and",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Pratap_Sarangi,_Prabhati_Parida,_Mohan_Charan_Majhi_and_Sambit_Patra_at_Puri_Shree_Jagannath_Temple.jpg",
+        "credit": "Government of Odisha / Wikimedia Commons (CC BY 4.0)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-47176/",
+        "credit": "caelan",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस व्यापार समझौते से देश के किसानों और व्यापारियों पर क्या असर पड़ेगा? अपनी राय नीचे कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-16_1031/241bb40c9239.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ट्रेड डील पर राहुल पर हमला! | भारत और अमेरिका के बीच हुए अंतरिम व्यापार समझौते को लेकर | भाजपा नेता संबित पात्रा ने राहुल गांधी पर देश में भ्रम फैलाने का आरोप लगाया है।",
+    "cost_usd": 0.030818,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEFGsiG-QVyNl-sYBsi9cFTTDIDWjeAAKMIAACYuoQVTHOY1QKhv_oPQQ",
+    "tg_msg": 1044
+  },
+  {
+    "id": "q20261216",
+    "status": "pending",
+    "created": "2026-12-16T10:31:28.131893+05:30",
+    "image": "output/2026-12-16_1031/q20261216.jpg",
+    "caption": "❓ आज का सवाल\n\nजेब में हाथ डालो और तुरंत देखकर सही नाम बताओ भाई!\n\nभारत के किस नोट पर मंगलयान की फोटो छपी है? 🚀\n\nजो कमेंट बॉक्स में सही बताएगा, वही आज का चैंपियन 🏆\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: दो\nमहेंद्र सिंह धोनी ने भारत को 2007 में टी20 वर्ल्ड कप और 2011 में वनडे वर्ल्ड कप जिताया था।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#IndiaFacts #भारत #GK #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ भारत के किस नोट पर मंगलयान की फोटो छपी है? 🚀",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.030636,
+    "quiz": {
+      "question": "भारत के किस नोट पर मंगलयान की फोटो छपी है? 🚀",
+      "options": [],
+      "answer": "₹2000 का नोट",
+      "explain": "पिंक कलर वाले दो हज़ार के नोट के पीछे मंगलयान की तस्वीर छपी हुई है।",
+      "kind": "bharat"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: ₹2000 का नोट",
+      "🔎 जाँच: ₹2000 के नोट के पीछे मंगलयान की तस्वीर छपी है, यह तथ्य पूरी तरह सही है और सवाल भी स्पष्ट व रोचक है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAIEFmsiHBscdRCB5CWG3OZWzYyxb8NAAAL_E2sbYuoQVXe9wWN20c3dAQADAgADeQADPQQ",
+    "tg_msg": 1046
   }
 ]
