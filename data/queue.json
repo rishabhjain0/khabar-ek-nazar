@@ -8439,7 +8439,7 @@
   },
   {
     "id": "a38c1d5cf68f",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-16T16:51:44.181597+05:30",
     "image": "output/2026-12-16_1651/a38c1d5cf68f.jpg",
     "caption": "🏏 भारत-श्रीलंका मैच में विराट कोहली 11 रन बनाकर आउट!\n📍 बेंगलुरु, कर्नाटक\n\nभारत और श्रीलंका के दूसरे वनडे में विराट कोहली 11 रन बनाकर आउट हुए।\nVirat Kohli scored 11 runs and got out in India vs Sri Lanka 2nd ODI.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #IndVsSL #TeamIndia #TrendingIndia",
@@ -8456,7 +8456,7 @@
     "first_comment": "📌 विराट कोहली को दिलशान मदुशंका ने दुनिथ वेल्ललागे के हाथों कैच कराया। क्या भारत इस मैच को जीत पाएगा?",
     "auto": true,
     "cost_usd": 0.008652,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-16T17:11:44.181597+05:30",
     "tg_file": "AgACAgUAAxkDAAIEMmsidFyvpBnoCJaNkpPy0gEVT9SeAAIVFWsbYuoQVQzAns-Uj19xAQADAgADdwADPQQ",
     "tg_msg": 1074
