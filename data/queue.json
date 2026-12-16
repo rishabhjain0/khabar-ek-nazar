@@ -8672,5 +8672,38 @@
     "cost_usd": 0.015052,
     "tg_file": "BAACAgUAAxkDAAIEQmsilputkO_BAAEno6bOWPS6rATiwwACYyIAAmLqEFXOkvIt8HrygT0E",
     "tg_msg": 1090
+  },
+  {
+    "id": "975fc5ef0c13",
+    "status": "pending",
+    "created": "2026-12-16T19:40:07.767482+05:30",
+    "image": "output/2026-12-16_1940/975fc5ef0c13.jpg",
+    "caption": "🗞️ आदिवासियों को 'वनवासी' कहने पर राहुल गांधी का हमला\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने आदिवासियों को वनवासी कहने पर बीजेपी और आरएसएस पर हमला बोला। Rahul Gandhi attacked BJP and RSS over calling tribals vanvasi.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Congress #Chhattisgarh #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOTUlUbjAwc0xKUy1uWS1hZlJlUHI4U1BKLTBzSkw1ajZIMUlheEw5Qm5sYjR1b1ZqZjFtY21hSV9QbHUtZ1dOZ29YakJ1LVNGOGZBcHBmWFhlZjJkWnZZR1BoWV9LRGxVZlNNZFRHSG5NTGQwd2l6QWtsYTFBSFV6bHByVzB3RzVHTVFhd09LYjZLUW9zMnFkUFVUQVFVLWtVdG5haEZPZDNibV9sU0kzUDlnUWNsRERkcmdBdmduRFQ3VnBuWktPM2lpZ25PTzlELWh6aEExaWlfSkhaV09BNURaYzRxOExoWE85VmJ5eXVsODI2bDVjaDJBZGVWQXhNQUd3?oc=5",
+    "category": "india",
+    "headline": "आदिवासियों को 'वनवासी' कहने पर राहुल गांधी का हमला",
+    "score": 15,
+    "rank": 6,
+    "rank_why": "बड़े नेता का तीखा राजनीतिक बयान और विवाद।",
+    "gemini_calls": 4,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 यह प्रेस कॉन्फ्रेंस 16 दिसंबर 2026 को आयोजित की गई थी। क्या आदिवासियों को 'वनवासी' कहना उनकी पहचान को मिटाना है?",
+    "format": "reel",
+    "video": "output/2026-12-16_1940/975fc5ef0c13.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "राहुल गांधी का बड़ा हमला! | आदिवासियों को वनवासी कहने पर | बीजेपी और आरएसएस पर निशाना साधा, | जल, जंगल और जमीन छीने जाने का आरोप लगाया।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.012656,
+    "tg_file": "BAACAgUAAxkDAAIERWsinB5AXExoZzl5TtJJw_35eVIVAAJuIgACYuoQVQABNwvXtHQvLz0E",
+    "tg_msg": 1093
   }
 ]
