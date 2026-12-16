@@ -1967,5 +1967,18 @@
   "a38c1d5cf68f": {
     "status": "rejected",
     "auto_wait": false
+  },
+  "93262019edcb": {
+    "status": "posted",
+    "fb_post_id": "1853212742631802",
+    "posted": "2026-12-16T18:11:41.650906+05:30",
+    "format": "reel",
+    "ig_id": "18661565410036951",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1853212742631802_1653355452443360",
+      "18041421824850818"
+    ]
   }
 }
