@@ -1846,5 +1846,26 @@
     "story_at": "2026-12-16T08:00:51.460914+05:30",
     "story_fb": "1509454364440900",
     "story_ig": "18031964579945558"
+  },
+  "5ffa1a1dc365": {
+    "status": "posted",
+    "fb_post_id": "910887972086336",
+    "ig_id": "18133823800695332",
+    "format": "reel",
+    "auto": true,
+    "posted": "2026-12-16T06:34:46+05:30",
+    "story_at": "2026-12-16T06:34:46+05:30",
+    "story_fb": "1178205654753988",
+    "story_ig": "17983408194139170",
+    "restored": "2026-12-16 save step failed; rebuilt from the run log"
+  },
+  "8b5016c55e61": {
+    "status": "posted",
+    "fb_post_id": "1129887130074244",
+    "ig_id": "18119545424118303",
+    "format": "reel",
+    "auto": true,
+    "posted": "2026-12-16T07:34:33+05:30",
+    "restored": "2026-12-16 save step failed; rebuilt from the run log"
   }
 }
