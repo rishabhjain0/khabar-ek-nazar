@@ -7976,5 +7976,37 @@
     "cost_usd": 0.01334,
     "tg_file": "BAACAgUAAxkDAAIEEGsiEhupNTspfP1uTjrZIqhZr3fGAAJuIAACYuoQVU_N_w66TEQ6PQQ",
     "tg_msg": 1040
+  },
+  {
+    "id": "f48643bba206",
+    "status": "pending",
+    "created": "2026-12-16T10:00:54.652891+05:30",
+    "image": "output/2026-12-16_1000/f48643bba206.jpg",
+    "caption": "🪖 भारत-अमेरिका की 500 अरब डॉलर डील पर पाकिस्तान परेशान\n📍 मियामी, अमेरिका\n\nमियामी में भारत-अमेरिका के बीच 500 अरब डॉलर की ट्रेड डील पर पाकिस्तानी एक्सपर्ट्स की प्रतिक्रिया।\nUS-India 500 billion trade deal in Miami draws sharp reaction from Pakistan.\n\nस्रोत: Navbharat Times\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USIndiaRelations #TradeDeal #PakistanNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPQk0tc2Q3ZEVYTV9PTXNfLUs2dDg5d2hMb1JvSjZ0NEFteGwxRjJhdEFNdm96aGRudldMdW9qWk0yZEhNTlpNUXRXdkFkX0xueTk5S1l4c3BtaFRNU0FJbHhKeUY3ZVB5MHBISEtkNU9qcUplWEJQSExKaXF2Y3NaZHNpU0VRV2NpalZZLV9zZHVycXFNVGhjYTNYRlVqQlFmLVRmOWREMmxtTTQwTW1HTnNYck9WSTNHenFNSEVKZE5hTGpOZFlmZVVRdHNGQ25hTzgwY0F0emhVNFBxTkZBbUw2bkEtd0JYcXlnVThSZDQ2SF9MeTg1a0V0OEhuYkE?oc=5",
+    "category": "defence",
+    "headline": "भारत-अमेरिका की 500 अरब डॉलर डील पर पाकिस्तान परेशान",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "अंतरराष्ट्रीय व्यापार और पड़ोसी देश की प्रतिक्रिया से जुड़ी अहम खबर।",
+    "gemini_calls": 4,
+    "photo": "commons: President Donald Trump and Prime Minister Narendra Modi",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_and_Prime_Minister_Narendra_Modi_in_the_White_House.jpg",
+        "credit": "Prime Minister's Office / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 दिसंबर 2026 में मियामी में हुए इस समझौते के बाद पाकिस्तानी विश्लेषक अपनी विदेश नीति की आलोचना कर रहे हैं। इस डील से दोनों देशों के आर्थिक संबंधों पर क्या असर पड़ेगा?",
+    "auto": true,
+    "cost_usd": 0.014297,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-16T10:20:54.652891+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEEWsiFBj9y14uj5ydX9J2NiikbTvFAALpE2sbYuoQVbXvxjw0X5x-AQADAgADdwADPQQ",
+    "tg_msg": 1041
   }
 ]
