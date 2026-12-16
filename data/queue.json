@@ -8460,5 +8460,47 @@
     "auto_deadline": "2026-12-16T17:11:44.181597+05:30",
     "tg_file": "AgACAgUAAxkDAAIEMmsidFyvpBnoCJaNkpPy0gEVT9SeAAIVFWsbYuoQVQzAns-Uj19xAQADAgADdwADPQQ",
     "tg_msg": 1074
+  },
+  {
+    "id": "e9fdf9638568",
+    "status": "pending",
+    "created": "2026-12-16T16:55:01.341128+05:30",
+    "image": "output/2026-12-16_1655/e9fdf9638568.jpg",
+    "caption": "🗞️ भारत अमेरिका से ख़रीदेगा अपनी ज़रूरत का ज़्यादातर कोयला\n📍 मियामी, अमेरिका\n\nडोनाल्ड ट्रंप के दावे के मुताबिक भारत अमेरिका से ज़्यादातर कोयला ख़रीदेगा।\nUS President Donald Trump claims India will buy most of its coal from America.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DonaldTrump #USIndia #CoalTrade #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Q3F2VU8xTEJNUnR2WnBtWWxLOUNsQnlXYWdHc0ZhSGJhOEVxNzJCNDJvVDduMXN4TXE4bUdNOHhzV1hKNmVDRGpUWGpKNUp6S3NEMHhsdHpPUHJY0gFiQVVfeXFMTWZxdVk0LXNYWFkzRlBSYng4MXY5TnRZOEQ0OVhyREhKWXIxLWZ2a0h1YXBfQTYzWmU1b1I5ekY4NUxLVjROVjhOLXpXcFdKTklBZUplNUhoeHBFNzRDMDhMOFE?oc=5",
+    "category": "india",
+    "headline": "भारत अमेरिका से ख़रीदेगा अपनी ज़रूरत का ज़्यादातर कोयला",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "अंतरराष्ट्रीय व्यापार और ऊर्जा आयात से जुड़ी बड़ी नीतिगत खबर है।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + money_rupee",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-27151/",
+        "credit": "munir92",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने मियामी में G20 सम्मेलन के बाद यह दावा किया है। क्या इस समझौते से भारत को ऊर्जा क्षेत्र में फायदा होगा?",
+    "format": "reel",
+    "video": "output/2026-12-16_1655/e9fdf9638568.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अमेरिका से ख़रीदेंगे ज़्यादा कोयला? | अमेरिकी राष्ट्रपति डोनाल्ड ट्रंप ने | मियामी में G20 के बाद दावा किया है कि | भारत अपनी ज़रूरत का ज़्यादातर कोयला अमेरिका से ख़रीदेगा। | अगले पाँच वर्षों में | पाँच सौ अरब डॉलर ख़र्च किए जाएंगे।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.022897,
+    "tg_file": "BAACAgUAAxkDAAIENWsidbnCOt_GcOohcjxdYnIu86zFAAL3IQACYuoQVcm_dohlSzrwPQQ",
+    "tg_msg": 1077
   }
 ]
