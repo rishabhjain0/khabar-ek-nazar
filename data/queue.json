@@ -8388,7 +8388,10 @@
     "ig_commented": true,
     "own_comments": [
       "18163251880518720"
-    ]
+    ],
+    "story_at": "2026-12-16T16:52:05.022753+05:30",
+    "story_fb": "",
+    "story_ig": "18136904047703599"
   },
   {
     "id": "155ba9acbffe",
@@ -8433,5 +8436,29 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIEJmsiYgUPWsyUpgvO_GZhTAUugiJvAAJ7IQACYuoQVcYy1lBW_VOoPQQ",
     "tg_msg": 1062
+  },
+  {
+    "id": "a38c1d5cf68f",
+    "status": "pending",
+    "created": "2026-12-16T16:51:44.181597+05:30",
+    "image": "output/2026-12-16_1651/a38c1d5cf68f.jpg",
+    "caption": "🏏 भारत-श्रीलंका मैच में विराट कोहली 11 रन बनाकर आउट!\n📍 बेंगलुरु, कर्नाटक\n\nभारत और श्रीलंका के दूसरे वनडे में विराट कोहली 11 रन बनाकर आउट हुए।\nVirat Kohli scored 11 runs and got out in India vs Sri Lanka 2nd ODI.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #IndVsSL #TeamIndia #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPclA4alA4SlZreTRkN1owUWxNR3dfWTZPV3k2ejkyX2gwS1BuNGRaMHpWZkpESnRRNXRTdnkzSVZreE5Cemk3TFhoX0dFU1pqZmxla3JPM05qWkl3Qzl5aGNRRDNIcGJ5NE82Tm9vZXhubWp3aXh2dC1vaGxQUV9mS3JTTFVnb0FGUFAxR0duQkhoZVNHaWxRQkNkaGlfQWlIdklPV1N2eUp1eXBBQ1Y3ZkotVklsMFVwNy1CX0lEM09Td2FZVEVwb1hNMkF5MXRrYjRWb3pqZzBzTHNKNUVsYmo2Z3o5dWI5bGNjT0ZkemxnYm9GYWtwZ1BBUDduRHdZUFJRVjRFMkhLNDU2d3hrOVJkM01wUEpObVRVSHdZMGFYN2hRblpxbklpOVRtdGFVNVhjZUpvQQ?oc=5",
+    "category": "sports",
+    "headline": "भारत-श्रीलंका मैच में विराट कोहली 11 रन बनाकर आउट!",
+    "score": 20,
+    "rank": 8,
+    "rank_why": "विराट कोहली का विकेट और भारत का मैच लोगों में अत्यधिक लोकप्रिय है।",
+    "gemini_calls": 3,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 विराट कोहली को दिलशान मदुशंका ने दुनिथ वेल्ललागे के हाथों कैच कराया। क्या भारत इस मैच को जीत पाएगा?",
+    "auto": true,
+    "cost_usd": 0.008652,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-16T17:11:44.181597+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEMmsidFyvpBnoCJaNkpPy0gEVT9SeAAIVFWsbYuoQVQzAns-Uj19xAQADAgADdwADPQQ",
+    "tg_msg": 1074
   }
 ]
