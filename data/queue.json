@@ -8721,5 +8721,38 @@
       "1221964354139064_1873486397172521",
       "18148973575718867"
     ]
+  },
+  {
+    "id": "379b864590cf",
+    "status": "pending",
+    "created": "2026-12-16T22:19:26.744271+05:30",
+    "image": "output/2026-12-16_2219/379b864590cf.jpg",
+    "caption": "🗞️ पुरुष रेप पर सुप्रीम कोर्ट का सवाल\n📍 नई दिल्ली, भारत\n\nसुप्रीम कोर्ट ने केंद्र से पुरुष यौन उत्पीड़न पर नए कानूनों को लेकर सवाल किया।\nSupreme Court asked center about male sexual assault laws.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SupremeCourt #IndianLaw #NewDelhi #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaTlOeHRoc05LVy1KVEpXcDJheVBUamZSQ1IyU2lhUFM5ekV5UDF3amNWT0NWS3prTjdsYmtIb2hVRXdPRFJnTzd0Z2w4bVp6X2szRUl5Yl9sdjZKTzJ2SVFTYTdqM3hJMHZXNG5kQmpwUjdSb2FLSlc5WW92Tnd0bFJlWjR0N0p1TlJ0aXRwcnhhNWEzNVZtd3lEc2pheGdJTldQX0lYTTc1RjRMNXlMY3M2Q2VNa1dDd0HSAb8BQVVfeXFMTzdGeHUwOURSZmsyandBTU5iNXJNUjhPVk90cVVaQnRibTZ0VGZPSjNXd3ZFNmJWcTZUMlVPRFlCMTFwcVp3NjhBNXN4RTY5UE9kYlI0STNYa2FpaHVud2ZoRFd2RlpXMGQtVGJibmdNWWhVR2c2LW5hSmQwZXlMVHBNU2d0VXpHSkdBVDJsLUFWREREVENOY3RnQnJFU1NpQmRBd3ozT2Y1TkZhUFludnlLT2xOaE9IRUxneng1emM?oc=5",
+    "category": "india",
+    "headline": "पुरुष रेप पर सुप्रीम कोर्ट का सवाल",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "देश के नए कानूनों और सुरक्षा पर बड़ा कानूनी सवाल",
+    "gemini_calls": 4,
+    "photo": "government_documents",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 मुख्य न्यायाधीश सूर्य कांत की बेंच ने 16 दिसंबर 2026 को इस मामले की सुनवाई की। क्या पुरुषों के लिए भी रेप कानूनों में बदलाव होना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-16_2219/379b864590cf.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पुरुषों के साथ बलात्कार? | सुप्रीम कोर्ट ने केंद्र सरकार से पूछा | कि अगर पुरुष का यौन उत्पीड़न हो | तो नए कानूनों के तहत क्या होगा | अदालत ने कहा | यह सोचना गलत है कि पुरुषों के साथ रेप नहीं हो सकता",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.01431,
+    "tg_file": "BAACAgUAAxkDAAIETWsiwVMTjpWkY0cM7P0tsnf2vLaVAAK5IgACYuoQVZuiDCgxbVsePQQ",
+    "tg_msg": 1101
   }
 ]
