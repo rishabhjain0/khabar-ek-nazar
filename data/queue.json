@@ -8580,5 +8580,43 @@
     "auto_deadline": "2026-12-16T18:50:54.595715+05:30",
     "tg_file": "AgACAgUAAxkDAAIEO2sii5taTq60Gzkzas9hOgzaz0F1AAJrFWsbYuoQVZfASqtUkgnFAQADAgADdwADPQQ",
     "tg_msg": 1083
+  },
+  {
+    "id": "c7b79d18aad4",
+    "status": "pending",
+    "created": "2026-12-16T19:00:25.286686+05:30",
+    "image": "output/2026-12-16_1900/c7b79d18aad4.jpg",
+    "caption": "🗞️ रोहित शर्मा 179 रन पर चूके, भारत का स्कोर 397\n📍 बेंगलुरु, कर्नाटक\n\nभारत ने श्रीलंका के खिलाफ दूसरे वनडे में 397 रन बनाए और रोहित शर्मा 179 रन बनाकर आउट हुए।\nIndia scored 397 runs against Sri Lanka in the second ODI as Rohit Sharma missed his double century.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RohitSharma #TeamIndia #INDvSL #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zY25lOTRJZnhxMnY4ajVucDRhTy1XdUNMUWMwM1ZwRVFfeXhOci1iTHp0bXE4U1hGZnh4VFpyNFF5bkU3RFdobFEwNV9xeGg1X3paV0tOTQ?oc=5",
+    "category": "india",
+    "headline": "रोहित शर्मा 179 रन पर चूके, भारत का स्कोर 397",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "रोहित शर्मा की बड़ी पारी और बड़े स्कोर का मैच",
+    "gemini_calls": 3,
+    "photo": "commons: 2015 CWC I v UAE 02-28 Sharma (05).JPG",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2015_CWC_I_v_UAE_02-28_Sharma_(05).JPG",
+        "credit": "Bahnfrend / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 रोहित शर्मा ने अपनी इस पारी में 16 चौके और 11 छक्के लगाए। क्या श्रीलंका इस लक्ष्य को हासिल कर पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-16_1900/c7b79d18aad4.mp4",
+    "reel_style": "story",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "रोहित दोहरे शतक से चूके? | बेंगलुरु में श्रीलंका के खिलाफ | रोहित शर्मा ने एक सौ उनासी रन बनाए। | भारत ने पचास ओवर में तीन सौ सत्तानवे रन बनाकर | श्रीलंका को जीत के लिए तीन सौ अट्ठानवे का लक्ष्य दिया।",
+    "cost_usd": 0.02917,
+    "tg_file": "BAACAgUAAxkDAAIEQWsikvhMnoOaxLVW2JlZ6MkDtxTBAAJcIgACYuoQVXx5twmcOXBkPQQ",
+    "tg_msg": 1089
   }
 ]
