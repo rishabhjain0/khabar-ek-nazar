@@ -47,7 +47,8 @@ jobs:
         run: |
           git config user.name "khabar-bot"
           git config user.email "khabar-bot@users.noreply.github.com"
-          git add -A data && git add -u -- output
+          git add -A data
+          git add -u -- output 2>/dev/null || true   # no tracked files left in output/ = nothing to remove (was a hard error)
           git diff --cached --quiet || git commit -m "tips: $(date -u +%F_%H%M)"
           for i in 1 2 3 4; do
             git pull --rebase -q && git push -q && break
