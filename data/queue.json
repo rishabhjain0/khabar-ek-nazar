@@ -8559,7 +8559,7 @@
   },
   {
     "id": "18b7b732fa4f",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-16T18:30:54.595715+05:30",
     "image": "output/2026-12-16_1830/18b7b732fa4f.jpg",
     "caption": "🎬 शादी के 1 महीने बाद ऋषिकेश पहुंचे अनिरुद्ध रविचंदर\n📍 ऋषिकेश, उत्तराखंड\n\nमशहूर म्यूजिक कंपोजर अनिरुद्ध रविचंदर शादी के बाद आध्यात्मिक यात्रा पर ऋषिकेश पहुंचे हैं। Music composer Anirudh Ravichander visits Rishikesh for spiritual trip after wedding.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AnirudhRavichander #Rishikesh #KavyaMaran #ViralNews",
@@ -8576,7 +8576,7 @@
     "first_comment": "📌 अनिरुद्ध रविचंदर ने 16 दिसंबर 2026 को अपनी ऋषिकेश यात्रा की तस्वीरें सोशल मीडिया पर साझा कीं। क्या आपको आध्यात्मिक यात्राएं पसंद हैं?",
     "auto": true,
     "cost_usd": 0.0092,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-16T18:50:54.595715+05:30",
     "tg_file": "AgACAgUAAxkDAAIEO2sii5taTq60Gzkzas9hOgzaz0F1AAJrFWsbYuoQVZfASqtUkgnFAQADAgADdwADPQQ",
     "tg_msg": 1083
