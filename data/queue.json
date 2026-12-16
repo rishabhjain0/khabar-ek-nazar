@@ -8210,5 +8210,51 @@
     "cost_usd": 0.013326,
     "tg_file": "BAACAgUAAxkDAAIEHGsiM5FhVAg4JI3lYYc7v659ueV5AALaIAACYuoQVecTxLj7jZ-nPQQ",
     "tg_msg": 1052
+  },
+  {
+    "id": "8fa2b0733b88",
+    "status": "pending",
+    "created": "2026-12-16T12:30:53.491337+05:30",
+    "image": "output/2026-12-16_1230/8fa2b0733b88.jpg",
+    "caption": "🏏 27 मार्च से शुरू होगा आईपीएल 2027, आरसीबी के घर से होगा आगाज!\n📍 बेंगलुरु, कर्नाटक\n\nआईपीएल 2027 का शेड्यूल सामने आया, 27 मार्च से 30 मई तक होगा टूर्नामेंट।\nIPL 2027 schedule announced, tournament to be held from March 27 to May 30.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IPL2027 #RCB #BCCI #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNX0lleG5QVktjdVF1VXk4cTlnYWQ4d3NHUzg1VVdYQ3JIVC1FRDdCaG9rVHg4WnYxcmgzR2Z1MHZxOGNBZGlKN0FZSHN1UzZkcWRMaUkzSGIxc0xsY3B3dy1jNThNS0VsdFFySmxQNjBueUVrMTY0UmpoS1VVMDBzbTRaeFVIREpaYnhkVUNzOWxfZHpVdnlGLWljQS1LWnlkZDFHV2RVMlRYSXpseTVZaG9jRURGd9IBuwFBVV95cUxPcXBtcnRhQ21VenBpcWtpZmowRkFCMkhTeDhkNXZTcnQ1UDljaFlQaktwUTlPQUtXZlY5bUVwRnF2MmNVNEI2SFRTZXBsRkczWGthUkpyQ0Y4UkpGWWNQV1VUQzdZZlg1X1lDb0NpQkpFRXlrZk05WU5oZGtxWmRiWWFZclItRTFXQlE2dVJ6NlZ2eE1VYU1BVHRSb28wM210a1IwWDl0VzdtVTZvMVFJZm05XzZ4QVNSc0xB?oc=5",
+    "category": "sports",
+    "headline": "27 मार्च से शुरू होगा आईपीएल 2027, आरसीबी के घर से होगा आगाज!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "आईपीएल शेड्यूल को लेकर क्रिकेट फैंस में बड़ा उत्साह रहता है।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/sports/cricket/story/ipl-2027-schedule-start-final-rcb-bengaluru-bmsp-dskc-2722891-2026-12-16",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8140/",
+        "credit": "glorydays2012pro",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 बीसीसीआई ने फ्रेंचाइजी टीमों को आईपीएल 2027 की तारीखों की जानकारी दे दी है। क्या आरसीबी इस बार भी अपना खिताब बचा पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-16_1230/8fa2b0733b88.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "cost_usd": 0.015531,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEHWsiN4pl-52kJMsexX2Qbl0rUQr2AALhIAACYuoQVbLVTKJHg3PiPQQ",
+    "tg_msg": 1053
   }
 ]
