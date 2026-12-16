@@ -1869,5 +1869,18 @@
     "auto": true,
     "posted": "2026-12-16T07:34:33+05:30",
     "restored": "2026-12-16 save step failed; rebuilt from the run log"
+  },
+  "9da476125864": {
+    "status": "posted",
+    "fb_post_id": "2935384460178192",
+    "posted": "2026-12-16T10:06:21.411581+05:30",
+    "format": "reel",
+    "ig_id": "17924894472524578",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2935384460178192_2390602444811779",
+      "17870842242680192"
+    ]
   }
 }
