@@ -7986,7 +7986,10 @@
     "own_comments": [
       "2935384460178192_2390602444811779",
       "17870842242680192"
-    ]
+    ],
+    "story_at": "2026-12-16T11:00:50.666201+05:30",
+    "story_fb": "1195471486190290",
+    "story_ig": "17999577576027075"
   },
   {
     "id": "f48643bba206",
@@ -8108,5 +8111,48 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIEFmsiHBscdRCB5CWG3OZWzYyxb8NAAAL_E2sbYuoQVXe9wWN20c3dAQADAgADeQADPQQ",
     "tg_msg": 1046
+  },
+  {
+    "id": "524d0dbcccb4",
+    "status": "approved",
+    "created": "2026-12-16T11:30:54.243660+05:30",
+    "image": "output/2026-12-16_1130/524d0dbcccb4.jpg",
+    "caption": "💰 डाउ जोन्स में 800 अंक की गिरावट, एशियाई बाजारों में हड़कंप\n📍 भारत\n\nअमेरिकी शेयर बाजार और डाउ जोन्स में भारी गिरावट से एशियाई और भारतीय बाजारों पर दबाव।\nUS stock market crash and Dow Jones fall impact Asian and Indian markets.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#StockMarket #DowJones #GiftNifty #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNamZsNGlnZURidndaVE9qd21hUFhvdzRxZGxURWc2anpfTENZUk5LeklCZlUyYm5EeTlGLXNwU3F6VHlfaUxGNWxBNEM5QXUwR21ha3c4b3hvenpzdXZ3MXZCbVFYc2pud3pVbmI5WmFKY19jdGlPaHliM3lmbkxuQ3JDV0lXV2s5dFBtMDZGRnNpS3dQM3JVX1A1TkhOY25fbUxibnlkRXpEWlZYX2VEalB5N2hzTzVzbHNnWjh5UmtaelFmd2pZQU1EeUI5bDZzY0MxRnlNWFFfTll3dmtBaXBiS1NzRlRrenpn0gHwAUFVX3lxTFBwUEZwOGx6OUg2b0VUb1p1TVNZaG55RkhKLWlJc2lBbTd5emJla0F3c1AzZ01QUFU4R0FXdVNkX2Y5THhhRlh3dVhHQVMxajl6THVLSmctbGxIQ1FVMnhYZlFPVEdjc2F4UDhOeWg1Q0hDOFp5amcyWjIxaDIwM2hDSzRxMkc5anRDWEltMXFoSzFrNVpQSnF0bTdsQWsySERmdE9QM241WnBDR3ZtdzNUUDB0cy1LUnF1YTNWeHRWT1ZEWWluMy1JNndMQ0cwc3VJS185d1NXRjI3dEZRdGdqR1Fid0p4TnpWcXNVNlhEZw?oc=5",
+    "category": "business",
+    "headline": "डाउ जोन्स में 800 अंक की गिरावट, एशियाई बाजारों में हड़कंप",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "वैश्विक बाजारों की बड़ी गिरावट का सीधा असर भारतीय बाजार पर।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/business/news/story/stock-market-crash-us-dow-down-800-point-japan-hongkong-fall-signal-for-sensex-nifty-tutc-dskc-2722811-2026-12-16",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 वैश्विक बाजारों में इस भारी गिरावट का असर 16 दिसंबर 2026 को देखा गया है। क्या आपका निवेश इससे प्रभावित हुआ है?",
+    "format": "reel",
+    "video": "output/2026-12-16_1130/524d0dbcccb4.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "आठ सौ अंक गिरा डाउ जोन्स! | अमेरिकी शेयर बाजार की भारी गिरावट से | जापान से हांगकांग तक एशियाई बाजारों में हड़कंप मच गया है। | गिफ्ट निफ्टी में भी बड़ी गिरावट आई है।",
+    "cost_usd": 0.014466,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEGGsiKW5m67A2bZlG8QtJeydjaI66AAK1IAACYuoQVTW9a5rpUyZVPQQ",
+    "tg_msg": 1048
   }
 ]
