@@ -2137,5 +2137,9 @@
       "4860219490970607_3114799392195705",
       "18121518755154161"
     ]
+  },
+  "c67dc9223b53": {
+    "status": "failed",
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
