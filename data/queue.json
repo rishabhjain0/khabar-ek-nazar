@@ -9297,7 +9297,7 @@
   },
   {
     "id": "686c1ac9e13c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T11:44:32.022230+05:30",
     "image": "output/2026-12-17_1144/686c1ac9e13c.jpg",
     "caption": "🏛️ संजय निषाद कैबिनेट बैठक से रहे नदारद, विधानसभा घेराव\n📍 लखनऊ, उत्तर प्रदेश\n\nउत्तर प्रदेश के मंत्री संजय निषाद कैबिनेट बैठक में नहीं पहुंचे और निषाद समाज ने लखनऊ में विधानसभा का घेराव किया।\nUP minister Sanjay Nishad skipped cabinet meeting while Nishad community protested outside assembly in Lucknow.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SanjayNishad #UttarPradesh #Lucknow #BreakingNews",
@@ -9335,7 +9335,16 @@
     ],
     "cost_usd": 0.015327,
     "tg_file": "BAACAgUAAxkDAAIEamsjfmpmRrBl7_BuYpi7NjGWYC6kAALiIQACYuoYVdOLIbWevG7HPQQ",
-    "tg_msg": 1130
+    "tg_msg": 1130,
+    "fb_post_id": "4860219490970607",
+    "posted": "2026-12-17T13:30:51.686776+05:30",
+    "ig_id": "17919765321477602",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "4860219490970607_3114799392195705",
+      "18121518755154161"
+    ]
   },
   {
     "id": "8cf0c259d4e8",
@@ -9383,7 +9392,10 @@
     "own_comments": [
       "1531606922165008_1032105393278122",
       "18078112370490401"
-    ]
+    ],
+    "story_at": "2026-12-17T13:31:44.493484+05:30",
+    "story_fb": "970577062659313",
+    "story_ig": ""
   },
   {
     "id": "8e9870e9f4af",
@@ -9425,5 +9437,56 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIEdmsjhBoiNRZPpYfTmjA7YoE8doQOAAL6IQACYuoYVbKzf5TEh1kBPQQ",
     "tg_msg": 1142
+  },
+  {
+    "id": "c67dc9223b53",
+    "status": "approved",
+    "created": "2026-12-17T13:32:26.956113+05:30",
+    "image": "output/2026-12-17_1332/c67dc9223b53.jpg",
+    "caption": "💰 टाटा मोटर्स का साणंद में ₹4,000 करोड़ का बड़ा निवेश!\n📍 साणंद, गुजरात\n\nटाटा मोटर्स ने गुजरात के साणंद में चार हजार करोड़ रुपये के निवेश से नया प्लांट लगाने का ऐलान किया है। Tata Motors will invest Rs 4000 crore in Sanand Gujarat for a new vehicle plant creating jobs.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TataMotors #GujaratNews #BusinessNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjRZR29OMUpwZFYyNWFoSHF5bHJtZm1yT3FkMFZCZVZvcFd4NWN5Nkt3RmFTOEJaS3hDNkRLV2hnTWdRcUpPaTdjYW9ELW5Sams2YjBDRzBEa0JIYmhFbmlsb1NvdEp4QndUR2NDNExzN0lpUHZVTDZBNTM0bWZrZ0R2WDl2UF9NY0QwQjVtOW9yTy01Z1hEMnZodlBfYkFpcEl2NW82QkgxcUpoVzNRRUc5dklxZTViSmhHb0puX0N2aHRUWjFuMGtB0gHPAUFVX3lxTFBNV3l1aVRURHJHbFdIZnpyQjdNMnMyX2dKV0ExWDZWenYwOHN1MVZ4ZFQ0cFljVzRGTlJfanBsSVFZNWhFOEpndklIRUNxU3ZZcV9aLVBqRC1HU1h3SjZneUo0bkJUYWhrcFRVdE9oUTA3NEIzbHZZbHlXd1JrQTNHaXRWZXBIYWN4R19MX2RBMlNOazNDMDFaOWlTMXN0Q3R0QVBGT2hrdGJHYVVVc0hCaUZKRFVEX1VtYW5keU5iX1JhVTZRanE5aWN1RkZHaw?oc=5",
+    "category": "business",
+    "headline": "टाटा मोटर्स का साणंद में ₹4,000 करोड़ का बड़ा निवेश!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "बड़ी कंपनी का निवेश और नौकरियों से जुड़ी खबर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/auto/news/story/tata-motors-4000-crore-investment-gujarat-sanand-new-plant-jobs-auaw-dskc-2723379-2026-12-17",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-88223/",
+        "credit": "Digital_Expert",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस परियोजना का लक्ष्य वित्त वर्ष 2031 तक 1.3 मिलियन वाहन वार्षिक उत्पादन क्षमता का है। क्या आपको लगता है कि इससे स्थानीय युवाओं को बड़ा फायदा मिलेगा?",
+    "format": "reel",
+    "video": "output/2026-12-17_1332/c67dc9223b53.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "चार हज़ार करोड़ रुपये का निवेश! | टाटा मोटर्स ने | गुजरात के साणंद में | नया प्लांट लगाने का | समझौता किया है। | इससे एक हज़ार | नए रोजगार मिलेंगे | और इसका परिचालन | दो हज़ार अट्ठाइस तक | शुरू होने की उम्मीद है।",
+    "cost_usd": 0.015624,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEfGsjl2fE8xQJHn-Tsb5NIXMYCOV1AAKCIgACYuoYVe9npCvzl0GiPQQ",
+    "tg_msg": 1148
   }
 ]
