@@ -9578,5 +9578,29 @@
     "cost_usd": 0.012971,
     "tg_file": "BAACAgUAAxkDAAIEhGsjwC9qWbHf8aCRl66W_48L44-9AAKHIwACYuoYVbmUjI1BzNFRPQQ",
     "tg_msg": 1156
+  },
+  {
+    "id": "783e0a39eee0",
+    "status": "pending",
+    "created": "2026-12-17T17:00:52.859051+05:30",
+    "image": "output/2026-12-17_1700/783e0a39eee0.jpg",
+    "caption": "🗞️ सहारनपुर रैली में राहुल गांधी का पीएम मोदी पर हमला\n📍 सहारनपुर, उत्तर प्रदेश\n\nराहुल गांधी ने सहारनपुर रैली में केंद्र सरकार और पीएम मोदी पर हमला बोला। Rahul Gandhi criticized PM Modi and the central government in Saharanpur rally.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Saharanpur #IndianPolitics #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYVB0ZnVuOERXY0hwYWdsUy1jd2Ywa2VrZFFUOTJ2ZW05TnNvREdkOHE5ZVdoV1EwZTRUWFJ4SjMxd2Z1TEgxZUpBbU90Nmxsd1BnZTVHbGJ5YjBsU1dWb2NsQ2NQNXgxYW9ramxKcWRYcGc4MHV4dy1PVElLX0NIWnMzc2QxTTFaeUFqX3hEaXM1UXdlOXdRVDRUQ3lJVTR4YkdnRnJYVVJOdlZQUmRKZktQLUw5WlJwTUs1WUJkM2FYV0tfaGNlTUFmM2t1WG9fa0JudmV4TnRQaEN2Nm1wMlhqeHNDM0d1c3FHS3ZyVndOY0FhYW5LNTRwanJuTUlKR3ZN0gGIAkFVX3lxTFBqakstVl9VUTA2cUFieHJPajctc2drcHFwaDBVQm5NdG5YY3g0ZDhkR0hCT2pfUkJLSnR6aEtwUEg5b08xRkpwU2hYTGsxZThYYXNDU05qWlBBODZlcGF2WndGZFhINktYTTdzcXAwd1pnaXFCVDBUcG5WaWVDdU1FZXEycTVEY1RCY2Zrck15Mm5SN25kRExpS0FjWkFlMDJPTHlaU3JSZ2xiNmVtTzJEQUhtMFNMcGpSN3BZa1lmQklWdXJwVW14WGJfZXJVa2JnNVJ2YWQzc2ZhbnlEUU1NUTRkSzQ3TWplU1dlZklWbW5DMG8wUnFDc09GZy1vTmxVY0tNd01GRA?oc=5",
+    "category": "india",
+    "headline": "सहारनपुर रैली में राहुल गांधी का पीएम मोदी पर हमला",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "बड़ा राजनीतिक बयान और विपक्षी दलों पर तीखा हमला।",
+    "gemini_calls": 3,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 राहुल गांधी ने सहारनपुर की रैली में केंद्र सरकार को कई मुद्दों पर घेरा। आपके अनुसार विपक्षी दलों का यह रुख राजनीति को कैसे प्रभावित करेगा?",
+    "auto": true,
+    "cost_usd": 0.008977,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-17T17:20:52.859051+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEhmsjx_fVmy_VarfsZZicu3X0QQNbAAK1E2sbYuoYVaDFQPlVX_TmAQADAgADdwADPQQ",
+    "tg_msg": 1158
   }
 ]
