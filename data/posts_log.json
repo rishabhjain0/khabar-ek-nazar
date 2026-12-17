@@ -2200,5 +2200,16 @@
     "ig_only": true,
     "posted": "2026-12-17T20:30:50.925341+05:30",
     "format": "photo"
+  },
+  "adc5f846c416": {
+    "status": "posted",
+    "fb_post_id": "1708744050693503",
+    "posted": "2026-12-17T20:42:11.794449+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1708744050693503_1472642011651933"
+    ]
   }
 }
