@@ -9002,7 +9002,7 @@
   },
   {
     "id": "94c51f180b3c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T10:00:54.323366+05:30",
     "image": "output/2026-12-17_1000/94c51f180b3c.jpg",
     "caption": "🗞️ 19.75 करोड़ में बिके सिद्धार्थ जून\n📍 गोवा, भारत\n\nआईपीएल 2027 की नीलामी में सिद्धार्थ जून को लखनऊ सुपर जायंट्स ने खरीदा।\nSiddharth June bought by Lucknow Super Giants in IPL 2027 auction.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SiddharthJune #IPL2027 #LucknowSuperGiants #ViralNews",
@@ -9019,10 +9019,20 @@
     "first_comment": "📌 दिल्ली के 20 वर्षीय युवा विकेटकीपर-बल्लेबाज सिद्धार्थ जून गोवा से ताल्लुक रखते हैं। क्या लखनऊ सुपर जायंट्स का यह दांव सही साबित होगा?",
     "auto": true,
     "cost_usd": 0.008383999999999999,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-17T10:20:54.323366+05:30",
     "tg_file": "AgACAgUAAxkDAAIEXWsjZZgPNjXfeGbX-qwk-j5kojngAALjEmsbYuoYVa6ZVdQDUf3wAQADAgADdwADPQQ",
-    "tg_msg": 1117
+    "tg_msg": 1117,
+    "fb_post_id": "1430398736830534_122113047963563196",
+    "posted": "2026-12-17T10:30:57.162882+05:30",
+    "format": "photo",
+    "ig_id": "17964292314320829",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122113047963563196_29375371365459842",
+      "18142851001636418"
+    ]
   },
   {
     "id": "18dac83d1c26",
@@ -9058,5 +9068,85 @@
     "cost_usd": 0.014665,
     "tg_file": "BAACAgUAAxkDAAIEX2sjZgqZ9yKsWUcfWbYs98S6QHVTAAKfIQACYuoYVakGoV0Z_V3ePQQ",
     "tg_msg": 1119
+  },
+  {
+    "id": "644caf9ccfce",
+    "status": "approved",
+    "created": "2026-12-17T10:31:20.004903+05:30",
+    "image": "output/2026-12-17_1031/644caf9ccfce.jpg",
+    "caption": "💰 सेंसेक्स 80000 के नीचे फिसला, शेयर बाजार में भारी गिरावट\n📍 भारत\n\nभारत में ट्रेड डील के बावजूद शेयर बाजार में भारी गिरावट और सेंसेक्स 80000 के नीचे आया। Indian stock market crashed as Sensex dropped below 83000 despite trade deals.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: ehnmark / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#StockMarket #Sensex #ShareMarket #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYW5mSF80VzU1aHNKTEJGN3ZTbXRWTWt6Nk01RHVGVHZNeElYNkhJQU9NRXZkNlZRVHJ1SGNVWEdfX2pQTGtmY1pGb1A2V0NuRWZSczI1TEU1WEYzTFdKRmVydHZBOGVSZnFqQTluVDdPb1MyWGhnUTNLNFJUcFBVeTBqUDNmTDFqNXBqekViX3BFbWhnazJkbkxvZHZFM0QzdWsxcXdjWWpEZjR1Q09EUGE4dC05OWUyeklaX01aaFQwMnU4UjFmbGRYTVhvdmcxWmIwRjcxM3BaR3dyWjAyS1dQa9IB6AFBVV95cUxQbTBpRDdReHd3X002aFJPTHNFQU85X3h5a0pXZEl0UGtDbGtJa1U0c2RkTzVXZUdhUGttUTUyYWZxTjRkc191dnU2SjZTUjFTYzJLN09CTGZuRHZYdHl1ZlZvTWpHTmVEeklqcUNTUVR3X3htZkVyemRFby1uZUhJTnVMYUlqdkpIajJEUjlqTnpIUG5TcVYzcjBtRlVROVhsWGRQLXFHMFc0bU1xYnFoVUpMaWF5aVpsampZUlRTa05zOXpxeENIWFpDZlh2dHpZcXVZS1g5ZGx1OVhQZ2VSODdFOW1EU0Rl?oc=5",
+    "category": "business",
+    "headline": "सेंसेक्स 80000 के नीचे फिसला, शेयर बाजार में भारी गिरावट",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "शेयर बाजार में भारी गिरावट से आम निवेशकों पर सीधा असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: Market centre in Tokyo stock exchange.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg",
+        "credit": "ehnmark / Wikimedia Commons (CC BY 2.0)",
+        "license": "CC BY 2.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-27453/",
+        "credit": "RoyBuri",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 भारत और यूरोपीय संघ (EU) के बीच ऐतिहासिक ट्रेड डील होने के बावजूद बाजार में ये गिरावट आई है। आपके निवेश पर इसका कितना असर पड़ा?",
+    "format": "reel",
+    "video": "output/2026-12-17_1031/644caf9ccfce.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ट्रेड डील के बाद भी क्रैश? | भारत में ट्रेड डील के बावजूद | शेयर बाजार में भारी गिरावट आई है! | सेंसेक्स पाँच सौ अंक से ज्यादा टूटकर | अरास्सी हजार के नीचे आ गया है।",
+    "cost_usd": 0.014227,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEYGsjbQWzIv_jn-uGAAEmuO3Fr6hWuwACsCEAAmLqGFU84GUqxV4mGD0E",
+    "tg_msg": 1120
+  },
+  {
+    "id": "q20261217",
+    "status": "pending",
+    "created": "2026-12-17T10:31:20.004903+05:30",
+    "image": "output/2026-12-17_1031/q20261217.jpg",
+    "caption": "❓ आज का सवाल\n\nमैच रोज़ देखते हो, तो यह तो चुटकियों में बता दोगे! 🏟️\n\nक्रिकेट पिच की लंबाई कितने गज की होती है?\n\nबच्चों वाला सवाल है… फिर भी कमेंट बॉक्स में ग़लत जवाब आएँगे 😄\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: ₹2000 का नोट\nपिंक कलर वाले दो हज़ार के नोट के पीछे मंगलयान की तस्वीर छपी हुई है।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#Cricket #क्रिकेट #TeamIndia #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ क्रिकेट पिच की लंबाई कितने गज की होती है?",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.018293,
+    "quiz": {
+      "question": "क्रिकेट पिच की लंबाई कितने गज की होती है?",
+      "options": [],
+      "answer": "22 गज",
+      "explain": "क्रिकेट के नियमों के अनुसार मुख्य पिच की लंबाई हमेशा 22 गज यानी करीब 20.12 मीटर होती है।",
+      "kind": "cricket"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: 22 गज",
+      "🔎 जाँच: क्रिकेट के नियमों के अनुसार पिच की लंबाई 22 गज (लगभग 20.12 मीटर) ही होती है और सवाल व दी गई जानकारी पूरी तरह सही व स्पष्ट है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAIEYmsjbSQ6tSX8ckOjIESLrM0OgxQ-AALtEmsbYuoYVUeaYNU_Lwg_AQADAgADeQADPQQ",
+    "tg_msg": 1122
   }
 ]
