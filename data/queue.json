@@ -9789,7 +9789,7 @@
   },
   {
     "id": "70aa628b082a",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T20:43:55.712070+05:30",
     "image": "output/2026-12-17_2043/70aa628b082a.jpg",
     "caption": "💰 बजाज चेतक बना नवंबर का बेस्ट सेलर इलेक्ट्रिक स्कूटर\n📍 भारत\n\nनवंबर में सबसे ज्यादा बिकने वाला इलेक्ट्रिक स्कूटर बना बजाज चेतक।\nBajaj Chetak becomes the best-selling electric scooter in November.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Gpkp / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BajajChetak #ElectricScooter #EVMarket #TrendingIndia",
@@ -9823,6 +9823,13 @@
     "voice_text": "चेतक बना बेस्ट सेलर! | बजाज चेतक नवंबर महीने का | सबसे ज्यादा बिकने वाला इलेक्ट्रिक स्कूटर बना। | इस स्कूटर को चलाने का खर्च | लगभग पच्चीस पैसे प्रति किलोमीटर है।",
     "cost_usd": 0.012562,
     "tg_file": "BAACAgUAAxkDAAIEnWsj_H1ritOv_FjH5RfmvaAzgWS7AAKTIAACRuwgVdW_a-OTjmIzPQQ",
-    "tg_msg": 1181
+    "tg_msg": 1181,
+    "fb_post_id": "1598739268940269",
+    "posted": "2026-12-17T20:58:16.389074+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1598739268940269_29688431650793483"
+    ]
   }
 ]
