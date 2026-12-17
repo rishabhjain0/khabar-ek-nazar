@@ -9725,5 +9725,59 @@
     "cost_usd": 0.035044,
     "tg_file": "BAACAgUAAxkDAAIEj2sj2KbD30letu9cud_cqFhgKYmDAAICJAACYuoYVVzVtmEF1ZEzPQQ",
     "tg_msg": 1167
+  },
+  {
+    "id": "adc5f846c416",
+    "status": "pending",
+    "created": "2026-12-17T20:31:45.004274+05:30",
+    "image": "output/2026-12-17_2031/adc5f846c416.jpg",
+    "caption": "🏛️ राहुल गांधी बोले: मुझे गीदड़ नहीं बब्बर शेर चाहिए!\n📍 सहारनपुर, उत्तर प्रदेश\n\nसहारनपुर में राहुल गांधी का शरद पवार, आरजेडी और ओवैसी पर बयान। Rahul Gandhi targets opposition parties in Saharanpur rally.\n\nस्रोत: India TV Hindi\n🎥 वीडियो सौजन्य: Rahul Gandhi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Saharanpur #PoliticalNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdDh1bVp5RENLZjNYVW1GTTUyY0ItRm5feFpScUdUc2wtREkxX09nMFdsVVJ5X3lYQ3dFSU1zSEx0eW1oN3Q2dFpmTjZmUVdOWVJ6em1kQkZid3FsbldneWowNFM5SkR5NTl4N3BPS1dXMlQwVE9QTUh2SzNUTEp1ZzBFUDVxZ3JUdk5kb1E3TXRNQXFxeTlUeVc2eG94TE9YbzI3bFZTT3ZmdGlYalVuTkhBOTg0dy1xbzNGc2J5cEZMTEnSAcgBQVVfeXFMUHZLamd6Y296TVhKajIxVi1pdm1XejBqVXFqQnU2OGdBREd5TENfTTFVY1NCU3R0Yng1N0VLZTQxWk9yaGd0OFdrQ0k2Yk9USDI4aEZLVmdSLVJGU1Bocmg3Wmw1dExONEU3dlE3Tnp6RGZENk14Q3RyS1laOTMwWGt1VHM1ODI2N05saUhYWEg2NXAwM2g5XzhtMk14MUdNUGNYdVY1RjR3VEVBM2p0T2k5R2hrUGFXTEtEYTVLMTQtUGRkQkhHemY?oc=5",
+    "category": "politics",
+    "headline": "राहुल गांधी बोले: मुझे गीदड़ नहीं बब्बर शेर चाहिए!",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "बड़े नेता का तीखा राजनीतिक बयान और चुनावी समीकरण।",
+    "gemini_calls": 4,
+    "photo": "Rahul Gandhi video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Rahul Gandhi",
+        "url": "https://www.instagram.com/reel/DhDD8udxKrb/",
+        "title": "सारे गीदड़ नरेंद्र मोदी के पास बैठे हैं। मुझे चाहिए बब्बर शेर!",
+        "credit": "वीडियो: Rahul Gandhi",
+        "license": "Official party/leader channel — reused with credit",
+        "kind": "party",
+        "official": true,
+        "platform": "instagram",
+        "representative": false,
+        "seconds": 30.0,
+        "height": 1280
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सत्रह दिसंबर दो हज़ार छब्बीस को सहारनपुर की हक की लड़ाई रैली में यह बयान दिया गया। क्या विपक्षी दलों के बीच आपसी तालमेल आगामी चुनावों को प्रभावित करेगा?",
+    "format": "reel",
+    "video": "output/2026-12-17_2031/adc5f846c416.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "share",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मुझे बब्बर शेर चाहिए! | सहारनपुर की रैली में | राहुल गांधी ने विपक्षी दलों पर निशाना साधा। | परिसीमन विधेयक पर वोटिंग के दौरान | अन्य दल झुक गए।",
+    "footage": "official",
+    "footage_source": "Rahul Gandhi",
+    "footage_kind": "party",
+    "footage_title": "सारे गीदड़ नरेंद्र मोदी के पास बैठे हैं। मुझे चाहिए बब्बर शेर!",
+    "footage_url": "https://www.instagram.com/reel/DhDD8udxKrb/",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🎥 असली फ़ुटेज: Rahul Gandhi — सारे गीदड़ नरेंद्र मोदी के पास बैठे हैं। मुझे चाहिए बब्बर शेर!"
+    ],
+    "cost_usd": 0.013211,
+    "tg_file": "BAACAgUAAxkDAAIEmGsj-fn1iVRzUiLHNk3cOPASl0wzAAKRIAACRuwgVWFPPcswoPQuPQQ",
+    "tg_msg": 1176
   }
 ]
