@@ -2075,5 +2075,9 @@
       "18142851001636418"
     ],
     "auto_wait": false
+  },
+  "644caf9ccfce": {
+    "status": "failed",
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
