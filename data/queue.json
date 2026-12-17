@@ -8797,7 +8797,8 @@
     ],
     "story_at": "2026-12-17T06:32:44.984736+05:30",
     "story_fb": "2980934225607199",
-    "story_ig": "17916861906571219"
+    "story_ig": "17916861906571219",
+    "yt_error": "video file missing and no Telegram copy: output/2026-12-17_0630/9af5fd974819.mp4"
   },
   {
     "id": "9aad26c8dca7",
@@ -9022,5 +9023,40 @@
     "auto_deadline": "2026-12-17T10:20:54.323366+05:30",
     "tg_file": "AgACAgUAAxkDAAIEXWsjZZgPNjXfeGbX-qwk-j5kojngAALjEmsbYuoYVa6ZVdQDUf3wAQADAgADdwADPQQ",
     "tg_msg": 1117
+  },
+  {
+    "id": "18dac83d1c26",
+    "status": "pending",
+    "created": "2026-12-17T10:02:02.225990+05:30",
+    "image": "output/2026-12-17_1002/18dac83d1c26.jpg",
+    "caption": "🗞️ TMC का 21 सांसदों पर एक्शन, लोकसभा में दी याचिकाएं\n📍 नई दिल्ली, भारत\n\nतृणमूल कांग्रेस ने लोकसभा में 21 बागी सांसदों के खिलाफ अयोग्यता याचिकाएं दाखिल की हैं।\nTMC files disqualification petitions against 21 MPs in Lok Sabha over whip violation.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TMC #LokSabha #KirtiAzad #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdmhOaUsySTVmRy1RblcwQ2F3NFFJTWpsdnBrUjl5dHVvVzhvNWRzMWZ5dFVvMlBxeGtfb29nS01pYnFnM3hTM1RFYU9ldnlrOEdxNWpjY285VmZGMWEwNEg3dmllbC13SGs5NjN1X1N5aloxMEEyRjQxc1Vsd21qYzFPT1B4XzRXeUtkNTI3eW9YWUFLY0I5SDY5MXNxekYwMUotSFp4Z1NPeHhBdWJhZ1QxcEJlQmZVckprWXRqa1AyVFlpOGc?oc=5",
+    "category": "india",
+    "headline": "TMC का 21 सांसदों पर एक्शन, लोकसभा में दी याचिकाएं",
+    "score": 18,
+    "rank": 7,
+    "rank_why": "बड़े राजनीतिक दल में बगावत और सांसदों पर बड़ी कार्रवाई से जुड़ा मामला।",
+    "gemini_calls": 4,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 इन याचिकाओं पर हस्ताक्षर पार्टी नेता अभिषेक बनर्जी के हैं। क्या सांसदों पर होगी कार्रवाई? हमें कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-17_1002/18dac83d1c26.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "टी-एम-सी का इक्कीस सांसदों पर बड़ा एक्शन! | तृणमूल कांग्रेस ने लोकसभा में | इक्कीस सांसदों के खिलाफ अयोग्यता याचिकाएं दाखिल की हैं। | इनमें कीर्ति आजाद भी शामिल हैं, | और यह मामला व्हिप उल्लंघन से जुड़ा है।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.014665,
+    "tg_file": "BAACAgUAAxkDAAIEX2sjZgqZ9yKsWUcfWbYs98S6QHVTAAKfIQACYuoYVakGoV0Z_V3ePQQ",
+    "tg_msg": 1119
   }
 ]
