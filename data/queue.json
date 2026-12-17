@@ -8998,5 +8998,29 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIEW2sjX1VFHTwa4gV-9g0viCOaPay9AAKDIQACYuoYVSckWXbF8RbvPQQ",
     "tg_msg": 1115
+  },
+  {
+    "id": "94c51f180b3c",
+    "status": "pending",
+    "created": "2026-12-17T10:00:54.323366+05:30",
+    "image": "output/2026-12-17_1000/94c51f180b3c.jpg",
+    "caption": "🗞️ 19.75 करोड़ में बिके सिद्धार्थ जून\n📍 गोवा, भारत\n\nआईपीएल 2027 की नीलामी में सिद्धार्थ जून को लखनऊ सुपर जायंट्स ने खरीदा।\nSiddharth June bought by Lucknow Super Giants in IPL 2027 auction.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SiddharthJune #IPL2027 #LucknowSuperGiants #ViralNews",
+    "source_link": "https://www.bbc.com/hindi/articles/cqgklvlzd044o?at_medium=RSS&at_campaign=rss",
+    "category": "india",
+    "headline": "19.75 करोड़ में बिके सिद्धार्थ जून",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "युवा खिलाड़ी पर रिकॉर्ड तोड़ बड़ी बोली का लगना",
+    "gemini_calls": 3,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 दिल्ली के 20 वर्षीय युवा विकेटकीपर-बल्लेबाज सिद्धार्थ जून गोवा से ताल्लुक रखते हैं। क्या लखनऊ सुपर जायंट्स का यह दांव सही साबित होगा?",
+    "auto": true,
+    "cost_usd": 0.008383999999999999,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-17T10:20:54.323366+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEXWsjZZgPNjXfeGbX-qwk-j5kojngAALjEmsbYuoYVa6ZVdQDUf3wAQADAgADdwADPQQ",
+    "tg_msg": 1117
   }
 ]
