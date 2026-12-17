@@ -9241,7 +9241,10 @@
     "commented": true,
     "own_comments": [
       "4330321163924766_1681551476779680"
-    ]
+    ],
+    "story_at": "2026-12-17T17:01:04.637018+05:30",
+    "story_fb": "2235316520723126",
+    "story_ig": ""
   },
   {
     "id": "b0620e46ff09",
@@ -9602,5 +9605,45 @@
     "auto_deadline": "2026-12-17T17:20:52.859051+05:30",
     "tg_file": "AgACAgUAAxkDAAIEhmsjx_fVmy_VarfsZZicu3X0QQNbAAK1E2sbYuoYVaDFQPlVX_TmAQADAgADdwADPQQ",
     "tg_msg": 1158
+  },
+  {
+    "id": "019b6c5d71a7",
+    "status": "pending",
+    "created": "2026-12-17T17:04:35.241961+05:30",
+    "image": "output/2026-12-17_1704/019b6c5d71a7.jpg",
+    "caption": "💰 HDFC बैंक ने बढ़ाईं FD की दरें, ग्राहकों को फायदा\n📍 भारत\n\nHDFC बैंक ने 3 करोड़ रुपये से कम के डिपॉजिट पर फिक्स्ड डिपॉजिट ब्याज दरें बढ़ाईं। HDFC bank increased FD interest rates on deposits below 3 crore rupees.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Jayanta (Talk) / Wikimedia Commons (CC BY-SA 3.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HDFCBank #FixedDeposit #BankingNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ2swZlp5NmEyVFNMcjJ6WE1zeE5oT3NMcXh5aUQ0UXAwRW5NOW5YN0lDVzNiV1A1NkhseTFrSjdodDZsN0Y4VGdRcHlwUzdJUFBpMDJIU2s4TFRwMEQxdkdQUjNfRERXcmNWRXFXNE9uZ1VxVVBEckpROEJ5bzRpMV93c0VZRXp5dW56NzVtTjRvZTRYOUl6MFNEUkVpUHl1cTZSd0N5LU1uOFVTajZWOFVkQmF6SXMtM0hKeHNPUUsyUdIBxwFBVV95cUxOODUxX3NLdjN5OFZGOENhcUpuZDhOTTJHeGp3T1dsVVBqeFA3XzV2X2NXTjItUDgxNjBka05SVWs0WURfLXFHQVRBSlNVaEJuSk04T1B2LUZhX1AzcGp0VFZ5QVNsczU5UldOcng3bXlKTC1JVWZXREF4dnJ5SzdxaWJmRndwelpFRHZqZnJ1dmZHdnhrcG9XYi1Wa1BzTjl2T3ZBeTNYRmtET1F2Q1RkQ3AxWEJzclc4VGtYeUkzRGl2Qk84MUpV?oc=5",
+    "category": "business",
+    "headline": "HDFC बैंक ने बढ़ाईं FD की दरें, ग्राहकों को फायदा",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "आम नागरिकों की बचत और निवेश से जुड़ी खबर है।",
+    "gemini_calls": 4,
+    "photo": "commons: An HDFC Bank Branch.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:An_HDFC_Bank_Branch.jpg",
+        "credit": "Jayanta (Talk) / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 सीनियर सिटीजन के लिए ब्याज दरों में 45 बेसिस पॉइंट तक की बढ़ोतरी की गई है। क्या आपने इस बैंक में एफडी कराई है?",
+    "format": "reel",
+    "video": "output/2026-12-17_1704/019b6c5d71a7.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "HDFC बैंक में एफडी कराते हैं? | बैंक ने ब्याज दरें बढ़ा दी हैं | तीन करोड़ रुपये से कम के डिपॉजिट पर | वरिष्ठ नागरिकों को अधिक फायदा मिलेगा।",
+    "cost_usd": 0.013233,
+    "tg_file": "BAACAgUAAxkDAAIEiGsjyRT-fVy_dK1TuqXItFlHfiddAAKmIwACYuoYVQrEKbnzVzRhPQQ",
+    "tg_msg": 1160
   }
 ]
