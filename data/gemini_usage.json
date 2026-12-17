@@ -487,5 +487,39 @@
       "searches": 5,
       "usd": 0.030636
     }
+  },
+  "2026-12-17": {
+    "research": {
+      "calls": 4,
+      "in": 3007,
+      "out": 1513,
+      "searches": 5,
+      "usd": 0.004685
+    },
+    "write": {
+      "calls": 4,
+      "in": 18644,
+      "out": 2123,
+      "searches": 0,
+      "usd": 0.010901
+    },
+    "photo_check": {
+      "calls": 1,
+      "in": 3778,
+      "out": 76,
+      "searches": 0,
+      "usd": 0.001323
+    },
+    "voice": {
+      "calls": 2,
+      "in": 500,
+      "out": 307,
+      "searches": 0,
+      "usd": 0.004958
+    },
+    "_previews": {
+      "n": 1,
+      "usd": 0.018487
+    }
   }
 }
