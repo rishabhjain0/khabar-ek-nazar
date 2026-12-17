@@ -2079,5 +2079,16 @@
   "644caf9ccfce": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "7b2d43c0efd7": {
+    "status": "posted",
+    "fb_post_id": "4330321163924766",
+    "posted": "2026-12-17T11:35:25.467585+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "4330321163924766_1681551476779680"
+    ]
   }
 }
