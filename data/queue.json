@@ -9728,7 +9728,7 @@
   },
   {
     "id": "adc5f846c416",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T20:31:45.004274+05:30",
     "image": "output/2026-12-17_2031/adc5f846c416.jpg",
     "caption": "🏛️ राहुल गांधी बोले: मुझे गीदड़ नहीं बब्बर शेर चाहिए!\n📍 सहारनपुर, उत्तर प्रदेश\n\nसहारनपुर में राहुल गांधी का शरद पवार, आरजेडी और ओवैसी पर बयान। Rahul Gandhi targets opposition parties in Saharanpur rally.\n\nस्रोत: India TV Hindi\n🎥 वीडियो सौजन्य: Rahul Gandhi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Saharanpur #PoliticalNews #TrendingIndia",
@@ -9778,6 +9778,51 @@
     ],
     "cost_usd": 0.013211,
     "tg_file": "BAACAgUAAxkDAAIEmGsj-fn1iVRzUiLHNk3cOPASl0wzAAKRIAACRuwgVWFPPcswoPQuPQQ",
-    "tg_msg": 1176
+    "tg_msg": 1176,
+    "fb_post_id": "1708744050693503",
+    "posted": "2026-12-17T20:42:11.794449+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1708744050693503_1472642011651933"
+    ]
+  },
+  {
+    "id": "70aa628b082a",
+    "status": "pending",
+    "created": "2026-12-17T20:43:55.712070+05:30",
+    "image": "output/2026-12-17_2043/70aa628b082a.jpg",
+    "caption": "💰 बजाज चेतक बना नवंबर का बेस्ट सेलर इलेक्ट्रिक स्कूटर\n📍 भारत\n\nनवंबर में सबसे ज्यादा बिकने वाला इलेक्ट्रिक स्कूटर बना बजाज चेतक।\nBajaj Chetak becomes the best-selling electric scooter in November.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Gpkp / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BajajChetak #ElectricScooter #EVMarket #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNNVQ3eUN6VUdDMkdaTWhTQlpSZHpjZmhXdF9wRGlRTS1oUE9HcTY2M0Z5Q2tGLVlvMWNZbzFYblNLemVIVmJ3SW16WXM3dGtBYjhVNllxMF9SNWZxcEVHWVpqZ202Y3lPLU1lQ05HZnctZkhpT2V2UC1SY21SWEpDVVAzUmVBYlNVVVAycFU4cEZkdW5BOVZRaERzQ2dzR3pleGdMMGxCb25IdUpxYnp6OFd6a3dsaWJTVFZremlMdnhsR1dNMzJ3TmM4YjdaQzjSAdQBQVVfeXFMTlgtdmZuRkF0V1ZBWGxsem1hVXFCMC1uS2U4UTNTQWRQZmNxcXFLbGVNTzZiaWg4cTd3YnBTX2dkNWVvZW9vd1B6dUdtdjZVeDd1cFdnbUpFUnpKMnlEYnZGZEZTVUNNWDllMl9kbW5uUzlucDdlNzhUaGZwbkZvRFczdkVTR2VhU2l1OG5XTXhkQ3NrLXRzZktnMTJNTFdWbGNFRUFEY19mUUpaOUNUSjJ1N1FxNDZsNEo5QTlFUGlMMEk2eDlFdlpfSkJtbXlfUkdxTXY?oc=5",
+    "category": "business",
+    "headline": "बजाज चेतक बना नवंबर का बेस्ट सेलर इलेक्ट्रिक स्कूटर",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "आम परिवारों की जेब और ईवी बिक्री से जुड़ा अहम अपडेट।",
+    "gemini_calls": 3,
+    "photo": "commons: Bajaj Chetak electric scooters (2026) 05.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bajaj_Chetak_electric_scooters_(2026)_05.jpg",
+        "credit": "Gpkp / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 भारतीय बाजार में कुल स्कूटर बिक्री में इलेक्ट्रिक वाहनों की हिस्सेदारी 23.17 प्रतिशत तक पहुंच गई है। क्या आप इलेक्ट्रिक स्कूटर खरीदना पसंद करेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-17_2043/70aa628b082a.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "चेतक बना बेस्ट सेलर! | बजाज चेतक नवंबर महीने का | सबसे ज्यादा बिकने वाला इलेक्ट्रिक स्कूटर बना। | इस स्कूटर को चलाने का खर्च | लगभग पच्चीस पैसे प्रति किलोमीटर है।",
+    "cost_usd": 0.012562,
+    "tg_file": "BAACAgUAAxkDAAIEnWsj_H1ritOv_FjH5RfmvaAzgWS7AAKTIAACRuwgVdW_a-OTjmIzPQQ",
+    "tg_msg": 1181
   }
 ]
