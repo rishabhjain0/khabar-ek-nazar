@@ -9071,7 +9071,7 @@
   },
   {
     "id": "644caf9ccfce",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-17T10:31:20.004903+05:30",
     "image": "output/2026-12-17_1031/644caf9ccfce.jpg",
     "caption": "💰 सेंसेक्स 80000 के नीचे फिसला, शेयर बाजार में भारी गिरावट\n📍 भारत\n\nभारत में ट्रेड डील के बावजूद शेयर बाजार में भारी गिरावट और सेंसेक्स 80000 के नीचे आया। Indian stock market crashed as Sensex dropped below 83000 despite trade deals.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: ehnmark / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#StockMarket #Sensex #ShareMarket #BreakingNews",
@@ -9118,7 +9118,8 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIEYGsjbQWzIv_jn-uGAAEmuO3Fr6hWuwACsCEAAmLqGFU84GUqxV4mGD0E",
-    "tg_msg": 1120
+    "tg_msg": 1120,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "q20261217",
@@ -9148,5 +9149,91 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIEYmsjbSQ6tSX8ckOjIESLrM0OgxQ-AALtEmsbYuoYVUeaYNU_Lwg_AQADAgADeQADPQQ",
     "tg_msg": 1122
+  },
+  {
+    "id": "719792c5a63b",
+    "status": "pending",
+    "created": "2026-12-17T11:30:50.460481+05:30",
+    "image": "output/2026-12-17_1130/719792c5a63b.jpg",
+    "caption": "🎬 कोलकाता फिल्म फेस्टिवल में सलमान को अनुपम खेर का ताना\n📍 कोलकाता, पश्चिम बंगाल\n\nकोलकाता फिल्म फेस्टिवल में अनुपम खेर ने सलमान खान को मजाकिया अंदाज में सीनियर होने की बात कही।\nAnupam Kher joked about being a senior to Salman Khan at Kolkata International Film Festival.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AnupamKher #SalmanKhan #KolkataFilmFestival #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOdFlNOHJGUWs0enRqVjdza3ZsMkpCUGp0cjdwWGR2Y3BBTTVUdG1rYlBERU9hb2FmcEtrQURTaVJaOEdyMFNPQ1k0cU1QRnZ2bTRxY05RX0l2OTI0Nl8yQUhtYzJpeEwyR0U2NmdjNjV2c0M3Uk83aThLVUVaMGdHZ1I3cVlwX25STXZvTzhoSW40WHBuRF96SUxueUZWM05aS0cxeHllTDQxU3N1VlpfWk1lQTFuLUNpcG4tUHB3dHdJcDRFc2dQUE5DSnlIalMwclNheTNGN3JpX3o2aEd5RUFnS3lDNVI1ZXhOcEEwMGx3TGFfdmxoMmVCS1Q2TnR5MERXdDRIelZuLWZwN2lldXQxTUxLNXJuRTU0RlcxY9IBpAJBVV95cUxPSHFsSEVsbk1TbGptbVdseXc0NkZQTFFRS1Qxb21GZzRNbFhFZWY5WkJDelFGaEpmUDV2dThncHNINjVzUnAyT2NKQXRtUlphVVdMbjFqajRhaWhkNC1OUmNaanRkOUZJeGhkM2p5SXBrSmhZOWxKb0cxWWUtTGYwQUU0RkpNcG9PQUtPWXFWUFdVVGZ1cnhRMDI4bnVvMGJFWUZRd2xlekdDOFFKWVBCZFdJcm9lVFB3X1E0S29DUlJJRzROLWZ6VTF6anJYMzM2V2Vya0VtSVc3eGVyTHZUTWdQMXFfdUEwNFpfaTBzbWNrVmxqbEhsSzZSS0RveVdpZlBYRUhKclI0SUNpZXE3Q1FQa3N5ejFTenpJcHoyNkVZbXRl?oc=5",
+    "category": "entertainment",
+    "headline": "कोलकाता फिल्म फेस्टिवल में सलमान को अनुपम खेर का ताना",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "बॉलीवुड सितारों का यह मजेदार वीडियो सोशल मीडिया पर चर्चा का विषय है",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + cinema_movie",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-163490/",
+        "credit": "u_k30cer9jry",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 32वें कोलकाता इंटरनेशनल फिल्म फेस्टिवल (KIFF) के दौरान यह मजेदार वाकया सामने आया। क्या आपको बॉलीवुड सितारों की ऐसी मस्ती पसंद आती है?",
+    "format": "reel",
+    "video": "output/2026-12-17_1130/719792c5a63b.mp4",
+    "reel_style": "story",
+    "opening": "A",
+    "end_cta": "share",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सलमान से चिढ़े अनुपम खेर? | बत्तीसवें कोलकाता इंटरनेशनल फिल्म फेस्टिवल | के दौरान का एक वीडियो | सोशल मीडिया पर वायरल हो रहा है। मंच पर भाषण देते वक्त | अनुपम खेर ने मजाकिया अंदाज में कहा | कि वह सलमान खान से सीनियर हैं | और इस नोंकझोंक पर सलमान भी मुस्कुराए।",
+    "cost_usd": 0.014007,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEY2sjex01asFasx3Cn8sV0te0b4nmAALbIQACYuoYVTafm0ouNtTSPQQ",
+    "tg_msg": 1123
+  },
+  {
+    "id": "7b2d43c0efd7",
+    "status": "approved",
+    "created": "2026-12-17T11:30:50.460481+05:30",
+    "image": "output/2026-12-17_1130/7b2d43c0efd7.jpg",
+    "caption": "🗞️ उत्तर प्रदेश में कोहरा और 40 ट्रेनें लेट: पहाड़ों पर बर्फबारी\n📍 उत्तर प्रदेश\n\nउत्तर प्रदेश और पहाड़ी राज्यों में कड़ाके की सर्दी, कोहरे और बर्फबारी से जनजीवन प्रभावित हुआ है।\nSevere cold, fog, and snowfall disrupt daily life in Uttar Pradesh and hilly states.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DenseFog #WeatherUpdate #WinterAlert #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbkJSZnZOT19CWHdHTDhrdms0a0dJTlgwMFRwZVQ0T2ZZdU94WEd4XzhYUVdrckVZd0FBYXJUdm9PWWw1NG15VW1iWkM1UzlZM2lDVndURkNTMXhhaUVmLXBOa2FVSkxld0hoWnRLTG5WUlZaRW1rbUVMR2JCN1BMbFZvNjZTUXAza3VHTzg1OF96UmJfb2dQTE51a3lWTF82WWFKZUt6eG5QeFktUkxVcTBISzY4cTdwS2Y1ck9rTdIBxAFBVV95cUxNRmNhUDZIY19MZlNZX0dSQWNPekU0QkpueVVMa3VpQTV4LUZfQUVEb3Q3WFQtaTItTmhrRkFHelJ3Z180NC1vRTFZR1FCX0VrR1pDSDh1RjN6a2lvWV9XakFwS0ZZeEVpQm1Eai13RmFtc0hfQ3RLMWd5SlExZFMxbzF6Y1lSZG1MWFhOdndjZnF2eVU0WGFaYTNIOE5CekFIa3ZrWDY4czRtRlVQbWxHc2V2Ti1ya2huWHp3dEJPTDRRbVNy?oc=5",
+    "category": "india",
+    "headline": "उत्तर प्रदेश में कोहरा और 40 ट्रेनें लेट: पहाड़ों पर बर्फबारी",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "कोहरे और ठंड का सीधा असर आम जनजीवन पर है।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + weather_cold",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-9584/",
+        "credit": "jon_25",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 उत्तराखंड के चारों धाम और नीती घाटी में पारा माइनस 17 डिग्री सेल्सियस तक पहुंच गया है। क्या आपके शहर में भी ठंड बढ़ गई है?",
+    "format": "reel",
+    "video": "output/2026-12-17_1130/7b2d43c0efd7.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "you",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उत्तर प्रदेश में रहते हैं? | कड़ाके की सर्दी और घने कोहरे से | जनजीवन प्रभावित हुआ है। | राज्य में चालीस से अधिक ट्रेनें | और दस से ज्यादा उड़ानें लेट हैं। | उत्तराखंड और कश्मीर में बर्फबारी | और श्रीनगर में सोलह उड़ानें रद्द हुईं।",
+    "cost_usd": 0.013905,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEZGsje4BI2mC_jZ6NyQog6qdMUqNlAALcIQACYuoYVbXT87mH9EI1PQQ",
+    "tg_msg": 1124
   }
 ]

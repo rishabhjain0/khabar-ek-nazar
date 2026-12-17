@@ -1,6 +1,6 @@
 {
   "stock_market_1.jpg": 1,
-  "_n": 136,
+  "_n": 138,
   "cricket_1.jpg": 127,
   "space_rocket_1.jpg": 3,
   "ai_robot_1.jpg": 4,
@@ -9,7 +9,7 @@
   "smartphone_2.jpg": 21,
   "tourism_monument_1.jpg": 8,
   "news_generic_1.jpg": 9,
-  "cinema_movie_1.jpg": 102,
+  "cinema_movie_1.jpg": 137,
   "gold_silver_1.jpg": 11,
   "smartphone_3.jpg": 62,
   "trophy_win_1.jpg": 13,
@@ -77,5 +77,6 @@
   "flight_airport_2.jpg": 113,
   "weather_cold_2.jpg": 114,
   "flight_airport_3.jpg": 122,
-  "money_rupee_1.jpg": 129
+  "money_rupee_1.jpg": 129,
+  "weather_cold_3.jpg": 138
 }
