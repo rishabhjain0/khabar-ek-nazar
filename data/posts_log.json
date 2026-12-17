@@ -2141,5 +2141,21 @@
   "c67dc9223b53": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "7042adb97ac0": {
+    "status": "posted",
+    "fb_post_id": "29176015758767895",
+    "posted": "2026-12-17T15:00:54.494500+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "29176015758767895_2181619209391872"
+    ],
+    "yt_id": "nCXkUz8RG8w",
+    "yt_at": "2026-12-17T15:01:44.695135+05:30",
+    "story_at": "2026-12-17T15:01:47.516238+05:30",
+    "story_fb": "1906988133636665",
+    "story_ig": ""
   }
 }
