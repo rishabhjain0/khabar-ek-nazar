@@ -9194,7 +9194,7 @@
   },
   {
     "id": "7b2d43c0efd7",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-17T11:30:50.460481+05:30",
     "image": "output/2026-12-17_1130/7b2d43c0efd7.jpg",
     "caption": "🗞️ उत्तर प्रदेश में कोहरा और 40 ट्रेनें लेट: पहाड़ों पर बर्फबारी\n📍 उत्तर प्रदेश\n\nउत्तर प्रदेश और पहाड़ी राज्यों में कड़ाके की सर्दी, कोहरे और बर्फबारी से जनजीवन प्रभावित हुआ है।\nSevere cold, fog, and snowfall disrupt daily life in Uttar Pradesh and hilly states.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DenseFog #WeatherUpdate #WinterAlert #HindiNews",
@@ -9234,6 +9234,51 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIEZGsje4BI2mC_jZ6NyQog6qdMUqNlAALcIQACYuoYVbXT87mH9EI1PQQ",
-    "tg_msg": 1124
+    "tg_msg": 1124,
+    "fb_post_id": "4330321163924766",
+    "posted": "2026-12-17T11:35:25.467585+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "4330321163924766_1681551476779680"
+    ]
+  },
+  {
+    "id": "b0620e46ff09",
+    "status": "pending",
+    "created": "2026-12-17T11:36:36.232407+05:30",
+    "image": "output/2026-12-17_1136/b0620e46ff09.jpg",
+    "caption": "💰 चांदी ₹2,344 गिरकर 1.46 लाख पर आई!\n📍 भारत\n\nदेश में लगातार चौथे दिन सोने और चांदी की कीमतों में गिरावट दर्ज की गई।\nGold and silver prices dropped for the fourth consecutive day in India.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: LAAePSts Lusnsaz WHA / Wikimedia Commons (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldRate #SilverPrice #IBJA #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNQm1UOWNZX1djTXhsTWJRTHRJN3RDTl9mSk9sRlc4RkJpZkl1b3dBV3B2Z3pMOENXbFlsaWNIZlJLOUcwYjgyZmRpQ1k5YngwaWdFU0ViNkpTRjNmSnlXWVhrNFNDQzZ3MHhBbjFuQ09WVV9BYW91Z2l1SlFkSTVodl9pT0NwTVRxOEw2Ym02NUUyVjRqY2d3ODhNNkd1Z1h4T0dOal9DUmNZVDBGSVhqMFNOZUpKQWhkX2FOZ20wUdIBxAFBVV95cUxQQjVFbTdzazlOcmVQYmFLZnFkVE8xMDJwMU16VF9fN1RTb0RMRW9FS3M5MmZ1ZGpuQWtMSkprUlFmVEFuUTRGTEJHZTlTeVlYU25MR3VGZkxwbGt0d3Exc2gtb01qUUFnbnpVYkdYaHlvaXZQeFBRUE1NcnVNYTdod3BjUEJJVUNKNDVEZ0JkMU4tWGlEd3dxRXNuN2FjQ3J2VXhCZEt6RXBISnZ0eW5LUW93bTBmcnBTSGxOVkk4RS0wMWhP?oc=5",
+    "category": "business",
+    "headline": "चांदी ₹2,344 गिरकर 1.46 लाख पर आई!",
+    "score": 19,
+    "rank": 8,
+    "rank_why": "सोने-चांदी के दाम घटने से आम लोगों पर सीधा असर।",
+    "gemini_calls": 3,
+    "photo": "commons: SZ 深圳 Shenzhen 寶安 BaoAn 萬豐大仟里 MaxLand Mall shop Chow Ta",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E8%90%AC%E8%B1%90%E5%A4%A7%E4%BB%9F%E9%87%8C_MaxLand_Mall_shop_Chow_Tai_Fook_gold_n_jewellery_February_2025_R12S.jpg",
+        "credit": "LAAePSts Lusnsaz WHA / Wikimedia Commons (CC0)",
+        "license": "CC0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 पिछले 4 दिनों में चांदी करीब 11,000 रुपए और सोना करीब 4,000 रुपए सस्ता हो चुका है। क्या आप इस समय सोना या चांदी खरीदने की सोच रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-17_1136/b0620e46ff09.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सोना-चांदी खरीदने वाले हैं? | देश में लगातार चौथे दिन | सोने और चांदी के दाम गिरे हैं। | चांदी दो हज़ार तीन सौ चवालीस रुपए गिरकर | एक लाख छियालीस हजार रुपए पर आई, | और सोना भी सात सौ उन्सठ रुपए सस्ता हुआ।",
+    "cost_usd": 0.016899,
+    "tg_file": "BAACAgUAAxkDAAIEZ2sjfEkRMhI0DT2P-7rnVL4HvO-CAALeIQACYuoYVWj5Kx2eGZjIPQQ",
+    "tg_msg": 1127
   }
 ]
