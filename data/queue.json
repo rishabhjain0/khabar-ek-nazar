@@ -9384,5 +9384,46 @@
       "1531606922165008_1032105393278122",
       "18078112370490401"
     ]
+  },
+  {
+    "id": "8e9870e9f4af",
+    "status": "pending",
+    "created": "2026-12-17T12:10:08.998997+05:30",
+    "image": "output/2026-12-17_1210/8e9870e9f4af.jpg",
+    "caption": "🎬 एवेंजर्स डूम्सडे रिलीज़, पब्लिक क्यों भड़की?\n📍 भारत\n\nएवेंजर्स डूम्सडे भारत में रिलीज, सोशल मीडिया पर मिली-जुली प्रतिक्रिया।\nAvengers Doomsday released in India, mixed reactions on social media.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AvengersDoomsday #MarvelMovies #Hollywood #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRElmV1FQalRGc0dwUWJGNVVHc1BLNFk1LXJUY3ItWWVFNm1lMGh0ZGM5NmJveWZxN0dmSEsyb2hQdS14eEU1NUxhR25Jc1M1RTlDZVROX0VBcFBoek1fb2VtcjJYZjV1cXh0VWJsa2lPWktKdjBzWGZJVjFGSE5pYWc0VC03TUVfb211eWw1Wk50N2ptOGZqSUg2UUNxZFBneWFQM1R5R1RqSEdDbDJ0SnNTOTRxMU44dGhwbGtPYmlJbFZJelpjR0M3UTBPUGNUOGI0MWN0OU1iaEZxakphbVdB0gHnAUFVX3lxTE52XzJJWFN1bU5HVDJnRG01V1BVdk5vN0dOVUc5MXFpbVhUd2F6WlRBMGZYSjBuX0s1NUVnb3JKOHFwX08xa2J4dHJ6a1dtWk9iOE9pSVp2X0RuU09IVHpEcXFoVmxybDZvQWRBNVRfU05GUGMxNHlNMVQwRzRFVk14VEdSajVXSXNDNXFrQ3Z5cDJaUlpwOEJscUdmVUx3bzBxN01ZVk9NWmN2b082ejF1QnB2ckh2akZVT2dfRk10LTRHT2J3QXh3dm5telUwZmhxQ2txd3dGS0VjeHlBQXVidmFJMzRnNA?oc=5",
+    "category": "entertainment",
+    "headline": "एवेंजर्स डूम्सडे रिलीज़, पब्लिक क्यों भड़की?",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़ी हॉलीवुड फिल्म की रिलीज और सोशल मीडिया बहस।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/entertainment/hollywood/story/avengers-doomsday-live-updates-x-review-dr-doom-rdj-public-reaction-rttm-dskc-2723732-2026-12-17",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 फिल्म की लंबाई करीब 150 मिनट है। क्या आपने यह फिल्म देखी?",
+    "format": "reel",
+    "video": "output/2026-12-17_1210/8e9870e9f4af.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "डूम्सडे देखकर क्यों भड़की पब्लिक? | मार्वल की एवेंजर्स डूम्सडे रिलीज हुई | कमजोर कहानी और वीएफएक्स पर नाराजगी | सोशल मीडिया पर छिड़ी बहस।",
+    "cost_usd": 0.011179,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEdmsjhBoiNRZPpYfTmjA7YoE8doQOAAL6IQACYuoYVbKzf5TEh1kBPQQ",
+    "tg_msg": 1142
   }
 ]
