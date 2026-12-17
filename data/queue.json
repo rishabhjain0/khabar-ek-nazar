@@ -9440,7 +9440,7 @@
   },
   {
     "id": "c67dc9223b53",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-17T13:32:26.956113+05:30",
     "image": "output/2026-12-17_1332/c67dc9223b53.jpg",
     "caption": "💰 टाटा मोटर्स का साणंद में ₹4,000 करोड़ का बड़ा निवेश!\n📍 साणंद, गुजरात\n\nटाटा मोटर्स ने गुजरात के साणंद में चार हजार करोड़ रुपये के निवेश से नया प्लांट लगाने का ऐलान किया है। Tata Motors will invest Rs 4000 crore in Sanand Gujarat for a new vehicle plant creating jobs.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TataMotors #GujaratNews #BusinessNews #TrendingIndia",
@@ -9487,6 +9487,51 @@
       "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIEfGsjl2fE8xQJHn-Tsb5NIXMYCOV1AAKCIgACYuoYVe9npCvzl0GiPQQ",
-    "tg_msg": 1148
+    "tg_msg": 1148,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  {
+    "id": "7042adb97ac0",
+    "status": "approved",
+    "created": "2026-12-17T14:30:59.038394+05:30",
+    "image": "output/2026-12-17_1430/7042adb97ac0.jpg",
+    "caption": "💰 सोना ₹1,26,000 और चांदी ₹1,51,000 के पार!\n📍 भारत\n\nशेयर बाजार क्रैश के बीच मल्टी कमोडिटी एक्सचेंज पर सोना और चांदी के भाव में तेजी आई है।\nGold and silver prices change on MCX amid stock market crash.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldRate #SilverPrice #ShareMarket #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNMVlvYWR1bGdIYkNDZFJMWm9QT2NvWUxZTGRidXNXZ1FrUWNnT3ZsUEdjNFpKaWZ5S0FCUUg3RmFxdEtpdnRzbXBKYXExeEY4ajR2X2RZMTl6VWhSVlkyM19LWk13OFVreXRMYWt2N3RZdDlwT3VXZDVtSzlNMW9WYnVuX0ZDQlZPYmhuNERBWlZmTFVFYVl5MHRxOEFKZ0lybXpXdGRGaWhNaUhmTDFHYVJCUG5zSHVNNi10VXRsdm8wWVc3eVJ2bEdyb3hIUVlQRzBQRENqcU5SUGFiQjZwLThucnNHRVM0S0tPUEVKUWMyV2pwczUtdkt30gH_AUFVX3lxTE9hRVVXcERrWFZqeHR3WGJGOFY5SmowZ2lPRDRsZks2SVlLbG9fNFR6LUk2OW5QRnNoUHU2cXNybGZqbm11cmRSTFRUaXVoVndYRWk3dnFwWGNBYV9iekVIVjNFcWRiVENBaTdMRGpPWVhmcndxaUt4bkxkcW1jYTdIZXZmSGZGQmkxbDh4cVBhcy1tYS1nTENPRVBkREI0SmJ6cjBza1hSSjFZVUp2U2xENGtIUFQ3TFZNV1ZfMmxmcnJ0UXNuTDZrTVZtZUpHSFlkZzZsZnVTdGc4aXpJREYyLUNYYjlrWjAxU0ctd1lmUVFpaUhDaUJvME1EbFJGYw?oc=5",
+    "category": "business",
+    "headline": "सोना ₹1,26,000 और चांदी ₹1,51,000 के पार!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "सोना-चांदी के बड़े दाम और शेयर बाजार क्रैश का सीधा असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + gold_silver",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1006/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 शेयर बाजार में गिरावट के बीच निवेशकों को बाजार की स्थिति देखकर फैसले लेने चाहिए। क्या आपने इस उतार-चढ़ाव में निवेश किया है?",
+    "format": "reel",
+    "video": "output/2026-12-17_1430/7042adb97ac0.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "number",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "एक लाख छब्बीस हजार रुपये पर सोना! | शेयर बाजार में गिरावट के बीच | मल्टी कमोडिटी एक्सचेंज पर | सोना और चांदी के भाव में अचानक तेजी आई है। | वायदा कारोबार में चांदी | एक लाख इक्यावन हजार रुपये प्रति किलो पर ट्रेड कर रही थी।",
+    "cost_usd": 0.022806,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEfmsjpVYRboP9E5jNpW2PQJemklZKAALbIgACYuoYVayoP6_gOZ02PQQ",
+    "tg_msg": 1150
   }
 ]
