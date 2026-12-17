@@ -2174,5 +2174,16 @@
       "18665982616043306"
     ],
     "auto_wait": false
+  },
+  "019b6c5d71a7": {
+    "status": "posted",
+    "fb_post_id": "1725060872553963",
+    "posted": "2026-12-17T17:12:59.293559+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1725060872553963_1858397998373321"
+    ]
   }
 }
