@@ -9584,7 +9584,7 @@
   },
   {
     "id": "783e0a39eee0",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T17:00:52.859051+05:30",
     "image": "output/2026-12-17_1700/783e0a39eee0.jpg",
     "caption": "🗞️ सहारनपुर रैली में राहुल गांधी का पीएम मोदी पर हमला\n📍 सहारनपुर, उत्तर प्रदेश\n\nराहुल गांधी ने सहारनपुर रैली में केंद्र सरकार और पीएम मोदी पर हमला बोला। Rahul Gandhi criticized PM Modi and the central government in Saharanpur rally.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Saharanpur #IndianPolitics #BreakingNews",
@@ -9601,14 +9601,24 @@
     "first_comment": "📌 राहुल गांधी ने सहारनपुर की रैली में केंद्र सरकार को कई मुद्दों पर घेरा। आपके अनुसार विपक्षी दलों का यह रुख राजनीति को कैसे प्रभावित करेगा?",
     "auto": true,
     "cost_usd": 0.008977,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-17T17:20:52.859051+05:30",
     "tg_file": "AgACAgUAAxkDAAIEhmsjx_fVmy_VarfsZZicu3X0QQNbAAK1E2sbYuoYVaDFQPlVX_TmAQADAgADdwADPQQ",
-    "tg_msg": 1158
+    "tg_msg": 1158,
+    "fb_post_id": "1430398736830534_122113153521563196",
+    "posted": "2026-12-17T17:06:54.270664+05:30",
+    "format": "photo",
+    "ig_id": "17870993979692044",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122113153521563196_2227009497879217",
+      "18665982616043306"
+    ]
   },
   {
     "id": "019b6c5d71a7",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-17T17:04:35.241961+05:30",
     "image": "output/2026-12-17_1704/019b6c5d71a7.jpg",
     "caption": "💰 HDFC बैंक ने बढ़ाईं FD की दरें, ग्राहकों को फायदा\n📍 भारत\n\nHDFC बैंक ने 3 करोड़ रुपये से कम के डिपॉजिट पर फिक्स्ड डिपॉजिट ब्याज दरें बढ़ाईं। HDFC bank increased FD interest rates on deposits below 3 crore rupees.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Jayanta (Talk) / Wikimedia Commons (CC BY-SA 3.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HDFCBank #FixedDeposit #BankingNews #TrendingIndia",
@@ -9644,6 +9654,13 @@
     "voice_text": "HDFC बैंक में एफडी कराते हैं? | बैंक ने ब्याज दरें बढ़ा दी हैं | तीन करोड़ रुपये से कम के डिपॉजिट पर | वरिष्ठ नागरिकों को अधिक फायदा मिलेगा।",
     "cost_usd": 0.013233,
     "tg_file": "BAACAgUAAxkDAAIEiGsjyRT-fVy_dK1TuqXItFlHfiddAAKmIwACYuoYVQrEKbnzVzRhPQQ",
-    "tg_msg": 1160
+    "tg_msg": 1160,
+    "fb_post_id": "1725060872553963",
+    "posted": "2026-12-17T17:12:59.293559+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1725060872553963_1858397998373321"
+    ]
   }
 ]
