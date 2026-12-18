@@ -542,18 +542,18 @@
   },
   "2026-12-18": {
     "research": {
-      "calls": 10,
-      "in": 7433,
-      "out": 3859,
-      "searches": 13,
-      "usd": 0.011877
+      "calls": 11,
+      "in": 8178,
+      "out": 4199,
+      "searches": 14,
+      "usd": 0.012951
     },
     "write": {
-      "calls": 9,
-      "in": 42885,
-      "out": 4857,
+      "calls": 10,
+      "in": 48461,
+      "out": 5280,
       "searches": 0,
-      "usd": 0.025008
+      "usd": 0.027738
     },
     "photo_check": {
       "calls": 5,
