@@ -10158,7 +10158,12 @@
     "ig_commented": true,
     "own_comments": [
       "18231461311337802"
-    ]
+    ],
+    "yt_id": "DenWwlShHZc",
+    "yt_at": "2026-12-18T15:01:45.167202+05:30",
+    "story_at": "2026-12-18T15:01:50.427515+05:30",
+    "story_fb": "",
+    "story_ig": "18141543073634776"
   },
   {
     "id": "e9b6130fb352",
@@ -10445,7 +10450,7 @@
   },
   {
     "id": "019ab1b854e4",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-18T15:01:03.714737+05:30",
     "image": "output/2026-12-18_1501/019ab1b854e4.jpg",
     "caption": "🗞️ विश्व हिंदू कांग्रेस में भागवत बोले- ताकत भी जरूरी\n📍 मुंबई, महाराष्ट्र\n\nमुंबई में विश्व हिंदू कांग्रेस 2026 के उद्घाटन सत्र में आरएसएस प्रमुख मोहन भागवत और असम सीएम हिमंता बिस्वा सरमा ने विचार रखे।\nRSS Chief Mohan Bhagat and Assam CM Himanta Biswa Sarma spoke at the World Hindu Congress 2026 in Mumbai.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WorldHinduCongress #MohanBhagwat #HimantaBiswaSarma #TrendingIndia",
@@ -10462,9 +10467,19 @@
     "first_comment": "📌 विश्व हिंदू कांग्रेस 2026 का आयोजन मुंबई के जियो वर्ल्ड सेंटर में तीन दिनों तक चलेगा। क्या देश में जनसांख्यिकी बदलाव एक बड़ी चुनौती है?",
     "auto": true,
     "cost_usd": 0.034175,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-18T15:21:03.714737+05:30",
     "tg_file": "AgACAgUAAxkDAAIEymsk_YBgvDPWCBpcNEkpf_ZM51o2AAKnE2sbRuwoVcENWH9_26n-AQADAgADdwADPQQ",
-    "tg_msg": 1226
+    "tg_msg": 1226,
+    "fb_post_id": "1430398736830534_122113491033563196",
+    "posted": "2026-12-18T15:30:58.732732+05:30",
+    "format": "photo",
+    "ig_id": "18367741219222823",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122113491033563196_1736569154731583",
+      "18138102667697814"
+    ]
   }
 ]
