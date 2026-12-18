@@ -9785,7 +9785,10 @@
     "commented": true,
     "own_comments": [
       "1708744050693503_1472642011651933"
-    ]
+    ],
+    "story_at": "2026-12-18T08:01:25.087664+05:30",
+    "story_fb": "29710305161913428",
+    "story_ig": ""
   },
   {
     "id": "70aa628b082a",
@@ -9932,7 +9935,7 @@
   },
   {
     "id": "0e5946db62c1",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-18T07:31:00.546904+05:30",
     "image": "output/2026-12-18_0731/0e5946db62c1.jpg",
     "caption": "🏛️ आसनसोल खदान हादसे से पीएम मोदी का स्वागत रद्द\n📍 नई दिल्ली, दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी चार देशों की यात्रा से दिल्ली लौट रहे हैं, आसनसोल खदान हादसे के कारण स्वागत रद्द। PM Modi returning from 4-nation tour, airport reception cancelled due to Asansol mine accident.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PMModi #Asansol #TradeDeals #BreakingNews",
@@ -9949,9 +9952,19 @@
     "first_comment": "📌 मृतकों के परिजनों के लिए 2-2 लाख रुपये की अनुग्रह राशि की घोषणा की गई है। क्या औद्योगिक सुरक्षा के नियमों में और सख्ती होनी चाहिए?",
     "auto": true,
     "cost_usd": 0.007884,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-18T07:51:00.546904+05:30",
     "tg_file": "AgACAgUAAxkDAAIEqmskk_O_D9cFi7-K2bORireJfMI5AALwE2sbRuwgVYyViqVI7q9XAQADAgADdwADPQQ",
-    "tg_msg": 1194
+    "tg_msg": 1194,
+    "fb_post_id": "1430398736830534_122113386111563196",
+    "posted": "2026-12-18T08:00:56.158697+05:30",
+    "format": "photo",
+    "ig_id": "17968139304215248",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122113386111563196_1213474424634908",
+      "17960555799275921"
+    ]
   }
 ]
