@@ -10111,19 +10111,8 @@
     "tg_msg": 1207
   },
   {
-    "id": "q20261218",
-    "status": "rejected",
-    "created": "2026-12-18T10:03:19.484555+05:30",
-    "category": "quiz",
-    "headline": "❓ (सवाल नहीं बन पाया)",
-    "caption": "",
-    "image": "",
-    "placeholder": true,
-    "tries": 2
-  },
-  {
     "id": "70179fca4fba",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-18T10:31:09.728046+05:30",
     "image": "output/2026-12-18_1031/70179fca4fba.jpg",
     "caption": "🗞️ आसनसोल खदान हादसे पर पीएम मोदी की उच्च-स्तरीय समीक्षा\n📍 आसनसोल, पश्चिम बंगाल\n\nप्रधानमंत्री नरेंद्र मोदी ने दिल्ली एयरपोर्ट पर आसनसोल खदान हादसे के बचाव अभियान की समीक्षा केली। PM Modi reviewed the Asansol mine accident rescue operations in Delhi.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Asansol #PMModi #NDRF #BreakingNews",
@@ -10162,6 +10151,132 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIEuWskvp5KZjBVtzx2gbTansXvHJPVAAKaIQACRuwgVXPYfsymI1OGPQQ",
-    "tg_msg": 1209
+    "tg_msg": 1209,
+    "ig_id": "18103152386407642",
+    "ig_only": true,
+    "posted": "2026-12-18T11:01:05.110448+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18231461311337802"
+    ]
+  },
+  {
+    "id": "e9b6130fb352",
+    "status": "pending",
+    "created": "2026-12-18T11:30:57.780499+05:30",
+    "image": "output/2026-12-18_1130/e9b6130fb352.jpg",
+    "caption": "💰 अडानी ग्रुप ला रहा एयरलाइन, इंडिगो के को-फाउंडर से बात!\n📍 भारत\n\nअडानी ग्रुप एविएशन सेक्टर में उतरने के लिए इंडिगो को-फाउंडर राकेश गंगवाल से बातचीत कर रहा है।\nAdani Group is in talks with IndiGo co-founder Rakeysh Gangwal to enter aviation sector.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AdaniGroup #IndiGo #AviationSector #BusinessNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQnloMEtLeGo1U01CU240VDFzdXRHUlhDeEJGRnBCZ3F5ZlFmT2RYcEctUFNwZ3UxcVdVOFA4T3RpM1ZrRGhXVmRqZnFvX016WGZjeWNLZE9SSUR3T042UmNEYUowSGxMeUlMMDVlWE41U1IyOUI0QllLV3JkUVRiUnYyV09ObWpaem9lcURFQmdqUG1DbFJmckZWcjlaMXdfYk10bkl1T3gxTlNocWFmaVRqWm9EV0ZSQy05TjNLVW5JTjdOblhuV1JFd0NvZzk3MkpaZGl3bzM1X2lQRmxxNUVOSdIB6AFBVV95cUxPaXV2NV91WjBRaXE4Q0FPSzlNazNhLTZwZUE0c1o2VE5uR1htTkVyTkJoTVZ2bzBTX1hRSU1pR1dvRnRaVnRyaEY4R25VVy15M1dlNHBZRUhFSWF4ZXdUSVpnZ09tRjNLTTJKXzNRRjZSSFRJQjFSb0NyQ3NYamZNMmxzWVpVUVZoWlg2dThwS2NvWHNDNDZXaXF4V1AxTGJTR0FWY1BMNUtJalBFaVZXakxrV2JSV3FLaDMtVzNqSVJKazZIREZWSzdmS3ZwLWxIaHprMzdiYVZ4RWZhTkxBMld2YXFULS1X?oc=5",
+    "category": "business",
+    "headline": "अडानी ग्रुप ला रहा एयरलाइन, इंडिगो के को-फाउंडर से बात!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "बड़े बिजनेस ग्रुप और एविएशन सेक्टर से जुड़ी बड़ी खबर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + flight_airport",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-27386/",
+        "credit": "conolan",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस संभावित एयरलाइन वेंचर को लेकर अभी तक कोई अंतिम निर्णय नहीं लिया गया है। क्या अडानी ग्रुप के आने से विमानन बाजार में किराए कम होंगे?",
+    "format": "reel",
+    "video": "output/2026-12-18_1130/e9b6130fb352.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अडानी लाएंगे नई एयरलाइन? | अडानी ग्रुप एविएशन सेक्टर में | उतरने की योजना बना रहा है। | इसके लिए इंडिगो के को-फाउंडर | राकेश गंगवाल से बातचीत जारी है।",
+    "cost_usd": 0.037957,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEu2skzLwyi__xfda3lMtXQGwR1GizAALXIQACRuwgVTzOiHb7EyBiPQQ",
+    "tg_msg": 1211
+  },
+  {
+    "id": "53a6ac5b5b9d",
+    "status": "pending",
+    "created": "2026-12-18T11:30:57.780499+05:30",
+    "image": "output/2026-12-18_1130/53a6ac5b5b9d.jpg",
+    "caption": "🗞️ मद्रास हाईकोर्ट की चेतावनी: राष्ट्रपति शासन या CRPF?\n📍 चेन्नई, तमिलनाडु\n\nमद्रास हाईकोर्ट ने चेन्नई में जमीन विवाद के आदेश पालन में देरी पर तमिलनाडु सरकार को चेतावनी दी। Madras High Court warned Tamil Nadu government over court order delays in Chennai land dispute.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Yercaud-elango / Wikimedia Commons (CC BY 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MadrasHighCourt #Chennai #TamilNadu #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EY0o3b2ZHeWNOUlYwQkhYLS1uVTItanRiR3B5R0JraUZxMHV1QlJxYWphQThOeXgtT3VGRVNtdDhESVZiR1J6a3RqdWk2T2hPLXNlb25TUDNsNlRq0gFiQVVfeXFMUDFFaGJTU0t6dEp5ZHVFZGtzV01lUWRvaWtGcTI1NkJfcXRLUk9JWFQ4RnpYekV6UlBGXzBPd1V3cGh5am43Mm1fT2hQV25SMXpfNHRBOW9XaXp4SEVkSnBXeGc?oc=5",
+    "category": "india",
+    "headline": "मद्रास हाईकोर्ट की चेतावनी: राष्ट्रपति शासन या CRPF?",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "हाईकोर्ट की बड़ी चेतावनी से राजनीतिक चर्चा तेज हुई।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: Madras High Court-2-North fort road-chennai-India.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Madras_High_Court-2-North_fort_road-chennai-India.jpg",
+        "credit": "Yercaud-elango / Wikimedia Commons (CC BY 4.0)",
+        "license": "CC BY 4.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-198901/",
+        "credit": "Roque_dg",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सुप्रीम कोर्ट ने 2023 में इस मामले में अतिक्रमण हटाने का निर्देश दिया था। क्या सरकार को अदालती आदेशों का पालन सख्ती से करना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-18_1130/53a6ac5b5b9d.mp4",
+    "reel_style": "live",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "cost_usd": 0.044067,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEvGskzQPbeDl15WkliB7riXjj6D-bAALYIQACRuwgVRU2Aqm_hK9iPQQ",
+    "tg_msg": 1212
+  },
+  {
+    "id": "q20261218",
+    "status": "pending",
+    "created": "2026-12-18T11:30:57.780499+05:30",
+    "image": "output/2026-12-18_1130/q20261218.jpg",
+    "caption": "❓ आज का सवाल\n\nजल्दी में मत रहना, वरना पक्का गड़बड़ हो जाएगी 😅\n\n15 + 3 × 4 - 6 ÷ 3 = ?\n\nध्यान से… इसमें एक पेंच है। जवाब कमेंट बॉक्स में 🤔\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: 22 गज\nक्रिकेट के नियमों के अनुसार मुख्य पिच की लंबाई हमेशा 22 गज यानी करीब 20.12 मीटर होती है।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#MathsPuzzle #BODMAS #दिमागलगाओ #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ 15 + 3 × 4 - 6 ÷ 3 = ?",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.050256,
+    "quiz": {
+      "question": "15 + 3 × 4 - 6 ÷ 3 = ?",
+      "options": [],
+      "answer": "25",
+      "explain": "नियम पक्का याद रखना, 3 गुणा 4 और 6 भागे 3 पहले हल होगा।",
+      "kind": "ganit"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: 25",
+      "🔎 जाँच: BODMAS नियम के अनुसार गणितीय हल (15 + 12 - 2 = 25) पूरी तरह सही और सटीक है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAIEvmskzU6KayUuU_J0fc7xkzzJnz4YAALRFGsbRuwgVY5cHO7Pw33iAQADAgADeQADPQQ",
+    "tg_msg": 1214
   }
 ]
