@@ -10278,5 +10278,46 @@
     ],
     "tg_file": "AgACAgUAAxkDAAIEvmskzU6KayUuU_J0fc7xkzzJnz4YAALRFGsbRuwgVY5cHO7Pw33iAQADAgADeQADPQQ",
     "tg_msg": 1214
+  },
+  {
+    "id": "c8e4d7a91636",
+    "status": "pending",
+    "created": "2026-12-18T11:36:42.019243+05:30",
+    "image": "output/2026-12-18_1136/c8e4d7a91636.jpg",
+    "caption": "🏛️ सहारनपुर में राहुल का सरकार पर हमला\n📍 सहारनपुर, उत्तर प्रदेश\n\nसहारनपुर में कांग्रेस नेताओं ने ट्रेड डील और गन्ना भुगतान के मुद्दों पर सरकार को घेरा। Rahul Gandhi and Priyanka Gandhi addressed a rally in Saharanpur.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #SaharaupurNews #FarmersIssue #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMWlndmctM3E4dFFHSUtoc1lONTlKUHMzbGg5QXI5NWtNa2Y3SERERF92VDF6VFM1Y0x4OWZkakh2R2UtR0ptNjBMS0c0b3dHdW9OTkROMVBBWjM0UVRIcHVnYWtjT1lORk8xZ0Z0a0FzM1RrMlJVdlh1cmF5TGdwNmhjTWNQeHgxelpyTWs5WEpHZU9WQzZTRTVjdkQ3Sm9kQUpuWlpQLW15SHdEUzZCRGk0eHJkbUczalNzZDRkSFo?oc=5",
+    "category": "politics",
+    "headline": "सहारनपुर में राहुल का सरकार पर हमला",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "बड़े राजनीतिक नेताओं का किसानों के मुद्दों पर बयान।",
+    "gemini_calls": 3,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/uttar-pradesh/saharanpur-rahul-gandhi-slams-us-trade-deal-farmers-issues-in-saharanpur-40472662.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सत्रह दिसंबर दो हज़ार छब्बीस को सहारनपुर में यह रैली आयोजित की गई थी। क्या किसानों के इन मुद्दों का जल्द समाधान निकलेगा?",
+    "format": "reel",
+    "video": "output/2026-12-18_1136/c8e4d7a91636.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सहारनपुर में राहुल का सरकार पर हमला! | राहुल गांधी और प्रियंका गांधी वाड्रा ने | सहारनपुर में एक जनसभा को संबोधित किया। | ट्रेड डील और गन्ना भुगतान पर | केंद्र सरकार को घेरा गया।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.040238,
+    "tg_file": "BAACAgUAAxkDAAIEv2skze8ZfR4yGkeQPoFxx2WgpI5wAALaIQACRuwgVVC4m2tziR_CPQQ",
+    "tg_msg": 1215
   }
 ]
