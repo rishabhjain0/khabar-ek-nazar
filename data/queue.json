@@ -10281,7 +10281,7 @@
   },
   {
     "id": "c8e4d7a91636",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-18T11:36:42.019243+05:30",
     "image": "output/2026-12-18_1136/c8e4d7a91636.jpg",
     "caption": "🏛️ सहारनपुर में राहुल का सरकार पर हमला\n📍 सहारनपुर, उत्तर प्रदेश\n\nसहारनपुर में कांग्रेस नेताओं ने ट्रेड डील और गन्ना भुगतान के मुद्दों पर सरकार को घेरा। Rahul Gandhi and Priyanka Gandhi addressed a rally in Saharanpur.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #SaharaupurNews #FarmersIssue #HindiNews",
@@ -10318,6 +10318,39 @@
     ],
     "cost_usd": 0.040238,
     "tg_file": "BAACAgUAAxkDAAIEv2skze8ZfR4yGkeQPoFxx2WgpI5wAALaIQACRuwgVVC4m2tziR_CPQQ",
-    "tg_msg": 1215
+    "tg_msg": 1215,
+    "fb_post_id": "29574623142201079",
+    "posted": "2026-12-18T11:41:07.360751+05:30",
+    "ig_id": "18145464058614131",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "29574623142201079_1534090035257035",
+      "18352246060287809"
+    ]
+  },
+  {
+    "id": "8f39ee6a9d01",
+    "status": "pending",
+    "created": "2026-12-18T12:00:58.250707+05:30",
+    "image": "output/2026-12-18_1200/8f39ee6a9d01.jpg",
+    "caption": "🗞️ मद्रास हाईकोर्ट की चेतावनी: लग सकता है राष्ट्रपति शासन!\n📍 चेन्नई, तमिलनाडु\n\nमद्रास हाईकोर्ट ने चेन्नई के कोलाथुर में अतिक्रमण न हटने पर तमिलनाडु सरकार को राष्ट्रपति शासन की चेतावनी दी है।\nMadras HC warned Tamil Nadu over 37-year-old encroachment in Chennai, hinting at Article 356.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MadrasHighCourt #Chennai #Article356 #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcU03c1BKczhsTzBpdmI5ZTdvTUg4VUJGdEJ1Qi1vMEFiQ2JYQXllblZEa25ma3Rpd3RKb0FnYlpPMDNPYkVwNTJ1bVI1WGR6V3lPQlBVZ21pWlpTRnpOMzNMNDJWMU81NFNBRVAwY1Q0SWNDazZObUdIamZwN2tPTmlySVVUWDREQVdkVFU2R1VoWW5YUm0wc0xqNURDaUN5TWttX0lVLWl0Mlhuc3pvOXUtYXQ0TmpYNlVWWnJXN0E5UFd4NGx5NDFLOGhSTkNuVXl1TlBaYzAwSDlXakpvSkdiT3JNZ9IB6wFBVV95cUxNeExKd0RkRTNHbUVWR1c5S1dSRUdOSnpYUFJ3T1E3ZHhzWGYxRGlfQTdURHYwcGhMMm9jY1cxSGdkdWRuT1BWSVBJNHJhUGhYYmJXS1doVHRFc0Iyd1B5ejQ0NXBsVkRyTU9pSkhXLTRnOEZ4bmxOUkRlZUJwQUxTMUFKaWJpVXpGMFdKZ2tjZ0FxN24zS1lDTk1ZWVRaUlNvSElBVlpVZ3p1R09tenFZbzVVZnZ4ck1GSDJoNkNqdll1SkJkc1lNYWhUWTkyRUd4Q0VJOHJLX2ZNY1FxcEhaaXZRNWZKNXlxSXJ3?oc=5",
+    "category": "india",
+    "headline": "मद्रास हाईकोर्ट की चेतावनी: लग सकता है राष्ट्रपति शासन!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "हाईकोर्ट की कड़ी चेतावनी और राष्ट्रपति शासन का जिक्र बड़ा मुद्दा है।",
+    "gemini_calls": 3,
+    "photo": "real_estate_home",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 इस विवादित 6.5 एकड़ प्रॉपर्टी पर लगभग 250 से 300 घर बने हुए हैं। क्या प्रशासन को ऐसी सख्ती पहले दिखानी चाहिए थी?",
+    "auto": true,
+    "cost_usd": 0.013808,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-18T12:20:58.250707+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEwWsk0zXz52ETMqF9yZNSzxHRnV-IAALrFGsbRuwgVXiQ9zXg3wabAQADAgADdwADPQQ",
+    "tg_msg": 1217
   }
 ]
