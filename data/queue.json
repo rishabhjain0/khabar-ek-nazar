@@ -9929,5 +9929,29 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIEqGskhyOmkbLjhdBQhZNRoX2LMJRXAAMhAAJG7CBVnvZVAm5aJtE9BA",
     "tg_msg": 1192
+  },
+  {
+    "id": "0e5946db62c1",
+    "status": "pending",
+    "created": "2026-12-18T07:31:00.546904+05:30",
+    "image": "output/2026-12-18_0731/0e5946db62c1.jpg",
+    "caption": "🏛️ आसनसोल खदान हादसे से पीएम मोदी का स्वागत रद्द\n📍 नई दिल्ली, दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी चार देशों की यात्रा से दिल्ली लौट रहे हैं, आसनसोल खदान हादसे के कारण स्वागत रद्द। PM Modi returning from 4-nation tour, airport reception cancelled due to Asansol mine accident.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PMModi #Asansol #TradeDeals #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONldRSUxndFItR2VCY1BoUDQyOWlLaHMtbVlxUWZUd3lBNFBVM3NGOVVma0JfclAwcWdtQXVQSFYzS0ExS3dFM1dKTkhUSWRkOExEY3VsbUkxdUFlMnhuWEo4YURwQnhuREphR3ItS1JRWTRfSzJGcV9qaFg2ZGpvYklaQjRsMlpVNW1TMURhWTl1Sk91Y2ZkX3kzZnZUQkUwektvTXR3akI3YmxBUDAwRUtvTUvSAboBQVVfeXFMTjNEWERtN0RKNm5zZU4wbTc3bGwyU0NkTko1dzU3TFZJT1R6XzBRZWk2Z3R5Z3dhODZiMDFISGhOZWhTVzlJRXllaEhSZFBRR1BUU1dHdXlDal9hUnRhNmMzRWc0bTBmWjNLam1GMXp0NzdYUUdfSkpoWTFXUUlGLVlxNU5ucFpuYVY2VUtUemJtWi10OWVkSjd5a3VnaVExcWtKM2ZLX1B4WW42VkRBYzZrWDBKTF9qTHZn?oc=5",
+    "category": "politics",
+    "headline": "आसनसोल खदान हादसे से पीएम मोदी का स्वागत रद्द",
+    "score": 16,
+    "rank": 7,
+    "rank_why": "प्रधानमंत्री के दौरे और बड़े खदान हादसे से जुड़ी बड़ी खबर।",
+    "gemini_calls": 2,
+    "photo": "news_generic",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 मृतकों के परिजनों के लिए 2-2 लाख रुपये की अनुग्रह राशि की घोषणा की गई है। क्या औद्योगिक सुरक्षा के नियमों में और सख्ती होनी चाहिए?",
+    "auto": true,
+    "cost_usd": 0.007884,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-18T07:51:00.546904+05:30",
+    "tg_file": "AgACAgUAAxkDAAIEqmskk_O_D9cFi7-K2bORireJfMI5AALwE2sbRuwgVYyViqVI7q9XAQADAgADdwADPQQ",
+    "tg_msg": 1194
   }
 ]
