@@ -10119,6 +10119,49 @@
     "caption": "",
     "image": "",
     "placeholder": true,
-    "tries": 1
+    "tries": 2
+  },
+  {
+    "id": "70179fca4fba",
+    "status": "approved",
+    "created": "2026-12-18T10:31:09.728046+05:30",
+    "image": "output/2026-12-18_1031/70179fca4fba.jpg",
+    "caption": "🗞️ आसनसोल खदान हादसे पर पीएम मोदी की उच्च-स्तरीय समीक्षा\n📍 आसनसोल, पश्चिम बंगाल\n\nप्रधानमंत्री नरेंद्र मोदी ने दिल्ली एयरपोर्ट पर आसनसोल खदान हादसे के बचाव अभियान की समीक्षा केली। PM Modi reviewed the Asansol mine accident rescue operations in Delhi.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Asansol #PMModi #NDRF #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBVYkdKSE5SWnJDbWZxSTFObkswZmhFYUJoZF9MQlhzUHhGUFFRZDkyT0ljRDdGOV91bFF2OWI3dC1DZG1mSHVleXcyY2gyd3BYLXNsSFRodw?oc=5",
+    "category": "india",
+    "headline": "आसनसोल खदान हादसे पर पीएम मोदी की उच्च-स्तरीय समीक्षा",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "प्रधानमंत्री की उच्च-स्तरीय बैठक और बड़े खदान हादसे से जुड़ी बड़ी खबर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + news_generic",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-224206/",
+        "credit": "LadislavBur",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस हादसे में 36 लोगों की जान गई है और एनडीआरएफ की टीम राहत कार्य में जुटी है। क्या प्रशासन को सुरक्षा के नियमों में और सख्ती नहीं करनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-18_1031/70179fca4fba.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "cost_usd": 0.056953,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEuWskvp5KZjBVtzx2gbTansXvHJPVAAKaIQACRuwgVXPYfsymI1OGPQQ",
+    "tg_msg": 1209
   }
 ]
