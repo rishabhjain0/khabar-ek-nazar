@@ -10521,7 +10521,7 @@
   },
   {
     "id": "9010330589ed",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-18T18:20:35.616971+05:30",
     "image": "output/2026-12-18_1820/9010330589ed.jpg",
     "caption": "🗞️ 1.65 लाख के जूते पहने मोदी? राहुल गांधी का सवाल\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने प्रधानमंत्री नरेंद्र मोदी के अमेरिका दौरे और जूतों को लेकर सवाल उठाए हैं। Rahul Gandhi questioned PM Modi over shoes worn during US visit.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #NarendraModi #MohanBhagwat #HindiNews",
@@ -10547,6 +10547,81 @@
     ],
     "cost_usd": 0.050987,
     "tg_file": "BAACAgUAAxkDAAIE0mslLJZWOv5GdlOUDXpl9XiMNbGTAALhJAACRuwoVbdHKA8qH21bPQQ",
-    "tg_msg": 1234
+    "tg_msg": 1234,
+    "fb_post_id": "1331098895848860",
+    "posted": "2026-12-18T18:25:39.539577+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1331098895848860_1183288124517155"
+    ],
+    "story_at": "2026-12-18T18:31:25.391248+05:30",
+    "story_fb": "1039749988719888",
+    "story_ig": ""
+  },
+  {
+    "id": "cf3b4b3a668d",
+    "status": "pending",
+    "created": "2026-12-18T18:31:02.142052+05:30",
+    "image": "output/2026-12-18_1831/cf3b4b3a668d.jpg",
+    "caption": "🎓 CLAT 2027 का रिजल्ट जारी, जानिए 3 बड़ी बातें\n📍 भारत\n\nकंसोर्टियम ऑफ नेशनल लॉ यूनिवर्सिटीज ने CLAT 2027 के परिणाम जारी कर दिए हैं।\n1) कंसोर्टियम ने आधिकारिक वेबसाइट पर परिणाम और फाइनल आंसर-की जारी कर दी है।\n2) उम्मीदवार रजिस्टर्ड मोबाइल नंबर से अपना स्कोरकार्ड डाउनलोड कर सकते हैं।\n3) इसके बाद सफल छात्रों के लिए काउंसलिंग और प्रवेश प्रक्रिया शुरू होगी।\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CLAT2027 #LawEntrance #EducationNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMnNhckxWbHo3YTRRV1liVDhyWGk3bVNZRmpCQk5tQzlUenZWbmF6TmZHV001ZzM2MFNHc09nREFodFdOR1ZSSERselhmNEhpRDlEeG1ITmNhX09pZ2puc25qRUdpVXhLSlhpYVhoTEg5Y2YwbGRHSlNRVjZ2a0x4VGh1MzlDM1pyTUg3ZnNxeXpleU5vZklLZExOT3o2UmpkMmZiS1F0OVM2ZlFOUVRuVEk1RGx3RlExYVdoZWNJTmNaQ2FBZ0gyU3BzM3k2c1ZEU3hBT2ZsRHbSAd4BQVVfeXFMUHAwa3RSNDNITjNVOU5rTEJhRm4xT3JNc1l2R1ZtWFI3YjdCZUFMdGhyaDRfdjFvY0JKQ1hzcG5BZkhRT0h4ZUZkWVR5RE5wRzR0T01tSVQtQjUtSUMwR0YwQngySGMxaTNMeHE1ODhkdER4T2VZclAxRnV2Q2V6eGRqSzJ3OTVpemZKek5ZREhtVUhfeXZCTDJLVFRUR3N2c1oxUjNOeFZnTHlXYWdkOWpoQlJnYUkwTFJaX2c3WFozRmthY1FNM180YkgyUHFHS2lZVE42WV9fZHdmYjRn?oc=5",
+    "category": "jobs",
+    "headline": "CLAT 2027 का रिजल्ट जारी, जानिए 3 बड़ी बातें",
+    "score": 15,
+    "rank": 7,
+    "rank_why": "देश के विधि विश्वविद्यालयों की प्रवेश परीक्षा का परिणाम है।",
+    "gemini_calls": 4,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/education/news/story/clat-2027-result-final-answer-key-national-law-universities-admission-edmm-rpti-2724942-2026-12-18",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "description में पहले 2 छोटे वाक्य हिंदी में (। से ख़त्म) और फिर 1-2 छोटे वाक्य English में (. से ख़त्म) होने चाहिए",
+      "headline में '3 बड़ी बातें' का वादा है, पर reel में वो बातें नहीं हैं: reel_format \"three\" चुनो, three में सबसे बड़ी 3 बातें नाम से, voice में 'पहला, … दूसरा, … तीसरा, …' (ये शब्द ज़रूर), और description में सभी बातें गिनकर '1) … 2) … 3) …' — या headline से गिनती हटा दो"
+    ],
+    "first_comment": "📌 परीक्षा 6 दिसंबर 2026 को आयोजित की गई थी। क्या आपने अपना स्कोरकार्ड देख लिया?",
+    "auto": true,
+    "cost_usd": 0.013098,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-18T18:51:02.142052+05:30",
+    "tg_file": "AgACAgUAAxkDAAIE1GslLqQ059C9-B50BnVpqJpUOZ8QAAJTFGsbRuwoVR9KsKz7SMczAQADAgADdwADPQQ",
+    "tg_msg": 1236
+  },
+  {
+    "id": "d73c1098ee74",
+    "status": "pending",
+    "created": "2026-12-18T18:31:36.826546+05:30",
+    "image": "output/2026-12-18_1831/d73c1098ee74.jpg",
+    "caption": "🏏 IPL से विदेशी खिलाड़ियों की दूरी पर स्टोक्स का बड़ा बयान\n📍 लंदन, यूनाइटेड किंगडम\n\nक्रिकेटर बेन स्टोक्स और मार्क वुड ने आईपीएल से विदेशी खिलाड़ियों के दूर होने पर चर्चा की। Ben Stokes and Mark Wood discussed foreign players moving away from IPL.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BenStokes #MarkWood #IPL #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPanRveEJfLWJ4MXVESGZxVVo2eTdUYlRDRm0xU2dwWWl1ZGxNZFdrSHdHSHVaUS1iUHRZZmMyaUd2LXh6am5pbldQRlFtM2pEOWZqakxTUVhXNTd0STdHWVd0TEloVTg3MFZHUUtJY29BTTU2YmtwVno1cVg5QnEwS1NYSjVuSnpIcmtJc0hmbnAtRlo1Q1pxUDlyMm1rcVRYZ2NmbjRKWmdFSkhLNzh0dnFpeTgyRk1ocldmUEdydDZyVUIwc2ZwMmtkRjRDeS1l0gHWAUFVX3lxTE1QMF9SaENuNEZCdzY1UFBFZXZ3RlllNEpLYTZoRXlMczdTdW9PY1lZQmVtay1sRV94cTE2ZjVGdjhUUVA1Y2lLMnFNQjAtSnNROXItTTZsR0FWLUpiZGExTzlwYWloMkVpa1ZhMXAwQmRjcUJjY0pCQzhtM2VobV9pTXpOam5JZDRNMDlqeXg1U090ZUk1V01xT3VwTFkyTFY0YjJJb3NPVEdjYlVPV3VPTVN5bFlFMkRLbHF2bTU2TjNSV2l0OGYwVHpMd081XzBmeGtlUFE?oc=5",
+    "category": "sports",
+    "headline": "IPL से विदेशी खिलाड़ियों की दूरी पर स्टोक्स का बड़ा बयान",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "आईपीएल और विदेशी खिलाड़ियों से जुड़ी बड़ी क्रिकेट चर्चा।",
+    "gemini_calls": 4,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 बेन स्टोक्स को कोलकाता नाइट राइडर्स ने चौदह करोड़ रुपये में खरीदा था। क्या विदेशी खिलाड़ियों का टी20 लीग से दूर होना आईपीएल के लिए चिंता का विषय है?",
+    "format": "reel",
+    "video": "output/2026-12-18_1831/d73c1098ee74.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "cost_usd": 0.046739,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIE1mslLwnp1btagbPXP0aKGgjcRmckAALqJAACRuwoVXQYiJsWohuiPQQ",
+    "tg_msg": 1238
   }
 ]
