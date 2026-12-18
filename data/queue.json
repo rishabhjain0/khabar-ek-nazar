@@ -10018,7 +10018,7 @@
   },
   {
     "id": "6a0153353a37",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-18T09:30:59.791090+05:30",
     "image": "output/2026-12-18_0930/6a0153353a37.jpg",
     "caption": "🏛️ पीएम मोदी ने दिल्ली एयरपोर्ट पर की उच्चस्तरीय बैठक\n📍 नई दिल्ली, दिल्ली\n\nप्रधानमंत्री मोदी ने दिल्ली एयरपोर्ट पर खदान हादसे के बाद समीक्षा बैठक की। PM Modi reviewed mine accident at Delhi airport.\n\nस्रोत: Navbharat Live\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PMModi #Asansol #NDRF #BreakingNews",
@@ -10056,6 +10056,69 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIEsGsksL8XPjy9qtbiwB-I_2cJTUfqAAJnIQACRuwgVZprpbA_eWqMPQQ",
-    "tg_msg": 1200
+    "tg_msg": 1200,
+    "fb_post_id": "30473237938945891",
+    "posted": "2026-12-18T10:01:00.724785+05:30",
+    "ig_id": "18133509361887024",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "30473237938945891_1496004269377905",
+      "18039747944911171"
+    ],
+    "yt_id": "eSchW_uZ8Hw",
+    "yt_at": "2026-12-18T10:01:42.878631+05:30",
+    "story_at": "2026-12-18T10:01:45.455518+05:30",
+    "story_fb": "2185880648987611",
+    "story_ig": ""
+  },
+  {
+    "id": "8209bc1fef53",
+    "status": "pending",
+    "created": "2026-12-18T10:03:19.484555+05:30",
+    "image": "output/2026-12-18_1003/8209bc1fef53.jpg",
+    "caption": "🏏 पोलार्ड ने छोड़ी मुंबई इंडियंस, 16 साल का सफर खत्म!\n📍 मुंबई, महाराष्ट्र\n\nकीरोन पोलार्ड ने मुंबई इंडियंस के साथ खिलाड़ी के रूप में 16 साल का सफर समाप्त किया।\nKieron Pollard ends his 16-year journey as a player with Mumbai Indians.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KieronPollard #MumbaiIndians #IPL2027 #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTzNEbklSd2tGQUFFT2t4LUJrMERTdXk4NjVjLS1IemVHMlpZVkpudmJ1U2JldVRMSXVsWjhQWnN2bDYxVkdDTjF6UUpDUXBvMlJxOUtUNGFqX0xxcTJmQ1BpY1dQcjI5UGVSYkZrVksyMXF6dkVJU0dSUEc2U0d3eHRnaklPdTYwN01iUWZCOW1RRHJWLUhBR3I3ZzBmYUNDSTF4ZGVyWk9XRklfNTQ0Q0szLTJOQlY3anJxLVloc25kLVNHUUlvNUt1bjdia3RrSHI2eUlCeDd5bXg2MW5NVFo2YnV2TGRRUy1jVm1KUEzSAfYBQVVfeXFMUGZjZDFxSnNYQm5LcDN2RkUyb1NobTJVTVkzRlUwRjhxVzJybTl1TWlSTl9TZHBENTYxTmdQbUFaTW85cWFLOS01dkduQzRCakQySWpYVW5xdjZEb00xbzhUZDRpcGdNdE9PRlNKYVFrYUlteDhPckRTZUZHQnhuMWZ3Y19sX0RKNGRVcExSSVVRS0N2LW52QWRFZHhJbm9pSVVMclV5UmpfS081V2w5aDNzYmNabzRlSlVybVFzTGdrcUh1TUxJd241RkFxVVBNTFJjY214THFTSmRXcXVUQ1FRMlFZT0NOZ3Y4UVA3dWdMajh3dzdB?oc=5",
+    "category": "sports",
+    "headline": "पोलार्ड ने छोड़ी मुंबई इंडियंस, 16 साल का सफर खत्म!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "मुंबई इंडियंस और पोलार्ड से जुड़ा बड़ा क्रिकेट अपडेट।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/sports/cricket/story/kieron-pollard-ends-16-year-playing-association-with-mumbai-indians-ipl-2027-head-coach-bmsp-dskc-2724479-2026-12-18",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 कीरोन पोलार्ड अपने इस 16 साल के सफर में 5 आईपीएल खिताब और दो चैंपियंस लीग जीत चुके हैं। क्या मुंबई इंडियंस कोच के रूप में भी उतनी ही सफलता हासिल कर पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-18_1003/8209bc1fef53.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "cost_usd": 0.057718,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIEt2skt-8UKGINFeEtKHWfzYFJH0kCAAKEIQACRuwgVVVKvq5woNoSPQQ",
+    "tg_msg": 1207
+  },
+  {
+    "id": "q20261218",
+    "status": "rejected",
+    "created": "2026-12-18T10:03:19.484555+05:30",
+    "category": "quiz",
+    "headline": "❓ (सवाल नहीं बन पाया)",
+    "caption": "",
+    "image": "",
+    "placeholder": true,
+    "tries": 1
   }
 ]
