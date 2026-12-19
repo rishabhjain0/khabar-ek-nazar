@@ -10811,5 +10811,37 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIE5msl89fnyGXG7m8jdtsCYCLCX18fAAI3JgACRuwoVb01yhS0l9s-PQQ",
     "tg_msg": 1254
+  },
+  {
+    "id": "b00ae7d65bfb",
+    "status": "pending",
+    "created": "2026-12-19T10:01:13.858303+05:30",
+    "image": "output/2026-12-19_1001/b00ae7d65bfb.jpg",
+    "caption": "🪖 भारत की सीमाओं से कोई छेड़छाड़ नहीं कर सकता: अमित शाह\n📍 मुंबई, महाराष्ट्र\n\nकेंद्रीय गृह मंत्री अमित शाह ने मुंबई में कहा कि भारत दुनिया का तीसरा ऐसा देश बन गया है जिसकी सीमाओं से कोई छेड़छाड़ नहीं कर सकता।\nUnion Home Minister Amit Shah said in Mumbai that India has become the third country whose borders no one can tamper with.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmitShah #WorldHinduCongress #IndianMilitary #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQ3pfRmMxWkQxY0RndWQxcEQyRmEwSXVXUEZXOWg2MzdScFJOM19ReDhrLWxrVnlHbmV1dHlYZm5QeUl0UDVaSmRydENwLVVpbEdNY2NFZUZpa09XUm9DSWg5d01oS1MyU2xwM2txeGJlOUx4TllsQUEzeEZ1cWRya0FUZl8wTHB5NTI2cl9xWVptV25QU3RZZS0tQUkzRkI2dmxEMnlZdnpPUDFKZGpUaDFpVG5WNHM3cDBPQkRoM1JpY2V1d0JIQWI2a2xMYm9HNWMw?oc=5",
+    "category": "defence",
+    "headline": "भारत की सीमाओं से कोई छेड़छाड़ नहीं कर सकता: अमित शाह",
+    "score": 17,
+    "rank": 7,
+    "rank_why": "गृह मंत्री का बड़ा बयान और पाकिस्तान पर कड़ी चेतावनी।",
+    "gemini_calls": 3,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/maharashtra/mumbai-amit-shah-said-india-military-power-rivals-us-israel-warns-pakistan-news-in-hindi-40473580.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अमित शाह ने मुंबई में वर्ल्ड हिंदू कांग्रेस के दौरान यह बयान दिया। क्या देश की सुरक्षा नीति से आतंकवाद पर लगाम लगेगी?",
+    "auto": true,
+    "cost_usd": 0.009273,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-19T10:21:13.858303+05:30",
+    "tg_file": "AgACAgUAAxkDAAIE6WsmCLGHB98e8yLcQxTSldqBY_PoAAJ6E2sbIyswVbnwErqvvns5AQADAgADdwADPQQ",
+    "tg_msg": 1257
   }
 ]
