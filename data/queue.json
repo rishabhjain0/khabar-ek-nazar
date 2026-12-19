@@ -10894,11 +10894,14 @@
     "commented": true,
     "own_comments": [
       "1544875340816402_3979995652140753"
-    ]
+    ],
+    "story_at": "2026-12-19T11:01:40.331235+05:30",
+    "story_fb": "1180270111420131",
+    "story_ig": ""
   },
   {
     "id": "c30591ca0e4f",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-19T10:31:10.431757+05:30",
     "image": "output/2026-12-19_1031/c30591ca0e4f.jpg",
     "caption": "🗞️ दिल्ली-UP समेत 10 राज्यों में घने कोहरे का अलर्ट\n📍 भारत\n\nदिल्ली और उत्तर प्रदेश समेत 10 राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट जारी किया गया।\nCold wave and dense fog alert issued in 10 states including Delhi and Uttar Pradesh.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DenseFog #ColdWave #WeatherAlert #HindiNews",
@@ -10935,7 +10938,8 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIE7msmD_OfniD-aeYEy8gf1WFCYQzOAALsIAACIyswVdWRFNE6lLF5PQQ",
-    "tg_msg": 1262
+    "tg_msg": 1262,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "q20261219",
