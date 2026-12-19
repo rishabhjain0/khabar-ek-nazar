@@ -2452,5 +2452,20 @@
   "c30591ca0e4f": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "62bceb389bf2": {
+    "status": "rejected",
+    "auto_wait": false
+  },
+  "7a5bef1f77a8": {
+    "status": "posted",
+    "fb_post_id": "1798394117903211",
+    "posted": "2026-12-19T12:15:29.691173+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1798394117903211_1725944652509381"
+    ]
   }
 }
