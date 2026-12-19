@@ -11208,7 +11208,7 @@
   },
   {
     "id": "4e4a0cde481c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T14:41:42.245437+05:30",
     "image": "output/2026-12-19_1441/4e4a0cde481c.jpg",
     "caption": "💰 नवंबर में 33.85 लाख टू-व्हीलर बिके, 28% की जोरदार तेजी!\n📍 भारत\n\nनवंबर 2026 में भारत में दोपहिया वाहनों की बिक्री 28 प्रतिशत बढ़कर 33.85 लाख यूनिट पर पहुंची।\nTwo-wheeler sales in India surged by 28 percent to 33.85 lakh units in November 2026.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TwoWheelers #AutoSales #FADA #TrendingIndia",
@@ -11239,7 +11239,19 @@
     "reel_format": "",
     "cost_usd": 0.055692,
     "tg_file": "BAACAgUAAxkDAAIE_2smSqY1sGben4oWC5yoYX1b6SjVAAK2IQACIyswVYDWMuntmZKgPQQ",
-    "tg_msg": 1279
+    "tg_msg": 1279,
+    "fb_post_id": "1770263974710050",
+    "posted": "2026-12-19T18:30:58.225053+05:30",
+    "ig_id": "18123524993115284",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1770263974710050_2007384527294402",
+      "17952569754071969"
+    ],
+    "story_at": "2026-12-19T18:31:48.840493+05:30",
+    "story_fb": "4153357331624852",
+    "story_ig": ""
   },
   {
     "id": "9c212b8205e7",
@@ -11381,5 +11393,81 @@
     "story_at": "2026-12-19T17:01:53.304588+05:30",
     "story_fb": "1713518150485440",
     "story_ig": ""
+  },
+  {
+    "id": "b23204dcdf61",
+    "status": "pending",
+    "created": "2026-12-19T18:32:29.505418+05:30",
+    "image": "output/2026-12-19_1832/b23204dcdf61.jpg",
+    "caption": "💰 होंडा एक्टिवा बना नंबर वन, 30 दिन में 2.92 लाख ने खरीदा\n📍 भारत\n\nहोंडा एक्टिवा की नवंबर महीने में रिकॉर्ड 2.92 लाख यूनिट बिकीं, देश में कुल स्कूटर डिस्पैच 8.51 लाख से ज्यादा रहे।\nHonda Activa sold 2.92 lakh units in November, total scooter market dispatch exceeded 8.51 lakh in India.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Alka / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HondaActiva #ScooterSales #AutoNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcHhvNUhfVkhSMzNFajBVM0R4Z19pUE1MTE9oQ2Y3NDRQbGxwTEtMMDM1MDhrSktBV1NQczkyNE10SlBjd1l4VDQ4VG9IbGlDUGlvNF9fUVJFQkQwOW9lbXlQbGtGdm1Ma3RVZEh3QnZ6VFcxRjFaVk1jZndhOVVYNlpZVFBiQkQyeDA2Mkl0NjkwQWZXZ3Z4WlNvU0dMblFkaUpOTWdUZXhPM1Nsb2xwUUNVekRraXh1UUpRZkxfZ9IBxAFBVV95cUxOb3hGZ2VQSjl3aXhPWUZQZG9OWHhwVm02NmgwZ1ZVT0VreXRNR28xc1h3QTNETGZpR28tZTdZS25LX3VKMWF2WEVwd1hOekNVUmxEQ3B0WkhraGpqSzYzNTlsUUhrbDQzaUNVNVQ0ZElYZTNOUW80bVdPb0tSMzFTWC00V1VUUnJSQUN4aFFVUzgxbk9wRXlMajZScUxWUUl0cU1HbGFCTVVsRmFGakN6bXQ0NzNsaHJzQk5BajJWMTM5X3Nk?oc=5",
+    "category": "business",
+    "headline": "होंडा एक्टिवा बना नंबर वन, 30 दिन में 2.92 लाख ने खरीदा",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "आम जनता के पसंदीदा स्कूटर की बिक्री से जुड़ी बड़ी खबर",
+    "gemini_calls": 3,
+    "photo": "commons: Honda Activa 6G.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Honda_Activa_6G.jpg",
+        "credit": "Alka / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 होंडा एक्टिवा की शुरुआती कीमत लगभग 67,844 रुपये से 77 हजार रुपये के आसपास है। क्या आप भी एक्टिवा चलाना पसंद करते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-19_1832/b23204dcdf61.mp4",
+    "reel_style": "glass",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "cost_usd": 0.05429,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFDGsmgOeSjgYolCcBpUkW39yT3KzoAALBJAACIys4VZOukTd9UWaePQQ",
+    "tg_msg": 1292
+  },
+  {
+    "id": "5ae12c816ce3",
+    "status": "pending",
+    "created": "2026-12-19T18:32:29.505418+05:30",
+    "image": "output/2026-12-19_1832/5ae12c816ce3.jpg",
+    "caption": "🏏 भारत को मिला 312 रन का टारगेट, रोहित-गिल क्रीज़ पर\n📍 अहमदाबाद, गुजरात\n\nभारत और श्रीलंका के बीच तीसरे वनडे में श्रीलंका ने दिया 312 रनों का लक्ष्य।\nIndia and Sri Lanka 3rd ODI match target 312 runs set in Ahmedabad.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvSL #TeamIndia #Ahmedabad #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQcjZuaEdpYkEyS2F1N3pDSUlzcXdCajBob2tQQ1hQQU5GZzRSZDZDc3F0R2ZieVd0b1BwS0lwRnB1T0VvMEdPZlJncHFxNWJObmllSEV0MDEwbW50S2NWLXhJcndTaUNPNjR6UU9NUW5uWDZRUC1vSFozNkI5Y25QRjZJNlB0R2ZIQ2NMTlZjVHc3NHJoNWpsMGx1QmFtZnNBUzlNTDR2ZEtfNzZjN3hfel9tS0w5Vmx4Mnd3YnJMeXYyZWtfdlZ0c2NWQ0xCUGVteE1HMXRLSW5sd01TSWs0cXFodmx5MjN6VWc?oc=5",
+    "category": "sports",
+    "headline": "भारत को मिला 312 रन का टारगेट, रोहित-गिल क्रीज़ पर",
+    "score": 21,
+    "rank": 9,
+    "rank_why": "निर्णायक मैच और टीम इंडिया से जुड़ा होने के कारण बड़ी चर्चा।",
+    "gemini_calls": 3,
+    "photo": "commons: PM greets Rohit Sharma during the India vs Australia 4t",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:PM_greets_Rohit_Sharma_during_the_India_vs_Australia_4th_Test_match_at_Narendra_Modi_Stadium_at_Ahemdabad.jpg",
+        "credit": "Prime Minister's Office / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह सीरीज का निर्णायक मुकाबला है। क्या टीम इंडिया यह लक्ष्य हासिल कर पाएगी? हमें कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-19_1832/5ae12c816ce3.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "cost_usd": 0.044626,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFDWsmgSqMhm39lwkTxTK3Bi9YZDacAALCJAACIys4VdghToeFeXt9PQQ",
+    "tg_msg": 1293
   }
 ]
