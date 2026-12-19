@@ -2527,5 +2527,21 @@
     "own_comments": [
       "18167193451435960"
     ]
+  },
+  "a9b02b2a63ec": {
+    "status": "posted",
+    "fb_post_id": "1164656446427479",
+    "posted": "2026-12-19T17:00:57.548651+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1164656446427479_1563444176845849"
+    ],
+    "yt_id": "y1IzR4LGvRU",
+    "yt_at": "2026-12-19T17:01:50.896274+05:30",
+    "story_at": "2026-12-19T17:01:53.304588+05:30",
+    "story_fb": "1713518150485440",
+    "story_ig": ""
   }
 }
