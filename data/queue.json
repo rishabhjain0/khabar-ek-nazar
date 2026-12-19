@@ -11434,7 +11434,7 @@
   },
   {
     "id": "5ae12c816ce3",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T18:32:29.505418+05:30",
     "image": "output/2026-12-19_1832/5ae12c816ce3.jpg",
     "caption": "🏏 भारत को मिला 312 रन का टारगेट, रोहित-गिल क्रीज़ पर\n📍 अहमदाबाद, गुजरात\n\nभारत और श्रीलंका के बीच तीसरे वनडे में श्रीलंका ने दिया 312 रनों का लक्ष्य।\nIndia and Sri Lanka 3rd ODI match target 312 runs set in Ahmedabad.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: Prime Minister's Office / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvSL #TeamIndia #Ahmedabad #TrendingIndia",
@@ -11468,6 +11468,49 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIFDWsmgSqMhm39lwkTxTK3Bi9YZDacAALCJAACIys4VdghToeFeXt9PQQ",
-    "tg_msg": 1293
+    "tg_msg": 1293,
+    "fb_post_id": "2957659827935598",
+    "posted": "2026-12-19T18:56:14.571708+05:30",
+    "ig_id": "18099890036161955",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2957659827935598_2753449445111466",
+      "18478568992136256"
+    ]
+  },
+  {
+    "id": "249846917c3d",
+    "status": "pending",
+    "created": "2026-12-19T18:57:30.047072+05:30",
+    "image": "output/2026-12-19_1857/249846917c3d.jpg",
+    "caption": "🗞️ सोनिया गांधी पर FIR के आदेश पर बोलीं प्रियंका\n📍 नई दिल्ली, दिल्ली\n\nसोनिया गांधी के खिलाफ एफआईआर दर्ज करने के कोर्ट के आदेश को प्रियंका गांधी ने राजनीतिक प्रतिशोध बताया। Priyanka Gandhi called FIR against Sonia Gandhi political vendetta after Rouse Avenue Court order.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SoniaGandhi #PriyankaGandhi #RouseAvenueCourt #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMjFzQjdIUTFlYUt3Y1BOQUFOQWViMnR6WG4zYVRla3I1ekxvSFFUcjdMMDhhbXBqUkwzV2dpUWhYcWphRjFZRFVVMUo2bmRJNGVYVzB0aFJKSWgtWGVSODJBZE5vWWFIS3k1aF9Hb1poX2dYZXNDbmhFTk8yZkd0SWN1d0p5VmpLZVcxOUxlZjZvaEJpc3ItRS1Gb203TWQyN1p0cXk2RktFcWtIMEZsMWt6VFlSSkdrbDNnRHpJQTVZMUpGaWwyeXdGWFlZOENCZGxjSUFDOWpQLVRvNDVnR2Y2YmY4WEYtOHkxcTk1YXVhaFBFTTdVS19yUQ?oc=5",
+    "category": "india",
+    "headline": "सोनिया गांधी पर FIR के आदेश पर बोलीं प्रियंका",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "सोनिया गांधी से जुड़ा बड़ा राजनीतिक मामला",
+    "gemini_calls": 3,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 दिल्ली की राउज एवेन्यू कोर्ट ने यह आदेश 19 दिसंबर 2026 को जारी किया है। इस मामले पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-19_1857/249846917c3d.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सोनिया गांधी पर एफआईआर का आदेश! | दिल्ली की राउज एवेन्यू कोर्ट के आदेश के बाद | बेटी प्रियंका गांधी ने सफाई दी है। | प्रियंका गांधी ने इसे पूरी तरह राजनीतिक प्रतिशोध बताया।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.010841,
+    "tg_file": "BAACAgUAAxkDAAIFD2smhna_mNaW9S6fjeHBUbMlMAYqAALOJAACIys4VVsu6cCl0742PQQ",
+    "tg_msg": 1295
   }
 ]
