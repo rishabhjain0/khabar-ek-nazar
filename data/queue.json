@@ -11573,5 +11573,44 @@
     "story_at": "2026-12-19T22:31:00.229850+05:30",
     "story_fb": "2855462488188902",
     "story_ig": ""
+  },
+  {
+    "id": "5c210f01e99e",
+    "status": "pending",
+    "created": "2026-12-19T22:59:43.239224+05:30",
+    "image": "output/2026-12-19_2259/5c210f01e99e.jpg",
+    "caption": "🎬 एमी विर्क ने मेट्रो में किया लाइव कॉन्सर्ट!\n📍 नई दिल्ली, दिल्ली\n\nट्रैफिक जाम से बचने के लिए पंजाबी सिंगर एमी विर्क ने दिल्ली मेट्रो में गिटारिस्ट के साथ गाना गाया।\nPunjabi singer Ammy Virk sang in Delhi Metro to avoid traffic, video goes viral.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmmyVirk #DelhiMetro #ViralVideo #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOaHhhQkFCS3hGOXdLUTdDOGM0WkJTSldiTFp6dTVEZTNwVEUwSWwyWFNTTFNCUS1zQnp4NXlkX2lTcmJOcndaLVRmZi1McU53Vm9JdjRFWldDYmdZdU45Z0xkWF9xMk1tU1RNXzJQNXBobHhOTEN2Y3JaNlJYR1VGVUFUVEdrVDNadzVscTYzZkUxVVJTYUFKRDRlSklta2h4d1F1cDl5MmtlTHZuLWZreDVESFdqUTExc2ZYMTJaWTJqdGpzUm1kX3RHRGs1dUswUGtNeVRtMXo0WmMwNnJkYnN2czcyd1FXUHRHc05TMWwyMDNJc0lTcHNhNVYwRWxXVWg4STJDTGHSAY4CQVVfeXFMT0hYOVdQTDVTNjVMVDh4UDdmM1pFMTl3ems5VEYzUVFBTmtvQVVlSVpzQnpMaFQtR0lfWWRRcW9Udm92dF8xMEpfdzZFSVFUa1ZhMXBWY21lYmU3alNLbEMyTHZFNjJGZTZ2TDc5YTNPN2RsZVAwYjlEcjFabUFyWGJJc2xkbnhDeUY3MzlHTEYzX2phTTFya0FCTUZQU284Nk9IT3o1azdMYXpxTmQ4akpzMnoxVXFlQTZhdnktYkR0OEtlckU3bWtHVVNrNWZIQ3Fhakk5S3ltR3FMUlhkalRSMXd0a0phd2tMeHhYcFMtaWV4UlZZeTl3VFlXVld1MFdaWGRIQ05ScGNNdllB?oc=5",
+    "category": "entertainment",
+    "headline": "एमी विर्क ने मेट्रो में किया लाइव कॉन्सर्ट!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "लोकप्रिय सेलिब्रिटी का वायरल वीडियो, लोग देखना पसंद करेंगे",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + music_concert",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-9005/",
+        "credit": "tiburi",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 भारी ट्रैफिक जाम से बचने के लिए एमी विर्क ने मेट्रो का सफर चुना था। क्या आपने कभी मेट्रो में ऐसा सफर किया है?",
+    "format": "reel",
+    "video": "output/2026-12-19_2259/5c210f01e99e.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "cost_usd": 0.045691,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFHGsmv3NSK7saalaIkoZWMwFE0mAlAAIdJQACIys4VXwX48zcMRpRPQQ",
+    "tg_msg": 1308
   }
 ]
