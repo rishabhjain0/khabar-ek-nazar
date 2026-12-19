@@ -11105,7 +11105,7 @@
   },
   {
     "id": "615b5024aa59",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T14:31:02.246581+05:30",
     "image": "output/2026-12-19_1431/615b5024aa59.jpg",
     "caption": "🗞️ मोहन भागवत की 3 बच्चों की सलाह पर विपक्ष के सवाल\n📍 मुंबई, महाराष्ट्र\n\nआरएसएस प्रमुख मोहन भागवत के तीन बच्चे पैदा करने की सलाह पर विपक्ष ने सवाल उठाए। RSS chief Mohan Bhagwat's comment on having three children sparks political debate.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MohanBhagwat #RSS #Mumbai #TrendingIndia",
@@ -11142,7 +11142,16 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIE_GsmSCgQF4vyzR2W5qy6QQML8B5OAAKuIQACIyswVU9h8LYSZyeOPQQ",
-    "tg_msg": 1276
+    "tg_msg": 1276,
+    "fb_post_id": "1146774771500858",
+    "posted": "2026-12-19T14:40:18.878944+05:30",
+    "ig_id": "17983818200918518",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1146774771500858_2051210962211181",
+      "18157116436531758"
+    ]
   },
   {
     "id": "e31bbbec7787",
@@ -11184,5 +11193,89 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIE_WsmSF32EhdIVCkzRJ1Lul1zsRbEAAKwIQACIyswVdd4T1UvaLRcPQQ",
     "tg_msg": 1277
+  },
+  {
+    "id": "4e4a0cde481c",
+    "status": "pending",
+    "created": "2026-12-19T14:41:42.245437+05:30",
+    "image": "output/2026-12-19_1441/4e4a0cde481c.jpg",
+    "caption": "💰 नवंबर में 33.85 लाख टू-व्हीलर बिके, 28% की जोरदार तेजी!\n📍 भारत\n\nनवंबर 2026 में भारत में दोपहिया वाहनों की बिक्री 28 प्रतिशत बढ़कर 33.85 लाख यूनिट पर पहुंची।\nTwo-wheeler sales in India surged by 28 percent to 33.85 lakh units in November 2026.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TwoWheelers #AutoSales #FADA #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQkJzUFJnWkg1YmtrNmtxSV9vdE5YNnp0RTNNM3ZZbDhwZ3c1ZzFQNWIxUG8xR0RhWjRoSWVwRjgybUIyb2p0V3JCVjhDM0hiUE10aHQtdk1NbzQ5MHdBOWlUbEk0ZGc5QjhYNkZwNTdhNnRJaGxVanBnYWpuUERzaVZLejRsVE1nbjU3dUxZRklRUUNIcWhSaXlxMk1NTExXNVVqSVdZTU1IMVJpX1RuTnpsY1dwa3dla2ZPMjR1RdIBvwFBVV95cUxQQkJzUFJnWkg1YmtrNmtxSV9vdE5YNnp0RTNNM3ZZbDhwZ3c1ZzFQNWIxUG8xR0RhWjRoSWVwRjgybUIyb2p0V3JCVjhDM0hiUE10aHQtdk1NbzQ5MHdBOWlUbEk0ZGc5QjhYNkZwNTdhNnRJaGxVanBnYWpuUERzaVZLejRsVE1nbjU3dUxZRklRUUNIcWhSaXlxMk1NTExXNVVqSVdZTU1IMVJpX1RuTnpsY1dwa3dla2ZPMjR1RQ?oc=5",
+    "category": "business",
+    "headline": "नवंबर में 33.85 लाख टू-व्हीलर बिके, 28% की जोरदार तेजी!",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "ऑटोमोबाइल सेक्टर की बड़ी बिक्री का सकारात्मक आंकड़ा।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/visualstories/auto/hero-splendor-best-selling-two-wheeler-november-2026-sales-auaw-288376-19-12-2026",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 नवंबर 2025 में यह आंकड़ा 26.44 लाख यूनिट था। क्या आपने भी इस नवंबर कोई नया वाहन खरीदा है?",
+    "format": "reel",
+    "video": "output/2026-12-19_1441/4e4a0cde481c.mp4",
+    "reel_style": "compare",
+    "opening": "A",
+    "end_cta": "share",
+    "reel_format": "",
+    "cost_usd": 0.055692,
+    "tg_file": "BAACAgUAAxkDAAIE_2smSqY1sGben4oWC5yoYX1b6SjVAAK2IQACIyswVYDWMuntmZKgPQQ",
+    "tg_msg": 1279
+  },
+  {
+    "id": "9c212b8205e7",
+    "status": "pending",
+    "created": "2026-12-19T14:41:42.245437+05:30",
+    "image": "output/2026-12-19_1441/9c212b8205e7.jpg",
+    "caption": "🏛️ संसद सत्र में आदिवासी अधिकारों और SIR पर चर्चा की मांग\n📍 नई दिल्ली, भारत\n\nमल्लिकार्जुन खरगे और राहुल गांधी ने पीएम मोदी को पत्र लिखकर संसद सत्र में चर्चा की मांग की है।\nMallikarjun Kharge and Rahul Gandhi wrote to PM Modi demanding discussion in Parliament session.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Ministry of Parliamentary Affairs / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ParliamentSession #RahulGandhi #MallikarjunKharge #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOZkF3Mlh3UTBEdnk3elhrbmUtcFROWGJrXzdNYlNkei1IQzZHTnlhTUsxNjhnNVJ4LWEwVkdnVkNLZE00clp6c3FCMWdhVUMwbS1tRlUyUkpkbXFXVTdzbzhvbnUwLUR4bEpJcWNmdUkwZ25PVXI1TnpBTnNGY2RDM1hPSDhIaWtQWnZBSklfZ0VIR2E3eFpYWXF6aHVucVhoSGF1QnIwMlJLTFQ0QmtQbEtMUndqOTlkSW5HQWRQQVZtdWVEMG9BaHZ2ZWZiaG1CN2c?oc=5",
+    "category": "politics",
+    "headline": "संसद सत्र में आदिवासी अधिकारों और SIR पर चर्चा की मांग",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "शीतकालीन सत्र और राजनीतिक चर्चा से जुड़ी आम खबर",
+    "gemini_calls": 4,
+    "photo": "Wikimedia Commons video + commons: Glimpses of the new Parliament Building, in New Delhi (",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Glimpses_of_the_new_Parliament_Building,_in_New_Delhi_(2).jpg",
+        "credit": "Ministry of Parliamentary Affairs / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Details_of_the_New_Parliament_Building_AOzpFXocKI.webm",
+        "credit": "Narendra Modi / Wikimedia Commons (CC BY 3.0)",
+        "license": "CC BY 3.0",
+        "representative": false
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह पत्र संसद के शीतकालीन सत्र से पहले 19 दिसंबर 2026 को भेजा गया था। क्या इन मुद्दों पर सदन में चर्चा हो पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-19_1441/9c212b8205e7.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "संसद सत्र पर खरगे-राहुल की चिट्ठी! | प्रधानमंत्री नरेंद्र मोदी को लिखा संयुक्त पत्र | | आदिवासी अधिकारों और मतदाता सूची के पुनरीक्षण पर चर्चा की मांग | | सत्र की छोटी अवधि पर भी उठाए गए सवाल।",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.047838,
+    "tg_file": "BAACAgUAAxkDAAIFAAFrJks8x06q3SOCD3S9MZAjsUVcwQACuiEAAiMrMFUNTxevvwXSOD0E",
+    "tg_msg": 1280
   }
 ]
