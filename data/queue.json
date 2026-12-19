@@ -10685,7 +10685,7 @@
   },
   {
     "id": "5ddc2a1aa70b",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T06:31:02.896073+05:30",
     "image": "output/2026-12-19_0631/5ddc2a1aa70b.jpg",
     "caption": "🏛️ ₹1.65 लाख के जूते पहने पीएम मोदी?\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने प्रधानमंत्री नरेंद्र मोदी के जूतों को लेकर दावा किया और भाजपा ने पलटवार किया। Rahul Gandhi claimed PM Modi wore expensive shoes during US visit and BJP reacted.\n\nस्रोत: ETV Bharat\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #NarendraModi #MohanBhagwat #TrendingIndia",
@@ -10702,9 +10702,58 @@
     "first_comment": "📌 राहुल गांधी के इस बयान पर राजनीति गरमाई हुई है। इस पर आपकी क्या राय है?",
     "auto": true,
     "cost_usd": 0.008209000000000001,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-19T06:51:02.896073+05:30",
     "tg_file": "AgACAgUAAxkDAAIE4Gsl12HDeHyr7teSnI-rB00Br86CAAIPFWsbRuwoVfxNgloVBeF3AQADAgADdwADPQQ",
-    "tg_msg": 1248
+    "tg_msg": 1248,
+    "fb_post_id": "1430398736830534_122113736661563196",
+    "posted": "2026-12-19T07:31:05.598378+05:30",
+    "format": "photo",
+    "ig_id": "18098256113188648",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "122113736661563196_2409771883175040",
+      "18019029998988492"
+    ]
+  },
+  {
+    "id": "d39c5a8aec56",
+    "status": "pending",
+    "created": "2026-12-19T07:31:26.205588+05:30",
+    "image": "output/2026-12-19_0731/d39c5a8aec56.jpg",
+    "caption": "📋 सरकारी योजनाओं का लाभ आम लोगों तक पहुँचाने का निर्देश!\n📍 भारत\n\nसरकारी योजनाओं का लाभ पारदर्शिता और समयबद्ध तरीके से आम लोगों तक पहुँचाने के निर्देश दिए गए हैं।\nGovernment schemes to reach common people transparently and on time as per district magistrate instructions.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GovernmentSchemes #PublicWelfare #DistrictAdministration #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPam1yY2I3aVFyZkRIekRnX3pxamRYUTVEaUxRMzdpWTcxT2hJQkVwQmhlQ05rZ1B2ZHBKSDVnRDlwamFlSmpqVTVaNGFBeVFRYm9vanZiSzg0VFVzN0RGNWRaSHpvdFhFZm1NVURRZ0xYOU5hamdhYVdYSjc2SjVPZ29CZXBfYVNrbHRBRjVVVlZQcHY0eXN1bUQ5UHVfWkhVZWZuczdldjlrOTBWTzFaS1RkZDVzQ005bmdpaExkN01IRHNQTXVGem16OE9CLW9ZWGpEby1wZzBCYkk2VFozRndHQTMybDFzcjVPMUViZl8wdHVLWkZOd08tYkswUjc4MHBtd09iVdIBjAJBVV95cUxPdVFEdC1CSmpTRm9JMFVwbkUwc0tnWVlWRnFYLThob2s1bUhfMGJBV3FfVnhYaktINTljU255NEFyRWpUVTlUR2ViTE00T2NmSlRvY21hWFdSZzd3eFdheTFUeEhvbERZOTRZelZpTDNZTWh1Wko0Z3J5WjhoYlBpWVpvY0F1NlA2SGtISmI2WWpBUkhTeTVtSlFsUUJMQzFkWUJ2QkV2NG1JbzZ6U1RYbEhEREk2anpnNEg0RlhuSXQzSzZWSkF0QmJlLW1xZFlwUnBrNFphQkg1QWdieWJ5OGpGY0tGZ0hYN2NPUHdqS1hlejZmZUVQVUh2cHJOSnd0dlJCczBGS0E5d2RI?oc=5",
+    "category": "yojana",
+    "headline": "सरकारी योजनाओं का लाभ आम लोगों तक पहुँचाने का निर्देश!",
+    "score": 15,
+    "rank": 5,
+    "rank_why": "आम जनता से जुड़ी सरकारी योजनाओं का प्रशासनिक निर्देश।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + government_documents",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3132/",
+        "credit": "Life-Of-Vids",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अधिकारियों से यह सुनिश्चित करने को कहा गया है कि कल्याणकारी योजनाओं का सीधा लाभ समाज के अंतिम व्यक्ति तक पहुँचे। क्या आपके इलाके में योजनाओं का लाभ समय पर मिल रहा है?",
+    "format": "reel",
+    "video": "output/2026-12-19_0731/d39c5a8aec56.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "you",
+    "auto": true,
+    "cost_usd": 0.053848,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-19T07:51:26.205588+05:30",
+    "tg_file": "BAACAgUAAxkDAAIE4msl5eTT86syP2dzeNivSW8rIFlVAAICJgACRuwoVWkhrPpimZpiPQQ",
+    "tg_msg": 1250
   }
 ]
