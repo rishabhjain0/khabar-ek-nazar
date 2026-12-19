@@ -10816,7 +10816,7 @@
   },
   {
     "id": "b00ae7d65bfb",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-19T10:01:13.858303+05:30",
     "image": "output/2026-12-19_1001/b00ae7d65bfb.jpg",
     "caption": "🪖 भारत की सीमाओं से कोई छेड़छाड़ नहीं कर सकता: अमित शाह\n📍 मुंबई, महाराष्ट्र\n\nकेंद्रीय गृह मंत्री अमित शाह ने मुंबई में कहा कि भारत दुनिया का तीसरा ऐसा देश बन गया है जिसकी सीमाओं से कोई छेड़छाड़ नहीं कर सकता।\nUnion Home Minister Amit Shah said in Mumbai that India has become the third country whose borders no one can tamper with.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmitShah #WorldHinduCongress #IndianMilitary #BreakingNews",
@@ -10841,14 +10841,14 @@
     "first_comment": "📌 अमित शाह ने मुंबई में वर्ल्ड हिंदू कांग्रेस के दौरान यह बयान दिया। क्या देश की सुरक्षा नीति से आतंकवाद पर लगाम लगेगी?",
     "auto": true,
     "cost_usd": 0.009273,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-19T10:21:13.858303+05:30",
     "tg_file": "AgACAgUAAxkDAAIE6WsmCLGHB98e8yLcQxTSldqBY_PoAAJ6E2sbIyswVbnwErqvvns5AQADAgADdwADPQQ",
     "tg_msg": 1257
   },
   {
     "id": "ee5c0ab5731a",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T10:02:29.605337+05:30",
     "image": "output/2026-12-19_1002/ee5c0ab5731a.jpg",
     "caption": "🗞️ 3 करोड़ से अधिक मृत लोगों के आधार नंबर बंद\n📍 भारत\n\nUIDAI ने फर्जीवाड़ा रोकने के लिए देश भर में 3 करोड़ से अधिक मृत लोगों के आधार नंबर बंद कर दिए हैं।\nUIDAI deactivated over 3 crore Aadhaar numbers of deceased persons to prevent fraud across India.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Govt. of India / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AadhaarCard #UIDAI #GovernmentSchemes #BreakingNews",
@@ -10887,6 +10887,83 @@
     "reel_format": "plain",
     "cost_usd": 0.053722,
     "tg_file": "BAACAgUAAxkDAAIE62smCWBh-axiGLhTh-1xiah0UZTsAALKIAACIyswVYFKXNZFMCXtPQQ",
-    "tg_msg": 1259
+    "tg_msg": 1259,
+    "fb_post_id": "1544875340816402",
+    "posted": "2026-12-19T10:16:58.262808+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1544875340816402_3979995652140753"
+    ]
+  },
+  {
+    "id": "c30591ca0e4f",
+    "status": "approved",
+    "created": "2026-12-19T10:31:10.431757+05:30",
+    "image": "output/2026-12-19_1031/c30591ca0e4f.jpg",
+    "caption": "🗞️ दिल्ली-UP समेत 10 राज्यों में घने कोहरे का अलर्ट\n📍 भारत\n\nदिल्ली और उत्तर प्रदेश समेत 10 राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट जारी किया गया।\nCold wave and dense fog alert issued in 10 states including Delhi and Uttar Pradesh.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DenseFog #ColdWave #WeatherAlert #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbVpqSnBTUVQweWhTVjNja0RXbTQ3ZXFnQUJjVEY4emdQU0RJeWgxS3ZqSHNPU0lISk9VM09iS3Vob3c3ZFlnM1hnTlRlb1hyMjJBMFI2WnI5WnZfdWtEbzRJWS04NjlnaXNZaU1rYmxuejBTYldRN0ViYXVYcUxiV1dpclFDSU02aTZRM0I1MXlZNmVrYnhGSk1pTU9abkFtbXRHNUZpYUJRV2Y5bW5Eek1kNE9RcWFJMzdXakF1TEctVG5QZEZoZ2RwZ9IB0AFBVV95cUxQMkctZWZNbmRfeVo4RDhDOW5lLTRPMzg4Q21SUnR4NFNCbmZELTVKcHYyUE0xaml0UGRMRFNTLW8xZXNCR1d3SWZFM0tLQ2oxU1JmUUF4MmNpeFctLU53N2hlUlI1UU8zemcyNDBSbGdjNzNCd29LTndGbG5lbkpHYlllSnFpUGxWSWlPaHViRDVFR2ZTTTR1V3FIT3o1cG54aDZuT2lHV0RUb05lcmVrZ1NXd25jWUpRZnY4QW9iLVdzam1tWlZCandTdk81WXdU?oc=5",
+    "category": "india",
+    "headline": "दिल्ली-UP समेत 10 राज्यों में घने कोहरे का अलर्ट",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "देश के 10 राज्यों में ठंड और कोहरे का सीधा असर।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + weather_cold",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-260397/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 गुलमर्ग में तापमान माइनस 11.2 डिग्री सेल्सियस दर्ज किया गया है। क्या आपके यहाँ भी सुबह घना कोहरा छाया है?",
+    "format": "reel",
+    "video": "output/2026-12-19_1031/c30591ca0e4f.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "share",
+    "reel_format": "",
+    "cost_usd": 0.047868,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIE7msmD_OfniD-aeYEy8gf1WFCYQzOAALsIAACIyswVdWRFNE6lLF5PQQ",
+    "tg_msg": 1262
+  },
+  {
+    "id": "q20261219",
+    "status": "pending",
+    "created": "2026-12-19T10:31:10.431757+05:30",
+    "image": "output/2026-12-19_1031/q20261219.jpg",
+    "caption": "❓ आज का सवाल\n\nजल्दी बाज़ी मत करना, आधे लोग इसमें ज़रूर गच्चा खाएंगे!\n\n20 - 5 × 2 + 8 ÷ 2 = ?\n\nजल्दबाज़ी मत करना… सोचकर कमेंट बॉक्स में लिखो 😉\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: 25\nनियम पक्का याद रखना, 3 गुणा 4 और 6 भागे 3 पहले हल होगा।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#MathsPuzzle #BODMAS #दिमागलगाओ #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
+    "category": "quiz",
+    "headline": "❓ 20 - 5 × 2 + 8 ÷ 2 = ?",
+    "score": 0,
+    "gemini_calls": 2,
+    "photo": "",
+    "warnings": [],
+    "first_comment": "",
+    "cost_usd": 0.025674,
+    "quiz": {
+      "question": "20 - 5 × 2 + 8 ÷ 2 = ?",
+      "options": [],
+      "answer": "14",
+      "explain": "नियम के हिसाब से पहले 5 गुणा 2 और 8 भाग 2 हल होगा।",
+      "kind": "ganit"
+    },
+    "flags": [
+      "❓ आज का सवाल — 20:30 पर जाएगा",
+      "🧩 सही जवाब: 14",
+      "🔎 जाँच: BODMAS नियम के अनुसार गणना (20 - 10 + 4 = 14) और दी गई जानकारी पूरी तरह सही और सटीक है।"
+    ],
+    "tg_file": "AgACAgUAAxkDAAIE8GsmEBhgjV0TJznAL1atXLuemtnLAAIVFGsbIyswVRxoJRIJra8JAQADAgADeQADPQQ",
+    "tg_msg": 1264
   }
 ]
