@@ -11033,7 +11033,7 @@
   },
   {
     "id": "cc4aa4b671c1",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-19T13:31:05.778337+05:30",
     "image": "output/2026-12-19_1331/cc4aa4b671c1.jpg",
     "caption": "🎓 CAT 2026 की फाइनल आंसर की जारी, जनवरी में आएगा रिजल्ट\n📍 इंदौर, मध्य प्रदेश\n\nCAT 2026 की फाइनल आंसर की आधिकारिक वेबसाइट पर जारी, जनवरी में आएगा रिजल्ट।\nCAT 2026 final answer key released by IIM Indore, result in January 2027.\n\nस्रोत: Prabhat Khabar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CAT2026 #IIMIndore #CATResult #BreakingNews",
@@ -11050,14 +11050,14 @@
     "first_comment": "📌 परीक्षा के लिए अनंतिम उत्तर कुंजी पर प्राप्त आपत्तियों की समीक्षा के बाद कुल 3 उत्तरों में संशोधन किया गया है। क्या आपने अपनी आंसर की चेक की?",
     "auto": true,
     "cost_usd": 0.010482,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-19T13:51:05.778337+05:30",
     "tg_file": "AgACAgUAAxkDAAIE-GsmOdRkaIo7ondcyR2CcK3516EdAAJEFGsbIyswVeV_v4nVglCwAQADAgADdwADPQQ",
     "tg_msg": 1272
   },
   {
     "id": "56cb66578028",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T13:46:17.368949+05:30",
     "image": "output/2026-12-19_1346/56cb66578028.jpg",
     "caption": "🏛️ मायावती ने उतारे 86 उम्मीदवार, सपा इस मामले में पीछे\n📍 उत्तर प्रदेश, भारत\n\nउत्तर प्रदेश विधानसभा चुनाव के लिए मायावती ने 86 सीटों पर उम्मीदवारों के नाम घोषित किए।\nBSP chief Mayawati has announced candidates for 86 seats in Uttar Pradesh assembly elections.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mayawati #BSP #UttarPradeshElections #HindiNews",
@@ -11092,6 +11092,97 @@
     ],
     "cost_usd": 0.050958,
     "tg_file": "BAACAgUAAxkDAAIE-2smPcoAAX5WWZMKhGqROWFQNgzjZQACpSEAAiMrMFWMYKH_dMx5mT0E",
-    "tg_msg": 1275
+    "tg_msg": 1275,
+    "fb_post_id": "1054309243643728",
+    "posted": "2026-12-19T14:03:25.747290+05:30",
+    "ig_id": "18136798918819491",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1054309243643728_1801147434278500",
+      "17984938923151742"
+    ]
+  },
+  {
+    "id": "615b5024aa59",
+    "status": "pending",
+    "created": "2026-12-19T14:31:02.246581+05:30",
+    "image": "output/2026-12-19_1431/615b5024aa59.jpg",
+    "caption": "🗞️ मोहन भागवत की 3 बच्चों की सलाह पर विपक्ष के सवाल\n📍 मुंबई, महाराष्ट्र\n\nआरएसएस प्रमुख मोहन भागवत के तीन बच्चे पैदा करने की सलाह पर विपक्ष ने सवाल उठाए। RSS chief Mohan Bhagwat's comment on having three children sparks political debate.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MohanBhagwat #RSS #Mumbai #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GQ0ZuUDRrZmVPeHdfV3VsY0FZR1N5Nk9JUXFXZ0tkZlh1QXNud3ZrSHNIQ3lVTFFmNHAzckhGbV9IQjRVT1V5c1FjZE5TZm4zeEFxZjMtd3otal8z0gFiQVVfeXFMT3hmMnRhWUplS2NKTWJpUjRoNTg1M0x5YUk2RE5ZSUJiNDNDaGpaVGlvaHg4Y2xsdmwtYUNkQjlBU0xya2pnU3ljVkFxUl9RbzBHcGJYTF84ODlDNWtkOTFVNnc?oc=5",
+    "category": "india",
+    "headline": "मोहन भागवत की 3 बच्चों की सलाह पर विपक्ष के सवाल",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "आरएसएस प्रमुख के बयान पर राजनीतिक हलचल और बहस।",
+    "gemini_calls": 4,
+    "photo": "og_image: BBC",
+    "media": [
+      {
+        "type": "photo",
+        "source": "BBC",
+        "url": "https://www.bbc.com/hindi/articles/cwvg2gdp9k81o",
+        "credit": "फोटो: BBC",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 यह बयान 18 दिसंबर 2026 को मुंबई में दिए गए भाषण के बाद चर्चा में आया है। क्या आपको लगता है कि व्यक्तिगत जीवन से जुड़े फैसलों पर नेताओं को ऐसी सलाह देनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-19_1431/615b5024aa59.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "cost_usd": 0.046654,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIE_GsmSCgQF4vyzR2W5qy6QQML8B5OAAKuIQACIyswVU9h8LYSZyeOPQQ",
+    "tg_msg": 1276
+  },
+  {
+    "id": "e31bbbec7787",
+    "status": "pending",
+    "created": "2026-12-19T14:31:02.246581+05:30",
+    "image": "output/2026-12-19_1431/e31bbbec7787.jpg",
+    "caption": "💰 11 जनवरी 2027 को आ रही महिंद्रा की नई 7-सीटर एसयूवी 'बीकन'\n📍 उदयपुर, राजस्थान\n\nमहिंद्रा बीकन 7-सीटर इलेक्ट्रिक एसयूवी का 11 जनवरी 2027 को उदयपुर में अनावरण होगा।\nMahindra Beacon 7-seater electric SUV global unveiling in Udaipur on January 11, 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MahindraBeacon #ElectricSUV #Udaipur #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG9PYlREVEZzUENHUVJjSDJRYTI1Ty1DME5XeS1jb2ZZdGwweXM1MEp2dXBQSkR0TW1LVW4zb1IzQ044VkU2WEQ3Q1lxZXh4UTR3cDFYSGtndmNNVXpfXzJMbVdISDdzbXpjb3lObDAxTE15Uk1ZQW1CbWN3cGxUeEYzWHpCN1BOdGZGY1lMbWYzVVpYTkZ2TE1va3I2c0xMQ3dMMEJoekdITWFXZDhSMVRGdFdqUE5MVUF2Q05zM3PSAcYBQVVfeXFMUF91SjJ1Zi0wbkxhR3c4UEJDV0xRYTRzTkRsQlVqRUtQMHZBaTdDTkZXdEprT2lZRXNPZVhRU2F3YndQSVNWZm9ZUFNQYXpLWDZNZE0tMXVLYnF6a1NwNGZ1cEIxX2hOSHJkWm1mOTVMZHdTTy00cEU4bTNDbUdOem1Eb3piUGxVQVVESnpnVURVOTh5OXN0QkFwcG1GajB4YVpyb2ZvWm1nSkQwNnBKMXJnTzdjcmtmd0VwOXUya2YtXzBCWWF3?oc=5",
+    "category": "business",
+    "headline": "11 जनवरी 2027 को आ रही महिंद्रा की नई 7-सीटर एसयूवी 'बीकन'",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "बड़ी कंपनी की नई इलेक्ट्रिक एसयूवी लॉन्च की खबर।",
+    "gemini_calls": 3,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/auto/news/story/mahindra-beacon-electric-suv-teased-launch-date-features-auam-dskc-2725644-2026-12-19",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 महिंद्रा की इस नई इलेक्ट्रिक एसयूवी को पहले 'BE.07' कोडनेम से जाना जाता था। क्या आप इलेक्ट्रिक कारों के शौकीन हैं?",
+    "format": "reel",
+    "video": "output/2026-12-19_1431/e31bbbec7787.mp4",
+    "reel_style": "story",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "महिंद्रा की नई एसयूवी | आ रही है महिंद्रा बीकन! | ग्यारह जनवरी दो हजार सत्ताईस को | उदयपुर में होगा वैश्विक अनावरण, | यह सात-सीटर इलेक्ट्रिक गाड़ी | आईएनजीएलओ प्लेटफॉर्म पर आधारित है।",
+    "cost_usd": 0.012886,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIE_WsmSF32EhdIVCkzRJ1Lul1zsRbEAAKwIQACIyswVdd4T1UvaLRcPQQ",
+    "tg_msg": 1277
   }
 ]
