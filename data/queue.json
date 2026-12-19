@@ -11292,7 +11292,7 @@
   },
   {
     "id": "ae2f293c4c32",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T15:31:14.753471+05:30",
     "image": "output/2026-12-19_1531/ae2f293c4c32.jpg",
     "caption": "🏏 कोहली को PSL में खेलने का 462 करोड़ का ऑफ़र!\n📍 हैदराबाद, पाकिस्तान / अमेरिका\n\nफवाद सरवर ने विराट कोहली को हैदराबाद किंग्समेन की तरफ से पीएसएल में खेलने के लिए 462 करोड़ रुपये का प्रस्ताव दिया है।\nFawad Sarwar offered 462 crore rupees to Virat Kohli to play in PSL for Hyderabad Kingsmen.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #PSL #CricketNews #TrendingIndia",
@@ -11327,6 +11327,47 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIFBGsmVnGb4lTbmiynb83uXNm_9e9nAALSIQACIyswVaUlfLapJYnJPQQ",
-    "tg_msg": 1284
+    "tg_msg": 1284,
+    "ig_id": "17973151335234907",
+    "ig_only": true,
+    "posted": "2026-12-19T16:00:59.500308+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18167193451435960"
+    ]
+  },
+  {
+    "id": "a9b02b2a63ec",
+    "status": "approved",
+    "created": "2026-12-19T16:30:57.053252+05:30",
+    "image": "output/2026-12-19_1630/a9b02b2a63ec.jpg",
+    "caption": "🗞️ सोनिया गांधी पर FIR का आदेश\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली की राउज एवेन्यू कोर्ट ने कांग्रेस नेता सोनिया गांधी के खिलाफ एफआईआर दर्ज करने का आदेश दिया है।\nDelhi court orders FIR against Congress leader Sonia Gandhi over 1980 voter list complaints.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SoniaGandhi #RouseAvenueCourt #DelhiPolice #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSjB5aTRRWDZEVVlWSTVCRzMxZlpsVUYyRERxWmRwc2JxNWR1dVdjZTNCVkJBd1pwRzkxc3Jydkc4eF83WGhlV0FQWlhHYXgzLXFBXzJFM2VaYXlwZ3NGbHUtc0JCSmlSWXFjV2U4cjZ1Rkd5RzFsUkFHM2VCaWRTekZtZVJ4b0pBam1nZGFGYlFUR0RZYXJGbmlDYzA2VFhCTXhmV1VKRUhfSkQ4ZWM5TER0UUhuMGRzTkl2aXJqUW8tRFpkRGpzS1FLWHBKZVdWM3ZoRnE4amg?oc=5",
+    "category": "india",
+    "headline": "सोनिया गांधी पर FIR का आदेश",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "प्रमुख राजनीतिक हस्ती से जुड़ा अदालत का बड़ा आदेश।",
+    "gemini_calls": 4,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 यह मामला सोनिया गांधी को नागरिकता मिलने से लगभग तीन साल पहले 1980 की मतदाता सूची में नाम होने की शिकायतों से जुड़ा है। क्या अदालत के इस आदेश से राजनीति गरमाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-19_1630/a9b02b2a63ec.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "cost_usd": 0.06301,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 17:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFBWsmZEcJTpKrMF24HxfjionsRopPAALsIQACIyswVa_ocsW4d8E1PQQ",
+    "tg_msg": 1285
   }
 ]
