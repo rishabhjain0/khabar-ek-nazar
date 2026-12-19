@@ -11338,7 +11338,7 @@
   },
   {
     "id": "a9b02b2a63ec",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-19T16:30:57.053252+05:30",
     "image": "output/2026-12-19_1630/a9b02b2a63ec.jpg",
     "caption": "🗞️ सोनिया गांधी पर FIR का आदेश\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली की राउज एवेन्यू कोर्ट ने कांग्रेस नेता सोनिया गांधी के खिलाफ एफआईआर दर्ज करने का आदेश दिया है।\nDelhi court orders FIR against Congress leader Sonia Gandhi over 1980 voter list complaints.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SoniaGandhi #RouseAvenueCourt #DelhiPolice #HindiNews",
@@ -11368,6 +11368,18 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIFBWsmZEcJTpKrMF24HxfjionsRopPAALsIQACIyswVa_ocsW4d8E1PQQ",
-    "tg_msg": 1285
+    "tg_msg": 1285,
+    "fb_post_id": "1164656446427479",
+    "posted": "2026-12-19T17:00:57.548651+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1164656446427479_1563444176845849"
+    ],
+    "yt_id": "y1IzR4LGvRU",
+    "yt_at": "2026-12-19T17:01:50.896274+05:30",
+    "story_at": "2026-12-19T17:01:53.304588+05:30",
+    "story_fb": "1713518150485440",
+    "story_ig": ""
   }
 ]
