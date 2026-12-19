@@ -11,3 +11,4 @@ output/
 
 # Google OAuth client for YouTube uploads (secret)
 client_secret*.json
+.venv/

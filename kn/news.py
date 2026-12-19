@@ -82,8 +82,11 @@ def _freshness(age: float) -> int:
 def fetch_all(verbose=False):
     top = _top_story_tokens()
     items, seen_ids = [], set()
-    for cat, url in FEEDS:
-        feed = feedparser.parse(url)
+    # all feeds are downloaded at the same time (same order of results as before) — saves GitHub Actions minutes
+    from concurrent.futures import ThreadPoolExecutor
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        parsed = list(pool.map(lambda cu: feedparser.parse(cu[1]), FEEDS))
+    for (cat, url), feed in zip(FEEDS, parsed):
         for rank, e in enumerate(feed.entries):
             title, source = _split_source(_clean(e.get("title", "")), e)
             raw_summary = e.get("summary", "")

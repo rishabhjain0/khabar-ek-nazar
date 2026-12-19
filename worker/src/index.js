@@ -952,7 +952,14 @@ export default {
     const isPost = ALL_SLOTS.includes(t), isNews = NEWS_SLOTS.includes(t);   // Instagram-only slots run the post job too
     if (isPost && isNews) jobs.push(startWorkflow(env, "generate.yml", { post: "slot" }));   // one run does both
     else {
-      if (isPost) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
+      // An Instagram-only slot with nothing approved has nothing to post: don't start a job for it (saves GitHub
+      // Actions minutes). Its Story / leftover work is done by the next half-hourly news run ("catch-up").
+      let skip = false;
+      if (isPost && IG_SLOTS.includes(t)) {
+        const s = await snapshot(env);
+        skip = !s.approved.length && !s.postingNow.length && !s.quiz.length;
+      }
+      if (isPost && !skip) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
       if (isNews) jobs.push(startWorkflow(env, "generate.yml"));
     }
     if (t === "22:00") jobs.push(startWorkflow(env, "post.yml", { mode: "summary" }));

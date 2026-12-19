@@ -28,10 +28,17 @@ jobs:
         with:
           ref: main   # the LATEST data, not the commit from when this run was triggered (runs queue behind each other)
       - uses: actions/setup-python@v5
+        id: py
         with:
           python-version: "3.12"
-          cache: pip            # re-use downloaded packages between runs
-      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4   # the whole installed environment: no pip install at all on most runs (saves Actions minutes)
+        id: venv
+        with:
+          path: .venv
+          key: venv-${{ runner.os }}-${{ steps.py.outputs.python-version }}-${{ hashFiles('requirements.txt') }}
+      - if: steps.venv.outputs.cache-hit != 'true'
+        run: python -m venv .venv && .venv/bin/pip install -q -r requirements.txt
+      - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - run: fc-list | grep -qi "color emoji" || sudo apt-get install -y -qq fonts-noto-color-emoji || (sudo apt-get update -qq && sudo apt-get install -y -qq fonts-noto-color-emoji)
         if: inputs.mode != 'now'
       - name: Read approvals and post next approved item
