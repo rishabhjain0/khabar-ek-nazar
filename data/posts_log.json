@@ -2571,6 +2571,12 @@
     "own_comments": [
       "2957659827935598_2753449445111466",
       "18478568992136256"
-    ]
+    ],
+    "yt_id": "zkIiz5Et6Q0",
+    "yt_at": "2026-12-19T19:31:06.285631+05:30"
+  },
+  "9c212b8205e7": {
+    "status": "failed",
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   }
 }

@@ -11255,7 +11255,7 @@
   },
   {
     "id": "9c212b8205e7",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-19T14:41:42.245437+05:30",
     "image": "output/2026-12-19_1441/9c212b8205e7.jpg",
     "caption": "🏛️ संसद सत्र में आदिवासी अधिकारों और SIR पर चर्चा की मांग\n📍 नई दिल्ली, भारत\n\nमल्लिकार्जुन खरगे और राहुल गांधी ने पीएम मोदी को पत्र लिखकर संसद सत्र में चर्चा की मांग की है।\nMallikarjun Kharge and Rahul Gandhi wrote to PM Modi demanding discussion in Parliament session.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Ministry of Parliamentary Affairs / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ParliamentSession #RahulGandhi #MallikarjunKharge #TrendingIndia",
@@ -11300,7 +11300,8 @@
     ],
     "cost_usd": 0.047838,
     "tg_file": "BAACAgUAAxkDAAIFAAFrJks8x06q3SOCD3S9MZAjsUVcwQACuiEAAiMrMFUNTxevvwXSOD0E",
-    "tg_msg": 1280
+    "tg_msg": 1280,
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "id": "ae2f293c4c32",
@@ -11477,7 +11478,9 @@
     "own_comments": [
       "2957659827935598_2753449445111466",
       "18478568992136256"
-    ]
+    ],
+    "yt_id": "zkIiz5Et6Q0",
+    "yt_at": "2026-12-19T19:31:06.285631+05:30"
   },
   {
     "id": "249846917c3d",
