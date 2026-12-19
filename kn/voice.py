@@ -16,7 +16,7 @@ from pathlib import Path
 import requests
 
 from . import usage
-from .config import (GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_PRICE, VOICE_OUTRO, VOICE_MALE,
+from .config import (GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_MODEL_BACKUP, VOICE_PRICE, VOICE_OUTRO, VOICE_MALE,
                      VOICE_MALE_CATEGORIES)
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
@@ -47,10 +47,14 @@ def _seconds(path):
 
 
 def _tts(text, tone, raw, name):
-    r = requests.post(API.format(VOICE_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
-        "contents": [{"parts": [{"text": _prompt(text, tone, male=name == VOICE_MALE)}]}],
-        "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-            "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}})
+    for model in dict.fromkeys(m for m in (VOICE_MODEL, VOICE_MODEL_BACKUP) if m):   # main model, then the backup
+        r = requests.post(API.format(model), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
+            "contents": [{"parts": [{"text": _prompt(text, tone, male=name == VOICE_MALE)}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}})
+        if r.status_code == 200:
+            break
+        print(f"    TTS {model}: {r.status_code} {r.text[:120]}")
     if r.status_code != 200:
         raise RuntimeError(f"TTS {r.status_code}: {r.text[:300]}")
     j = r.json()

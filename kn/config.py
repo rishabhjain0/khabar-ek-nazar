@@ -169,12 +169,19 @@ VOICE_NAME = "Kore"
 VOICE_MALE = ""   # owner 2026-12-10: female voice (Kore) only. Set to "Charon" to bring back the male anchor
 VOICE_MALE_CATEGORIES = {"politics", "defence", "sports", "business"}
 VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र के साथ।"   # always the last words of every voice-over
-VOICE_MODEL = "gemini-3.8-flash-tts"
+# 2026-12-18 gemini-3.8-flash-tts broke (about 1 word/s, repeats the script, reads style notes): almost every reel went
+# out silent. Tested 2026-12-20: 3.1 Flash TTS preview ~2.9 words/s, script right 2/2; 2.5 Flash TTS the backup.
+VOICE_MODEL = "gemini-3.1-flash-tts-preview"
+VOICE_MODEL_BACKUP = "gemini-2.5-flash-preview-tts"   # used when the main model answers with an error
 VOICE_PRICE = (1.00 / 1_000_000, 18.00 / 1_000_000)   # in (text) / out (audio, 25 tokens a second): 2027 prices
 # 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
 # (that slot posts the question instead of news, so the day stays at max DAILY_POST_LIMIT posts)
 QUIZ_SLOT_IST = "20:30"
 QUIZ_MAKE_FROM_HOUR = 10
+# owner 2026-12-20 (freeze override): image posts reached 1-13 views on Instagram and the quiz got 0 comments, so
+# every post is a reel and a post whose reel failed is not posted. KN_PHOTO_POSTS=1 / KN_QUIZ=1 bring them back.
+PHOTO_POSTS = os.environ.get("KN_PHOTO_POSTS", "0") == "1"
+QUIZ_ON = os.environ.get("KN_QUIZ", "0") == "1"
 # the question writer is the cheap model; the fact + taste JUDGE is the stronger Flash (1-8 calls a day).
 # Its price here is a deliberately high estimate so /cost never under-reports.
 QUIZ_CHECK_MODEL = "gemini-flash-latest"
