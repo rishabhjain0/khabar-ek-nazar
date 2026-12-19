@@ -2430,5 +2430,20 @@
     "story_ig": "",
     "yt_id": "weep3XD_4M4",
     "yt_at": "2026-12-19T10:01:46.747836+05:30"
+  },
+  "b00ae7d65bfb": {
+    "status": "rejected",
+    "auto_wait": false
+  },
+  "ee5c0ab5731a": {
+    "status": "posted",
+    "fb_post_id": "1544875340816402",
+    "posted": "2026-12-19T10:16:58.262808+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1544875340816402_3979995652140753"
+    ]
   }
 }
