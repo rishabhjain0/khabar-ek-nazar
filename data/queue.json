@@ -10972,7 +10972,7 @@
   },
   {
     "id": "62bceb389bf2",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-19T12:00:58.877332+05:30",
     "image": "output/2026-12-19_1200/62bceb389bf2.jpg",
     "caption": "💰 फ्लिपकार्ट पर फिटनेस कार्निवल सेल शुरू, 85% तक की छूट!\n📍 भारत\n\nफ्लिपकार्ट फिटनेस कार्निवल सेल में स्मार्टवॉच और फिटनेस उपकरणों पर 85 प्रतिशत तक की भारी छूट मिल रही है।\nFlipkart fitness carnival sale offers up to 85 percent discount on smartwatches and fitness devices.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#FlipkartSale #SmartWatch #TechDeals #ViralNews",
@@ -10989,14 +10989,14 @@
     "first_comment": "📌 यह सेल 18 दिसंबर से 20 दिसंबर 2026 तक आयोजित की गई है। क्या आप इस सेल से कुछ खरीदने वाले हैं?",
     "auto": true,
     "cost_usd": 0.010947,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-19T12:20:58.877332+05:30",
     "tg_file": "AgACAgUAAxkDAAIE82smJK-p6AkHAV_er4jRbK2rczZXAAIoFGsbIyswVbMB-dzKZMysAQADAgADdwADPQQ",
     "tg_msg": 1267
   },
   {
     "id": "7a5bef1f77a8",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T12:07:29.986910+05:30",
     "image": "output/2026-12-19_1207/7a5bef1f77a8.jpg",
     "caption": "🏏 IND vs SL 3rd ODI: अहमदाबाद में आज सीरीज का फैसला!\n📍 अहमदाबाद, गुजरात\n\nअहमदाबाद में भारत और श्रीलंका के बीच आज सीरीज का तीसरा वनडे मुकाबला खेला जाएगा।\nIND vs SL 3rd ODI is being played today in Ahmedabad as a series decider.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvSL #TeamIndia #Ahmedabad #CricketNews",
@@ -11019,6 +11019,13 @@
     "reel_format": "",
     "cost_usd": 0.03767,
     "tg_file": "BAACAgUAAxkDAAIE9WsmJo073x048O6c22Dz8Stij2v5AAJqIQACIyswVaZgqbtv_xUJPQQ",
-    "tg_msg": 1269
+    "tg_msg": 1269,
+    "fb_post_id": "1798394117903211",
+    "posted": "2026-12-19T12:15:29.691173+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1798394117903211_1725944652509381"
+    ]
   }
 ]
