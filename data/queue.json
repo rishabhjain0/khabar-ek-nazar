@@ -10943,7 +10943,7 @@
   },
   {
     "id": "q20261219",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T10:31:10.431757+05:30",
     "image": "output/2026-12-19_1031/q20261219.jpg",
     "caption": "❓ आज का सवाल\n\nजल्दी बाज़ी मत करना, आधे लोग इसमें ज़रूर गच्चा खाएंगे!\n\n20 - 5 × 2 + 8 ÷ 2 = ?\n\nजल्दबाज़ी मत करना… सोचकर कमेंट बॉक्स में लिखो 😉\nसही जवाब कल बताएँगे।\n\n✅ कल के सवाल का जवाब: 25\nनियम पक्का याद रखना, 3 गुणा 4 और 6 भागे 3 पहले हल होगा।\n\nऐसे ही मज़ेदार सवालों के लिए पेज को Follow करें 🔔\n\n#MathsPuzzle #BODMAS #दिमागलगाओ #आजकासवाल #ख़बरएकनज़र #खबरएकनजर",
@@ -10968,7 +10968,11 @@
       "🔎 जाँच: BODMAS नियम के अनुसार गणना (20 - 10 + 4 = 14) और दी गई जानकारी पूरी तरह सही और सटीक है।"
     ],
     "tg_file": "AgACAgUAAxkDAAIE8GsmEBhgjV0TJznAL1atXLuemtnLAAIVFGsbIyswVRxoJRIJra8JAQADAgADeQADPQQ",
-    "tg_msg": 1264
+    "tg_msg": 1264,
+    "ig_id": "18135430880493303",
+    "ig_only": true,
+    "posted": "2026-12-19T20:30:59.809507+05:30",
+    "format": "photo"
   },
   {
     "id": "62bceb389bf2",
@@ -11480,7 +11484,10 @@
       "18478568992136256"
     ],
     "yt_id": "zkIiz5Et6Q0",
-    "yt_at": "2026-12-19T19:31:06.285631+05:30"
+    "yt_at": "2026-12-19T19:31:06.285631+05:30",
+    "story_at": "2026-12-19T20:31:20.823753+05:30",
+    "story_fb": "1604375431708264",
+    "story_ig": ""
   },
   {
     "id": "249846917c3d",
@@ -11515,5 +11522,46 @@
     "cost_usd": 0.010841,
     "tg_file": "BAACAgUAAxkDAAIFD2smhna_mNaW9S6fjeHBUbMlMAYqAALOJAACIys4VVsu6cCl0742PQQ",
     "tg_msg": 1295
+  },
+  {
+    "id": "20541e275fb6",
+    "status": "pending",
+    "created": "2026-12-19T20:32:06.654430+05:30",
+    "image": "output/2026-12-19_2032/20541e275fb6.jpg",
+    "caption": "🎬 'किंग' की एडवांस बुकिंग में 8.34 करोड़ की कमाई\n📍 भारत\n\nशाहरुख खान की फिल्म किंग ने पहले 24 घंटों में एडवांस बुकिंग से 8.34 करोड़ रुपये कमाए।\nShah Rukh Khan movie King earned 8.34 crore rupees in advance booking in 24 hours.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KingMovie #ShahRukhKhan #BoxOffice #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPZ1d0aGhTdGo2MFlxZlFfOEFhSHdDLWlaMmJDVHAwamJyUzF5eVhhR25NdnBBN3NOZWNVRE9kQThXTzhmdkJleURncE52X2M1VXZrYzcySHp5dEtiSURoMnM3bnlJTDc2TmdzeFZmTFFiaGh2TXZqOVhsREMwRG1remJ2dVNkUnM4N1h4Ti1PTFNNbmEyNU9iRklsY3FJVnUwdEwwUXFaTV8yc1dmNFNGTEk3ZHVWLXNvWlVfZ2dQVEREakhEaWV3QURoVXNZc0JTeUhHRGZuRUVCNm1TODNqUFA4MTdlbVF2LUZ4dUliM3Jqc2JOLVHSAfsBQVVfeXFMUDNGY3RXcGNDSVN5UzlXbmFkZzg0b3p5ektpbEJwcUlzQWFvMDFvUXI1UUZJLXJQT2tySXRZV0JRNmtPTmpzNmhGMENUYl9mZ1FDZ05lWnpzS2N5R2c0cFQwWVYtb3hJc3VYemNXZjhNMC1lOFZWWFoxSGNRelFaNmZ2M2dKdGx5d2NMamRBZ3NUU2N4eWo5cEVSUHQ4UXhaUVluN1RBR01QLXE4blluVUVtN0FveEQ3bmE5STE0SWZqMGZGdGFvMFZ0ZFl0NFVBRmQ1bzNjR0R6MUN1T2VSMHE0ajRneGgyMEdOOWtZLUhTNWl2eHRleFF0QTA?oc=5",
+    "category": "entertainment",
+    "headline": "'किंग' की एडवांस बुकिंग में 8.34 करोड़ की कमाई",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "शाहरुख खान की फिल्म का बड़ा एडवांस बुकिंग रिकॉर्ड।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + cinema_movie",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-9597/",
+        "credit": "artista_sk",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 फिल्म 'किंग' 24 दिसंबर 2026 को सिनेमाघरों में रिलीज होगी। क्या आप इस फिल्म का इंतज़ार कर रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-19_2032/20541e275fb6.mp4",
+    "reel_style": "live",
+    "opening": "A",
+    "end_cta": "daily",
+    "reel_format": "",
+    "cost_usd": 0.053534,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFE2smnNhn0-ELPyNYwSKbsrGHrwJ2AALxJAACIys4VSgiOFQ_1BtJPQQ",
+    "tg_msg": 1299
   }
 ]

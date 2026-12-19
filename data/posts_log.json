@@ -2573,10 +2573,20 @@
       "18478568992136256"
     ],
     "yt_id": "zkIiz5Et6Q0",
-    "yt_at": "2026-12-19T19:31:06.285631+05:30"
+    "yt_at": "2026-12-19T19:31:06.285631+05:30",
+    "story_at": "2026-12-19T20:31:20.823753+05:30",
+    "story_fb": "1604375431708264",
+    "story_ig": ""
   },
   "9c212b8205e7": {
     "status": "failed",
     "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
+  },
+  "q20261219": {
+    "status": "posted",
+    "ig_id": "18135430880493303",
+    "ig_only": true,
+    "posted": "2026-12-19T20:30:59.809507+05:30",
+    "format": "photo"
   }
 }
