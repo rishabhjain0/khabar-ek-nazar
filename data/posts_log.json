@@ -2469,7 +2469,9 @@
     ],
     "story_at": "2026-12-19T13:31:25.247650+05:30",
     "story_fb": "1517025183677280",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "Dv0VkPgKj34",
+    "yt_at": "2026-12-19T15:01:42.727257+05:30"
   },
   "cc4aa4b671c1": {
     "status": "rejected",
@@ -2499,6 +2501,20 @@
     "own_comments": [
       "1146774771500858_2051210962211181",
       "18157116436531758"
+    ],
+    "story_at": "2026-12-19T15:01:46.223052+05:30",
+    "story_fb": "3463597867159596",
+    "story_ig": "17897534940447205"
+  },
+  "e31bbbec7787": {
+    "status": "posted",
+    "fb_post_id": "2075651256432283",
+    "posted": "2026-12-19T15:00:56.867236+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "2075651256432283_1896890994786156"
     ]
   }
 }
