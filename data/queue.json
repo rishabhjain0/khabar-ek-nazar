@@ -10719,7 +10719,7 @@
   },
   {
     "id": "d39c5a8aec56",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T07:31:26.205588+05:30",
     "image": "output/2026-12-19_0731/d39c5a8aec56.jpg",
     "caption": "📋 सरकारी योजनाओं का लाभ आम लोगों तक पहुँचाने का निर्देश!\n📍 भारत\n\nसरकारी योजनाओं का लाभ पारदर्शिता और समयबद्ध तरीके से आम लोगों तक पहुँचाने के निर्देश दिए गए हैं।\nGovernment schemes to reach common people transparently and on time as per district magistrate instructions.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GovernmentSchemes #PublicWelfare #DistrictAdministration #BreakingNews",
@@ -10751,9 +10751,65 @@
     "reel_format": "you",
     "auto": true,
     "cost_usd": 0.053848,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-19T07:51:26.205588+05:30",
     "tg_file": "BAACAgUAAxkDAAIE4msl5eTT86syP2dzeNivSW8rIFlVAAICJgACRuwoVWkhrPpimZpiPQQ",
-    "tg_msg": 1250
+    "tg_msg": 1250,
+    "fb_post_id": "4538241396392640",
+    "posted": "2026-12-19T08:00:58.079949+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "4538241396392640_1150597537881736"
+    ],
+    "story_at": "2026-12-19T08:01:43.374394+05:30",
+    "story_fb": "1805462307210494",
+    "story_ig": ""
+  },
+  {
+    "id": "140e91118790",
+    "status": "pending",
+    "created": "2026-12-19T08:31:02.071155+05:30",
+    "image": "output/2026-12-19_0831/140e91118790.jpg",
+    "caption": "🎬 दो दिन में 150 करोड़ पार, फिसली 'एवेंजर्स: डूम्सडे'\n📍 भारत\n\nमार्वल फिल्म एवेंजर्स डूम्सडे ने दो दिन में भारत में 150 करोड़ रुपये से ज्यादा की कमाई की।\nMarvel film Avengers Doomsday crossed 150 crores in India in two days.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Yuri Samoylov / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AvengersDoomsday #BoxOffice #MarvelIndia #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNYlhuWW9rVzVsMUVjUjVOekYweTF3dnZFa3J3c09uZ2dqS3ZnS2V0cUlQMDhyLXVnaXdXZk5BdUJsci1DUUhVRF96UzRjTHh2VllYclJoME42cTlkZnlabzB5RXp6U1JDNWNraW1NWUU0d2doYVBDdUNwbWU4MWhBcEVJS25QMG16UGpQcG9ZRzFfY0dkQVpjM0ZMUGhicTVXX1BXR1JNR2dYX3RzV05ULTlPWml3b21XcW9tYUVZTjdQV3BMaTlyZDBMVUVRcWxfOVJPWmVzSGtGRjRmRUxuRDNTdUNtRnBJcjBkSkh5eDQ4WTVVb0k0NVp3WFhpYVNualI4QUxBNDBJS2puOVE?oc=5",
+    "category": "entertainment",
+    "headline": "दो दिन में 150 करोड़ पार, फिसली 'एवेंजर्स: डूम्सडे'",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़ी हॉलीवुड फिल्म का बॉक्स ऑफिस कलेक्शन.",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: 2025-01-01 Rustaveli Сinema walk of fame (2).jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:2025-01-01_Rustaveli_%D0%A1inema_walk_of_fame_(2).jpg",
+        "credit": "Yuri Samoylov / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-2792/",
+        "credit": "jLasWilson",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 फिल्म का कुल ग्रॉस कलेक्शन 232.25 करोड़ रुपये हो गया है। क्या आपने यह फिल्म देखी?",
+    "format": "reel",
+    "video": "output/2026-12-19_0831/140e91118790.mp4",
+    "reel_style": "live",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "cost_usd": 0.049624,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIE5msl89fnyGXG7m8jdtsCYCLCX18fAAI3JgACRuwoVb01yhS0l9s-PQQ",
+    "tg_msg": 1254
   }
 ]
