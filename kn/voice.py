@@ -8,6 +8,7 @@ Leading silence is cut, so the first word lands on the reel's first frame.
 """
 
 import base64
+import re
 import subprocess
 import wave
 from pathlib import Path
@@ -102,6 +103,21 @@ def heard_ok(wav: Path, script: str) -> tuple[bool, str]:
         return True, ""
 
 
+def fit_words(text: str, limit: int = 24) -> str:
+    """Keep the voice script within `limit` words by dropping whole pieces from the end (Gemini's '|' subtitle
+    breaks, else sentences). The first piece (the hook) always stays."""
+    parts = [p.strip() for p in (str(text).split("|") if "|" in str(text) else re.split(r"(?<=[।!?])\s+", str(text)))
+             if p.strip()]
+    out, n = [], 0
+    for i, p in enumerate(parts):
+        k = len(p.split())
+        if i and n + k > limit:
+            break
+        out.append(p); n += k
+    sep = " | " if "|" in str(text) else " "
+    return sep.join(out)
+
+
 MAX_VOICE = 16.6        # owner 2026-12-14: reels max ~17.5 s, so the voice must end by then
 LAST_OUTRO_AT = 0.0     # second at which the last speak()'s outro (call to action) starts, roughly
 
@@ -117,7 +133,8 @@ def speak(text, tone, out: Path, name: str = "", outro: str = "") -> float:
         text = text.rstrip() + " " + outro
     words = len(text.split())
     # normal speech is ~3 words a second. Far longer = the style notes were read out; far shorter = it stopped early.
-    longest, shortest = words / 2.0 + 2.5, words / 4.5
+    # the anchor reads Hindi at ~1.5-3 words a second; only a far longer take means the notes were read out
+    longest, shortest = words / 1.3 + 3, words / 4.5
     raw = out.with_name(out.stem + "_raw.wav")
     for attempt in range(3):
         _tts(text, tone, raw, name or VOICE_NAME)
