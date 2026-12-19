@@ -10764,7 +10764,9 @@
     ],
     "story_at": "2026-12-19T08:01:43.374394+05:30",
     "story_fb": "1805462307210494",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "weep3XD_4M4",
+    "yt_at": "2026-12-19T10:01:46.747836+05:30"
   },
   {
     "id": "140e91118790",
@@ -10843,5 +10845,48 @@
     "auto_deadline": "2026-12-19T10:21:13.858303+05:30",
     "tg_file": "AgACAgUAAxkDAAIE6WsmCLGHB98e8yLcQxTSldqBY_PoAAJ6E2sbIyswVbnwErqvvns5AQADAgADdwADPQQ",
     "tg_msg": 1257
+  },
+  {
+    "id": "ee5c0ab5731a",
+    "status": "pending",
+    "created": "2026-12-19T10:02:29.605337+05:30",
+    "image": "output/2026-12-19_1002/ee5c0ab5731a.jpg",
+    "caption": "🗞️ 3 करोड़ से अधिक मृत लोगों के आधार नंबर बंद\n📍 भारत\n\nUIDAI ने फर्जीवाड़ा रोकने के लिए देश भर में 3 करोड़ से अधिक मृत लोगों के आधार नंबर बंद कर दिए हैं।\nUIDAI deactivated over 3 crore Aadhaar numbers of deceased persons to prevent fraud across India.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Govt. of India / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AadhaarCard #UIDAI #GovernmentSchemes #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaWU1ZVpmYXBhMjNwcmVhWkE1NWthYzh5SUhrWXU3cUpPMWZwZTc1ZDY0elotb19SWll5aGhvUVMtWUtOd2p4SjV1Wl9TOXBmSVF5M1gwLURETkQxeHJkSDhHMFdiUjQwSkE0T0xJUFozRUlxdkRxRXZWbm1zcG9xb1FHSEQwUGVVSVBpc3hXTFRENWFudlhCc1lxcmRFR3Rad1dTdHdiaWZnNDVqR3dPZm5nb0dHeHZXUnJqLUdfTkx6OVpxQUhmTXprWGI5Z1B2cWJZ?oc=5",
+    "category": "india",
+    "headline": "3 करोड़ से अधिक मृत लोगों के आधार नंबर बंद",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "देश के करोड़ों लोगों से जुड़ा आधार का बड़ा मामला है।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + commons: Aadhaar Digi Dhan Mela 2016-2017.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Aadhaar_Digi_Dhan_Mela_2016-2017.jpg",
+        "credit": "Govt. of India / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-31782/",
+        "credit": "Expatsiam",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अब परिवारों की सुविधा के लिए माईआधार पोर्टल पर मृत व्यक्ति की मृत्यु की सूचना ऑनलाइन दर्ज करने की सुविधा भी शुरू की गई है। क्या आपने इस नए पोर्टल का उपयोग किया है?",
+    "format": "reel",
+    "video": "output/2026-12-19_1002/ee5c0ab5731a.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "cost_usd": 0.053722,
+    "tg_file": "BAACAgUAAxkDAAIE62smCWBh-axiGLhTh-1xiah0UZTsAALKIAACIyswVYFKXNZFMCXtPQQ",
+    "tg_msg": 1259
   }
 ]
