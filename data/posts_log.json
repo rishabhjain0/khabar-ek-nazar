@@ -2444,6 +2444,13 @@
     "commented": true,
     "own_comments": [
       "1544875340816402_3979995652140753"
-    ]
+    ],
+    "story_at": "2026-12-19T11:01:40.331235+05:30",
+    "story_fb": "1180270111420131",
+    "story_ig": ""
+  },
+  "c30591ca0e4f": {
+    "status": "failed",
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
