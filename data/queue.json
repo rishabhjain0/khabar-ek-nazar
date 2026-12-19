@@ -10682,5 +10682,29 @@
     "cost_usd": 0.053708,
     "tg_file": "BAACAgUAAxkDAAIE2GslNeAfy8OVOvPMMYuZZF0p7yRAAAL-JAACRuwoVZ7UdM5TpSYTPQQ",
     "tg_msg": 1240
+  },
+  {
+    "id": "5ddc2a1aa70b",
+    "status": "pending",
+    "created": "2026-12-19T06:31:02.896073+05:30",
+    "image": "output/2026-12-19_0631/5ddc2a1aa70b.jpg",
+    "caption": "🏛️ ₹1.65 लाख के जूते पहने पीएम मोदी?\n📍 नई दिल्ली, भारत\n\nराहुल गांधी ने प्रधानमंत्री नरेंद्र मोदी के जूतों को लेकर दावा किया और भाजपा ने पलटवार किया। Rahul Gandhi claimed PM Modi wore expensive shoes during US visit and BJP reacted.\n\nस्रोत: ETV Bharat\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #NarendraModi #MohanBhagwat #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOekpQWmluUjF0S0ZwRFNKWVF3SVlzeDY4dFFZak5GOWtJcGQtWUozejRFUlZvYjRnVlV6bWk0TVBrM08wa2lJWng1RWFwMVphcGtyN1V0YUZ0LVBfWjdGQkZLdG1NM1ppVmF6QlY5RGUwcUk1V09JWXFsVVotbm0tb0pCdXpiNzdaLXJvV1JibzFlMjRLbjh6alhHQURjSHo0N2xXQ0d6TEduS0dOR2tfb3ZOeWtWTER0blZN0gHAAUFVX3lxTE5HV1lGM3owY1BFeFdvNERvUjJIamJQNUE4cTZiZDkyRTBoOHBxb2g1aVJBbFcyNk92dGFJUHdoenRjUjduUDBIWVZLMm9kYldfQ3J3MERZeEc5NkFTbjMzQnVlZkF4RDNaSTRGME9hclFQSEc2ODZIQVhtXzdvZFc3ZG03MFQxZjNsYUZMYmVOb2dSYXo3b19UWm8yRWFfbTVpanZlNm5GSi1ZempObDBpWG1IMUQySmxWUWk2QjVRcw?oc=5",
+    "category": "politics",
+    "headline": "₹1.65 लाख के जूते पहने पीएम मोदी?",
+    "score": 14,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री और राहुल गांधी से जुड़ा बड़ा राजनीतिक बयान।",
+    "gemini_calls": 3,
+    "photo": "politics_govt",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 राहुल गांधी के इस बयान पर राजनीति गरमाई हुई है। इस पर आपकी क्या राय है?",
+    "auto": true,
+    "cost_usd": 0.008209000000000001,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-19T06:51:02.896073+05:30",
+    "tg_file": "AgACAgUAAxkDAAIE4Gsl12HDeHyr7teSnI-rB00Br86CAAIPFWsbRuwoVfxNgloVBeF3AQADAgADdwADPQQ",
+    "tg_msg": 1248
   }
 ]
