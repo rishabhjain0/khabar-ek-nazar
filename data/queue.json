@@ -11054,5 +11054,44 @@
     "auto_deadline": "2026-12-19T13:51:05.778337+05:30",
     "tg_file": "AgACAgUAAxkDAAIE-GsmOdRkaIo7ondcyR2CcK3516EdAAJEFGsbIyswVeV_v4nVglCwAQADAgADdwADPQQ",
     "tg_msg": 1272
+  },
+  {
+    "id": "56cb66578028",
+    "status": "pending",
+    "created": "2026-12-19T13:46:17.368949+05:30",
+    "image": "output/2026-12-19_1346/56cb66578028.jpg",
+    "caption": "🏛️ मायावती ने उतारे 86 उम्मीदवार, सपा इस मामले में पीछे\n📍 उत्तर प्रदेश, भारत\n\nउत्तर प्रदेश विधानसभा चुनाव के लिए मायावती ने 86 सीटों पर उम्मीदवारों के नाम घोषित किए।\nBSP chief Mayawati has announced candidates for 86 seats in Uttar Pradesh assembly elections.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mayawati #BSP #UttarPradeshElections #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQRTY5THJxMUJDdVpTdi1ldGU4ajFpX1ZJeUtERzRJZXhqSDI5TEd6d1pHN1lDTnZ2Q29seG8xTWlSWV9OcU5CNVQ3SGNCRkdEbTg4YmJyZDY2MXR6Z1lmZDVQbWRXamk2ajV2alczTUpGV0pncTZwR2xkdjVWRXBIal9hdXBOQjNTWmdaRkg3Zkd4ZGtieHBuWFZ6LWFEZWxnYWpXXzJvNFk5M1o0UGZtdWhYSFYwYzhNdkJ6bVhLTEhsY0FyMUVJMjlKcDNaZmxuWGxCclN6V2FMZ2syZEwxQVc2VdIB6AFBVV95cUxNWk51cTFHS1NZQ2Q1cDRsMkoxR3FJTlpwWUVwWTBCZUxKNDV6M2JVbEp5MGpTbHppLW9GbDdyZS1VczcyS0NaazhKdllINUJtUlNLZm1RbXJzdVVuaGNpSUIzcDAxdHhYNVFsTDFpcXlCaFlSVUVUbW5hajZNMVJZMFhGZmlVMlVyazNvbmo0TGlINXJtLVhYUzNEX0FONS0xR214Q2VEM0JNWDJrSWlYaE96MnZhRlVnUFozSkVBRVVtcV94Ym5vLURZVFJZUUZLdTFCZnVmeGRmb0xOUFl3dExDbEhFTk9V?oc=5",
+    "category": "politics",
+    "headline": "मायावती ने उतारे 86 उम्मीदवार, सपा इस मामले में पीछे",
+    "score": 13,
+    "rank": 6,
+    "rank_why": "उत्तर प्रदेश चुनाव से जुड़ी राजनीतिक दल की तैयारी।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-36510/",
+        "credit": "Joker911",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या आगामी विधानसभा चुनावों में बसपा की ये नई रणनीति असर दिखाएगी? अपनी राय कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-19_1346/56cb66578028.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "number",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.050958,
+    "tg_file": "BAACAgUAAxkDAAIE-2smPcoAAX5WWZMKhGqROWFQNgzjZQACpSEAAiMrMFWMYKH_dMx5mT0E",
+    "tg_msg": 1275
   }
 ]
