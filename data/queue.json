@@ -11029,7 +11029,9 @@
     ],
     "story_at": "2026-12-19T13:31:25.247650+05:30",
     "story_fb": "1517025183677280",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "Dv0VkPgKj34",
+    "yt_at": "2026-12-19T15:01:42.727257+05:30"
   },
   {
     "id": "cc4aa4b671c1",
@@ -11151,11 +11153,14 @@
     "own_comments": [
       "1146774771500858_2051210962211181",
       "18157116436531758"
-    ]
+    ],
+    "story_at": "2026-12-19T15:01:46.223052+05:30",
+    "story_fb": "3463597867159596",
+    "story_ig": "17897534940447205"
   },
   {
     "id": "e31bbbec7787",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-19T14:31:02.246581+05:30",
     "image": "output/2026-12-19_1431/e31bbbec7787.jpg",
     "caption": "💰 11 जनवरी 2027 को आ रही महिंद्रा की नई 7-सीटर एसयूवी 'बीकन'\n📍 उदयपुर, राजस्थान\n\nमहिंद्रा बीकन 7-सीटर इलेक्ट्रिक एसयूवी का 11 जनवरी 2027 को उदयपुर में अनावरण होगा।\nMahindra Beacon 7-seater electric SUV global unveiling in Udaipur on January 11, 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MahindraBeacon #ElectricSUV #Udaipur #TrendingIndia",
@@ -11192,7 +11197,14 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIE_WsmSF32EhdIVCkzRJ1Lul1zsRbEAAKwIQACIyswVdd4T1UvaLRcPQQ",
-    "tg_msg": 1277
+    "tg_msg": 1277,
+    "fb_post_id": "2075651256432283",
+    "posted": "2026-12-19T15:00:56.867236+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "2075651256432283_1896890994786156"
+    ]
   },
   {
     "id": "4e4a0cde481c",
@@ -11277,5 +11289,44 @@
     "cost_usd": 0.047838,
     "tg_file": "BAACAgUAAxkDAAIFAAFrJks8x06q3SOCD3S9MZAjsUVcwQACuiEAAiMrMFUNTxevvwXSOD0E",
     "tg_msg": 1280
+  },
+  {
+    "id": "ae2f293c4c32",
+    "status": "pending",
+    "created": "2026-12-19T15:31:14.753471+05:30",
+    "image": "output/2026-12-19_1531/ae2f293c4c32.jpg",
+    "caption": "🏏 कोहली को PSL में खेलने का 462 करोड़ का ऑफ़र!\n📍 हैदराबाद, पाकिस्तान / अमेरिका\n\nफवाद सरवर ने विराट कोहली को हैदराबाद किंग्समेन की तरफ से पीएसएल में खेलने के लिए 462 करोड़ रुपये का प्रस्ताव दिया है।\nFawad Sarwar offered 462 crore rupees to Virat Kohli to play in PSL for Hyderabad Kingsmen.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #PSL #CricketNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QeFR0ZGpGSnpoWUNkM05SN2xvZExoME5MX2J5WHdXNVlUdERkRUtqOWt1bjlfYzJ5RkthOWVJZXVVWTJKZnYtUTlTa29jNWRLU2gwVER3UzFsUlhj0gFiQVVfeXFMTzg1aGFFMjhZMFd0V0pzRWdjM1VpRkE3LVV0S2Jrc01oMGJRRkRtaDY4bUMyaHlCQXdWQjBZQXRUYWRmMTlQU1ZyZG9FNlE4Ykd1OURjQ0xoRlRxRGpwbjVUbGc?oc=5",
+    "category": "sports",
+    "headline": "कोहली को PSL में खेलने का 462 करोड़ का ऑफ़र!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "विराट कोहली से जुड़ा बड़ा और चौंकाने वाला वित्तीय प्रस्ताव।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-205193/",
+        "credit": "fokus_media",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 फवाद सरवर ने स्वीकार किया कि यह एक काल्पनिक परिस्थिति जैसा है। क्या विराट कोहली को कभी पाकिस्तान सुपर लीग में खेलना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-19_1531/ae2f293c4c32.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "question",
+    "cost_usd": 0.05298,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFBGsmVnGb4lTbmiynb83uXNm_9e9nAALSIQACIyswVaUlfLapJYnJPQQ",
+    "tg_msg": 1284
   }
 ]
