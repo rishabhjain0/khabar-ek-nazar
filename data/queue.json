@@ -12172,5 +12172,48 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFQ2sntcn6--3qEv3M0w35uo5FVkqsAAKeJQACIytAVf0Fe8OMfMfVPQQ",
     "tg_msg": 1347
+  },
+  {
+    "id": "15fd0d4adbbc",
+    "status": "pending",
+    "created": "2026-12-20T17:00:46.495737+05:30",
+    "image": "output/2026-12-20_1700/15fd0d4adbbc.jpg",
+    "caption": "🏏 मैदान पर गंभीर और सैकिया की तीखी चर्चा\n📍 अहमदाबाद, गुजरात\n\nभारत-श्रीलंका सीरीज के बाद गौतम गंभीर और देवजीत सैकिया की मैदान पर बातचीत का वीडियो वायरल।\nGautam Gambhir and Devajit Saikia discussion video goes viral after India Sri Lanka series.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GautamGambhir #TeamIndia #BCCI #TrendingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNbnJTSnhuS0J5cGpxem03dzJJdTV2TTZKOGJ6N3ZsUHBPSHhheTlHTkJwb1VVRmpjN2xhRXpYTF9WVGpJcGRwalpaXzJTSkoyYjRMSms5cVA0aFNEYTJYbXVVTVpoVlNha2RoalV3MUxVZm9QMlVZUDN2VlgxNmVBdjEyS29HYzVVOE5kWWxDRmxuV3h4eHFHaDRkMVRIb0R6bDh3ZzU0SllyWXZPamgyTTVReF9qR1NUNnRROWJaT0xtRmhMalVvZmtNaVh0VFVjNGxNdHljYWh1c3B0ampWWEJ3MDNLVXlYZHVUTkdiZC1aa2FWNUc0dHdkUWNFSEI4aDFGdjR2WkxobDRpQkgwaUl6NXDSAZoCQVVfeXFMTUdDMXhvMlExdWhEeFRDaHpFQkpQNW5MNzZEc3RIQUNFQTBNNS16eHlRWUFZUDBLcGdOYUpMY3FMRTFmb1V4TDZaMHZ6dGJpakJQM1VENDR1cnBxcmlZWHBiUld6Rk9sWEp4dGpDRjcxbWVRbWxoaXhrTUM1LU5UU2N5SkJLVEs0c3dsX0pUSkNqVzN5QXFSZU5BemFGUUJxWUhHaDFCZlQ5Y2hxLTdabTlzT0RQbVR5Z0xkUDVKSXVTOUFhOUZETkFTbXlXVnphOW5HNXE1NV9KdF9hWkY1cXdaRjRSZmpzQloyVzdEdjFiVndLSEo5MDlsSzRDNzdoQ043WkQ5V1lNN1FNbW9DV0R1T1ZMNW51ZGVB?oc=5",
+    "category": "sports",
+    "headline": "मैदान पर गंभीर और सैकिया की तीखी चर्चा",
+    "score": 19,
+    "rank": 5,
+    "rank_why": "कोच और सचिव की चर्चा का वायरल वीडियो चर्चा में है।",
+    "gemini_calls": 4,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/sports/cricket/story/gautam-gambhir-long-conversation-with-bcci-secretary-devajit-saikia-video-viral-after-ind-vs-sl-3rd-odi-ahmedabad-tspoa-dskc-2726499-2026-12-20",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 भारत और श्रीलंका के बीच वनडे सीरीज दो-एक से भारत के नाम रही। क्या कोच और अधिकारी की इस बातचीत से टीम में कोई बड़ा बदलाव आ सकता है?",
+    "format": "reel",
+    "video": "output/2026-12-20_1700/15fd0d4adbbc.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "hook_hide": "on",
+    "hide_word": "गंभीर",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "भारत-श्रीलंका सीरीज खत्म होने के बाद मैदान पर क्या हुआ? गौतम गंभीर और देवजीत सैकिया के बीच तीखी चर्चा का वीडियो वायरल हो रहा है।",
+    "auto": true,
+    "cost_usd": 0.019479999999999997,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-20T17:20:46.495737+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFRWsnvJvf3fXHfGNj9FHxyj6EOMNEAAKuJQACIytAVaGws8oPwh_VPQQ",
+    "tg_msg": 1349
   }
 ]
