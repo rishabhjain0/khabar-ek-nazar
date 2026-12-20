@@ -12063,5 +12063,48 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFPWsnmeKHt_AQoZ73gqm70fja7GTkAAL0JAACIytAVbZS4N9hp4ogPQQ",
     "tg_msg": 1341
+  },
+  {
+    "id": "555500b058c1",
+    "status": "pending",
+    "created": "2026-12-20T15:00:48.164242+05:30",
+    "image": "output/2026-12-20_1500/555500b058c1.jpg",
+    "caption": "🏏 जिम्बाब्वे दौरे पर ईशान किशन संभालेंगे टीम इंडिया की कप्तानी?\n📍 भारत\n\nजनवरी 2027 की जिम्बाब्वे वनडे सीरीज में ईशान किशन को कप्तानी मिलने की चर्चा है।\nIshan Kishan may captain India in the January 2027 ODI series against Zimbabwe.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IshanKishan #TeamIndia #ZimbabweSeries #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOMnZhbERMOGM4LXRCbnhfcndKbFdGNF9yWkgxbFVYUTIwYnY4TkZoejh3TWw2Q3EybUN2SS1BTVhGNWZLRWpmNlVCcHAybS1GQVBVcEFUeVpMRGNUMGxpdjZVSFNBYWktRzlGSmlzOVY2WDRQaXRpTFE0ckZPRm9oektjSmdSVGk1V043RzZpbUtHLTFPVExGb3hGRFVELTNZWGF5NnJ2bFdMY2lIdEppcGZ1WVU0Y0ZjZzgzYUpQU2hmVXJsQmNTNHJEaE9YS0NENUx6QzdRT3NMc2FGNTJPN0QyZkY3MkVfMFZfMTByONIB9AFBVV95cUxPbXVnaHpmNGVBaXhLTGYxY08xb1ZnSEFVWWdmYXZFVklxSThzbHk0WEdlN3dCWXpSZUs2bW5WZkxjMG11UXhlX1RQWmtQd05XejAweHota0lfMXdLV1BSTlFGZHJUdkdGZ2ctZzdmUF9fVEJsajdtVXlGNU9zOGVrTDZud1hpNlBYeE85WUUzMk15eWphai1LeENrN0twREZEZ180TTdIaG44eUsyTFg5ZzluaW1YQlY4UE5pME95ZjV1VTlNU09MZlRaX2N0M2FWS29RX1Fza00wdkcwM29RMEpEV0x2cDlUN1NFZVJxVmFZdUVv?oc=5",
+    "category": "sports",
+    "headline": "जिम्बाब्वे दौरे पर ईशान किशन संभालेंगे टीम इंडिया की कप्तानी?",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "युवा भारतीय खिलाड़ियों की कप्तानी से जुड़ी क्रिकेट चर्चा।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3149/",
+        "credit": "Life-Of-Vids",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 जनवरी 2027 में होने वाली इस तीन मैचों की वनडे सीरीज की शुरुआत 3 जनवरी से संभावित है। क्या युवा खिलाड़ियों को यह मौका मिलना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-20_1500/555500b058c1.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "इस युवा खिलाड़ी को मिलेगी कप्तानी? | जिम्बाब्वे दौरे पर | ईशान किशन और तिलक वर्मा | सबसे आगे चल रहे हैं।",
+    "auto": true,
+    "cost_usd": 0.020754,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-20T15:20:48.164242+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFP2snoMPfUVlZHEYw9t1VOKfjEhR3AAL8JAACIytAVbihiTOpMFmSPQQ",
+    "tg_msg": 1343
   }
 ]
