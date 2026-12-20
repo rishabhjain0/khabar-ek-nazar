@@ -2722,5 +2722,22 @@
     "story_at": "2026-12-20T18:33:12.365369+05:30",
     "story_fb": "1512264791051138",
     "story_ig": "18001792281059734"
+  },
+  "395afe5296d6": {
+    "status": "posted",
+    "fb_post_id": "5345611112333160",
+    "posted": "2026-12-20T19:30:48.404909+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "5345611112333160_2272262299997043"
+    ],
+    "auto_wait": false,
+    "yt_id": "NY0ZYzZZzIY",
+    "yt_at": "2026-12-20T19:33:10.545464+05:30",
+    "story_at": "2026-12-20T19:33:12.705150+05:30",
+    "story_fb": "1721061062727175",
+    "story_ig": ""
   }
 }
