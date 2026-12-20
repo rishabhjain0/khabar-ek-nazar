@@ -976,19 +976,22 @@ def _autofill(now, dry_run=False):
         if early:   # you are asleep: post now, tell you quietly
             _publish(entry, now, False)
             ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
+            reel = entry.get("format") == "reel"
+            try:   # the Telegram copy is ALSO the file the later YouTube job downloads (output/ is not in git)
+                msg = telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
+                                          (f"🌅 सुबह की अपने-आप पोस्ट ({now.strftime('%H:%M')}, 🔥 {entry.get('rank', '?')}/10) — "
+                                           + ("✅ पोस्ट हो गई" if ok else "⚠️ पोस्ट नहीं हो पाई") + f"\n\n{entry['headline']}"
+                                           + "".join(f"\n{t}: {u}" for t, u in _yt_links(entry))), video=reel, silent=True)
+                media = (msg or {}).get("video") if reel else ((msg or {}).get("photo") or [{}])[-1]
+                if media and media.get("file_id"):
+                    entry["tg_file"] = media["file_id"]
+            except Exception as e:
+                print(f"  auto note failed: {e}")
             q.append(entry)
             store.save_queue(q)
             news.mark_seen([item["id"]])
             news.remember_titles([item["title"]])
             usage.save()
-            try:
-                reel = entry.get("format") == "reel"
-                telegram.send_media(OUTPUT.parent / entry["video" if reel else "image"],
-                                    (f"🌅 सुबह की अपने-आप पोस्ट ({now.strftime('%H:%M')}, 🔥 {entry.get('rank', '?')}/10) — "
-                                     + ("✅ पोस्ट हो गई" if ok else "⚠️ पोस्ट नहीं हो पाई") + f"\n\n{entry['headline']}"
-                                     + "".join(f"\n{t}: {u}" for t, u in _yt_links(entry))), video=reel, silent=True)
-            except Exception as e:
-                print(f"  auto note failed: {e}")
             return
         # owner 2026-12-15: ask first. The preview has ✅/❌; no answer by the deadline = it posts by itself
         # (_auto_due() in the next job, at most ~30 min later — jobs run every half hour).
