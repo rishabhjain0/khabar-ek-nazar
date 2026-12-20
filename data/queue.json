@@ -11741,5 +11741,46 @@
     "story_at": "2026-12-20T07:34:37.602422+05:30",
     "story_fb": "2195690561035613",
     "story_ig": ""
+  },
+  {
+    "id": "b85b6d3504bf",
+    "status": "pending",
+    "created": "2026-12-20T08:30:49.822003+05:30",
+    "image": "output/2026-12-20_0830/b85b6d3504bf.jpg",
+    "caption": "🎬 शाहरुख खान की फिल्म 'किंग' का बुर्ज खलीफा पर ग्रैंड प्रमोशन!\n📍 दुबई, संयुक्त अरब अमीरात\n\nशाहरुख खान की आगामी फिल्म 'किंग' का दुबई के बुर्ज खलीफा पर ग्रैंड प्रमोशन हुआ। Shahrukh Khan King movie trailer promoted on Burj Khalifa in Dubai.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #BurjKhalifa #BollywoodNews",
+    "source_link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTDF2amV0cTJUQUFmVzM2MGJadWpOa1hIeElaenFSTnRqT2xOWUU5bEJoVWlTa2R1c0gzSlkwNHJlQS1fRkJiSkJuTkNXaWdBUEQ5M3p0MC1zNEltWk4xeEt5RWlMQkotNDBuYzBIcDE4VWhkZEdjMm94cUtWdGtSR1BrMVlWQXFMZVZCOEx4aEJVY2VVRUpFaWtHRnJYNGJrZS1ETjlfZE9Gcm5ubUhuMENpS00tVjh2UnpoSHljQ291OWpIOUlRbFBMQTdPeHdMeFkwR1p4SlgxWHEwQjNNcVFwa3JCWTQyaVBTYjFONW51STl1MGtKNXVWcFhaMlh3b0NlbFloTzh3RlJuejF2SGpzLUXSAZoCQVVfeXFMTjZENDZnUnJMMk9rSm85TzViWjdxR3VFMGdWdWZndXdmMXluWmdabFhjVFd2bTJiNUhyaGs1RmwydjJFNjVYanhsc1NTN1FTXzlMbDE0WDhIUng3ZGIxQjZfVVNaQnQ3blpaVjVqMEZSU3p1VGVmT2ZJOEkxV1NXaHdibFFtaDRRRDRfUXowNkROVE8wcGxtOWRrdldlaDgzclFfVEJCb3ZndGN4bDNTSWhDVVdPbzZVYks5Y0xsdlkzenpGOVkzTXBBTUZEeXlmVHJMU1BOR2loWElPQVhyQk5uSVhaN2pPN3RJMEYxOXc3TGlkQXZKSzllekZxbmNsQzFBb1B1bEFCNVdFSm1UckdSbmVFNVRLb3lR?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख खान की फिल्म 'किंग' का बुर्ज खलीफा पर ग्रैंड प्रमोशन!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "शाहरुख खान और बुर्ज खलीफा का बड़ा आकर्षण।",
+    "gemini_calls": 4,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-movie-king-trailer-lights-up-worlds-tallest-building-burj-khalifa-srk-signature-pose-tmovg-dskc-2726260-2026-12-20",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 शाहरुख खान की यह फिल्म रेड चिलीज एंटरटेनमेंट के बैनर तले आ रही है, जिसका निर्देशन सिद्धार्थ आनंद ने किया है। क्या आप इस एक्शन-थ्रिलर फिल्म का इंतज़ार कर रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-20_0830/b85b6d3504bf.mp4",
+    "reel_style": "cards",
+    "opening": "A",
+    "end_cta": "follow",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बुर्ज खलीफा पर चमका 'किंग'! | दुबई में शाहरुख खान ने | फिल्म का ग्रैंड प्रमोशन किया। | यह फिल्म चौबीस दिसंबर को | सिनेमाघरों में रिलीज होगी।",
+    "cost_usd": 0.013712,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFKGsnRSxkwqfFbmoqXzg0HQTbOYTrAALuJQACIys4VWrNUlE5XV7YPQQ",
+    "tg_msg": 1320
   }
 ]
