@@ -11691,5 +11691,55 @@
     "story_at": "2026-12-20T06:32:36.061861+05:30",
     "story_fb": "1418836636784935",
     "story_ig": "18138983353668065"
+  },
+  {
+    "id": "3b0ca3129a2d",
+    "status": "posted",
+    "created": "2026-12-20T07:30:50.271198+05:30",
+    "image": "output/2026-12-20_0730/3b0ca3129a2d.jpg",
+    "caption": "💰 बैंक ऑफ महाराष्ट्र के खाते से 92 करोड़ उड़ाए!\n📍 पुणे, महाराष्ट्र\n\nबैंक ऑफ महाराष्ट्र में 92 करोड़ रुपये की साइबर ठगी, पुणे पुलिस जांच में जुटी।\nCyber fraud of 92 crore rupees in Bank of Maharashtra, Pune police investigating.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BankOfMaharashtra #CyberCrime #PunePolice #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOWUp2T2ZlMmNKaF9vQXBGNlk1RDMtdllQRkxDNEtLS3l4RnhNY2ZON3QtTm5ld3Y5WU5pUmp6b1JkZ01Lc0p3dnNfNjI5emUxR2pVSTdXRUJFLUM0SDFRZEN0SWFtNDdpNXNzbjFjMDJlbXVZMGdBSk9QY3dXSmJKMTdxMDdfVUFIVGxkTURJekthS2U0ZlVDZ01BX3dReXNpLUtRa1ZlNmQ5ZHRYNDRNdUhfUlctYnZQckJXeHdTdlRjWERKTWM3d0pmRTFQcjB2bWMzYnI0T0NWaF9VUnFhSkQ3QkLSAeoBQVVfeXFMT3k1ckh5UE1oQm5DQVFITzljUlFucUM5UzFwMzFSZWxfVEFuaEJUN2IzZWNtNDgtdTd5bzBBTjUyOGRBaGdEVWFTdWdLck9KSGNISkhXeWhrVTFKNVB4NUtkZTdjWmpmclRYdWpiMW51c3pOTzZSWm9ubTF0U2d6RW1sQXpkYjJZcVhhRjVUUUN5ZkxQblkzQ29jYkVsODRrM0JfcHhuQVVZRUIzYVVMNnF6UWc1c05HU2NUSmtjcHVxZlBnZGtpTWYzcndHYlJRX2ViNm1kRVMtVkk2Y00tMWJqbDNfS3Q2WkpR?oc=5",
+    "category": "business",
+    "headline": "बैंक ऑफ महाराष्ट्र के खाते से 92 करोड़ उड़ाए!",
+    "score": 18,
+    "rank": 8,
+    "rank_why": "बड़ी कॉर्पोरेट और सरकारी खातों में सेंधमारी का मामला।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + digital_payment",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-153458/",
+        "credit": "34168960",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या डिजिटल बैंकिंग की सुरक्षा पर बड़ा सवाल खड़ा होता है? इस बारे में आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-20_0730/3b0ca3129a2d.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बैंक ऑफ महाराष्ट्र के खाते से ब्यानवे करोड़ की ठगी! | बीसीसीआई और सरकारी खातों को बनाया निशाना। | पुणे पुलिस जांच में जुटी।",
+    "auto": true,
+    "cost_usd": 0.018883,
+    "fb_post_id": "1460755139373539",
+    "posted": "2026-12-20T07:30:50.271198+05:30",
+    "ig_id": "18083766428738149",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1460755139373539_1489415425905225",
+      "18655546669016087"
+    ],
+    "story_at": "2026-12-20T07:34:37.602422+05:30",
+    "story_fb": "2195690561035613",
+    "story_ig": ""
   }
 ]
