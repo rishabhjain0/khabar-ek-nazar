@@ -1,6 +1,5 @@
 [
   "plain",
-  "plain",
   "question",
   "number",
   "question",
@@ -28,5 +27,6 @@
   "question",
   "question",
   "question",
-  "plain"
+  "plain",
+  "question"
 ]

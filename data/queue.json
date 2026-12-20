@@ -12128,7 +12128,10 @@
     "own_comments": [
       "1742150637614856_2126886025350531",
       "18122194034043453"
-    ]
+    ],
+    "story_at": "2026-12-20T17:01:41.222530+05:30",
+    "story_fb": "2096715607654400",
+    "story_ig": ""
   },
   {
     "id": "3b00e67c1c9d",
@@ -12175,7 +12178,7 @@
   },
   {
     "id": "15fd0d4adbbc",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-20T17:00:46.495737+05:30",
     "image": "output/2026-12-20_1700/15fd0d4adbbc.jpg",
     "caption": "🏏 मैदान पर गंभीर और सैकिया की तीखी चर्चा\n📍 अहमदाबाद, गुजरात\n\nभारत-श्रीलंका सीरीज के बाद गौतम गंभीर और देवजीत सैकिया की मैदान पर बातचीत का वीडियो वायरल।\nGautam Gambhir and Devajit Saikia discussion video goes viral after India Sri Lanka series.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GautamGambhir #TeamIndia #BCCI #TrendingNews",
@@ -12211,9 +12214,54 @@
     "voice_text": "भारत-श्रीलंका सीरीज खत्म होने के बाद मैदान पर क्या हुआ? गौतम गंभीर और देवजीत सैकिया के बीच तीखी चर्चा का वीडियो वायरल हो रहा है।",
     "auto": true,
     "cost_usd": 0.019479999999999997,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-20T17:20:46.495737+05:30",
     "tg_file": "BAACAgUAAxkDAAIFRWsnvJvf3fXHfGNj9FHxyj6EOMNEAAKuJQACIytAVaGws8oPwh_VPQQ",
-    "tg_msg": 1349
+    "tg_msg": 1349,
+    "fb_post_id": "2683370045429342",
+    "posted": "2026-12-20T17:31:10.679352+05:30",
+    "ig_id": "18084622991398524",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2683370045429342_1159356460340121",
+      "18020131616966988"
+    ]
+  },
+  {
+    "id": "234a6accf436",
+    "status": "pending",
+    "created": "2026-12-20T17:32:05.019782+05:30",
+    "image": "output/2026-12-20_1732/234a6accf436.jpg",
+    "caption": "🏏 भारत ने श्रीलंका को 65 रनों से हराकर जीता एशिया कप!\n📍 दुबई, संयुक्त अरब अमीरात\n\nभारतीय महिला अंडर-19 क्रिकेट टीम ने एशिया कप के फाइनल में श्रीलंका को 65 रनों से हराया।\nIndia U19 women cricket team defeated Sri Lanka by 65 runs to win Asia Cup final.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndiaW19 #AsiaCup #WomensCricket #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOU1UwdXNlWDRXOGhCQkRFRW9leEwzNTFPeUp4dFBMeHVHRHc4VjFhMl93QmlZdEVUal8wRThLRkFEdWh5VHdvMGhOS0Y4NnZOeS1CU1YxeGFPeDM0c25xbmlXMlVOZG9pc0tRLVBaTWh4cDA4UTIyeVZ3Ym1icTRvMUZjNk1RQldxd3J5bFNhVk1KU0E0Z25SMVhaNkNtT05vWlNRczhKMFBZdDdKcFQyaUpkU1l6bmVmUDdVQVB1OUlnNkUyMXZvdTlSZFVuZU1YMnNKMDJ0VVRyeDI4Q3h2QXF2aGx0UHk0UTdFS2ExUHpVdm1pOEZkZUVRVU1qTDZHdkFGYVZjUTdFY0JJUEhkRA?oc=5",
+    "category": "sports",
+    "headline": "भारत ने श्रीलंका को 65 रनों से हराकर जीता एशिया कप!",
+    "score": 21,
+    "rank": 9,
+    "rank_why": "भारतीय टीम की खिताबी जीत, देश भर में बड़ी चर्चा।",
+    "gemini_calls": 4,
+    "photo": "trophy_win",
+    "media": [],
+    "warnings": [
+      "voice में 28 शब्द हैं; ज़्यादा से ज़्यादा 24 शब्द (करीब 9 सेकंड) — छोटा करो, सबसे ज़रूरी बात रखो"
+    ],
+    "first_comment": "📌 भारत ने पहले बल्लेबाजी करते हुए 20 ओवरों में 4 विकेट पर 172 रन बनाए थे, जिसके जवाब में श्रीलंकाई टीम 9 विकेट पर 107 रन ही बना सकी। क्या आपने यह फाइनल मैच देखा?",
+    "format": "reel",
+    "video": "output/2026-12-20_1732/234a6accf436.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अंडर-19 महिला क्रिकेट फाइनल में क्या हुआ? भारत ने श्रीलंका को पैंसठ रनों से हराकर एशिया कप चैंपियन का खिताब अपने नाम किया!",
+    "cost_usd": 0.013086,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFR2snw-z9MjV4L2qpTV5_AAGrPS9ZHgACzyUAAiMrQFUvSqrwbcR12T0E",
+    "tg_msg": 1351
   }
 ]
