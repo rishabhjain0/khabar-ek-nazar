@@ -12028,7 +12028,10 @@
     "own_comments": [
       "1704936617851749_1991106225186051",
       "18153122647565556"
-    ]
+    ],
+    "story_at": "2026-12-20T16:01:01.058106+05:30",
+    "story_fb": "1755682765950571",
+    "story_ig": "18088092785383688"
   },
   {
     "id": "c355413f9c54",
@@ -12126,5 +12129,48 @@
       "1742150637614856_2126886025350531",
       "18122194034043453"
     ]
+  },
+  {
+    "id": "3b00e67c1c9d",
+    "status": "pending",
+    "created": "2026-12-20T16:30:46.074756+05:30",
+    "image": "output/2026-12-20_1630/3b00e67c1c9d.jpg",
+    "caption": "🎬 गोविंदा रियलिटी शो 'अलायंस 2' में करेंगे डेब्यू!\n📍 मुंबई, महाराष्ट्र\n\nअभिनेता गोविंदा रियलिटी शो अलायंस 2 से डेब्यू करेंगे। Govinda to debut in reality show Alliance 2.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Govinda #Alliance2 #KomalRani #RealityShow",
+    "source_link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxOWXdzVGJTRldKUktIREp2c3ZHY2Z6dnJlR0xNWTRnY0pGb0xoaTIwcmNOdVItbG5jNy1BNE10VXNvaHIzZFdOc3pmYWtseXpMTTkxcEZDMUtZUmVULWxwUUVOdVhYWHUxTjlKLTktaEZjUzVJTDNTUnpfaTlQSW1kTVNiMlZ5U3Z1UEY3cVhoSDJPSndWcERpOHhFZXpiaDh4V3RJMnhTamt2RlNyWUJaWEZmX3RlNEVuODg3WDgyYkV1YkRRMW9DNWdfMlM0V3ZNMUhNMnRiMDFfRlprdUQtZ0xxa1dhbE95bzctbHRBU0tRZnc3TmpDa3dTZU1SMzdTamNuMENqZC1iYlpFbHJYazRlaVJrSlJxVXFPX2RLSEUxeHNuX3g0X2xn0gGvAkFVX3lxTE1PNnF3VDM2UlR0M2ZHemRfTG44c21sd1VNejVxdmExcElkYUZMNXJMZGtFQ2otZk1lXzdQMkhSV0hUOFoyM1BHMHVjTHFBOVBwa01laTF0SkZYYTR5MzdROV9TRm44XzljU045N2tXRmNrTUx2SlpfTk54V2huMDFqajJFVFNPc3RJelBzRlBZQmVPSEhQWkZnZnpzWXVwZzdPV1FuWk5TZXRoUjIweW5mZ2dhamx4MlNTbld3RG1hSmFMV0ZweVNyaEVDUkw5VEpkcW54ZnlXclI1UzFtWmpGOGI5TVZESXZrbWFyVDM1VHUtajlmMHMxOExtYVVXQkl0aW5XX3JNbXMwYVJGbGZRWmdUT2JIZG1mb3NhVXJ6SklYdFRoeGxFNDJ1WFJfdw?oc=5",
+    "category": "entertainment",
+    "headline": "गोविंदा रियलिटी शो 'अलायंस 2' में करेंगे डेब्यू!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "गोविंदा के रियलिटी शो डेब्यू की बड़ी खबर",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-164381/",
+        "credit": "Burhanbutt",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या आप गोविंदा को इस नए रियलिटी शो में देखने के लिए उत्सुक हैं?",
+    "format": "reel",
+    "video": "output/2026-12-20_1630/3b00e67c1c9d.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अमेजन प्राइम के रियलिटी शो से डेब्यू करेंगे गोविंदा! | साथ नजर आएंगी कोमल रानी।",
+    "cost_usd": 0.011597,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFQ2sntcn6--3qEv3M0w35uo5FVkqsAAKeJQACIytAVf0Fe8OMfMfVPQQ",
+    "tg_msg": 1347
   }
 ]
