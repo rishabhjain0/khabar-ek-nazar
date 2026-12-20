@@ -12226,7 +12226,10 @@
     "own_comments": [
       "2683370045429342_1159356460340121",
       "18020131616966988"
-    ]
+    ],
+    "story_at": "2026-12-20T18:33:12.365369+05:30",
+    "story_fb": "1512264791051138",
+    "story_ig": "18001792281059734"
   },
   {
     "id": "234a6accf436",
@@ -12263,5 +12266,50 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFR2snw-z9MjV4L2qpTV5_AAGrPS9ZHgACzyUAAiMrQFUvSqrwbcR12T0E",
     "tg_msg": 1351
+  },
+  {
+    "id": "395afe5296d6",
+    "status": "pending",
+    "created": "2026-12-20T18:30:50.773700+05:30",
+    "image": "output/2026-12-20_1830/395afe5296d6.jpg",
+    "caption": "🗞️ पंजाब चुनाव: कांग्रेस की 5 बड़ी गारंटियों का ऐलान\n📍 चंडीगढ़, पंजाब\n\nपंजाब विधानसभा चुनाव से पहले कांग्रेस ने चंडीगढ़ में महिलाओं और युवाओं के लिए पांच चुनावी गारंटियों का ऐलान किया। Congress announced election guarantees in Chandigarh for women and youth before Punjab assembly elections.\n\nस्रोत: Amar Ujala\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PunjabElections #Congress #MallikarjunKharge #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYmo0azhkbFlkb0xFVWpVbkJ6Q0ZBaWhrOGJneWxtMFVNRThCOWNUb3hKdzE4MVpLODBTY0VuRVg5ZzJNVnVXaU9mbEFoMWVpNzdjdXF6dGxzdFhQNVY3ZnUtYkxRTHFIWjR1U3dtM2dEcWgyRjhtOEIwSERNWDUyQk1CS3pTZnF3d3FuX2pBOHpMV1Jqa3M3dDBpWVN0T05JeEpfaVdSYXgzM2w5QU5sX3J3RHhHazBqbVFKdndxN2stY1pCbEdqUjFn0gHPAUFVX3lxTE5OMUlveEJTUlpMU3E1b0FxN0JlT21ZV1EyTVNyVkZYWmtfMmROajREd1I5UTlGd2M0Z1AxdTZmRHJZLU8zMXUzR3NZRl94YTRQQmJWM05NV25lbVg5NTZRN2x2UDVtSzBrZnJNaEM2MGw2Q296MTlOazNZSVpiNlRScTFQeDhMUmlETjNqVTg1d0hrWTFYbk9odFZJcE9BN3FpOXBwaVRfVFdtZjU1MVhNSVBYSjNUOXRXMWk4bW04QkkyUW5GcW9MRjdhZEJvYw?oc=5",
+    "category": "india",
+    "headline": "पंजाब चुनाव: कांग्रेस की 5 बड़ी गारंटियों का ऐलान",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "पंजाब चुनाव से जुड़े बड़े चुनावी वादों का ऐलान।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-273922/",
+        "credit": "DespiertaYa",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं"
+    ],
+    "first_comment": "📌 एससी वर्ग की महिलाओं को हर महीने 3100 रुपये देने का भी वादा किया गया है। क्या ये चुनावी वादे पंजाब में असर दिखाएंगे?",
+    "format": "reel",
+    "video": "output/2026-12-20_1830/395afe5296d6.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पंजाब चुनाव के लिए कांग्रेस की बड़ी गारंटियां! महिलाओं को 2100 रुपये और युवाओं को 25 लाख का ऋण!",
+    "auto": true,
+    "cost_usd": 0.021136000000000002,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-20T18:50:50.773700+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFSWsn0g-ene93t2JmOW5jzfpFdR4cAAL7JQACIytAVa73afKgKaoSPQQ",
+    "tg_msg": 1353
   }
 ]
