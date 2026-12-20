@@ -12550,7 +12550,7 @@
   },
   {
     "id": "fca2ecc19069",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-20T21:32:08.704270+05:30",
     "image": "output/2026-12-20_2132/fca2ecc19069.jpg",
     "caption": "🏏 अंडर-19 एशिया कप जीतकर भी नकवी से ट्रॉफी लेने से किया इनकार!\n📍 दुबई, संयुक्त अरब अमीरात\n\nभारतीय महिला अंडर-19 टीम ने श्रीलंका को हराकर एशिया कप जीता और नकवी से ट्रॉफी लेने से इनकार किया।\nIndia U19 women cricket team won Asia cup defeating Sri Lanka and refused trophy from Mohsin Naqvi.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Under19AsiaCup #IndianCricketTeam #Dubai #BreakingNews",
@@ -12582,7 +12582,14 @@
       "🚨 BREAKING — अपने-आप कल 06:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIFV2sn_DEpz2jMOwhoUewHvmurMmwsAAIfIgACscRAVS7QA-UFYLoRPQQ",
-    "tg_msg": 1367
+    "tg_msg": 1367,
+    "ig_id": "18163290706524118",
+    "ig_only": true,
+    "posted": "2026-12-20T22:30:48.564118+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18456033229130114"
+    ]
   },
   {
     "id": "d6ad18f5ca08",
@@ -12618,5 +12625,49 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFWGsn_GEhTi9PYaBlj9k5Xtbktw22AAIgIgACscRAVbZZV3b7xpxnPQQ",
     "tg_msg": 1368
+  },
+  {
+    "id": "15a97cfb0da1",
+    "status": "pending",
+    "created": "2026-12-20T22:31:27.850902+05:30",
+    "image": "output/2026-12-20_2231/15a97cfb0da1.jpg",
+    "caption": "🗞️ BJP बैठक सफल, पीएम मोदी ने की तारीफ\n📍 नई दिल्ली, दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी ने नई दिल्ली में भाजपा की राष्ट्रीय कार्यकारिणी बैठक की सफलता पर संतोष जताया। PM Modi praised BJP national executive meeting success in New Delhi.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BJP #NarendraModi #NewDelhi #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbFFMMXhmTGhyaktoVzN2YVhwWkhYMHhEcmUwM3kwUzQ3d083NW43NklBRzBQOTJKLVBpblVrcjBxdl8yYTVKQjJySkJ3dW5TOWpsTVVOQWlRZFNzNFo4YWV2aDJackJ5dkJtNl83RXpSYzhKMWxfVmQzMDZrMXZKd2w3R0VSRk5GN2o3SXVSSnZabUNxaTZ3ZFNibDd3Mjdwamw4WXlKVWNRVXJDYy1nRjgwTXQ3YTVUS015RW5WdlBMaG0zU05pMVZ0TEpQeEJZVmxQaGtkQlYwMnFMZnkyVnBUWFRqUQ?oc=5",
+    "category": "india",
+    "headline": "BJP बैठक सफल, पीएम मोदी ने की तारीफ",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री का बयान और राजनीतिक बैठक से जुड़ा है।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-2340/",
+        "credit": "Life-Of-Vids",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 प्रधानमंत्री नरेंद्र मोदी ने नई दिल्ली की इस बैठक में 140 करोड़ देशवासियों और कार्यकर्ताओं को सफलता का श्रेय दिया। क्या आपको लगता है कि इस बैठक से देश की आर्थिक नीतियों को और मजबूती मिलेगी?",
+    "format": "reel",
+    "video": "output/2026-12-20_2231/15a97cfb0da1.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "भाजपा बैठक सफल! | पीएम मोदी ने की तारीफ, | जनता और कार्यकर्ता | असली हकदार।",
+    "cost_usd": 0.016352,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFW2soCoH-4EuPTN8_kZ-4vROQU45KAAJNIgACscRAVS-gpwzFjowGPQQ",
+    "tg_msg": 1371
   }
 ]
