@@ -11880,5 +11880,37 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFL2snb4C7tIF2lhwOLtjUPY3VF-PDAAI6JgACIys4VW6q18P2sSg4PQQ",
     "tg_msg": 1327
+  },
+  {
+    "id": "5f5201c1230a",
+    "status": "pending",
+    "created": "2026-12-20T12:00:46.205612+05:30",
+    "image": "output/2026-12-20_1200/5f5201c1230a.jpg",
+    "caption": "🏏 गिल बोले- विराट में फिर दिख रही 2014-19 वाली बल्लेबाजी\n📍 अहमदाबाद, गुजरात\n\nविराट कोहली की बल्लेबाजी पर शुभमन गिल का बड़ा बयान सामने आया है।\nShubman Gill said Virat Kohli's batting shows form from 2014 to 2019.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: Anand Anil / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #ShubmanGill #TeamIndia #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNc0ZFalEzMXVuOXdETm1aMG9LdzFKaGx5ZUhIcGdmVko0V28zaW9FY2tlM0VEcUVaM0VQSzJhYkU4a3JXREtaSHZqUVhMeThmVWw4R2FabG9pUkxmV0pJdkVHei1iX0RqU2FaSzB0dUt1RFFjWWkxaWRQR3NGQk12RW5qNlhOWkZjUFRSS0xSZ1lRNXl6Q2RuSVc3OVFBVEx6T2pLZ09hbWttd0VyRFdaYmJiYXBodzJYd243TDQ4VWvSAcYBQVVfeXFMTVJqSE5Zb0xfOWFnQTNFT0M0Q1k3NTJkMmU4bHJCR05hYzMzQWQ0S1NDemRlWTloajd0VlBZNkF2eGdOQkNSOHZ4QnVqSkpRTnNnSVRuN0tMQzFvTDNQZEl0Rlc0cUlORDMyUVRja1VIdGNZTWt4Nk9lSzNWMU9yaHV4TzJEYWswbjBCYVlPMV9IUm9NcnFiQ3dFUU5WeUlMckg5TUtCQ1FEbERaMlhpOFJFaEVHRlBSYzd5eERuNTJEamhacmR3?oc=5",
+    "category": "sports",
+    "headline": "गिल बोले- विराट में फिर दिख रही 2014-19 वाली बल्लेबाजी",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "विराट कोहली की फॉर्म से जुड़ी बड़ी खबर है।",
+    "gemini_calls": 4,
+    "photo": "commons: Virat Kohli portrait.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
+        "credit": "Anand Anil / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 आगामी वनडे वर्ल्ड कप के लिए बीस खिलाड़ियों का कोर ग्रुप तय कर लिया गया है। क्या विराट कोहली की यह फॉर्म टीम को वर्ल्ड कप जिता पाएगी?",
+    "auto": true,
+    "cost_usd": 0.012593,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-20T12:20:46.205612+05:30",
+    "tg_file": "AgACAgUAAxkDAAIFMWsndiHiUsnWhX8SlaI7v1leJ_fjAAKiEmsbIytAVYMGqwPFm2oUAQADAgADdwADPQQ",
+    "tg_msg": 1329
   }
 ]
