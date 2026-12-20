@@ -11965,5 +11965,44 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFNGsnfW5AP8ekv1YJepfWz1yrzKTcAAKAJAACIytAVZctGzK-jXlAPQQ",
     "tg_msg": 1332
+  },
+  {
+    "id": "6af7f9350ef2",
+    "status": "pending",
+    "created": "2026-12-20T12:32:28.825911+05:30",
+    "image": "output/2026-12-20_1232/6af7f9350ef2.jpg",
+    "caption": "🗞️ आठ राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट!\n📍 भारत\n\nदेश में दो पश्चिमी विक्षोभ सक्रिय होने से आठ राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट जारी हुआ है।\nIMD issued a heavy cold and dense fog alert across eight states due to active western disturbances.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ColdWave #WeatherAlert #DenseFog #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPZ2c1MVZVbDJucGZTZVVldGwxS3pvV00yYXlSLTNGVnE2b0dFWUtrS2NKM0RVOVFUV0pxdVpPQzRZWkNxOUZ2SUkza0psd3FNb0tWYldjdEpnRURHdExYQmxNSnpreDZ4Y2dleE5UeHFjUzNoOWlrcmdlOEFsUXFqNl9GOHR2SFVkNk1ibWVKSVRWV2kySWI1MXRvVGEtU1hhU2RmOW0tcWxpbWU3VDBVckR0Z3NBdkd4d09jNlNaTklOQ1Q0dWVySkh0QUVNdjZpRmI3ZEYzcTR6dXY4Qm1UZkJjcUFsaFVUeV91NE5pV2NzZ3BJV2QtdGRiODVPQUVtY3l2aGhYNXFVeDlSR2VLZnMtYw?oc=5",
+    "category": "india",
+    "headline": "आठ राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट!",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "आम जनता से जुड़ा मौसम अलर्ट, हर घर पर सीधा असर।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + weather_cold",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-258799/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या आपके इलाके में भी घना कोहरा छाना शुरू हो गया है? हमें कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-20_1232/6af7f9350ef2.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दिल्ली, यूपी, बिहार में कड़ाके की ठंड! आठ राज्यों में मौसम विभाग का अलर्ट जारी।",
+    "cost_usd": 0.011729,
+    "tg_file": "BAACAgUAAxkDAAIFNmsnffpXAx6bP71ZQqTshkgla-xoAAKDJAACIytAVfosB6HcaVYrPQQ",
+    "tg_msg": 1334
   }
 ]
