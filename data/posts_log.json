@@ -2654,5 +2654,21 @@
     "story_at": "2026-12-20T13:31:48.888873+05:30",
     "story_fb": "1517102773708398",
     "story_ig": ""
+  },
+  "q20261208": {
+    "status": "skipped",
+    "error": "photo posts are off (owner 2026-12-20)"
+  },
+  "q20261209": {
+    "status": "skipped",
+    "error": "photo posts are off (owner 2026-12-20)"
+  },
+  "q20261210": {
+    "status": "skipped",
+    "error": "photo posts are off (owner 2026-12-20)"
+  },
+  "q20261220": {
+    "status": "skipped",
+    "error": "photo posts are off (owner 2026-12-20)"
   }
 }
