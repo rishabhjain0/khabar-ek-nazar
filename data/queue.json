@@ -12326,7 +12326,7 @@
   },
   {
     "id": "576a429d1b75",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-20T19:31:36.742080+05:30",
     "image": "output/2026-12-20_1931/576a429d1b75.jpg",
     "caption": "🎬 कल्कि आएंगे तभी सुधरेंगे! बॉलीवुड हमलों पर विद्युत जामवाल\n\nबॉलीवुड हस्तियों पर हमलों के बीच अभिनेता विद्युत जामवाल का बड़ा बयान सामने आया है।\nVidyut Jammwal says world is crazy and will only improve when Kalki arrives amid attacks on Bollywood.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VidyutJammwal #BollywoodNews #TigerShroff #TrendingIndia",
@@ -12353,10 +12353,19 @@
     "voice_text": "बॉलीवुड कलाकारों पर हमलों के बीच विद्युत जामवाल का बयान आया है। उन्होंने कहा कि दुनिया का दिमाग खराब है, कल्कि आएंगे तभी लोग सुधरेंगे।",
     "auto": true,
     "cost_usd": 0.04326,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-20T19:51:36.742080+05:30",
     "tg_file": "BAACAgUAAxkDAAIFTWsn4B0XihJjyiT5_XMzsSDEVtIAAw8mAAIjK0BVv01Fq-hV8lg9BA",
-    "tg_msg": 1357
+    "tg_msg": 1357,
+    "fb_post_id": "1437966351472246",
+    "posted": "2026-12-20T20:30:46.846249+05:30",
+    "ig_id": "18080975900590321",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1437966351472246_1730873215281891",
+      "17920997445518632"
+    ]
   },
   {
     "id": "8d79d2c93204",
@@ -12400,5 +12409,131 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFUGsn4J_3Kc_849MfJBniAl8lrFuPAAIQJgACIytAVUFiZq4tZMCTPQQ",
     "tg_msg": 1360
+  },
+  {
+    "id": "16b09762fb13",
+    "status": "pending",
+    "created": "2026-12-20T20:31:33.060490+05:30",
+    "image": "output/2026-12-20_2031/16b09762fb13.jpg",
+    "caption": "📱 ₹14,999 में 6000mAh बैटरी वाला 5G फोन\n📍 भारत\n\nInfinix HOT 60i 5G स्मार्टफोन फ्लिपकार्ट पर भारी डिस्काउंट के साथ 14,999 रुपये में मिल रहा है।\nInfinix HOT 60i 5G smartphone is available on Flipkart at a heavy discount for Rs 14,999.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#InfinixHOT60i #FlipkartSale #TechDeals #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNHh4YVB0Wm82ZWpxU0dBY3ludzg4anpkTXpOUFh1YzRPMUE5Q2VwN0wzU196YmJDMEtidWVCYkU3NUE0bmI3ZGJXN3c0ZFN4aG10RFVITVowX2h0amt1OEZmZENvNFE4bHJ5MmJTa0Y4Q1d4TTk2X2dyeE4tSERFVnR4VEtZZ2Y0b1o0ZGt1ZzN0bzExZkJ5TVlNSkFTYms0TlMySExiWXVkVGEwWWV2S0lYS180MXAxVHF2SzN1aFFIaFNtMl9WbGN2bW1lX1pmcTVtbGhB?oc=5",
+    "category": "tech",
+    "headline": "₹14,999 में 6000mAh बैटरी वाला 5G फोन",
+    "score": 15,
+    "rank": 6,
+    "rank_why": "बजट 5G फोन और डिस्काउंट से जुड़ी जानकारी।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/technology/tech-news-infinix-hot-60i-5g-discount-offer-via-flipkart-6000-mah-battery-phone-under-15000-40475260.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-38084/",
+        "credit": "mephala1980",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस फोन में 4GB RAM और 128GB स्टोरेज दी गई है। क्या आप इस बजट में नया 5G फोन खरीदने की सोच रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-20_2031/16b09762fb13.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "फ्लिपकार्ट पर मिल रहा है | Infinix HOT 60i 5G फोन | सिर्फ चौदह हज़ार नौ सौ चौरानवे रुपये में! | इसमें छह हज़ार एमएएच बैटरी है।",
+    "auto": true,
+    "cost_usd": 0.020472,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-20T20:51:33.060490+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFUmsn7i1A_mONfKuE14ITFWw5XSz2AAIyJgACIytAVYVAmIacpF2vPQQ",
+    "tg_msg": 1362
+  },
+  {
+    "id": "e5d9aa945fdc",
+    "status": "pending",
+    "created": "2026-12-20T20:33:11.348708+05:30",
+    "image": "output/2026-12-20_2033/e5d9aa945fdc.jpg",
+    "caption": "🏏 PSL ठुकराकर गुजरात के साथ रहेंगे ग्लेन फिलिप्स!\n📍 भारत\n\nक्रिकेटर ग्लेन फिलिप्स ने पीएसएल डील ठुकराकर आईपीएल में गुजरात टाइटंस के साथ रहने का फैसला किया।\nNew Zealand cricketer Glenn Phillips rejected PSL to stay with Gujarat Titans in IPL.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GlennPhillips #GujaratTitans #IPL2027 #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOVU93VFNDUUlWV1NmdmtSWVFrT18yZHp4SmNlR0luUlBfdmcyems1QWd3RUw5dHpxQmQtcWNoRFlxX0tqeGVudk1nQjZwVHFnWHp1Ul85SXlhVTg4VXhDSTVXOXgtQ1hUbHYtaDVFYmJHd3cwbkVIY2FhMW9YQ2hvWk9scVY2a2dIQ3NoSnJWTUdNUnRqV1hlMkpQd3hWS005cTRfNzB2ZWRPdV90MmZEVTB3ZlIySmtsMzhrd1ZQZ1AxcmUwOUtRazlZb0FmVy1hTjJsbTEzeENKSE9nUERmd1Jvck9tUVVLM2o1Q0hUd21PdTN3dnZodDhQTnNiY3JwY0NTVTFQdWrSAY4CQVVfeXFMUHUwZ2ppVy1MemlpVVdwOGZ4bVp0VXE4NlJjVTVBdDVJb0w1c2ItdlI2R1BEOTlfenNqQ0dkR3BKelA2NlgtQ3dTQXdPMGlQOG1FdkprM0JZOTVqM0psR2w1UGVVVlBPYlNfSzdLSFNmWGxLTFNYSzRVZU13NzBCSHYtQ2hJRHhuWVB3dndaRjBvZnNDc2F0Si1YVUpIZDNhOXpaRzh0NDBYejdHUURJNUE5bUJReWVwQ09RUGkxN1NqVWtKQWpUQWdtbUlLRXVTNkd0bGVtVlhCX0ZJalY4Y0Nqd09XcXBYWjllM25seGE4aV9ISDdfWEhWMHJMaEtrQkRyMmRacWdfMGk5blFn?oc=5",
+    "category": "sports",
+    "headline": "PSL ठुकराकर गुजरात के साथ रहेंगे ग्लेन फिलिप्स!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़ी टी-20 लीग से जुड़ा अहम क्रिकेट अपडेट।",
+    "gemini_calls": 4,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 ग्लेन फिलिप्स ने पाकिस्तान सुपर लीग के भारी भरकम ऑफर को ठुकराकर अपने अनुबंध का सम्मान किया है। क्या पैसों से ज़्यादा वफादारी ज़रूरी है?",
+    "format": "reel",
+    "video": "output/2026-12-20_2033/e5d9aa945fdc.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्यों ठुकराई ग्लेन फिलिप्स ने | पी एस एल डील? | इन्होंने करोड़ों का ऑफर ठुकराकर | आईपीएल में गुजरात का साथ चुना है।",
+    "cost_usd": 0.014522,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFU2sn7ldpQ9Dba8-0HtCkMFfJGI4oAAIzJgACIytAVfbjLMyKZRZXPQQ",
+    "tg_msg": 1363
+  },
+  {
+    "id": "59e9e9d4992a",
+    "status": "pending",
+    "created": "2026-12-20T20:33:11.348708+05:30",
+    "image": "output/2026-12-20_2033/59e9e9d4992a.jpg",
+    "caption": "🎬 Netflix पर ट्रेंडिंग 'चोर निकल के भागा 2'\n\nनेटफ्लिक्स पर रिलीज हुई फिल्म चोर निकल के भागा 2 अपनी दिलचस्प कहानी के कारण चर्चा में है।\nNetflix trending crime thriller movie Chor Nikal Ke Bhaga 2 story and details.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChorNikalKeBhaga2 #NetflixIndia #YamiGautam #TrendingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOaDdwdEpvRXlhLWpSdVRxNXNkNmFxN0lROEpQNGtYWnJQaGt5WXBVV1k2R0JYWUM4Y1c5NW4tUVFqaWp3TWlfNGVDZ04xR3lJa0NTNkVkYzdLczBNVGJnZ3FOMldyWDV3OEJTbjNJMjJ1Z2pZNGVfeHVSaXUxWEFfNnUzbXBZa0EzMzZ2TG9MTnMyMzl3YnBCNkdVMmYyWmprdzZiTi1SOUFQSVJadlhTRmg1azRiYmdOVkJSOG1oUkEzZlFoTWdNNzhhUWJFMGU3aWZUbDE5SERleEM0dUhpTUw4bkxxaDE3LUlJRjVlaXZuS2loMVl5bk53?oc=5",
+    "category": "entertainment",
+    "headline": "Netflix पर ट्रेंडिंग 'चोर निकल के भागा 2'",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "पॉपुलर ओटीटी फिल्म और कलाकारों की चर्चा",
+    "gemini_calls": 4,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/entertainment/web-series-review-yami-gautam-chor-nikal-ke-bhaga-2-is-trending-on-netflix-is-a-heist-thriller-that-plays-mind-game-40475371.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह फिल्म 1 घंटे 53 मिनट की है। क्या आपने यह क्राइम थ्रिलर फिल्म देखी?",
+    "format": "reel",
+    "video": "output/2026-12-20_2033/59e9e9d4992a.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "नेटफ्लिक्स पर टॉप ट्रेंडिंग फिल्म चोर निकल के भागा दो! बदले और ब्लैकमेल के ट्विस्ट से भरपूर है यह क्राइम थ्रिलर।",
+    "cost_usd": 0.012125,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFVGsn7n4d0VfgkWp9ueEGx2Q0Eg0GAAI2JgACIytAVSwsrMSsk-GmPQQ",
+    "tg_msg": 1364
   }
 ]
