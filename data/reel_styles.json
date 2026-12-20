@@ -1,5 +1,4 @@
 [
-  "cards",
   "story",
   "split",
   "live",
@@ -28,5 +27,6 @@
   "compare",
   "glass",
   "live",
-  "cards"
+  "cards",
+  "story"
 ]
