@@ -127,6 +127,27 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    और voice उसी ढंग से लिखो — question चुना है तो reel_hook सवाल ही हो ("?"), you चुना है तो दर्शक से बात, वगैरह।
    reel_hook: ज़्यादा से ज़्यादा 5 शब्द, 26 अक्षर से कम, एक नज़र में पढ़ने लायक। headline दोहराओ मत।
    पूरी तरह सच हो (तथ्यों से), झूठा डर/लालच नहीं। ज़्यादा से ज़्यादा 1 emoji।
+   सबसे ज़रूरी — खुला सवाल (open loop): reel_hook जिज्ञासा जगाए पर नतीजा/जवाब न बताए, ताकि दर्शक रुककर देखे; जवाब
+   voice के दूसरे वाक्य में मिले। ख़राब: "रोहित 179 पर आउट, स्कोर 397" (सब बता दिया) → अच्छा: "रोहित का दोहरा शतक?";
+   ख़राब: "सोना ₹1,26,000 के पार" → अच्छा: "सोने ने फिर रुलाया"।
+   ख़बर में कोई जाना-पहचाना चेहरा या नाम (नेता, खिलाड़ी, फ़िल्मी सितारा, बड़ी कंपनी/ऐप) हो तो वही नाम reel_hook में सबसे पहले।
+   इन 4 में से एक ढंग चुनो: नाम + हैरानी ("शाहरुख की 'किंग' पर बंटे फैंस") · आपकी जेब ("कल से आपका ये ख़र्च बढ़ेगा") ·
+   पास का ख़तरा ("इस वायरस से 3 मौतें") · खुला सवाल ("रोहित-विराट का आखिरी वनडे?")।
+   मौत, हादसे, बीमारी की ख़बर में पहेली मत बनाओ — सीधा, शांत, सच्चा ख़तरा/असर।
+   hook_hide — reel_hook का वो एक शब्द/संख्या जो पहले 2-3 सेकंड स्क्रीन पर पीले "?" से ढका रहेगा, फिर खुलेगा
+   (जैसे reel_hook "रोहित सिर्फ़ 21 रन से चूके!" → hook_hide "21"; "'किंग' में शाहरुख पर भारी पड़ीं सुहाना" → "सुहाना")।
+   - reel_hook में अक्षरशः मौजूद, 1-2 शब्द, और वही ख़बर का "जवाब" हो: कितना (संख्या/रक़म), कौन (नाम), या क्या नतीजा।
+     आम शब्द कभी नहीं ("शतक", "मुहर", "अपडेट", "जीत", "बड़ा", "ये", "क्या")।
+   - hook को ढकी बात के चारों ओर लिखो, ताकि उसकी जगह "?" पढ़कर सवाल बने: "भारत 9 विकेट से जीता" → hook_hide "9"
+     ("भारत ? विकेट से जीता" पढ़कर दर्शक रुकता है); "'किंग' में शाहरुख पर भारी पड़ीं सुहाना" → "सुहाना"।
+   - ढकी बात voice के पहले वाक्य में बिल्कुल न हो (न अंकों में, न शब्दों में): hook_hide हो तो voice का पहला वाक्य reel_hook
+     ही है, पर ढकी बात की जगह "इतने / इतनी / कितने / किसने / कहाँ / कौन" जैसा शब्द, और ढकी बात दूसरे वाक्य के शुरू में:
+     reel_hook "साक्षी धोनी की लाखों की ड्रेस?" → voice "साक्षी धोनी ने पहनी इतनी महंगी ड्रेस! | कीमत लाखों में, | ..."
+     reel_hook "भारत 9 विकेट से जीता" → voice "भारत ने श्रीलंका को इतने बड़े अंतर से हराया! | नौ विकेट से जीत, | ..."
+     (यह नियम #15 के "पहला वाक्य = hook" से ऊपर है।)
+   - मौत, हादसा, बीमारी, अपराध, आपदा, सांप्रदायिक या breaking ख़बर पर कभी नहीं — तब ""।
+   hide_said — voice में ठीक वे शब्द (voice से अक्षरशः कॉपी करो, जैसे "इक्कीस रन") जहाँ एंकर ढकी बात बोलती है। ये voice के पहले वाक्य में नहीं,
+   दूसरे वाक्य की शुरुआत में हों (करीब 2-3 सेकंड पर), ताकि पहले जिज्ञासा बने फिर जवाब। hook_hide "" हो तो hide_said ""।
    hook_type — इनमें से वो एक जो इस ख़बर पर सबसे ज़्यादा जमे:
    "number"   ख़बर की ताक़त एक बड़ी संख्या है → hook_number में वो संख्या इकाई के साथ ("₹2,000", "10 शहर",
               "17,572 पद"), और reel_hook उसके बाद की बात ("में Swiggy की डिलीवरी बंद", "सीधे खाते में!")
@@ -161,7 +182,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 15. voice — reel की आवाज़ (न्यूज़ एंकर — महिला या पुरुष, इसलिए 'मैं/हम' वाले वाक्य नहीं) जो बोलेगी: 18-24 शब्द, कभी 26 से ज़्यादा नहीं (करीब 9 सेकंड — पूरी reel 17 सेकंड से छोटी रहनी है; लंबी voice काट दी जाती है), सिर्फ़ तथ्यों से।
    (आख़िर में follow/comment वाली एक लाइन हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
    पहला वाक्य = बोला गया hook, जो स्क्रीन के reel_hook के साथ ही सुनाई देगा: reel_hook वाली बात ही, बोलने लायक,
-   4-7 शब्द, '!' के साथ (गंभीर ख़बर में '।') — सबसे बड़ी संख्या/असर/चौंकाने वाली बात, कोई भूमिका नहीं,
+   4-7 शब्द, '!' के साथ (गंभीर ख़बर में '।') — सबसे बड़ी संख्या/असर/चौंकाने वाली बात, कोई भूमिका नहीं;
+   पहला शब्द ही नाम या संख्या हो। reel_hook की तरह यह भी जिज्ञासा जगाए — पूरा नतीजा दूसरे वाक्य में दो,
    जैसे "बीस करोड़ की बोली लगेगी!", "अब आपके फ़ोन पर नहीं आएगा बैंक का SMS!", "ब्रेकिंग — तेलंगाना में निपाह से पाँच मौतें।"
    फिर 2-3 छोटे वाक्य: क्या हुआ, सबसे अहम तथ्य, असर/आगे क्या — reel_lines को शब्दशः मत दोहराओ, अपने शब्दों में थोड़ा ज़्यादा बताओ।
    subtitle के लिए: voice में हर प्राकृतिक टुकड़े (3-7 शब्द, जो साथ पढ़ने में पूरा लगे — "पोस्ट ग्रेजुएट" जैसे जोड़े कभी न टूटें)
@@ -205,7 +227,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -230,6 +252,19 @@ FIX_PROMPT = """तुम्हारे पिछले जवाब में 
 
 # Hindi words a sentence can't end on (sign of a cut-off headline)
 _DANGLING = {"की", "के", "और", "व", "या", "कि", "ने", "एवं", "तथा"}
+
+
+def said_at(spoken: str, said: str, word: str) -> int:
+    """Where in the spoken text the anchor says the hidden word: hide_said as written, else its first word (3+ letters),
+    else the hidden word itself. -1 = not found."""
+    for s in (said, (said.split() or [""])[0], word):
+        s = " ".join(str(s or "").split())
+        if len(s) >= 2 and s in spoken:
+            return spoken.find(s)
+    return -1
+
+
+HIDE_TAG = "🙈 "   # problems of the hidden-word hook (optional: dropped with the hide if the fix call can't solve them)
 
 
 class GeminiError(RuntimeError):
@@ -334,6 +369,9 @@ def research(item) -> dict:
 def check(post: dict) -> list[str]:
     """Code-side quality checks. Returns a list of problems (empty = good)."""
     problems = []
+    for k in ("headline", "highlight", "description", "reel_hook", "hook_hide", "hide_said"):   # Gemini sometimes sends a list
+        if isinstance(post.get(k), list):
+            post[k] = " ".join(str(x) for x in post[k] if str(x).strip())
     h = post.get("headline", "").strip()
     if not 20 <= len(h) <= 62:
         problems.append(f"headline की लंबाई {len(h)} अक्षर है; 25-55 होनी चाहिए (छोटा और करारा)")
@@ -363,6 +401,19 @@ def check(post: dict) -> list[str]:
                         "three में सबसे बड़ी 3 बातें नाम से, voice में 'पहला, … दूसरा, … तीसरा, …' (ये शब्द ज़रूर), और description में "
                         "सभी बातें गिनकर '1) … 2) … 3) …' — "
                         "या headline से गिनती हटा दो")
+    hh = str(post.get("hook_hide") or "").strip()
+    if hh:   # hidden-word hook: problems start with HIDE_TAG so they can be dropped quietly if the fix call fails
+        spoken = " ".join(str(post.get("voice") or "").replace("|", " ").split())
+        said = " ".join(str(post.get("hide_said") or "").split())
+        first = re.split(r"(?<=[।!?])\s+", spoken)[0] if spoken else ""
+        at = said_at(spoken, said, hh)
+        if hh not in str(post.get("reel_hook") or ""):
+            problems.append(HIDE_TAG + f"hook_hide '{hh}' reel_hook में अक्षरशः नहीं है")
+        elif at < 0:
+            problems.append(HIDE_TAG + f"hide_said '{said}' voice में अक्षरशः नहीं है — voice से ठीक वही शब्द कॉपी करो")
+        elif at < len(first) or hh in first:
+            problems.append(HIDE_TAG + "ढकी बात voice के पहले वाक्य में ही बोल दी गई — पहला वाक्य उसके बिना जिज्ञासा जगाए, "
+                            "वो दूसरे वाक्य की शुरुआत में आए (या hook_hide और hide_said \"\" कर दो)")
     vw = len(str(post.get("voice") or "").replace("|", " ").split())
     if vw > 26:   # reels are max 17.5 s: a longer voice cannot fit and the reel would go out silent
         problems.append(f"voice में {vw} शब्द हैं; ज़्यादा से ज़्यादा 24 शब्द (करीब 9 सेकंड) — छोटा करो, सबसे ज़रूरी बात रखो")
@@ -435,9 +486,12 @@ def rewrite(item, tip=False, picked=False) -> dict:
                           + "\n\nphoto_topic सूची:\n" + prompt_list())
         calls = 3
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
+    if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning
+        post["hook_hide"], post["hide_said"] = "", ""
+        problems = [p for p in problems if not p.startswith(HIDE_TAG)]
     tags = [h if h.startswith("#") else f"#{h}" for h in post.get("hashtags", [])]
     post["hashtags"] = [t.replace(" ", "") for t in tags
                         if "khabarek" not in t.lower() and "ख़बरएक" not in t and "खबरएक" not in t][:4]

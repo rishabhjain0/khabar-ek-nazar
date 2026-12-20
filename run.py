@@ -25,7 +25,7 @@ from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, E
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
-                       CARRY_MAX)
+                       CARRY_MAX, PHOTO_POSTS, QUIZ_ON, YT_COPY_MIN_RANK)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -109,7 +109,7 @@ def cmd_generate(a):
         return
 
     q_entry = None
-    if now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
+    if QUIZ_ON and now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
         q_entry = _make_quiz(now, q, folder)      # once a day: 'आज का सवाल' preview
         if q_entry:
             made.append(q_entry)
@@ -132,6 +132,7 @@ def cmd_generate(a):
 
 def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
+    reel = reel or not PHOTO_POSTS   # owner 2026-12-20: no image posts, every post is a reel
     img = folder / f"{item['id']}.jpg"
     used = []   # where every picture/clip came from + its licence (kept with the post)
     photo_query = (post.get("photo_search") or "").strip()
@@ -248,20 +249,43 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         except Exception as e:   # the reel still goes out, just without the voice
             print(f"  voice failed, silent reel: {e}")
             vo = None
+    main, video_yt = {}, None
     if reel and (bg or clip):
         try:
             from kn import reel as reels
+            # a real photo of the story's person (not a topic stock photo): shown on the opening cover
+            named = bool(str(post.get("photo_person") or "").strip())   # the story is about one person
+            face = bool(bg and (found or bg_src == "PIB") and named)
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
                                       representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit,
-                                      cta_at=voice.LAST_OUTRO_AT if vo else 0.0)
-        except Exception as e:   # no reel this time: it goes out as a photo post
-            print(f"  reel failed, photo post instead: {e}")
+                                      cta_at=voice.LAST_OUTRO_AT if vo else 0.0, hook_photo=face,
+                                      hook_plain=named and not face)
+            main = {"reel_style": reels.LAST_STYLE, "opening": reels.LAST_OPENING, "end_cta": reels.LAST_CTA,
+                    "reel_format": reels.LAST_FORMAT, "hook_hide": reels.LAST_HIDE}
+            # owner 2026-12-20: Facebook/Instagram get "B"; YouTube (only the best-ranked reels, no real footage) an
+            # "A" copy, which did better there. Same voice, picture and clip.
+            if (reels.OPENING_AB and not clip_credit and youtube.enabled()
+                    and int(post.get("rank") or 5) >= YT_COPY_MIN_RANK):
+                try:
+                    video_yt = reels.render_reel(item, post, folder / f"{item['id']}_yt.mp4", date_hi(now), photo=bg,
+                                                 tall=render._is_tall(bg) if bg else False, video=clip,
+                                                 representative=clip_repr, voice=vo, voice_secs=vo_secs,
+                                                 cta_at=voice.LAST_OUTRO_AT if vo else 0.0, hook_photo=face,
+                                                 hook_plain=named and not face, opening="A")
+                    main["yt_style"] = reels.LAST_STYLE
+                except Exception as e:   # YouTube then gets the Facebook/Instagram reel
+                    print(f"  YouTube copy (A) failed: {e}")
+                    video_yt = None
+        except Exception as e:   # no reel this time: a photo post (only when photo posts are on)
+            print(f"  reel failed{', photo post instead' if PHOTO_POSTS else ' (photo posts are off: it will not be posted)'}: {e}")
     if video and footage:   # credit in the caption + a note in the Telegram preview (only if the reel was made)
         post["_video_credit"] = footage["footage_source"]
         post.setdefault("_flags", []).append(f"🎥 असली फ़ुटेज: {footage['footage_source']} — {footage['footage_title'][:70]}")
     elif not video:
         footage = {}
+    if video and main.get("hook_hide") == "on":   # the hidden-word hook test: tell the owner which word is hidden
+        post.setdefault("_flags", []).append(f"🙈 छुपा शब्द (टेस्ट): {post.get('hook_hide')} — हुक में '?' के नीचे, फिर खुलेगा")
     if vo:
         vo.unlink(missing_ok=True)
     if clip:
@@ -274,10 +298,12 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
             "rank": post.get("rank", 5), "rank_why": post.get("rank_why", ""),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
-            "warnings": post.get("_problems", []), "first_comment": (post.get("first_comment") or "").strip(),
-            **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"),
-                "reel_style": reels.LAST_STYLE, "opening": reels.LAST_OPENING, "end_cta": reels.LAST_CTA,
-                "reel_format": reels.LAST_FORMAT} if video else {}),
+            "warnings": post.get("_problems", []) + ([] if video or PHOTO_POSTS else
+                        ["🖼 reel नहीं बन पाई — फोटो पोस्ट बंद हैं, यह पोस्ट नहीं होगी"]), "first_comment": (post.get("first_comment") or "").strip(),
+            **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"), **main,
+                **({"hide_word": post.get("hook_hide", "")} if main.get("hook_hide") == "on" else {}),
+                **({"video_yt": str(video_yt.relative_to(OUTPUT.parent)).replace("\\", "/")} if video_yt else {})}
+               if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
@@ -526,7 +552,7 @@ def cmd_digest(a):
     news.remember_titles([i["title"] for i in batch])  # nor another publisher's copy of it
 
     q = store.queue()
-    if now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
+    if QUIZ_ON and now.hour >= QUIZ_MAKE_FROM_HOUR and _quiz_due(now, q):
         e = _make_quiz(now, q, OUTPUT / now.strftime("%Y-%m-%d_%H%M"))
         if e:
             e["tg_msg"] = telegram.send_preview(e)
@@ -823,6 +849,10 @@ def _post_slot(a):
     now_ids = telegram.sync_approvals(q)
     now = store.now_ist()
     approved = [e for e in q if e["status"] == "approved"]
+    for e in [e for e in approved if _photo_blocked(e)]:   # owner 2026-12-20: no image posts — the slot goes to a reel
+        if not a.dry_run:
+            _skip_photo(e)
+        approved.remove(e)
     ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
     if ids:   # manual re-post of specific approved items, right now (workflow mode=ids)
         picked = [e for e in q if e["id"] in ids and e["status"] != "posted"]   # explicit request: also failed/expired
@@ -875,7 +905,7 @@ def _post_slot(a):
         h, m = map(int, QUIZ_SLOT_IST.split(":"))
         quizzes = sorted((e for e in approved if e.get("category") == "quiz"), key=lambda e: e["created"], reverse=True)
         late = now.hour * 60 + now.minute - (h * 60 + m)   # GitHub can start a slot run a few minutes late
-        if quizzes and not quiz_today and -15 <= late <= 40:
+        if QUIZ_ON and quizzes and not quiz_today and -15 <= late <= 40:
             _publish(quizzes[0], now, a.dry_run, fb=fb)   # the question slot: the newest approved question
             return
         regular = [e for e in approved if e not in stale and e.get("category") != "quiz"]
@@ -987,6 +1017,7 @@ def _autofill(now, dry_run=False):
                     entry["tg_file"] = media["file_id"]
             except Exception as e:
                 print(f"  auto note failed: {e}")
+            telegram.store_yt_copy(entry)   # the YouTube "A" copy, for the later YouTube job
             q.append(entry)
             store.save_queue(q)
             news.mark_seen([item["id"]])
@@ -1081,7 +1112,22 @@ def _publish_ig_only(entry, now):
         print(f"FAILED (Instagram only): {e}")
 
 
+def _photo_blocked(entry):
+    """Image posts are off (owner 2026-12-20): only reels go out."""
+    return not PHOTO_POSTS and entry.get("format") != "reel"
+
+
+def _skip_photo(entry):
+    store.log_post(entry["id"], status="skipped", error="photo posts are off (owner 2026-12-20)")
+    telegram.mark_preview(entry, "🖼 फोटो पोस्ट बंद हैं — यह पोस्ट नहीं जाएगी (सिर्फ़ reels)")
+    print(f"Skipped (photo posts are off): {entry['headline']}")
+
+
 def _publish(entry, now, dry_run, fb=True):
+    if _photo_blocked(entry):
+        if not dry_run:
+            _skip_photo(entry)
+        return
     if dry_run or not facebook.enabled():
         print(f"[dry-run] would post{'' if fb else ' (Instagram only)'}: {entry['headline']}  ({entry['image']})")
         return
@@ -1192,7 +1238,7 @@ def _post_youtube(entry):
     try:
         # real event footage: private first, so the owner checks YouTube's copyright 'Checks' in Studio
         privacy = "private" if entry.get("footage") == "official" else youtube.YT_PRIVACY
-        yt_id = youtube.post_short(_media(entry, "video"), entry["headline"], entry["caption"],
+        yt_id = youtube.post_short(_media_yt(entry), entry["headline"], entry["caption"],
                                    synthetic=entry.get("voiced", False), privacy=privacy)
         store.log_post(entry["id"], yt_id=yt_id, **({"yt_private": True} if privacy == "private" else {}))
         print(f"  YouTube: {yt_id} ({privacy})")
@@ -1212,6 +1258,20 @@ def _media(entry, key):
     if not entry.get("tg_file"):
         raise RuntimeError(f"{key} file missing and no Telegram copy: {entry[key]}")
     return Path(telegram.download(entry["tg_file"], local))
+
+
+def _media_yt(entry):
+    """YouTube's "A" copy of the reel (owner 2026-12-20); the Facebook/Instagram reel if there is none."""
+    if entry.get("video_yt"):
+        local = OUTPUT.parent / entry["video_yt"]
+        if local.exists():
+            return local
+        if entry.get("tg_file_yt"):
+            try:
+                return Path(telegram.download(entry["tg_file_yt"], local))
+            except Exception as e:
+                print(f"  YouTube copy not found ({str(e)[:80]}) — using the Facebook/Instagram reel")
+    return _media(entry, "video")
 
 
 def _cleanup():

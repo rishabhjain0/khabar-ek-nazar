@@ -182,6 +182,7 @@ QUIZ_MAKE_FROM_HOUR = 10
 # every post is a reel and a post whose reel failed is not posted. KN_PHOTO_POSTS=1 / KN_QUIZ=1 bring them back.
 PHOTO_POSTS = os.environ.get("KN_PHOTO_POSTS", "0") == "1"
 QUIZ_ON = os.environ.get("KN_QUIZ", "0") == "1"
+YT_COPY_MIN_RANK = 6   # owner 2026-12-20: reels ranked this or higher also get a YouTube "A" copy (YouTube takes the best)
 # the question writer is the cheap model; the fact + taste JUDGE is the stronger Flash (1-8 calls a day).
 # Its price here is a deliberately high estimate so /cost never under-reports.
 QUIZ_CHECK_MODEL = "gemini-flash-latest"

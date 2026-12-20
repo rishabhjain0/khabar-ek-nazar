@@ -47,14 +47,25 @@ def _seconds(path):
 
 
 def _tts(text, tone, raw, name):
+    r, err = None, ""
     for model in dict.fromkeys(m for m in (VOICE_MODEL, VOICE_MODEL_BACKUP) if m):   # main model, then the backup
-        r = requests.post(API.format(model), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
-            "contents": [{"parts": [{"text": _prompt(text, tone, male=name == VOICE_MALE)}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
-                "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}})
-        if r.status_code == 200:
+        for _ in range(2):   # a dropped connection is tried once more
+            try:
+                r = requests.post(API.format(model), headers={"x-goog-api-key": GEMINI_API_KEY}, timeout=180, json={
+                    "contents": [{"parts": [{"text": _prompt(text, tone, male=name == VOICE_MALE)}]}],
+                    "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {
+                        "voiceConfig": {"prebuiltVoiceConfig": {"voiceName": name}}}}})
+                break
+            except requests.RequestException as e:
+                err = str(e)[:120]
+                print(f"    TTS {model}: network error ({err}) — trying again")
+                r = None
+        if r is not None and r.status_code == 200:
             break
-        print(f"    TTS {model}: {r.status_code} {r.text[:120]}")
+        if r is not None:
+            print(f"    TTS {model}: {r.status_code} {r.text[:120]}")
+    if r is None:
+        raise RuntimeError(f"TTS network error: {err}")
     if r.status_code != 200:
         raise RuntimeError(f"TTS {r.status_code}: {r.text[:300]}")
     j = r.json()

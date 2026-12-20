@@ -37,6 +37,26 @@ at the end of video reels (audio now mixed separately).
 **2026-12-16 (owner):** auto-posts (empty-slot auto-fill, incl. 06:30/07:30) no longer skip politics, crime or small
 quality notes; they still skip sensitive stories and ones Google could not confirm / that look old.
 
+**Freeze override 2026-12-20 (owner insisted after the reminder): stronger hooks + no image posts.** Data (126 reels):
+hits = a famous face/name + hot topic, or a money/health scare; Instagram average watch about 5 s; image posts 1–13
+views on Instagram, the quiz 0 comments. Changes: (1) the writer's reel_hook/voice rules ask for an open loop (no
+answer in the hook, payoff in the 2nd spoken sentence), the famous name first, one of 4 patterns (name + surprise /
+your pocket / danger nearby / open question); (2) the opening cover shows the person's real photo (Commons/og/PIB with
+`photo_person`) over a stock clip (`hook_photo`), and the "number" format no longer opens on a black screen;
+(3) `PHOTO_POSTS` off (`KN_PHOTO_POSTS=1` brings it back): every post is made as a reel, a post whose reel failed is
+skipped (status `skipped`), the quiz is off (`KN_QUIZ=1`). Compare reels before/after 2026-12-20 at the review.
+Same day, also at the owner's request: (4) the format A/B test ENDED — every Facebook/Instagram reel is "B" (clean
+formats); reels ranked ≥ `YT_COPY_MIN_RANK` (6) also get a YouTube copy rendered as "A" (`video_yt`, `yt_style`; stored
+in Telegram as `tg_file_yt`, message deleted at once; YouTube falls back to the main reel). A had ~3× the views of B on
+YouTube (989 vs 340 median, 9 each). (5) HIDDEN-WORD HOOK TEST, 50/50 by story id (`kn/reel.py hide_plan`, switch
+`KN_HIDE_TEST=0`): Gemini picks `hook_hide` (1-2 true words of reel_hook) and `hide_said` (where the anchor says it,
+2nd sentence); the word sits under a yellow "?" with a filling bar and is revealed (flash + impact) when she says it,
+the opening cover lasting until just after (max ~4 s). Never on death/accident/crime/breaking. Queue: `hook_hide`
+"on"/"off" ("" = not eligible), `hide_word`. Compare on/off on Instagram skip rate and average watch, YouTube stayed-to-watch.
+Photos: a story about a named person (`photo_person`) with no real photo of them gets its topic photo BLURRED for the
+whole reel (`hook_plain`), so no stranger looks like that person. Voice fix (bug, same day): gemini-3.8-flash-tts broke on 2026-12-18 (slow, repeated takes) → 3.1 Flash TTS preview,
+2.5 as backup.
+
 ## Review on 8 Jan 2027
 Compare: format A vs B (`opening`) and the B formats (`reel_format`), end cards (`end_cta`), reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.

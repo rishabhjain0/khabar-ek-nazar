@@ -79,6 +79,7 @@ def send_preview(entry, note="", buttons=None, silent=False):
                                           "disable_notification": "true" if silent else "false"},
                        files={"video": f})
         entry["tg_file"] = msg["video"]["file_id"]
+        store_yt_copy(entry)
     else:
         with open(entry["image"], "rb") as f:
             msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption,
@@ -87,6 +88,21 @@ def send_preview(entry, note="", buttons=None, silent=False):
                        files={"photo": f})
         entry["tg_file"] = msg["photo"][-1]["file_id"]   # largest size; the post job downloads it from here
     return msg["message_id"]
+
+
+def store_yt_copy(entry):
+    """YouTube's "A" copy of a reel (owner 2026-12-20): stored in Telegram for the later YouTube job (output/ is not in
+    git), the message deleted at once so the chat stays clean. On failure YouTube gets the main reel."""
+    if not entry.get("video_yt") or entry.get("tg_file_yt"):
+        return
+    try:
+        with open(entry["video_yt"], "rb") as f:
+            m = _api("sendVideo", data={"chat_id": TELEGRAM_CHAT_ID, "disable_notification": "true",
+                                        "caption": "YouTube copy"}, files={"video": f})
+        entry["tg_file_yt"] = m["video"]["file_id"]
+        _api("deleteMessage", data={"chat_id": TELEGRAM_CHAT_ID, "message_id": m["message_id"]})
+    except Exception as e:
+        print(f"  YouTube copy not stored in Telegram: {e}")
 
 
 def download(file_id, dest):

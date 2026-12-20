@@ -63,9 +63,75 @@ def end_cta(item):
 
 
 def opening_variant(item):
-    if not OPENING_AB:
-        return "A"
-    return "B" if int(hashlib.md5(str(item["id"]).encode()).hexdigest(), 16) % 2 else "A"
+    """Owner 2026-12-20: the A/B test ended — every Facebook/Instagram reel is "B"; the YouTube copy is rendered
+    separately as "A" (run.py, opening="A"), because A did better on YouTube. OPENING_AB=0 -> everything "A"."""
+    return "B" if OPENING_AB else "A"
+
+
+# HIDDEN-WORD HOOK TEST (owner 2026-12-20): one true word/number of the hook is covered by a yellow "?" with a
+# filling bar, and revealed (flash + impact) when the anchor says it, ~2-3 s in. Only stories Gemini gave a
+# hook_hide + hide_said for, never death/accident/crime/breaking. 50/50 by story id among those; queue entries
+# record hook_hide = "on"/"off" ("" = not in the test). KN_HIDE_TEST=0 turns it off.
+HIDE_TEST = os.environ.get("KN_HIDE_TEST", "1") != "0"
+LAST_HIDE = ""
+
+
+def hide_plan(item, post, voice_secs=0.0, outro=""):
+    """(plan or None, test side). plan = {'word', 'rev' (reveal second), 'hook' (cover length)}."""
+    w = str(post.get("hook_hide") or "").strip()
+    hook = hook_text(post)
+    facts = post.get("_facts") or {}
+    if (not HIDE_TEST or not w or w not in hook or w == hook.strip() or len(w) > 18 or len(w.split()) > 2
+            or facts.get("crime") or facts.get("breaking") or facts.get("sensitive") or item.get("breaking")):
+        return None, ""
+    if voice_secs:   # reveal while she says it: its place in the spoken text (good to ~0.3 s)
+        said = " ".join(str(post.get("hide_said") or "").split())
+        full = " ".join(str(post.get("voice") or "").replace("|", " ").split())
+        full = (full + " " + outro).strip() if outro and outro.rstrip("।?") not in full else full
+        from .rewrite import said_at
+        at = said_at(full, said, w)
+        if at < 0:
+            return None, ""
+        said = said if said and full.find(said) == at else (said.split() or [w])[0] if full.find((said.split() or [""])[0]) == at else w
+        rev = (at + len(said) * 0.5) / max(len(full), 1) * voice_secs
+        if rev < 1.2:   # she says it in the first second: nothing left to hide
+            return None, ""
+    else:
+        rev = 2.4
+    side = "on" if int(hashlib.md5((str(item["id"]) + "hide").encode()).hexdigest(), 16) % 2 else "off"
+    if side == "off":
+        return None, "off"
+    rev = round(min(max(rev, 1.6), 3.2), 2)
+    return {"word": w, "rev": rev, "hook": round(rev + 0.9, 2)}, "on"
+
+
+HIDE_CSS = """
+#hook .hide { position: relative; display: inline-block; white-space: nowrap; }
+#hook .hide .hw { display: inline-block; }
+#hook .hide .hq { position: absolute; left: -12px; right: -12px; top: -0.16em; bottom: -0.08em; background: #ffd400; color: #111;
+  border-radius: 18px; display: flex; align-items: center; justify-content: center; box-shadow: 0 8px 30px rgba(0,0,0,.55); }
+#hook .hide .hbar { position: absolute; left: -10px; bottom: -0.1em; height: 9px; border-radius: 6px; background: #e11d2a; width: 0; }"""
+
+HIDE_JS = """
+const _hideT = window.setT, REV = %(REV)s;
+window.setT = (t0) => { _hideT(t0);
+  const hh = $('hh'); if (!hh) return;
+  const q = $('hq'), w = $('hw'), bar = $('hbar'), u = t0 - REV;
+  bar.style.width = ((hh.offsetWidth + 20) * clamp(t0 / REV)) + 'px'; bar.style.opacity = u < 0 ? 1 : 0;
+  q.style.clipPath = `inset(0 0 ${100 * ease(u / 0.2)}%% 0)`; q.style.opacity = u < 0.2 ? 1 : 0;
+  w.style.color = u >= 0 ? '#ffd400' : ''; w.style.transform = u >= 0 ? `scale(${1.35 - 0.35 * ease(u / 0.25)})` : '';
+  if (u >= 0 && u < 0.16) $('hf').style.opacity = 0.45 * (1 - u / 0.16); };"""
+
+
+def _hook_html(v):
+    """The hook line; with a hide plan, its hidden word wrapped in the '?' cover."""
+    text, hide = v["hooktext"], v.get("hide")
+    if not hide or hide["word"] not in text:
+        return _emoji_spans(html.escape(text))
+    before, _, after = text.partition(hide["word"])
+    return (_emoji_spans(html.escape(before)) + '<span class="hide" id="hh"><span class="hw" id="hw">'
+            + _emoji_spans(html.escape(hide["word"])) + '</span><span class="hq" id="hq">?</span>'
+            + '<span class="hbar" id="hbar"></span></span>' + _emoji_spans(html.escape(after)))
 # Follow + Subscribe prompt (seconds from the start): slides in, a finger taps both, slides away
 CTA_IN, TAP1, TAP2, CTA_OUT = 4.0, 4.7, 5.25, 6.3
 # (classic, ticker, cinematic and marker still work via style=..., just not in the rotation)
@@ -468,8 +534,15 @@ def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top", cta=T
     shake + sound (number: counts up then slams; breaking: flashing red bar; you: talks to the viewer).
     Frame 0 shows the finished hook — it is also the reel's thumbnail. Then the story, and at ~4 s the
     Follow + Subscribe buttons slide in and a finger taps both."""
-    bg = ('<div class="hbg" style="background:#0b0b0b"></div>' if v.get("hook_black") else
-          '<div class="hbg" style="background:none"></div>' if v.get("video") else
+    # owner 2026-12-20 (hook override): a real photo of the person beats a generic stock clip on the opening cover
+    face = v.get("hook_photo") and v["photo"]
+    plain = v.get("hook_plain") and not face   # a named person but no real photo: no stranger's face on the cover
+    # (the topic photo, blurred so no face can be recognised; no photo: the category colour)
+    bg = ((f'<div class="hbg" style="background-image:url({v["photo"]}); filter: blur(34px) brightness(.55) saturate(1.2)"></div>'
+           if v["photo"] else
+           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>') if plain else
+          '<div class="hbg" style="background:#0b0b0b"></div>' if v.get("hook_black") and not v["photo"] and not v.get("video") else
+          '<div class="hbg" style="background:none"></div>' if v.get("video") and not face else
           f'<div class="hbg{" whole" if v["tall"] else ""}" style="background-image:url({v["photo"]})"></div>' if v["photo"] else
           f'<div class="hbg" style="background: radial-gradient(circle at 50% 40%, {v["accent"]} 0, #0b0b0b 75%)"></div>')
     kick = ("" if kind == "breaking" else
@@ -480,7 +553,7 @@ def _with_hook(v, css, body, js, kind="question", num=None, cta_pos="top", cta=T
     body += (f'<div id="hook">{bg}<div class="hfade"></div>{brk}<div class="flash" id="hf"></div>'
              f'<div class="logo hlogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
              f'<div class="hin" id="hin">{kick}{numdiv}'
-             f'<div class="htx{" q" if kind == "question" else ""}" id="ht">{_emoji_spans(html.escape(v["hooktext"]))}</div></div></div>'
+             f'<div class="htx{" q" if kind == "question" else ""}" id="ht">{_hook_html(v)}</div></div></div>'
              f'<div id="fcta" class="{cta_pos}"{"" if cta else " style=\'display:none\'"}><div class="fb f1" id="fb1"><span class="emoji">👤</span> <b id="fb1t">Follow</b></div>'
              f'<div class="fb f2" id="fb2"><span class="emoji">🔔</span> <b id="fb2t">Subscribe</b></div>'
              f'<div class="finger" id="fing"><span class="emoji">👆</span></div></div>')
@@ -536,6 +609,9 @@ window.setT = (t0) => { story(Math.max(0, t0 - HD));
   cta(t0); prog(t0); };""" % {"K": kind, "NUM": json.dumps(num, ensure_ascii=False) if num else "null", "H": HOOK,
                              "LAND": NUM_LAND if kind == "number" and num else BRK_LAND if kind == "breaking" else 0,
                              "CI": CTA_IN, "T1": TAP1, "T2": TAP2, "CO": CTA_OUT}
+    if v.get("hide"):
+        css += HIDE_CSS
+        js += HIDE_JS % {"REV": v["hide"]["rev"]}
     return css, body, js
 
 
@@ -1126,12 +1202,15 @@ def _audio(track, events, first, voice=None):
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
                 representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0,
-                credit: str = "", opening: str | None = None, cta_at: float = 0.0) -> Path:
+                credit: str = "", opening: str | None = None, cta_at: float = 0.0, hook_photo: bool = False,
+                hook_plain: bool = False) -> Path:
     """video = moving footage for the photo areas (frames are then drawn see-through and laid over it).
     credit = on-screen credit for real event footage (e.g. 'वीडियो: DD News'), shown where 'प्रतीकात्मक' would be.
     voice = the anchor's voice-over (.wav, starts at 0 s); the reel is then as long as the voice (min 12 s)."""
-    global SECONDS
+    global SECONDS, HOOK, LAST_HIDE
     SECONDS = min(MAX_REEL, max(12.0, round(voice_secs + 0.9, 2))) if voice else 12.0
+    hide, LAST_HIDE = hide_plan(item, post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "")
+    HOOK = hide["hook"] if hide else 2.0   # the opening cover stays until just after the reveal
     from playwright.sync_api import sync_playwright
     global LAST_STYLE, LAST_OPENING, LAST_CTA
     variant = opening or opening_variant(item)
@@ -1146,15 +1225,28 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     if video and style == "compare":
         style = "story"   # compare has no photo area
     still = None
-    if video and style in OWN_OPENING:   # these looks are made for a photo: use a still from the stock footage
+    if video and style in OWN_OPENING and hook_photo and photo and not credit:
+        video = None   # these looks show one picture: the person's real photo, not a still of a stock clip
+    elif video and style in OWN_OPENING:   # these looks are made for a photo: use a still from the stock footage
         still = out_path.parent / f"{out_path.stem}_still.jpg"
         out_path.parent.mkdir(parents=True, exist_ok=True)
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-ss", "1", "-i", str(video), "-frames:v", "1",
                         "-q:v", "2", str(still)], check=True)
         photo, tall, video = still, False, None
         representative = "photo"
+    blurred = None
+    if hook_plain and photo and not video and not credit:
+        # a named person but only a topic photo: blur it for the whole reel, so no stranger looks like that person
+        blurred = out_path.parent / f"{out_path.stem}_blur.jpg"
+        out_path.parent.mkdir(parents=True, exist_ok=True)
+        subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(photo), "-vf", "gblur=sigma=38,eq=brightness=-0.08",
+                        "-q:v", "3", str(blurred)], check=True)
+        photo = blurred
     v = _vars(item, post, photo, tall, date_text)
     v["video"], v["representative"] = bool(video), bool(video and representative) or representative == "photo"
+    v["hook_photo"] = bool(hook_photo and photo and video and not credit)   # person's photo over a stock clip
+    v["hide"] = hide
+    v["hook_plain"] = bool(hook_plain and not credit)
     if representative == "photo":
         v["rep_text"] = "प्रतीकात्मक तस्वीर"
     if credit:   # real footage of the event: name the channel instead of 'symbolic'
@@ -1164,13 +1256,15 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         v["three_t"] = three_times(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
     kind = hook_kind(post)
-    if style == "bignum" and hook_number(post):
+    if style == "bignum" and hook_number(post) and not hide:
         kind = "number"
     if style in CLEAN:   # the opening follows the format; breaking news keeps its breaking bar
         kind = "breaking" if (fmt == "plain" and kind == "breaking") else FORMAT_KIND[fmt]
         v["hook_black"] = fmt == "number"
         if kind == "number" and not hook_number(post):
             kind = "question"
+    if hide and kind == "number":   # the count-up would show the hidden number at once
+        kind = "question"
     if style in OWN_OPENING and variant == "B":   # B: the big hook cover here too (no follow/subscribe taps)
         kind = "breaking" if style == "alert" else kind
         js = js.replace("(REEL_S - 1.2) / 10", f"(REEL_S - 1.2 - {HOOK}) / 10")   # story starts after the hook
@@ -1285,7 +1379,7 @@ window.setT = (t0) => { _endT(t0);
                 raise RuntimeError(f"reel page error ({style}): {errors[0]}")
         out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
-        events = sfx_events(kind)
+        events = sfx_events(kind) + ([("impact", hide["rev"] - 0.03, 1.0)] if hide else [])
         if style in OWN_OPENING or style in CLEAN:   # no follow/subscribe taps in these looks
             events = [e for e in events if e[1] < CTA_IN - 0.1]
         if voice:   # the anchor's first word is on frame 1: opening sounds stay under it
@@ -1307,6 +1401,8 @@ window.setT = (t0) => { _endT(t0);
         subprocess.run(cmd, check=True)
     if still:
         still.unlink(missing_ok=True)
+    if blurred:
+        blurred.unlink(missing_ok=True)
     if voice:   # strict: the whole voice must be in the finished reel
         got = audio_seconds(out_path)
         if got < voice_secs + 0.3:
