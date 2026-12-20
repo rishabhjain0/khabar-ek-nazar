@@ -11741,7 +11741,8 @@
     ],
     "story_at": "2026-12-20T07:34:37.602422+05:30",
     "story_fb": "2195690561035613",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_error": "video file missing and no Telegram copy: output/2026-12-20_0730/3b0ca3129a2d.mp4"
   },
   {
     "id": "b85b6d3504bf",
@@ -11883,7 +11884,7 @@
   },
   {
     "id": "5f5201c1230a",
-    "status": "pending",
+    "status": "rejected",
     "created": "2026-12-20T12:00:46.205612+05:30",
     "image": "output/2026-12-20_1200/5f5201c1230a.jpg",
     "caption": "🏏 गिल बोले- विराट में फिर दिख रही 2014-19 वाली बल्लेबाजी\n📍 अहमदाबाद, गुजरात\n\nविराट कोहली की बल्लेबाजी पर शुभमन गिल का बड़ा बयान सामने आया है।\nShubman Gill said Virat Kohli's batting shows form from 2014 to 2019.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: Anand Anil / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #ShubmanGill #TeamIndia #CricketNews",
@@ -11908,9 +11909,61 @@
     "first_comment": "📌 आगामी वनडे वर्ल्ड कप के लिए बीस खिलाड़ियों का कोर ग्रुप तय कर लिया गया है। क्या विराट कोहली की यह फॉर्म टीम को वर्ल्ड कप जिता पाएगी?",
     "auto": true,
     "cost_usd": 0.012593,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-20T12:20:46.205612+05:30",
     "tg_file": "AgACAgUAAxkDAAIFMWsndiHiUsnWhX8SlaI7v1leJ_fjAAKiEmsbIytAVYMGqwPFm2oUAQADAgADdwADPQQ",
     "tg_msg": 1329
+  },
+  {
+    "id": "9696afaa23ee",
+    "status": "approved",
+    "created": "2026-12-20T12:30:51.511033+05:30",
+    "image": "output/2026-12-20_1230/9696afaa23ee.jpg",
+    "caption": "🗞️ सूरत के गोदाम में सो रहे 9 मजदूरों की आग से मौत!\n📍 सूरत, गुजरात\n\nसूरत के इच्छापुर GIDC गोदाम में भीषण आग से 9 मजदूरों की मौत। Fire at Surat furniture warehouse causes tragic deaths of 9 workers.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Surat #GujaratFire #BreakingNews #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzY4UTRtWUMtNG9WdFprMWRkQTFUeExBTjAyVnUwaXI4blA0eEZNaERCR3F0Uy1aN1BGWlA0ZVZTY3JPYmpEOVV1TjQ0WXdpSktDbmhDZ3gwZmR0LU9LV2ZrRmN3eFNpYmZSZ1lwa2NtckVmT0RDSGxKVldTT3NYNmdzb0VyR2l5b0UzcWI1alMwdEtBb3VsejdlS2p1TDcxM1pKVi1rU0xVR2ZQUXRZN3FXazFYdzUtYW1ybW1mZmFyTGIyblRQYlFR0gHPAUFVX3lxTE1XOUl5OUxQeVFKSEptTXl1YmlMaEc3NFlrVTVvY1lzcnVqb09YdTVxcExDMkx4Y2JQTnZ3VEZIOUMyVjVYb3ZpT0hBOS1qbUUyanJRY1U0YW50UVhmOWd5SHlMNkFNLWY2Z2g1a0JoM1RtVlhhRWg2RHFyRUZaLTVJdFozbEoxVjRIRzZ6S1JtWDAxSUZNd0pHWkg4Nl9OTHdHN3pqN3RfNHFYZ09vREVXUnhJQUFzcVRvS2JLY0dUdkd2cVdrUjN0Ynl1VEFMUQ?oc=5",
+    "category": "india",
+    "headline": "सूरत के गोदाम में सो रहे 9 मजदूरों की आग से मौत!",
+    "score": 20,
+    "rank": 8,
+    "rank_why": "नौ मजदूरों की दर्दनाक मौत से जुड़ा बड़ा हादसा।",
+    "gemini_calls": 3,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/news/story/surat-sofa-warehouse-fire-ichhapore-gidc-many-labours-dead-ntc-aktw-rptc-2726425-2026-12-20",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-199788/",
+        "credit": "19168820",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह दुर्घटना 20 दिसंबर 2026 की है, जहाँ दमकल की 8 से 12 गाड़ियों ने आग पर काबू पाया। आपके इलाके में काम करने वाली जगहों पर सुरक्षा के क्या इंतज़ाम हैं?",
+    "format": "reel",
+    "video": "output/2026-12-20_1230/9696afaa23ee.mp4",
+    "reel_style": "alert",
+    "opening": "A",
+    "end_cta": "like",
+    "reel_format": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सूरत में बड़ा हादसा! | गुजरात के सूरत में | इच्छापुर जीआईडीसी स्थित गोदाम में आग | सो रहे नौ मजदूरों की | दम घुटने से हुई मौत।",
+    "cost_usd": 0.011569,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 13:30 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFNGsnfW5AP8ekv1YJepfWz1yrzKTcAAKAJAACIytAVZctGzK-jXlAPQQ",
+    "tg_msg": 1332
   }
 ]

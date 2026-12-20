@@ -2636,5 +2636,9 @@
     "story_fb": "2195690561035613",
     "story_ig": "",
     "yt_error": "video file missing and no Telegram copy: output/2026-12-20_0730/3b0ca3129a2d.mp4"
+  },
+  "5f5201c1230a": {
+    "status": "rejected",
+    "auto_wait": false
   }
 }
