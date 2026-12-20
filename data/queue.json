@@ -11978,11 +11978,13 @@
     ],
     "story_at": "2026-12-20T13:31:48.888873+05:30",
     "story_fb": "1517102773708398",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "Li7SPcp6n7A",
+    "yt_at": "2026-12-20T15:02:52.203092+05:30"
   },
   {
     "id": "6af7f9350ef2",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-20T12:32:28.825911+05:30",
     "image": "output/2026-12-20_1232/6af7f9350ef2.jpg",
     "caption": "🗞️ आठ राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट!\n📍 भारत\n\nदेश में दो पश्चिमी विक्षोभ सक्रिय होने से आठ राज्यों में कड़ाके की ठंड और घने कोहरे का अलर्ट जारी हुआ है।\nIMD issued a heavy cold and dense fog alert across eight states due to active western disturbances.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ColdWave #WeatherAlert #DenseFog #HindiNews",
@@ -12017,7 +12019,16 @@
     "voice_text": "दिल्ली, यूपी, बिहार में कड़ाके की ठंड! आठ राज्यों में मौसम विभाग का अलर्ट जारी।",
     "cost_usd": 0.011729,
     "tg_file": "BAACAgUAAxkDAAIFNmsnffpXAx6bP71ZQqTshkgla-xoAAKDJAACIytAVfosB6HcaVYrPQQ",
-    "tg_msg": 1334
+    "tg_msg": 1334,
+    "fb_post_id": "1704936617851749",
+    "posted": "2026-12-20T15:19:11.510417+05:30",
+    "ig_id": "18592390375074976",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1704936617851749_1991106225186051",
+      "18153122647565556"
+    ]
   },
   {
     "id": "c355413f9c54",
@@ -12066,7 +12077,7 @@
   },
   {
     "id": "555500b058c1",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-20T15:00:48.164242+05:30",
     "image": "output/2026-12-20_1500/555500b058c1.jpg",
     "caption": "🏏 जिम्बाब्वे दौरे पर ईशान किशन संभालेंगे टीम इंडिया की कप्तानी?\n📍 भारत\n\nजनवरी 2027 की जिम्बाब्वे वनडे सीरीज में ईशान किशन को कप्तानी मिलने की चर्चा है।\nIshan Kishan may captain India in the January 2027 ODI series against Zimbabwe.\n\nस्रोत: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IshanKishan #TeamIndia #ZimbabweSeries #CricketNews",
@@ -12102,9 +12113,18 @@
     "voice_text": "इस युवा खिलाड़ी को मिलेगी कप्तानी? | जिम्बाब्वे दौरे पर | ईशान किशन और तिलक वर्मा | सबसे आगे चल रहे हैं।",
     "auto": true,
     "cost_usd": 0.020754,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-20T15:20:48.164242+05:30",
     "tg_file": "BAACAgUAAxkDAAIFP2snoMPfUVlZHEYw9t1VOKfjEhR3AAL8JAACIytAVbihiTOpMFmSPQQ",
-    "tg_msg": 1343
+    "tg_msg": 1343,
+    "fb_post_id": "1742150637614856",
+    "posted": "2026-12-20T15:18:25.520720+05:30",
+    "ig_id": "18145245592717485",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1742150637614856_2126886025350531",
+      "18122194034043453"
+    ]
   }
 ]
