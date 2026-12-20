@@ -2640,5 +2640,19 @@
   "5f5201c1230a": {
     "status": "rejected",
     "auto_wait": false
+  },
+  "9696afaa23ee": {
+    "status": "posted",
+    "fb_post_id": "1570272014926398",
+    "posted": "2026-12-20T13:31:01.407680+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1570272014926398_4521687241494069"
+    ],
+    "story_at": "2026-12-20T13:31:48.888873+05:30",
+    "story_fb": "1517102773708398",
+    "story_ig": ""
   }
 }
