@@ -25,7 +25,7 @@ from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, E
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
-                       CARRY_MAX, PHOTO_POSTS, QUIZ_ON, YT_COPY_MIN_RANK)
+                       CARRY_MAX, PHOTO_POSTS, QUIZ_ON, YT_COPY_MIN_RANK, YT_COPY_A)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -265,7 +265,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                     "reel_format": reels.LAST_FORMAT, "hook_hide": reels.LAST_HIDE}
             # owner 2026-12-20: Facebook/Instagram get "B"; YouTube (only the best-ranked reels, no real footage) an
             # "A" copy, which did better there. Same voice, picture and clip.
-            if (reels.OPENING_AB and not clip_credit and youtube.enabled()
+            if (YT_COPY_A and reels.OPENING_AB and not clip_credit and youtube.enabled()
                     and int(post.get("rank") or 5) >= YT_COPY_MIN_RANK):
                 try:
                     video_yt = reels.render_reel(item, post, folder / f"{item['id']}_yt.mp4", date_hi(now), photo=bg,

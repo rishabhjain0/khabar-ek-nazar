@@ -45,8 +45,9 @@ your pocket / danger nearby / open question); (2) the opening cover shows the pe
 `photo_person`) over a stock clip (`hook_photo`), and the "number" format no longer opens on a black screen;
 (3) `PHOTO_POSTS` off (`KN_PHOTO_POSTS=1` brings it back): every post is made as a reel, a post whose reel failed is
 skipped (status `skipped`), the quiz is off (`KN_QUIZ=1`). Compare reels before/after 2026-12-20 at the review.
-Same day, also at the owner's request: (4) the format A/B test ENDED — every Facebook/Instagram reel is "B" (clean
-formats); reels ranked ≥ `YT_COPY_MIN_RANK` (6) also get a YouTube copy rendered as "A" (`video_yt`, `yt_style`; stored
+Same day, also at the owner's request: (4) the format A/B test ENDED — every reel is "B" (clean formats), YouTube
+too (owner, later the same day: the YouTube "A" copy is PARKED, `YT_COPY_A` off — bring it back only when the owner
+says so, `KN_YT_COPY_A=1`). When on, reels ranked ≥ `YT_COPY_MIN_RANK` (6) also get a YouTube copy rendered as "A" (`video_yt`, `yt_style`; stored
 in Telegram as `tg_file_yt`, message deleted at once; YouTube falls back to the main reel). A had ~3× the views of B on
 YouTube (989 vs 340 median, 9 each). (5) HIDDEN-WORD HOOK TEST, 50/50 by story id (`kn/reel.py hide_plan`, switch
 `KN_HIDE_TEST=0`): Gemini picks `hook_hide` (1-2 true words of reel_hook) and `hide_said` (where the anchor says it,
