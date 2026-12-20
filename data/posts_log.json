@@ -2672,5 +2672,32 @@
   "q20261220": {
     "status": "skipped",
     "error": "photo posts are off (owner 2026-12-20)"
+  },
+  "555500b058c1": {
+    "status": "posted",
+    "fb_post_id": "1742150637614856",
+    "posted": "2026-12-20T15:18:25.520720+05:30",
+    "format": "reel",
+    "ig_id": "18145245592717485",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1742150637614856_2126886025350531",
+      "18122194034043453"
+    ],
+    "auto_wait": false
+  },
+  "6af7f9350ef2": {
+    "status": "posted",
+    "fb_post_id": "1704936617851749",
+    "posted": "2026-12-20T15:19:11.510417+05:30",
+    "format": "reel",
+    "ig_id": "18592390375074976",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1704936617851749_1991106225186051",
+      "18153122647565556"
+    ]
   }
 }
