@@ -2844,5 +2844,17 @@
     "story_at": "2026-12-21T13:32:55.822429+05:30",
     "story_fb": "1230933599483304",
     "story_ig": "18114349190528477"
+  },
+  "a4d2131a082f": {
+    "status": "posted",
+    "fb_post_id": "1192540389987915",
+    "posted": "2026-12-21T14:00:49.249294+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1192540389987915_3459248420943783"
+    ],
+    "auto_wait": false
   }
 }
