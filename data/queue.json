@@ -13436,5 +13436,48 @@
     "cost_usd": 0.024058,
     "tg_file": "BAACAgUAAxkDAAIFiWspBmkU-ghvtF4Ipk7IkKq5SbWUAAKHJQACscRIVY307wpMgcZxPQQ",
     "tg_msg": 1417
+  },
+  {
+    "id": "c8ded1746145",
+    "status": "pending",
+    "created": "2026-12-21T16:32:02.346085+05:30",
+    "image": "output/2026-12-21_1632/c8ded1746145.jpg",
+    "caption": "🗞️ दिल्ली के संगम विहार में बेकाबू बस का कहर, छह की मौत\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली के संगम विहार में डीटीसी इलेक्ट्रिक बस हादसे में 6 की मौत और 30 से ज़्यादा घायल।\nSix people died and over 30 were injured in a DTC electric bus accident in Sangam Vihar, Delhi.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiAccident #SangamVihar #DTCBus #BreakingNews",
+    "source_link": "https://www.bbc.com/hindi/articles/cw8rrx4mzd5no?at_medium=RSS&at_campaign=rss",
+    "category": "india",
+    "headline": "दिल्ली के संगम विहार में बेकाबू बस का कहर, छह की मौत",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "बड़ी दुर्घटना, छह मौतें और कई घायल होने से जुड़ी गंभीर और सनसनीखेज ख़बर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + road_traffic",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-23712/",
+        "credit": "wcw6900",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह भीषण सड़क हादसा 21 दिसंबर 2026 को संगम विहार और हमदर्द रेड लाइट, महरौली-बदरपुर रोड पर हुआ। बस चालक को पुलिस ने हिरासत में ले लिया है। इस तरह के हादसों को रोकने के लिए सार्वजनिक परिवहन में सुरक्षा और कड़ी क्यों होनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-21_1632/c8ded1746145.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दिल्ली के संगम विहार में | बेकाबू डीटीसी बस ने | कई वाहनों को रौंद दिया। | भीषण हादसे में | छह लोगों की मौत हो गई | और तीस से ज़्यादा घायल हुए। | सभी घायलों को | एम्स में भर्ती कराया गया है।",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.022484,
+    "tg_file": "BAACAgUAAxkDAAIFjGspB6vrdOfNNOD71LyD7POuFkNPAAKeJQACscRIVdMsV08xqwQWPQQ",
+    "tg_msg": 1420
   }
 ]
