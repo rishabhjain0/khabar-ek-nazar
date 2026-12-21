@@ -13592,5 +13592,44 @@
     "story_at": "2026-12-21T19:33:00.400180+05:30",
     "story_fb": "2752506101887284",
     "story_ig": "18653665690022867"
+  },
+  {
+    "id": "6eb471a95ed1",
+    "status": "pending",
+    "created": "2026-12-21T23:54:06.120930+05:30",
+    "image": "output/2026-12-21_2354/6eb471a95ed1.jpg",
+    "caption": "🗞️ दिल्ली-NCR में बढ़ेगी ठंड, कोहरे और बारिश का अलर्ट\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली-NCR में मौसम विभाग ने ठंड बढ़ने, कोहरे और वीकेंड पर बारिश का अलर्ट जारी किया है।\nIMD issued an alert for increasing cold, dense fog, and rain in Delhi-NCR this weekend.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiWeather #WeatherAlert #DenseFog #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYzg0TjVXc1lLOXhaMDBJV2pINXhlZm5DZ2FyclJIUmt0a2U3VHBKd1JtV0JzYjk3bkRGdWl0cGlDeGVaUFJGVUJUbzdwMnZUc0piVEVUSnV0S21jSmoxWEhBUjhEb0dEcmR1OGNDbnBSMkk2VWNmajVDeFZDdkpWS2EycjRRQU9iLWdxdU5GWG1yZTA3Q0ZqR3JGMFZJbzZwNjE1YWlVcnIybDh0M215M21zMG9IT3pzdmU1UkNhSDhDV21pY0U3cFhn0gHPAUFVX3lxTE9RT2s2ZW1OT3F2VE4yTnRJajZZWlplZDBKWVhva3RDcmJTOEZYU0xVMFlnRkpqLTJhV01NS1ZSeEZjRlJoSnF4RUFycERobmJCVHVSWFNzT1pmSTVoT2JwOTgwSUU4ZERWYkV5U1ZvNndqZTVBNDBXZ1h4cEZjYlhlSzBoLTRoUzUwREc2Z2Z4bGpMaHIxdWZhV0IwcG9SN295UDZkNHN3d0FrY3lmME5vSzhxNVBDdXJ0UVJJTjA4Z2wzTlAxLWxRQnhadHJjNA?oc=5",
+    "category": "india",
+    "headline": "दिल्ली-NCR में बढ़ेगी ठंड, कोहरे और बारिश का अलर्ट",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "दिल्ली-एनसीआर के मौसम और ठंड से जुड़ा सीधा असर।",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/news/story/delhi-ncr-weather-fog-light-rain-forecast-imd-alert-mausam-ntc-vdot-rptc-2727662-2026-12-21",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 दिल्ली में न्यूनतम तापमान दस डिग्री सेल्सियस और अधिकतम तापमान चौबीस डिग्री सेल्सियस के आसपास रहने का अनुमान है। क्या आपको भी सर्दी का मौसम पसंद है?",
+    "format": "reel",
+    "video": "output/2026-12-21_2354/6eb471a95ed1.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दिल्ली एनसीआर में रहते हैं? | मौसम विभाग ने | बाईस और तेईस दिसंबर को | घने कोहरे का अलर्ट दिया है। | वीकेंड पर पश्चिमी विक्षोभ से | हल्की बारिश की संभावना है। | इससे तापमान गिरेगा | और ठिठुरन बढ़ेगी।",
+    "cost_usd": 0.031468,
+    "tg_file": "BAACAgUAAxkDAAIFnmspbxyXo8Ibdcj-y5ZliyxmTZ6RAALAJgACscRIVWgtgjd-P5mnPQQ",
+    "tg_msg": 1438
   }
 ]
