@@ -12897,11 +12897,14 @@
     "own_comments": [
       "1178102324803394_2689085204854443",
       "18442098490146768"
-    ]
+    ],
+    "story_at": "2026-12-21T11:01:25.735662+05:30",
+    "story_fb": "1170011849264396",
+    "story_ig": ""
   },
   {
     "id": "d18e31d7bbe3",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-21T10:31:37.323045+05:30",
     "image": "output/2026-12-21_1031/d18e31d7bbe3.jpg",
     "caption": "💰 सेंसेक्स 350 अंक लुढ़का, IndiGo समेत 10 शेयरों में बड़ी गिरावट\n📍 भारत\n\nसेंसेक्स 350 अंक लुढ़का, IndiGo समेत 10 शेयरों में बड़ी गिरावट।\nSensex falls over 350 points, major decline in IndiGo and 9 other stocks.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: BloombergQuint / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShareMarket #Sensex #IndiGo #StockMarketIndia",
@@ -12941,7 +12944,8 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIFbGsosua3sKOMmZgqphDlpodhyiqLAAKBJAACscRIVen5EpbxS_vOPQQ",
-    "tg_msg": 1388
+    "tg_msg": 1388,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "756c9b14cc00",
@@ -12988,5 +12992,47 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFbWsos2MHWnAlRzhzigmFSKQPVPyUAAKCJAACscRIVaV-PFtcOfETPQQ",
     "tg_msg": 1389
+  },
+  {
+    "id": "7cbd8e513cce",
+    "status": "pending",
+    "created": "2026-12-21T12:00:50.343667+05:30",
+    "image": "output/2026-12-21_1200/7cbd8e513cce.jpg",
+    "caption": "🗞️ संसद सत्र पर संजय सिंह का गंभीर सवाल, बोले- छिपी मंशा!\n📍 नई दिल्ली, भारत\n\nसंसद के शीतकालीन सत्र की कम अवधि और कार्यप्रणाली पर आप सांसद संजय सिंह ने उठाए सवाल।\nAAP MP Sanjay Singh questions short duration of winter session of Parliament and government functioning.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Vice President's Secretariat / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SanjaySingh #ParliamentWinterSession #AamAadmiParty #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvck9URjBpend1VmFSV2tkSmxHTFpNdmo2Q3JFaUlONXZYbHpMV3ByaUdoNzFIZ3JFOFVMaXIxQmJWZzBJcmUwY0s4UFRVSkwxZV9uNjhDOA?oc=5",
+    "category": "india",
+    "headline": "संसद सत्र पर संजय सिंह का गंभीर सवाल, बोले- छिपी मंशा!",
+    "score": 19,
+    "rank": 5,
+    "rank_why": "संसद सत्र और राजनीतिक बयान से जुड़ी आम राजनीतिक ख़बर",
+    "gemini_calls": 4,
+    "photo": "commons: Shri Sanjay Singh calls on Vice President Of Bharat Shr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Shri_Sanjay_Singh_calls_on_Vice_President_Of_Bharat_Shri_Jagdeep_Dhankhar.jpg",
+        "credit": "Vice President's Secretariat / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 आप सांसद ने सरकार पर बिना पर्याप्त चर्चा के जल्दबाजी में विधेयक पारित कराने का आरोप लगाया है। क्या संसद के सत्र छोटे होने से जनता के मुद्दे छुप जाते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-21_1200/7cbd8e513cce.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "संसद सत्र की अवधि पर आप सांसद संजय सिंह ने तीखा सवाल उठाया है।",
+    "auto": true,
+    "cost_usd": 0.017481,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-21T12:20:50.343667+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFcGsox9-nDUQmS_L8K1JRFRzE3PNRAAKxJAACscRIVWIafJlbVRHgPQQ",
+    "tg_msg": 1392
   }
 ]
