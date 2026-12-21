@@ -13234,5 +13234,50 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFf2so6gZqy5bicOYiIWISUwU02OrfAAInJQACscRIVSr4G9tXeg-APQQ",
     "tg_msg": 1407
+  },
+  {
+    "id": "2b971ea74448",
+    "status": "approved",
+    "created": "2026-12-21T14:30:49.674323+05:30",
+    "image": "output/2026-12-21_1430/2b971ea74448.jpg",
+    "caption": "💰 दिल्ली में सोना ₹1,27,620, चांदी के दाम भी गिरे\n📍 नई दिल्ली, भारत\n\nदिल्ली में 24 कैरेट सोने का भाव 1,27,620 रुपये प्रति 10 ग्राम हुआ। Gold and silver prices fall in India on MCX.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverRate #MCX #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRlViTmhBRzFBbUw5Q3hiNU1wSVdFTVQxQTNqMFd1VDMtc0pxX0ZveUZuWWI4aWlmSXFSYnFIOHVWWHJBTDAtaGdQTnM2MXk1by1CR2l4M0d0aU45Ry1aSTlpSXlPRkFscGZxcGtDSzR0ZVJkNnRaVng0bUltc0ttT1RNaEo5a01PMnUwSy1wYnlSb2lIRDFrcTNlcV9oeUxiaUQwVHdPTjJDZlZNTENicG1wX09yY3AzNEROTUg5aDJJdGhYYkpkN3ZXRUNjUURUZEh4SWpueFd6aXNxR2lCSlRzcDIwTmZXSWZB0gHwAUFVX3lxTE9WTC1ycEZpU3NOaDVLbXY4ZVdFRUl3TmFBN2JOT3FkSGtUdmdnWVZkRzhZeGQzUGpwa2RKOTE2RmVqZnpDT1dXZGppNXNhYXZEa2dkd3lGVllzdHhRVU5aT1ItZWpSbGtPa0ZTcmY2Xzdoc1BKOG80S2tQa2FRQmFUd0pJVEhZZHZXY3MzR3llNEFaTGJDM091dnN4QVRXZzR0UmI4RW5LSGZNNzRYb01wcFV2enBFQmpoTGJjWW14UkIwWnRoQ2o3bjE5RjhSUlpKY0lZRlBGZUg3SXMyUFR3WVhhQnBlcFlzWlpLN0k5cg?oc=5",
+    "category": "business",
+    "headline": "दिल्ली में सोना ₹1,27,620, चांदी के दाम भी गिरे",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "सोने-चांदी के दाम घटने से आम लोगों पर सीधा असर",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + gold_silver",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-137604/",
+        "credit": "Natures_Embrace",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 21 दिसंबर 2026 के आंकड़ों के मुताबिक, क्या इन घटे दामों पर आप सोना खरीदना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-21_1430/2b971ea74448.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सोना खरीदने वाले हैं? | एक लाख सत्ताईस हजार छह सौ बीस रुपये | दिल्ली में चौबीस कैरेट सोने का भाव! | मल्टी कमोडिटी एक्सचेंज में दाम गिरे हैं।",
+    "cost_usd": 0.015341,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFgWso6x74d2cLRMoWfuzSfo1nZJPvAAIpJQACscRIVZDZxsSd2iVnPQQ",
+    "tg_msg": 1409
   }
 ]
