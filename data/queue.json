@@ -12844,5 +12844,48 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFaWsopMFcQH_G9cTi_zh-HImGlVYaAAJxJAACscRIVXcUmUTMTHQ9PQQ",
     "tg_msg": 1385
+  },
+  {
+    "id": "2501c62373ba",
+    "status": "pending",
+    "created": "2026-12-21T10:01:06.186979+05:30",
+    "image": "output/2026-12-21_1001/2501c62373ba.jpg",
+    "caption": "🗞️ यंग डीएसए बने 'बिग बॉस-20' के विनर, क़ाज़ी तौक़ीर रनर-अप!\n📍 मुंबई, महाराष्ट्र\n\nरैपर यंग डीएसए ने बिग बॉस-20 का खिताब जीता।\nRapper Young DSA wins Bigg Boss-20 title.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BiggBoss20 #YoungDSA #QaziTauqeer #TrendingIndia",
+    "source_link": "https://www.bbc.com/hindi/articles/cqvgg5n330rjo?at_medium=RSS&at_campaign=rss",
+    "category": "india",
+    "headline": "यंग डीएसए बने 'बिग बॉस-20' के विनर, क़ाज़ी तौक़ीर रनर-अप!",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "रियलिटी शो के फाइनल और जीत की लोकप्रिय खबर",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1630/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 रनर-अप रहे क़ाज़ी तौक़ीर ने इस नतीजे पर सकारात्मक प्रतिक्रिया दी है। क्या आपने इस बार बिग बॉस का यह सीजन देखा?",
+    "format": "reel",
+    "video": "output/2026-12-21_1001/2501c62373ba.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बिग बॉस-20 का विनर कौन? | रियलिटी शो के ग्रैंड फिनाले में | रैपर यंग डीएसए बने विजेता, | क़ाज़ी तौक़ीर को हराकर | ट्रॉफी अपने नाम की।",
+    "auto": true,
+    "cost_usd": 0.019655,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-21T10:21:06.186979+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFamsoq_IxDBV85UyBTYz7w0KzCkHEAAJ_JAACscRIVVjKapYN7iTXPQQ",
+    "tg_msg": 1386
   }
 ]
