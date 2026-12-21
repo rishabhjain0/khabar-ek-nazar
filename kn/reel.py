@@ -53,7 +53,7 @@ END_CTAS = [
     {"key": "like", "icon": "❤️", "text": "ख़बर काम की लगी? Like और Share करें", "say": "ख़बर काम की लगी? लाइक और शेयर कीजिए।"},
 ]
 COMMENT_BADGE = "कमेंट में बताइए — आपकी क्या राय है?"   # blinks in mid-reel on every reel (owner 2026-12-14)
-MAX_REEL = 17.5   # owner 2026-12-14: no reel longer than ~17-18 s
+MAX_REEL = 25.0   # owner 2026-12-21: full news, max ~25 s (was 17.5, which made reels say only the headline)
 LAST_CTA = ""
 
 
@@ -72,7 +72,7 @@ def opening_variant(item):
 # filling bar, and revealed (flash + impact) when the anchor says it, ~2-3 s in. Only stories Gemini gave a
 # hook_hide + hide_said for, never death/accident/crime/breaking. 50/50 by story id among those; queue entries
 # record hook_hide = "on"/"off" ("" = not in the test). KN_HIDE_TEST=0 turns it off.
-HIDE_TEST = os.environ.get("KN_HIDE_TEST", "1") != "0"
+HIDE_TEST = os.environ.get("KN_HIDE_TEST", "0") == "1"   # owner 2026-12-21: OFF (did not like the "?"); KN_HIDE_TEST=1 brings it back
 LAST_HIDE = ""
 
 
@@ -923,14 +923,20 @@ def clean_split(v):
 #lab {{ position: absolute; left: 96px; right: 140px; top: 1010px; font-size: 38px; font-weight: 700; color: #ffd400; line-height: 1.25; }}
 #acc {{ position: absolute; left: 96px; top: 1110px; width: 12px; height: 300px; border-radius: 6px; background: #e11d2a; }}
 #cap {{ position: absolute; left: 136px; right: 140px; top: 1110px; height: 300px; display: flex; align-items: center;
-        font-size: 80px; font-weight: 800; line-height: 1.2; }}"""
+        font-size: 80px; font-weight: 800; line-height: 1.2; }}
+/* fact tags (owner 2026-12-21): the key facts stay on screen for people watching without sound */
+#tags {{ position: absolute; left: 96px; right: 140px; top: 905px; display: flex; flex-wrap: wrap; gap: 14px; z-index: 6; }}
+#tags .tg {{ background: rgba(255,255,255,.95); color: #111; font-size: 38px; font-weight: 800; padding: 10px 20px 4px;
+            border-radius: 40px; box-shadow: 0 6px 20px rgba(0,0,0,.45); opacity: 0; white-space: nowrap; }}"""
     lab = html.escape(v["hl"] or v["headline"])
+    tags = "".join(f'<div class="tg" id="tg{i}">{_emoji_spans(html.escape(x))}</div>' for i, x in enumerate(v.get("fact_tags") or []))
     body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div><div class="logo" id="logo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>'
-            f'<div id="lab">{lab}</div><div id="acc"></div><div id="cap"></div>')
+            f'<div id="tags">{tags}</div><div id="lab">{lab}</div><div id="acc"></div><div id="cap"></div>')
     js = _clean_js(v, """
 window.setT = (t) => { const T = t + CHD;
   $('img').style.transform = `scale(${1.03 + 0.1 * T / REEL_S})`;
   show($('lab'), (t + 0.1) / 0.4, -40, 0); $('acc').style.transform = `scaleY(${ease((t + 0.1) / 0.4)})`;
+  document.querySelectorAll('#tags .tg').forEach((g, i) => show(g, (t - 0.6 - i * 0.35) / 0.3, 0, 30, 0.8));
   caption(T, $('cap'), (a) => `translateX(${(1 - a) * 60}px)`); };""")
     return css, body, js
 
@@ -1159,6 +1165,7 @@ def _vars(item, post, photo, tall, date_text):
             "hsize": 86 if n <= 35 else 78 if n <= 50 else 70, "keynum": kn, "keylabel": html.escape(kl),
             "compare": post.get("compare") or {}, "hook": (post.get("reel_hook") or "").strip(),
             "three": post.get("three") or [], "three_title": post.get("three_title") or "",
+            "fact_tags": [str(x).strip()[:28] for x in (post.get("fact_tags") or []) if str(x).strip()][:3],
 
 }
 

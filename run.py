@@ -240,8 +240,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             facts = post.get("_facts") or {}   # political / crime stories filed under 'india' also get Charon
             vo_name = voice.pick(item["category"], bool(facts.get("crime") or facts.get("politics")))
             from kn import reel as reels
-            if len(str(post["voice"]).replace("|", " ").split()) > 26:   # still too long after Gemini's fix
-                post["voice"] = voice.fit_words(post["voice"], 24)
+            if len(str(post["voice"]).replace("|", " ").split()) > 42:   # still too long after Gemini's fix
+                post["voice"] = voice.fit_words(post["voice"], 40)
                 print(f"  voice shortened to fit the reel: {post['voice']}")
             vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo, name=vo_name,
                                   outro=reels.end_cta(item)["say"])

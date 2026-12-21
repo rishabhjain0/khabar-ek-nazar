@@ -134,20 +134,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    इन 4 में से एक ढंग चुनो: नाम + हैरानी ("शाहरुख की 'किंग' पर बंटे फैंस") · आपकी जेब ("कल से आपका ये ख़र्च बढ़ेगा") ·
    पास का ख़तरा ("इस वायरस से 3 मौतें") · खुला सवाल ("रोहित-विराट का आखिरी वनडे?")।
    मौत, हादसे, बीमारी की ख़बर में पहेली मत बनाओ — सीधा, शांत, सच्चा ख़तरा/असर।
-   hook_hide — reel_hook का वो एक शब्द/संख्या जो पहले 2-3 सेकंड स्क्रीन पर पीले "?" से ढका रहेगा, फिर खुलेगा
-   (जैसे reel_hook "रोहित सिर्फ़ 21 रन से चूके!" → hook_hide "21"; "'किंग' में शाहरुख पर भारी पड़ीं सुहाना" → "सुहाना")।
-   - reel_hook में अक्षरशः मौजूद, 1-2 शब्द, और वही ख़बर का "जवाब" हो: कितना (संख्या/रक़म), कौन (नाम), या क्या नतीजा।
-     आम शब्द कभी नहीं ("शतक", "मुहर", "अपडेट", "जीत", "बड़ा", "ये", "क्या")।
-   - hook को ढकी बात के चारों ओर लिखो, ताकि उसकी जगह "?" पढ़कर सवाल बने: "भारत 9 विकेट से जीता" → hook_hide "9"
-     ("भारत ? विकेट से जीता" पढ़कर दर्शक रुकता है); "'किंग' में शाहरुख पर भारी पड़ीं सुहाना" → "सुहाना"।
-   - ढकी बात voice के पहले वाक्य में बिल्कुल न हो (न अंकों में, न शब्दों में): hook_hide हो तो voice का पहला वाक्य reel_hook
-     ही है, पर ढकी बात की जगह "इतने / इतनी / कितने / किसने / कहाँ / कौन" जैसा शब्द, और ढकी बात दूसरे वाक्य के शुरू में:
-     reel_hook "साक्षी धोनी की लाखों की ड्रेस?" → voice "साक्षी धोनी ने पहनी इतनी महंगी ड्रेस! | कीमत लाखों में, | ..."
-     reel_hook "भारत 9 विकेट से जीता" → voice "भारत ने श्रीलंका को इतने बड़े अंतर से हराया! | नौ विकेट से जीत, | ..."
-     (यह नियम #15 के "पहला वाक्य = hook" से ऊपर है।)
-   - मौत, हादसा, बीमारी, अपराध, आपदा, सांप्रदायिक या breaking ख़बर पर कभी नहीं — तब ""।
-   hide_said — voice में ठीक वे शब्द (voice से अक्षरशः कॉपी करो, जैसे "इक्कीस रन") जहाँ एंकर ढकी बात बोलती है। ये voice के पहले वाक्य में नहीं,
-   दूसरे वाक्य की शुरुआत में हों (करीब 2-3 सेकंड पर), ताकि पहले जिज्ञासा बने फिर जवाब। hook_hide "" हो तो hide_said ""।
+   hook_hide और hide_said — हमेशा "" (यह टेस्ट बंद है)।
    hook_type — इनमें से वो एक जो इस ख़बर पर सबसे ज़्यादा जमे:
    "number"   ख़बर की ताक़त एक बड़ी संख्या है → hook_number में वो संख्या इकाई के साथ ("₹2,000", "10 शहर",
               "17,572 पद"), और reel_hook उसके बाद की बात ("में Swiggy की डिलीवरी बंद", "सीधे खाते में!")
@@ -179,13 +166,16 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    4-6: आम ख़बर — घोषणा, बाज़ार की सामान्य चाल, किसी एक राज्य की ख़बर
    1-3: रूटीन या सूखी सरकारी सूचना, बहुत छोटे दायरे की ख़बर
    rank_why — 6-10 शब्द में कारण।
-15. voice — reel की आवाज़ (न्यूज़ एंकर — महिला या पुरुष, इसलिए 'मैं/हम' वाले वाक्य नहीं) जो बोलेगी: 18-24 शब्द, कभी 26 से ज़्यादा नहीं (करीब 9 सेकंड — पूरी reel 17 सेकंड से छोटी रहनी है; लंबी voice काट दी जाती है), सिर्फ़ तथ्यों से।
-   (आख़िर में follow/comment वाली एक लाइन हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
-   पहला वाक्य = बोला गया hook, जो स्क्रीन के reel_hook के साथ ही सुनाई देगा: reel_hook वाली बात ही, बोलने लायक,
-   4-7 शब्द, '!' के साथ (गंभीर ख़बर में '।') — सबसे बड़ी संख्या/असर/चौंकाने वाली बात, कोई भूमिका नहीं;
-   पहला शब्द ही नाम या संख्या हो। reel_hook की तरह यह भी जिज्ञासा जगाए — पूरा नतीजा दूसरे वाक्य में दो,
-   जैसे "बीस करोड़ की बोली लगेगी!", "अब आपके फ़ोन पर नहीं आएगा बैंक का SMS!", "ब्रेकिंग — तेलंगाना में निपाह से पाँच मौतें।"
-   फिर 2-3 छोटे वाक्य: क्या हुआ, सबसे अहम तथ्य, असर/आगे क्या — reel_lines को शब्दशः मत दोहराओ, अपने शब्दों में थोड़ा ज़्यादा बताओ।
+15. voice — reel की आवाज़ (न्यूज़ एंकर — महिला या पुरुष, इसलिए 'मैं/हम' वाले वाक्य नहीं): पूरी ख़बर, सिर्फ़ headline नहीं।
+   30-38 शब्द (करीब 15-19 सेकंड; पूरी reel 25 सेकंड से छोटी रहनी है), कभी 40 से ज़्यादा नहीं। (आख़िर में follow/share वाली लाइन हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
+   ढाँचा, इसी क्रम में:
+   ① hook (पहला वाक्य, 4-7 शब्द) — voice इसी से शुरू हो, कोई भूमिका नहीं; reel_hook वाली बात, बोलने लायक: जिज्ञासा जगाए (रहस्य/सवाल/चौंकाने वाली बात), पहला शब्द
+     नाम या संख्या। मौत, हादसे, बीमारी, आपदा में रहस्य नहीं — सीधी, शांत बात।
+   ② जवाब (दूसरा वाक्य) — hook ने जो सवाल/रहस्य खड़ा किया उसका साफ़ जवाब, तुरंत। सवाल पूछा है तो जवाब देना ही है।
+   ③ ठोस तथ्य (2-3 छोटे वाक्य) — क्या हुआ, कौन, कब/कहाँ, और कम से कम एक ठोस संख्या/नाम/तारीख़ — तथ्यों से।
+     "बयान दिया", "तीखा सवाल उठाया", "बड़ा फ़ैसला" लिखा है तो वो बयान/सवाल/फ़ैसला क्या है, वही बताओ।
+   ④ असर / आगे क्या (आख़िरी वाक्य) — इससे आम दर्शक पर क्या फ़र्क पड़ेगा, या अब आगे क्या होगा।
+   दर्शक को reel देखकर पूरी ख़बर पता चल जाए — caption पढ़ने की ज़रूरत न पड़े। भराव के शब्द नहीं, हर वाक्य में नई जानकारी।
    subtitle के लिए: voice में हर प्राकृतिक टुकड़े (3-7 शब्द, जो साथ पढ़ने में पूरा लगे — "पोस्ट ग्रेजुएट" जैसे जोड़े कभी न टूटें)
    के बीच " | " लगाओ। यह बोला नहीं जाएगा, सिर्फ़ स्क्रीन के सबटाइटल बाँटता है। जैसे: "बीस करोड़ की बोली लगेगी! | आईपीएल नीलामी में | ..."
    मना: "नमस्कार", "दोस्तों", "आज हम बात करेंगे", "क्या आप जानते हैं", पेज का नाम, follow/like की अपील, emoji, hashtag।
@@ -195,6 +185,11 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    voice_tone — ENGLISH में 4-8 शब्द: इस ख़बर पर एंकर का भाव, जैसे "excited and energetic", "serious, concerned and calm",
    "urgent breaking news", "warm and positive". जीत/रिकॉर्ड/पैसे का मौका/बड़ा फ़ैसला → excited and energetic;
    मौत/हादसा/बीमारी/अपराध → serious, concerned and calm (serious सिर्फ़ इन्हीं में — परीक्षा/नौकरी/योजना/मौसम-अलर्ट नहीं; मौसम → caring and alert); राजनीति → confident but neutral; बाक़ी → confident and lively।
+15ख. value — voice लिखने से पहले ख़बर की 5 ज़रूरी बातें (हर एक 2-8 शब्द, तथ्यों से; पता न हो तो ""):
+   what = क्या हुआ, who = कौन, when_where = कब/कहाँ, number = सबसे अहम संख्या/रक़म/तारीख़, why = असर या आगे क्या।
+   जो भरा है वो voice में ज़रूर बोला जाए। कम से कम 4 भरे हों।
+   fact_tags — स्क्रीन पर छोटे टैग, बिना आवाज़ देखने वालों के लिए: 2-3 टैग, हर एक emoji + 1-4 शब्द, तथ्यों से
+   (जैसे "📅 6 जुलाई से", "💰 ₹2.6 करोड़", "📍 हरारे", "🏏 5 टी-20")। सिर्फ़ ठोस बातें — कोई राय नहीं।
 16. reel_format — इस ख़बर की reel किस ढंग से कही जाए। सोच-समझकर चुनो, हर ख़बर पर हर ढंग नहीं जमता:
    "number"   ख़बर की ताक़त एक बड़ी, साफ़ संख्या है (₹ रक़म, पदों/लोगों की गिनती, रिकॉर्ड, दाम) → hook_type "number",
               voice का पहला वाक्य वही संख्या ("छह हज़ार छह सौ बारह!")। मौतों/घायलों की गिनती पर कभी नहीं।
@@ -227,7 +222,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -415,8 +410,15 @@ def check(post: dict) -> list[str]:
             problems.append(HIDE_TAG + "ढकी बात voice के पहले वाक्य में ही बोल दी गई — पहला वाक्य उसके बिना जिज्ञासा जगाए, "
                             "वो दूसरे वाक्य की शुरुआत में आए (या hook_hide और hide_said \"\" कर दो)")
     vw = len(str(post.get("voice") or "").replace("|", " ").split())
-    if vw > 26:   # reels are max 17.5 s: a longer voice cannot fit and the reel would go out silent
-        problems.append(f"voice में {vw} शब्द हैं; ज़्यादा से ज़्यादा 24 शब्द (करीब 9 सेकंड) — छोटा करो, सबसे ज़रूरी बात रखो")
+    if vw > 40:   # reels are max 25 s: a longer voice cannot fit
+        problems.append(f"voice में {vw} शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो")
+    elif 0 < vw < 24:
+        problems.append(f"voice में सिर्फ़ {vw} शब्द हैं — ये सिर्फ़ headline है, पूरी ख़बर नहीं: 30-38 शब्द में जवाब, "
+                        "ठोस तथ्य (कौन, कब/कहाँ, संख्या) और असर/आगे क्या जोड़ो")
+    val = post.get("value") if isinstance(post.get("value"), dict) else {}
+    filled = [k for k in ("what", "who", "when_where", "number", "why") if str(val.get(k) or "").strip()]
+    if post.get("voice") and len(filled) < 4:
+        problems.append("value में 5 में से कम से कम 4 बातें भरो (क्या, कौन, कब/कहाँ, संख्या, असर) और वही voice में बोलो")
     if post.get("photo_topic") not in TOPICS:
         problems.append(f"photo_topic '{post.get('photo_topic')}' सूची में नहीं है; सूची में से ही एक key चुनो")
     return problems
@@ -430,6 +432,40 @@ def _fallback(item):
         "photo_topic": "", "hashtags": ["#HindiNews", "#आजकीख़बर"],
         "sensitive": False, "_fallback": True, "_calls": 0,
     }
+
+
+VALUE_MODEL = "gemini-flash-latest"   # owner 2026-12-21: best reel on every platform; one extra call is fine
+VALUE_TAG = "📰 "
+VALUE_PROMPT = """तुम एक सख़्त हिंदी न्यूज़ एडिटर हो। नीचे एक 20-25 सेकंड की news reel की आवाज़ (voice) और ख़बर के तथ्य हैं।
+जाँचो — क्या दर्शक सिर्फ़ ये voice सुनकर पूरी ख़बर समझ जाएगा?
+1. voice पहले वाक्य से ही reel_hook वाली बात बोलती है (कोई भूमिका नहीं), वो जिज्ञासा जगाता है, और जो सवाल/रहस्य खड़ा किया उसका साफ़ जवाब दूसरे वाक्य में है?\n0. voice 40 शब्द से लंबी तो नहीं?
+2. क्या हुआ, कौन, कब/कहाँ, कम से कम एक ठोस संख्या/नाम/तारीख़ — बोले गए हैं?
+3. असर या आगे क्या — बताया है?
+4. कोई अधूरी/गोल बात तो नहीं ("बयान दिया", "सवाल उठाया", "बड़ा फ़ैसला" — पर क्या, ये नहीं बताया)? कोई वाक्य अधूरा?
+5. कोई बात तथ्यों से बाहर (गढ़ी हुई) तो नहीं?
+तथ्य: {facts}
+reel_hook: {hook}
+voice: {voice}
+केवल JSON: {{"ok": true/false, "missing": ["क्या कमी है, हिंदी में, छोटा"], "score": 1-10}}"""
+
+
+def value_check(post: dict, facts) -> list[str]:
+    """The editor pass: does the voice tell the WHOLE story (hook answered, who/what/when-where/number/impact, no
+    vague lines)? Returns problems for the fix call (empty = good). Skipped when there is no voice."""
+    voice = str(post.get("voice") or "").replace("|", " ").strip()
+    if not voice:
+        return []
+    try:
+        r = _json_call(VALUE_PROMPT.format(facts=json.dumps(facts, ensure_ascii=False)[:3000],
+                                           hook=post.get("reel_hook", ""), voice=voice), model=VALUE_MODEL, kind="check")
+    except Exception as e:
+        print(f"    value check skipped ({str(e)[:80]})")
+        return []
+    post["_value_score"] = r.get("score")
+    if r.get("ok") and int(r.get("score") or 0) >= 7:
+        return []
+    miss = [str(m) for m in (r.get("missing") or []) if str(m).strip()][:4] or ["ख़बर अधूरी है — पूरी जानकारी दो"]
+    return [VALUE_TAG + "voice में पूरी ख़बर नहीं: " + "; ".join(miss)]
 
 
 def rewrite(item, tip=False, picked=False) -> dict:
@@ -479,14 +515,24 @@ def rewrite(item, tip=False, picked=False) -> dict:
                                           topics=prompt_list(), caution=caution))  # call 2
     calls = 2
     problems = check(post)
+    edited = False
+    if not [p for p in problems if "voice" in p]:            # call 2b: the news editor (smarter model)
+        problems += value_check(post, facts)
+        calls += 1
+        edited = True
     first = post
     if problems:                                             # call 3 (only when needed)
+        weak_story = any(p.startswith(VALUE_TAG) or "voice" in p for p in problems)
         post = _json_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in problems),
                                             previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
-                          + "\n\nphoto_topic सूची:\n" + prompt_list())
-        calls = 3
+                          + "\n\nphoto_topic सूची:\n" + prompt_list(),
+                          **({"model": VALUE_MODEL} if weak_story else {}))   # a thin story is rewritten by the smarter model
+        calls += 1
         problems = check(post)
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three"):                # the fix call sometimes drops extra fields
+        if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
+            problems += value_check(post, facts)             # (a fail now only shows as a warning on the preview)
+            calls += 1
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning

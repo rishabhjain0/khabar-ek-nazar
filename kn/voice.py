@@ -121,19 +121,18 @@ def heard_ok(wav: Path, script: str) -> tuple[bool, str]:
 def fit_words(text: str, limit: int = 24) -> str:
     """Keep the voice script within `limit` words by dropping whole pieces from the end (Gemini's '|' subtitle
     breaks, else sentences). The first piece (the hook) always stays."""
-    parts = [p.strip() for p in (str(text).split("|") if "|" in str(text) else re.split(r"(?<=[।!?])\s+", str(text)))
-             if p.strip()]
+    flat = " ".join(str(text).replace("|", " ").split())   # whole SENTENCES only — never stop mid-sentence
+    parts = [p.strip() for p in re.split(r"(?<=[।!?])\s+", flat) if p.strip()]
     out, n = [], 0
     for i, p in enumerate(parts):
         k = len(p.split())
         if i and n + k > limit:
             break
         out.append(p); n += k
-    sep = " | " if "|" in str(text) else " "
-    return sep.join(out)
+    return " ".join(out)
 
 
-MAX_VOICE = 16.6        # owner 2026-12-14: reels max ~17.5 s, so the voice must end by then
+MAX_VOICE = 24.0        # owner 2026-12-21: reels max 25 s, so the voice must end by then
 LAST_OUTRO_AT = 0.0     # second at which the last speak()'s outro (call to action) starts, roughly
 
 
@@ -171,7 +170,7 @@ def speak(text, tone, out: Path, name: str = "", outro: str = "") -> float:
     raw.unlink(missing_ok=True)
     secs = _seconds(out)
     if secs > MAX_VOICE:   # a little faster so the reel stays within ~17.5 s (at most 20 % faster)
-        speed = min(secs / MAX_VOICE, 1.2)
+        speed = min(secs / MAX_VOICE, 1.25)
         fast = out.with_name(out.stem + "_fast.wav")
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(out), "-af", f"atempo={speed:.3f}",
                         "-ar", "44100", "-ac", "2", str(fast)], check=True)
