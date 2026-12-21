@@ -13291,5 +13291,49 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFgWso6x74d2cLRMoWfuzSfo1nZJPvAAIpJQACscRIVZDZxsSd2iVnPQQ",
     "tg_msg": 1409
+  },
+  {
+    "id": "30a3ef9e316e",
+    "status": "pending",
+    "created": "2026-12-21T15:35:05.834028+05:30",
+    "image": "output/2026-12-21_1535/30a3ef9e316e.jpg",
+    "caption": "🏏 ट्रांस-तस्मान ट्रॉफी: ऑस्ट्रेलिया और न्यूजीलैंड का टेस्ट मैच\n📍 एडिलेड, ऑस्ट्रेलिया\n\nऑस्ट्रेलिया और न्यूजीलैंड के बीच ट्रांस-तस्मान ट्रॉफी टेस्ट मैच का लाइव स्कोर अपडेट।\nAustralia vs New Zealand Trans-Tasman Trophy Test match live score update.\n\nस्रोत: Jansatta\n📷 फ़ाइल फोटो: Simeon King / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TransTasmanTrophy #AustraliaVsNewZealand #CricketNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxON081RlFhZ2tFNHhtUTlDWGR3N1VyR2U0QWxvZEE4a0plMExaZkhHTmxMbjFsUE5qM0pfcU5tMXpIRVlKVGVqNVdmXzVLbnp0aVVxRndrQXc5VS1fbkp1ZExSSHg1eF9BRVNYRU14TzNTTmIxbUZrT1BjRzJCd01CQjlUcDF4em9ZdnZITUNRaG9kanU2THJuUkZsalJEOXBiRjJxUUZVZ3BIYWlKTzlteUl0dVJrTmV0TWFmeDJSbWpkbFo0OG43STNiV3ZaaDZjczMtOWx1Z3pLaXYtMnNDdW1vdTF3MXZUTXEtVWJ6RjNPejA4bjhKR29ocUxqMmxqTE9z?oc=5",
+    "category": "sports",
+    "headline": "ट्रांस-तस्मान ट्रॉफी: ऑस्ट्रेलिया और न्यूजीलैंड का टेस्ट मैच",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "क्रिकेट प्रेमियों के लिए लाइव स्कोर और मैच की जानकारी।",
+    "gemini_calls": 5,
+    "photo": "commons: Sydney Cricket Ground Members Pavilion 3 January 2020.j",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Sydney_Cricket_Ground_Members_Pavilion_3_January_2020.jpg",
+        "credit": "Simeon King / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: शुरुआत में जिज्ञासा जगाने वाला हुक नहीं है, सीधा स्कोर बताया गया है"
+    ],
+    "first_comment": "📌 अगला बॉक्सिंग डे टेस्ट मैच 2026-12-26 को शुरू होगा। क्या आप इस श्रृंखला के अगले मैच के लिए उत्साहित हैं?",
+    "format": "reel",
+    "video": "output/2026-12-21_1535/30a3ef9e316e.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ट्रांस-तस्मान ट्रॉफी टेस्ट मैच में | ऑस्ट्रेलिया ने पहली पारी में | तीन सौ त्रेसठ रन बनाए। | ट्रैविस हेड ने एक सौ इक्यावन रन | और जोश इंग्लिस ने निन्यानवे रन बनाए। | अगला मैच छब्बीस दिसंबर को होगा।",
+    "flags": [
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-18) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.024435,
+    "tg_file": "BAACAgUAAxkDAAIFh2so-jqXaTUdvAuQDCqVImbEbtWeAAJXJQACscRIVVBxR23dPo9aPQQ",
+    "tg_msg": 1415
   }
 ]
