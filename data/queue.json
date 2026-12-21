@@ -12995,7 +12995,7 @@
   },
   {
     "id": "7cbd8e513cce",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-21T12:00:50.343667+05:30",
     "image": "output/2026-12-21_1200/7cbd8e513cce.jpg",
     "caption": "🗞️ संसद सत्र पर संजय सिंह का गंभीर सवाल, बोले- छिपी मंशा!\n📍 नई दिल्ली, भारत\n\nसंसद के शीतकालीन सत्र की कम अवधि और कार्यप्रणाली पर आप सांसद संजय सिंह ने उठाए सवाल।\nAAP MP Sanjay Singh questions short duration of winter session of Parliament and government functioning.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Vice President's Secretariat / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SanjaySingh #ParliamentWinterSession #AamAadmiParty #BreakingNews",
@@ -13030,9 +13030,18 @@
     "voice_text": "संसद सत्र की अवधि पर आप सांसद संजय सिंह ने तीखा सवाल उठाया है।",
     "auto": true,
     "cost_usd": 0.017481,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-21T12:20:50.343667+05:30",
     "tg_file": "BAACAgUAAxkDAAIFcGsox9-nDUQmS_L8K1JRFRzE3PNRAAKxJAACscRIVWIafJlbVRHgPQQ",
-    "tg_msg": 1392
+    "tg_msg": 1392,
+    "fb_post_id": "2046375266029618",
+    "posted": "2026-12-21T12:30:52.001955+05:30",
+    "ig_id": "18218576989362767",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2046375266029618_1442191954662887",
+      "18040487663883412"
+    ]
   }
 ]
