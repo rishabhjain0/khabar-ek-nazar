@@ -12555,7 +12555,10 @@
     "own_comments": [
       "3132074373819105_2678828712630121",
       "18014780507777781"
-    ]
+    ],
+    "story_at": "2026-12-21T09:01:26.950629+05:30",
+    "story_fb": "1193002839923789",
+    "story_ig": ""
   },
   {
     "id": "fca2ecc19069",
@@ -12727,7 +12730,7 @@
   },
   {
     "id": "d82e22b5d481",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-21T08:30:48.995900+05:30",
     "image": "output/2026-12-21_0830/d82e22b5d481.jpg",
     "caption": "🗞️ संसद का शीतकालीन सत्र शुरू, 6 नए विधेयक पेश होने की उम्मीद\n📍 नई दिल्ली, भारत\n\nसंसद का शीतकालीन सत्र 21 दिसंबर से शुरू होकर 30 दिसंबर 2026 तक चलेगा।\nWinter session of Parliament begins on December 21 and runs until December 30, 2026.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ParliamentWinterSession #IndianParliament #NewBills #BreakingNews",
@@ -12760,7 +12763,8 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIFZWsolqAZK5BvgbIJaL7ZPCVITRlYAAJCJAACscRIVfJDPZhfSdWoPQQ",
-    "tg_msg": 1381
+    "tg_msg": 1381,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "7eb5a54c0c4e",
@@ -12798,5 +12802,47 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFZmsols9JSyrj4CzTU9IhGPyo8ZZCAAJEJAACscRIVb_yHK2d2Z8EPQQ",
     "tg_msg": 1382
+  },
+  {
+    "id": "99619d0c90c4",
+    "status": "pending",
+    "created": "2026-12-21T09:31:06.317457+05:30",
+    "image": "output/2026-12-21_0931/99619d0c90c4.jpg",
+    "caption": "💰 नया फोन खरीदते समय न करें ये गलती, जांच लें बैटरी और फीचर्स!\n📍 भारत\n\nनया स्मार्टफोन खरीदने से पहले बैटरी, फास्ट चार्जिंग और डिस्प्ले जैसे फीचर्स की जांच जरूर करनी चाहिए।\nCheck battery, fast charging, and display features before buying a new smartphone.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Alpha from Melbourne, Australia / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SmartphoneTips #TechNews #Gadgets #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1ZwZVZCMmdOZzhQYlB2M0xvWGl3c19lejBIQTM3NmkxTmZfdVU5ZWN0MUFEZWpVU2xTUTd5UnlfTHlnR0o3SWhQcE9vUDRVN1FUb3hYeHktaXI5OFdSOFRBMGZuRXQ0X1hUWV9iNjZlVUc0T3hvTFF4azZPSTlCVFFSWWRJRVk4T0NhenhKMFE2SXZqdk56QmV1eWt6QkdTeHJLeVNFeXdsMTVTVDdrRWpXMHVQNWdUX0M0VDhLTE1fS3Jhd3EwRDRSVHJnMnNCTVNhVDB6eErSAd4BQVVfeXFMT1djTzJIdmpwdHV2bk1oVWh2UFk1dmpSODJUbGtzNFJnMWJ5OWlEZHg4MGVpdWhwUE5JY3ljUjhWdkFoU0s0Mm0wMkxBLUNLNmpiMFNkakd4YnJfaXQ1WVZxSks2UGxLenViWHVUbUhRMGR4Tks4Sk95aFRWZXBFaGtKX0Q4a3ozcGZWUlM3d0dyU2xqVXY0ck9jYVVQbEhINjVkLUl1VkxIUHFqcU9TQnllSHhvQVVlYWxrbkdlTmZQUEJPTVpIcjlpdGJJbUVJRHcyQThRYXlOdlFVVkhn?oc=5",
+    "category": "business",
+    "headline": "नया फोन खरीदते समय न करें ये गलती, जांच लें बैटरी और फीचर्स!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "आम आदमी की खरीद से जुड़ी जरूरी और उपयोगी जानकारी।",
+    "gemini_calls": 4,
+    "photo": "commons: Moto Q9h (1717694043).jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Moto_Q9h_(1717694043).jpg",
+        "credit": "Alpha from Melbourne, Australia / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या आप नया फोन लेते समय बैटरी और चार्जिंग पर ध्यान देते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-21_0931/99619d0c90c4.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "नया फोन लेने से पहले तीन बातें जान लें: कम से कम पाँच हज़ार एमएएच बैटरी, तैंतीस वॉट चार्जिंग और डिस्प्ले की जांच जरूर करें!",
+    "cost_usd": 0.013992,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFaWsopMFcQH_G9cTi_zh-HImGlVYaAAJxJAACscRIVXcUmUTMTHQ9PQQ",
+    "tg_msg": 1385
   }
 ]
