@@ -52,17 +52,38 @@ def post_photo(image_url, caption) -> str:
     return _publish(c["id"])
 
 
+def _audio_48k(video_path) -> str:
+    """Same video, audio re-encoded as 48 kHz AAC (Instagram refused some 44.1 kHz reels with ProcessingFailedError;
+    this copy uploaded fine — tested 2026-12-21)."""
+    import subprocess
+    from .reel import _ffmpeg
+    out = str(video_path).rsplit(".", 1)[0] + "_ig48k.mp4"
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(video_path), "-c:v", "copy", "-c:a", "aac", "-ar", "48000",
+                    "-b:a", "128k", "-movflags", "+faststart", out], check=True)
+    return out
+
+
 def post_reel(video_path, caption) -> str:
-    c = _ok(requests.post(G + f"{IG_USER_ID}/media", timeout=60,
-                          data={"media_type": "REELS", "upload_type": "resumable", "share_to_feed": "true",
-                                "caption": caption[:2200], "access_token": FB_PAGE_TOKEN}))
-    with open(video_path, "rb") as f:
-        r = requests.post(c["uri"], data=f, timeout=300,
-                          headers={"Authorization": f"OAuth {FB_PAGE_TOKEN}", "offset": "0",
-                                   "file_size": str(os.path.getsize(video_path))})
-    if r.status_code != 200 or not r.json().get("success"):
-        raise RuntimeError(f"Instagram reel upload failed: {r.text[:200]}")
-    return _publish(c["id"])
+    """Upload + publish. Instagram sometimes refuses an upload ('ProcessingFailedError'): then try again with a fresh
+    container — 2nd try with the audio re-encoded at 48 kHz, 3rd after a pause (some refusals are temporary)."""
+    import time
+    last = ""
+    for attempt in range(3):
+        path = video_path if attempt == 0 else _audio_48k(video_path)
+        if attempt == 2:
+            time.sleep(20)
+        c = _ok(requests.post(G + f"{IG_USER_ID}/media", timeout=60,
+                              data={"media_type": "REELS", "upload_type": "resumable", "share_to_feed": "true",
+                                    "caption": caption[:2200], "access_token": FB_PAGE_TOKEN}))
+        with open(path, "rb") as f:
+            r = requests.post(c["uri"], data=f, timeout=300,
+                              headers={"Authorization": f"OAuth {FB_PAGE_TOKEN}", "offset": "0",
+                                       "file_size": str(os.path.getsize(path))})
+        if r.status_code == 200 and r.json().get("success"):
+            return _publish(c["id"])
+        last = r.text[:200]
+        print(f"  Instagram upload refused (try {attempt + 1}/3): {last[:120]}")
+    raise RuntimeError(f"Instagram reel upload failed: {last}")
 
 
 def comment(media_id, text) -> str:

@@ -1203,7 +1203,7 @@ def _audio(track, events, first, voice=None):
         labels.append("[vo]")
         i += 1
     chains.append(f"{''.join(labels)}amix=inputs={len(labels)}:normalize=0:duration=first,alimiter=limit=0.95[a]")
-    return ins, ";".join(chains), ["-map", "[a]", "-c:a", "aac", "-b:a", "128k"]
+    return ins, ";".join(chains), ["-map", "[a]", "-c:a", "aac", "-ar", "48000", "-b:a", "128k"]
 
 
 def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: Path | None = None,
@@ -1400,7 +1400,7 @@ window.setT = (t0) => { _endT(t0);
                             "-t", str(SECONDS), str(mix)], check=True)
             cmd = [_ffmpeg(), "-y", "-loglevel", "error"] + _composite(
                 str(tmp / "f%04d.png"), video, style, out_args,
-                [["-i", str(mix)], "", ["-map", "2:a", "-c:a", "aac", "-b:a", "128k"]])
+                [["-i", str(mix)], "", ["-map", "2:a", "-c:a", "aac", "-ar", "48000", "-b:a", "128k"]])
         else:
             ins, fc, maps = _audio(track, events, 1, voice)
             cmd = ([_ffmpeg(), "-y", "-loglevel", "error", "-framerate", str(FPS), "-i", str(tmp / "f%04d.jpg")] + ins
