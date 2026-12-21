@@ -82,7 +82,6 @@ CATEGORIES = {
     "defence":       ("सेना",          "🪖", "#556b2f"),
     "inspiring":     ("प्रेरणा",        "🌟", "#f9a825"),
     "politics":      ("राजनीति",       "🏛️", "#6d4c41"),
-    "quiz":          ("आज का सवाल",   "❓", "#ffd400"),
 }
 
 # Only stories from these publishers are used (substring match, case-insensitive)
@@ -174,21 +173,16 @@ VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र क
 VOICE_MODEL = "gemini-3.1-flash-tts-preview"
 VOICE_MODEL_BACKUP = "gemini-2.5-flash-preview-tts"   # used when the main model answers with an error
 VOICE_PRICE = (1.00 / 1_000_000, 18.00 / 1_000_000)   # in (text) / out (audio, 25 tokens a second): 2027 prices
-# 'आज का सवाल': made in the first news batch from QUIZ_MAKE_FROM_HOUR (preview for your ✅), posted at QUIZ_SLOT_IST
-# (that slot posts the question instead of news, so the day stays at max DAILY_POST_LIMIT posts)
-QUIZ_SLOT_IST = "20:30"
-QUIZ_MAKE_FROM_HOUR = 10
-# owner 2026-12-20 (freeze override): image posts reached 1-13 views on Instagram and the quiz got 0 comments, so
-# every post is a reel and a post whose reel failed is not posted. KN_PHOTO_POSTS=1 / KN_QUIZ=1 bring them back.
+# owner 2026-12-20 (freeze override): image posts reached 1-13 views on Instagram, so every post is a reel and a
+# post whose reel failed is not posted (KN_PHOTO_POSTS=1 brings photos back). The quiz was removed on 2026-12-21.
 PHOTO_POSTS = os.environ.get("KN_PHOTO_POSTS", "0") == "1"
-QUIZ_ON = os.environ.get("KN_QUIZ", "0") == "1"
 # owner 2026-12-20 (later): YouTube uses B too; the "A" copy is PARKED until the owner says to bring it back (KN_YT_COPY_A=1)
 YT_COPY_A = os.environ.get("KN_YT_COPY_A", "0") == "1"
 YT_COPY_MIN_RANK = 6   # owner 2026-12-20: reels ranked this or higher also get a YouTube "A" copy (YouTube takes the best)
-# the question writer is the cheap model; the fact + taste JUDGE is the stronger Flash (1-8 calls a day).
-# Its price here is a deliberately high estimate so /cost never under-reports.
-QUIZ_CHECK_MODEL = "gemini-flash-latest"
-QUIZ_CHECK_PRICE = (1.00 / 1_000_000, 6.00 / 1_000_000)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
+# the stronger Flash model: research's last try. Its price here is a deliberately high estimate so /cost never
+# under-reports.
+SMART_MODEL = "gemini-flash-latest"
+SMART_PRICE = (1.00 / 1_000_000, 6.00 / 1_000_000)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
 
 KEEP_OUTPUT_DAYS = 7
 

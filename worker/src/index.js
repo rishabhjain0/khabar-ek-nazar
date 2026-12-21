@@ -32,8 +32,6 @@ const ALL_SLOTS = [...POST_SLOTS, ...IG_SLOTS].sort();
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
 const isTip = (id) => id.startsWith("t");
-const isQuiz = (id) => id.startsWith("q");   // 'आज का सवाल' — posted only at QUIZ_SLOT
-const QUIZ_SLOT = "20:30";                    // run.py QUIZ_SLOT_IST
 const DELAY_NOTE = "(GitHub कभी-कभी 5–20 मिनट देर से चलाता है)";
 
 async function tg(env, method, body) {
@@ -106,11 +104,10 @@ async function snapshot(env) {
                           score: items[id]?.score || (isTip(id) ? 25 : 10) })));
   // same order as run.py: 🚀 items go immediately; then ⏫ "first" items (last tapped first);
   // then the best (trending score, -1/hour waiting); stale auto-news (not ⏫) is skipped
-  const keep = (r) => isTip(r.id) || isQuiz(r.id) || r.pri || r.created > stale;
+  const keep = (r) => isTip(r.id) || r.pri || r.created > stale;
   const postingNow = all.filter((r) => r.now);
   const rank = (r) => (r.score || 10) - (Date.now() - r.created) / 3600000;   // same as run.py best_rank
-  const quiz = all.filter((r) => !r.now && isQuiz(r.id));
-  const approved = all.filter((r) => !r.now && keep(r) && !isQuiz(r.id)).sort((a, b) => (b.pri - a.pri) || (rank(b) - rank(a)));
+  const approved = all.filter((r) => !r.now && keep(r)).sort((a, b) => (b.pri - a.pri) || (rank(b) - rank(a)));
   const expiring = all.filter((r) => !r.now && !keep(r));
   const pending = Object.keys(items).filter((id) => !dec[id] && !doneIds.has(id))
     .map((id) => ({ id, headline: items[id].headline, created: items[id].created || 0 })).sort(byCreated);
@@ -119,7 +116,7 @@ async function snapshot(env) {
   const today = istDay();
   const weekAgo = Date.now() - 7 * DAY * 1000;
   return {
-    approved, quiz, postingNow, expiring, pending, rejected, posted,
+    approved, postingNow, expiring, pending, rejected, posted,
     postedToday: posted.filter((p) => istDay(p.at) === today && p.fb !== false),   // Facebook only (max 8)
     igOnlyToday: posted.filter((p) => istDay(p.at) === today && p.fb === false),
     postedWeek: posted.filter((p) => p.at > weekAgo).length,
@@ -146,7 +143,6 @@ function nextText(s) {
   } else {
     lines.push("⚠️ कोई approved पोस्ट नहीं — यह slot खाली जाएगा। Preview पर ✅ दबाएँ।");
   }
-  if (s.quiz.length) lines.push(`❓ आज का सवाल ${QUIZ_SLOT} पर जाएगा: ${s.quiz[0].headline}`);
   if (s.expiring.length) lines.push(`⌛ ${s.expiring.length} approved ख़बर ${EXPIRE_HOURS} घंटे से पुरानी — पोस्ट नहीं होगी`);
   lines.push(`🆕 अगली ख़बरों की सूची (5 ख़बरें): ${nextSlot(NEWS_SLOTS)}`);
   return lines.join("\n");
@@ -227,7 +223,7 @@ crime/religion/war/controversy (politics allowed, kept neutral), ranks stories b
 publishers cover it, freshness) and sends the 5 most trending as a list here, each with 🎬 Reel buttons (photo posts are off).
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
-~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
+~1-2 minutes).
 Rules: YouTube max 5 Shorts a day; Facebook max 8 posts a day; Instagram as many as there are; Stories (FB+IG) at every slot,
 max 12 a day. At 8 Facebook slots (10:00-20:30) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped. After 8 posts in a day, every ✅/🚀/⏫ tap
@@ -547,7 +543,7 @@ async function onCallback(env, cb) {
   }
   const old = JSON.parse((await env.KV.get(`decision:${id}`)) || "{}");
   const decision = action === "r" ? "rejected" : "approved";
-  if (decision === "approved" && !confirmed && !isQuiz(id)) {   // daily limit reached: ask a second time
+  if (decision === "approved" && !confirmed) {   // daily limit reached: ask a second time
     const done = (await snapshot(env)).postedToday.length;
     if (done >= DAILY_POST_LIMIT) {
       if (retry) await env.KV.put(`posted:${id}`, prev.value, { metadata: prev.metadata });   // keep its old state
@@ -591,12 +587,10 @@ async function onCallback(env, cb) {
 function laterSlots(s) {
   const n = istDate(); const cur = n.getUTCHours() * 60 + n.getUTCMinutes();
   let later = ALL_SLOTS.filter((x) => toMin(x) > cur);   // after Facebook's 8, the rest go to Instagram only
-  if (s.quiz.length) later = later.filter((x) => x !== QUIZ_SLOT);
   return later;
 }
 
 function placeLabel(s, id) {
-  if (isQuiz(id)) return `✅ ${QUIZ_SLOT} पर जाएगा`;
   const i = s.approved.findIndex((r) => r.id === id);
   if (i < 0) return LABEL.approved;
   const slots = laterSlots(s);
@@ -611,16 +605,14 @@ async function dashText(env, s) {
   const [py, bot, posted] = await Promise.all([env.KV.get(`usage:py:${today}`, "json"),
     env.KV.get(`usage:bot:${today}`, "json"), env.KV.get("stat:posted_by_day", "json")]);
   const t = aggregate({ [today]: { ...(py || {}), ...(bot ? { bot } : {}) } }, posted || {}, [today]);
-  const quizPending = s.pending.some((r) => isQuiz(r.id));
-  const quiz = s.quiz.length ? `✅ ${QUIZ_SLOT} पर जाएगा` : quizPending ? "⏳ आपके ✅ का इंतज़ार" : "—";
   const L = [
     `📊 आज · ${istDay()}   (${istTime(Date.now())} पर अपडेट)`,
     `📤 FB ${s.postedToday.length}/${DAILY_POST_LIMIT} · सिर्फ़ IG ${s.igOnlyToday.length}   ⏰ अगली: ${nextSlot(ALL_SLOTS)}`,
     `📋 लाइन में ${s.approved.length} · ${free > 0 ? `🟢 ${free} जगह बची` : "🟡 जगह नहीं"}  (${slots.length} slots बचे)`,
   ];
-  if (s.pending.filter((r) => !isQuiz(r.id)).length) L.push(`⏳ आपके फ़ैसले का इंतज़ार: ${s.pending.filter((r) => !isQuiz(r.id)).length} preview`);
+  if (s.pending.length) L.push(`⏳ आपके फ़ैसले का इंतज़ार: ${s.pending.length} preview`);
   if (!s.approved.length && slots.length) L.push("🤖 लाइन खाली है — अगले slot पर bot ख़ुद अच्छी ख़बर चुनकर डालेगा");
-  L.push(`❓ आज का सवाल: ${quiz}`, `💰 आज का ख़र्च: ${inr(t.usd)}`);
+  L.push(`💰 आज का ख़र्च: ${inr(t.usd)}`);
   // owner 2026-12-21: what happened today lives here (no separate messages)
   const done = s.posted.filter((p) => istDay(p.at) === today).slice(0, 12);
   if (done.length) {
@@ -974,7 +966,7 @@ export default {
       let skip = false;
       if (isPost && IG_SLOTS.includes(t)) {
         const s = await snapshot(env);
-        skip = !s.approved.length && !s.postingNow.length && !s.quiz.length;
+        skip = !s.approved.length && !s.postingNow.length;
       }
       if (isPost && !skip) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
       if (isNews) jobs.push(startWorkflow(env, "generate.yml"));

@@ -58,6 +58,8 @@ Photos: a story about a named person (`photo_person`) with no real photo of them
 whole reel (`hook_plain`), so no stranger looks like that person. Voice fix (bug, same day): gemini-3.8-flash-tts broke on 2026-12-18 (slow, repeated takes) → 3.1 Flash TTS preview,
 2.5 as backup.
 
+**2026-12-21 (owner):** the daily quiz ('आज का सवाल') was removed completely (it got no engagement).
+
 ## Review on 8 Jan 2027
 Compare: format A vs B (`opening`) and the B formats (`reel_format`), end cards (`end_cta`), reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.

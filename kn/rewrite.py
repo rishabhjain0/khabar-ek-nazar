@@ -14,7 +14,7 @@ import requests
 
 from . import store
 from . import usage
-from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS, QUIZ_CHECK_MODEL, QUIZ_CHECK_PRICE
+from .config import GEMINI_API_KEY, GEMINI_MODEL, CATEGORIES, MAX_EVENT_AGE_DAYS, SMART_MODEL, SMART_PRICE
 from .topics import TOPICS, prompt_list
 
 USE_GROUNDING = os.environ.get("GEMINI_GROUNDING", "1") != "0"
@@ -346,7 +346,7 @@ def research(item) -> dict:
             for attempt in range(3):
                 meta = {}
                 # 3rd try: the bigger model, which reliably uses the search tool (a little dearer, rarely needed)
-                big = {"model": QUIZ_CHECK_MODEL, "price": QUIZ_CHECK_PRICE} if attempt == 2 else {}
+                big = {"model": SMART_MODEL, "price": SMART_PRICE} if attempt == 2 else {}
                 text = _call(prompt if attempt == 0 else
                              "You did not search last time. Use the Google Search tool first.\n\n" + prompt,
                              grounding=True, meta=meta, kind="research", **big)
