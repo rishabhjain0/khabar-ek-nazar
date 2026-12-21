@@ -2819,6 +2819,13 @@
       "1178102324803394_2689085204854443",
       "18442098490146768"
     ],
-    "auto_wait": false
+    "auto_wait": false,
+    "story_at": "2026-12-21T11:01:25.735662+05:30",
+    "story_fb": "1170011849264396",
+    "story_ig": ""
+  },
+  "d18e31d7bbe3": {
+    "status": "failed",
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   }
 }
