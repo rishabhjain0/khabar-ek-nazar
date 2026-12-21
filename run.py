@@ -679,6 +679,10 @@ def cmd_post(a):
         _auto_due(now, a.dry_run)
     except Exception as e:
         print(f"auto-fill check failed: {e}")
+    try:
+        _clean_previews(now, a.dry_run)
+    except Exception as e:
+        print(f"preview clean-up failed: {e}")
     ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
     key = None if (a.now_only or ids) else _slot_key(now)
     runs = store.load("slot_runs", {})
@@ -744,8 +748,7 @@ def _youtube_turn(now, dry_run=False):
                                f"Studio में 'Checks' देखें — कोई copyright दिक्कत नहीं तो Public करें:\n"
                                f"https://studio.youtube.com/video/{yt}/edit")
         else:
-            telegram.send_text(f"▶️ YouTube Short ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
-                               f"https://youtube.com/shorts/{yt}", silent=True)
+            telegram.note(f"▶️ YouTube: {best['headline'][:45]}")
 
 
 def _story_turn(now, dry_run=False):
@@ -836,9 +839,8 @@ def _share_story(best, now, dry_run=False):
         return   # nothing was due on either platform
     if fb or ig:
         store.log_post(best["id"], story_at=now.isoformat(), story_fb=fb or "", story_ig=ig or "")
-    telegram.send_text(f"📲 Story ({now.strftime('%H:%M')}, 🔥 {best.get('rank', '?')}/10): {best['headline']}\n"
-                       f"FB {'–' if fb is None else '✓' if fb else '✗'}  IG {'–' if ig is None else '✓' if ig else '✗'}",
-                       silent=True)
+    telegram.note(f"📲 Story FB {'–' if fb is None else '✓' if fb else '✗'} IG {'–' if ig is None else '✓' if ig else '✗'}: "
+                  f"{best['headline'][:38]}")
 
 
 def _post_slot(a):
@@ -930,6 +932,24 @@ AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12
 EARLY_AUTO_SLOTS = ("06:30", "07:30")   # owner 2026-12-15: you are asleep — best reel, posted at once, silent note
 
 
+PREVIEW_KEEP_HOURS = 12   # owner 2026-12-21: an untouched preview leaves the chat after 12 h (still in /queue)
+
+
+def _clean_previews(now, dry_run=False):
+    """Delete preview messages nobody acted on for PREVIEW_KEEP_HOURS. Remembered in data/tg_cleared.json (only the
+    post job writes it), so each is deleted once."""
+    done = set(store.load("tg_cleared", []))
+    old = [e for e in store.queue() if e.get("status") == "pending" and e.get("tg_msg") and e["id"] not in done
+           and e.get("created") and (now - datetime.fromisoformat(e["created"])).total_seconds() > PREVIEW_KEEP_HOURS * 3600]
+    if not old or dry_run:
+        return
+    for e in old:
+        telegram.clear_preview(e)
+        done.add(e["id"])
+    store.save("tg_cleared", sorted(done)[-500:])
+    print(f"Removed {len(old)} preview(s) older than {PREVIEW_KEEP_HOURS} h from the chat")
+
+
 def _auto_due(now, dry_run=False):
     """Auto-fill items waiting for you: ✅ -> post now; ❌ -> dropped; no answer and past the deadline -> post."""
     q = store.queue()
@@ -1015,6 +1035,9 @@ def _autofill(now, dry_run=False):
                 media = (msg or {}).get("video") if reel else ((msg or {}).get("photo") or [{}])[-1]
                 if media and media.get("file_id"):
                     entry["tg_file"] = media["file_id"]
+                if msg and msg.get("message_id"):   # the file id stays valid; the chat stays clean
+                    telegram.delete_message(msg["message_id"])
+                telegram.note(f"🌅 सुबह की अपने-आप पोस्ट{'' if ok else ' ⚠️ नहीं हो पाई'}: {entry['headline'][:38]}")
             except Exception as e:
                 print(f"  auto note failed: {e}")
             telegram.store_yt_copy(entry)   # the YouTube "A" copy, for the later YouTube job
@@ -1103,7 +1126,7 @@ def _publish_ig_only(entry, now):
                 store.log_post(entry["id"], ig_commented=True, own_comments=[cid])
             except Exception as e:
                 print(f"  Instagram first comment failed: {e}")
-        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · IG ✓ (सिर्फ़ Instagram — FB की आज की {DAILY_POST_LIMIT} पूरी)")
+        telegram.clear_preview(entry)   # posted: the dashboard lists it (owner 2026-12-21)
         print(f"Posted on Instagram only: {entry['headline']}  -> {ig_id}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])
@@ -1161,8 +1184,11 @@ def _publish(entry, now, dry_run, fb=True):
                     print(f"  Instagram first comment failed: {e}")
             if own:   # so the reply job never answers our own comment
                 store.log_post(entry["id"], own_comments=own)
-        telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗")
-                                    + ("" if yt is None else " YT ✓" if yt else " YT ✗"), links=_yt_links(entry))
+        if ig is False or yt is False:   # something went wrong: keep the preview with the result on it
+            telegram.mark_preview(entry, f"📤 {now.strftime('%H:%M')} · FB ✓" + ("" if ig is None else " IG ✓" if ig else " IG ✗")
+                                        + ("" if yt is None else " YT ✓" if yt else " YT ✗"), links=_yt_links(entry))
+        else:
+            telegram.clear_preview(entry)   # posted fine: the dashboard lists it (owner 2026-12-21)
         print(f"Posted: {entry['headline']}  -> {post_id}")
     except Exception as e:
         store.log_post(entry["id"], status="failed", error=str(e)[:500])

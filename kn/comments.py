@@ -174,7 +174,6 @@ def run(now, dry_run=False):
         store.save("replied", replied)
         if lines:
             from . import telegram
-            telegram.send_text(f"💬 {done} कमेंट के जवाब दिए" + (f" ({skipped} छोड़े)" if skipped else "")
-                               + "\n\n" + "\n\n".join(lines)[:3500], silent=True)
+            telegram.note(f"💬 {done} कमेंट के जवाब दिए" + (f" ({skipped} छोड़े)" if skipped else ""))
     usage.save()
     return done, skipped

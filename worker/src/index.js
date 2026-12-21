@@ -621,7 +621,15 @@ async function dashText(env, s) {
   if (s.pending.filter((r) => !isQuiz(r.id)).length) L.push(`⏳ आपके फ़ैसले का इंतज़ार: ${s.pending.filter((r) => !isQuiz(r.id)).length} preview`);
   if (!s.approved.length && slots.length) L.push("🤖 लाइन खाली है — अगले slot पर bot ख़ुद अच्छी ख़बर चुनकर डालेगा");
   L.push(`❓ आज का सवाल: ${quiz}`, `💰 आज का ख़र्च: ${inr(t.usd)}`);
-  return L.join("\n");
+  // owner 2026-12-21: what happened today lives here (no separate messages)
+  const done = s.posted.filter((p) => istDay(p.at) === today).slice(0, 12);
+  if (done.length) {
+    L.push("", "✅ आज पोस्ट हुईं:");
+    for (const p of done) L.push(`${istTime(p.at)} ${p.fb === false ? "IG" : "FB+IG"} · ${(p.headline || p.id).slice(0, 42)}`);
+  }
+  const notes = (await env.KV.get(`notes:${today}`, "json")) || [];
+  if (notes.length) L.push("", "📝 अपडेट:", ...notes.slice(-6));
+  return L.join("\n").slice(0, 4000);
 }
 
 const DASH_KB = { inline_keyboard: [[{ text: "🔍 नई ख़बरें", callback_data: "d:f" }, { text: "📋 लाइन", callback_data: "d:q" },
@@ -902,6 +910,15 @@ export default {
           expirationTtl: DAY * 30,
           metadata: { at: Date.now(), headline: (headline || "").slice(0, 150), status: status || "posted", ...(fb === false ? { fb: false } : {}) },
         });
+        await refreshDashboard(env);
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/note" && request.method === "POST") {   // owner 2026-12-21: info notes live in the dashboard
+        const { text } = await request.json();
+        const key = `notes:${istDay()}`;
+        const notes = (await env.KV.get(key, "json")) || [];
+        notes.push(`${istTime(Date.now())} ${String(text || "").slice(0, 90)}`);
+        await env.KV.put(key, JSON.stringify(notes.slice(-12)), { expirationTtl: DAY * 3 });
         await refreshDashboard(env);
         return json({ ok: true });
       }

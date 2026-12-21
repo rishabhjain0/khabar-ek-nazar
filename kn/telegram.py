@@ -60,6 +60,8 @@ def send_preview(entry, note="", buttons=None, silent=False):
         {"text": "🚀 अभी", "callback_data": f"p:{entry['id']}"},
     ]]}
     caption = entry["caption"]
+    if entry.get("format") == "reel" and entry.get("voice_text"):   # owner 2026-12-21: short preview
+        caption = f"{entry['headline']}\n\n🗣 " + " ".join(str(entry["voice_text"]).replace("|", " ").split())
     if entry.get("flags"):  # tips: verification verdict; news: politics note — visible only to you
         caption = ("📨 आपकी भेजी ख़बर\n" if str(entry["id"]).startswith("t") else "") + "\n".join(entry["flags"]) + "\n" + "─" * 12 + "\n\n" + caption
     if entry.get("warnings"):
@@ -146,6 +148,26 @@ def notify_posted(item_id, headline="", status="posted", fb=True):
     """status: posted | failed | expired; fb=False: posted on Instagram only (not counted in Facebook's daily 8)"""
     if worker_enabled():
         _worker("POST", "/api/posted", json={"id": item_id, "headline": headline, "status": status, "fb": fb})
+
+
+def note(text):
+    """An info line for the pinned dashboard (owner 2026-12-21: no separate messages for things that need no action).
+    Without the Worker it falls back to a silent message."""
+    try:
+        if worker_enabled():
+            _worker("POST", "/api/note", json={"text": text})
+            return
+    except Exception as e:
+        print(f"  dashboard note failed: {e}")
+    if enabled():
+        send_text(text, silent=True)
+
+
+def clear_preview(entry):
+    """The preview has done its job (posted / stale): remove it from the chat. The bot keeps the record; the
+    Telegram file id stays usable for the YouTube upload."""
+    if enabled() and entry.get("tg_msg"):
+        delete_message(entry["tg_msg"])
 
 
 def mark_preview(entry, text, links=None, actions=None):
