@@ -2889,5 +2889,16 @@
   "2b971ea74448": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "852307149b93": {
+    "status": "posted",
+    "fb_post_id": "1045376761238440",
+    "posted": "2026-12-21T16:29:53.273736+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1045376761238440_2888722578197171"
+    ]
   }
 }
