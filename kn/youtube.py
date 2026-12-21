@@ -44,6 +44,19 @@ def post_short(video_path, headline, caption, synthetic=False, privacy=None) -> 
                         "categoryId": "25", "defaultLanguage": "hi", "defaultAudioLanguage": "hi"},
             "status": {"privacyStatus": privacy or YT_PRIVACY, "selfDeclaredMadeForKids": False,
                        "containsSyntheticMedia": bool(synthetic)}}   # AI voice-over is declared
+    import time
+    for k in range(4):   # 3 retries (owner 2026-12-21) for server errors / dropped connections; a failed upload creates no video
+        try:
+            return _upload_once(video_path, meta)
+        except RuntimeError as e:
+            msg = str(e)
+            if k == 3 or not any(c in msg for c in ("(500)", "(502)", "(503)", "(504)", "(Connection)")):
+                raise
+            print(f"  YouTube upload failed (try {k + 1}/4): {msg[:120]} — trying again")
+            time.sleep(15 * (k + 1))
+
+
+def _upload_once(video_path, meta) -> str:
     tok = _token()
     size = os.path.getsize(video_path)
     r = requests.post("https://www.googleapis.com/upload/youtube/v3/videos",
@@ -53,9 +66,13 @@ def post_short(video_path, headline, caption, synthetic=False, privacy=None) -> 
                       data=json.dumps(meta, ensure_ascii=False).encode("utf-8"))
     if r.status_code != 200 or "Location" not in r.headers:
         raise RuntimeError(f"YouTube upload start failed ({r.status_code}): {r.text[:300]}")
-    with open(video_path, "rb") as f:
-        up = requests.put(r.headers["Location"], data=f, timeout=600,
-                          headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"})
+    try:
+        with open(video_path, "rb") as f:
+            up = requests.put(r.headers["Location"], data=f, timeout=600,
+                              headers={"Authorization": f"Bearer {tok}", "Content-Type": "video/mp4"})
+    except requests.ConnectionError as e:   # the connection broke while sending: no video was created
+        raise RuntimeError(f"YouTube upload failed (Connection): {e}") from e
+    # (a timeout after the whole file was sent is NOT retried: the Short may already exist)
     if up.status_code not in (200, 201):
         raise RuntimeError(f"YouTube upload failed ({up.status_code}): {up.text[:300]}")
     return up.json()["id"]

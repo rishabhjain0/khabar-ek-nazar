@@ -164,7 +164,7 @@ function scheduleText(s) {
     `📤 Facebook पोस्ट (हर slot में सबसे बढ़िया 1 approved पोस्ट, दिन में max ${DAILY_POST_LIMIT}):`,
     POST_SLOTS.map((x) => `${mark(x, nextP)} ${x}`).join("   "),
     "",
-    "🆕 हर घंटे 5 सबसे trending ख़बरों की सूची — आप 🎬 Reel / 🖼️ Post चुनें, फिर preview पर ✅:",
+    "🆕 हर घंटे 5 सबसे trending ख़बरों की सूची — आप 🎬 Reel चुनें, फिर preview पर ✅:",
     NEWS_SLOTS.map((x) => `${mark(x, nextN)} ${x}`).join("   "),
     "",
     "📨 आपकी भेजी ख़बर: preview ~3–5 मिनट में; ✅ दबाते ही पोस्ट",
@@ -194,7 +194,7 @@ function statusText(s) {
 const HELP = [
   "🤖 ख़बर एक नज़र bot",
   "",
-  "• हर घंटे 5 ख़बरों की सूची: 🎬 (reel) या 🖼 (post) दबाएँ → preview आएगा",
+  "• हर घंटे 5 ख़बरों की सूची: 🎬 दबाएँ → reel का preview आएगा",
   "• Preview पर ✅ लाइन में · ❌ हटाओ · ⏫ अगले slot में सबसे पहले · 🚀 अभी",
   "• 📌 ऊपर pinned डैशबोर्ड: आज की गिनती, जगह, अगली पोस्ट, ख़र्च",
   "• कोई slot ख़ाली रहे तो bot ख़ुद सुरक्षित ख़बर डाल देता है (🤖)",
@@ -224,7 +224,7 @@ Only the page owner talks to you. Their message:
 
 How the system works: every hour (06:30-23:30 IST) it fetches Hindi news from trusted publishers, skips
 crime/religion/war/controversy (politics allowed, kept neutral), ranks stories by how trending they are (Google News top stories, how many
-publishers cover it, freshness) and sends the 5 most trending as a list here, each with 🎬 Reel / 🖼️ Post / ❌ buttons.
+publishers cover it, freshness) and sends the 5 most trending as a list here, each with 🎬 Reel buttons (photo posts are off).
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes). A daily fun question 'आज का सवाल' is made automatically and posted at 20:30 when approved.
@@ -431,7 +431,7 @@ async function onFetch(env, chat) {
   await env.KV.put("fetch:last", String(Date.now()), { expirationTtl: 600 });
   const ok = await startWorkflow(env, "generate.yml");
   return say(env, chat, ok
-    ? "🔍 नई ख़बरें खोज रहा हूँ — 5 सबसे trending ख़बरों की सूची ~1-2 मिनट में; जो चाहिए उस पर 🎬 Reel या 🖼️ Post दबाएँ।"
+    ? "🔍 नई ख़बरें खोज रहा हूँ — 5 सबसे trending ख़बरों की सूची ~1-2 मिनट में; जो चाहिए उस पर 🎬 दबाएँ।"
     : "⚠️ खोज शुरू नहीं हो पाई (GitHub). थोड़ी देर बाद फिर दबाएँ।");
 }
 
@@ -709,8 +709,8 @@ async function onNewsTip(env, msg, textOverride) {
   await env.KV.put(`tip:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
   return tg(env, "sendMessage", {
     chat_id: msg.chat.id, reply_to_message_id: msg.message_id, text: "📥 मिल गया! इसे क्या बनाऊँ?",
-    reply_markup: { inline_keyboard: [[{ text: "🎬 Reel", callback_data: `t:r:${req.id}` },
-      { text: "🖼️ Post", callback_data: `t:p:${req.id}` }, { text: "❌ रहने दो", callback_data: `t:x:${req.id}` }]] },
+    reply_markup: { inline_keyboard: [[{ text: "🎬 Reel बनाओ", callback_data: `t:r:${req.id}` },
+      { text: "❌ रहने दो", callback_data: `t:x:${req.id}` }]] },   // photo posts are off (owner 2026-12-21)
   });
 }
 

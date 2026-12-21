@@ -6,7 +6,7 @@ Commands:
   python run.py generate             Same, then add to queue and send previews to Telegram for approval
   python run.py post                 Read Telegram approvals, post the oldest approved item to Facebook
   python run.py quiz --dry-run       Make today's 'आज का सवाल' card into output/dry-run (nothing sent)
-  python run.py digest               Hourly: best stories to Telegram with 🎬 Reel / 🖼️ Post buttons (no Gemini)
+  python run.py digest               Hourly: best stories to Telegram with 🎬 Reel buttons (no Gemini)
   python run.py tips                 Turn news you sent to the bot (text/screenshot) into verified previews
   python run.py status               Show the queue
   python run.py check                Check that Gemini / Telegram / Facebook keys work (free calls)
@@ -400,7 +400,7 @@ def _do_requests(reqs):
                 title = (store.load("offered", {}).get(req.get("item"), {}) or {}).get("title", "")
                 telegram.send_text(f"⚠️ चुनी हुई ख़बर बनाने में दिक्कत आई: {title[:100] or req.get('item', '')}\n"
                                    f"गड़बड़ी: {str(e)[:200]}\n"
-                                   "सूची में उसी ख़बर पर 🎬/🖼 दोबारा दबाएँ — दोबारा कोशिश होगी।")
+                                   "सूची में उसी ख़बर पर 🎬 दोबारा दबाएँ — दोबारा कोशिश होगी।")
             tips.done(req["id"])
             continue
         try:
@@ -515,7 +515,7 @@ def cmd_digest(a):
     print(f"{len(items)} usable stories; breaking {len(breaking)}; offering {len(batch)} ({len(carried)} carried over)")
     free = _free_room(now)
     lines = [f"📰 नई ख़बरें · {now.strftime('%H:%M')}  ·  {_capacity_line(now)}".rstrip(" ·"), ""]
-    reel_row, post_row = [], []
+    reel_row = []
     for n, it in enumerate(batch, 1):
         _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
         hot = " 🔥" if it.get("trending") else ""
@@ -523,8 +523,7 @@ def cmd_digest(a):
         since = f" · ⏳ {it['offered'][11:16]} से सूची में" if it["id"] in carried_ids else ""
         lines += [f"{n}. {emoji} {title}{hot}", f"     {it['source']} · {it['age_h']:g} घं.{since}", ""]
         reel_row.append({"text": f"🎬{n}", "callback_data": f"k:r:{it['id']}"})
-        post_row.append({"text": f"🖼{n}", "callback_data": f"k:p:{it['id']}"})
-    lines.append("🎬 = reel · 🖼 = photo post  (🔥 बड़ी ख़बरें 3 घंटे तक सूची में रहती हैं)")
+    lines.append("🎬 = reel बनाओ  (🔥 बड़ी ख़बरें 3 घंटे तक सूची में रहती हैं)")   # photo posts are off (owner 2026-12-21)
     if breaking:
         lines.insert(1, "🚨 ब्रेकिंग अपने-आप बनी, अगले स्लॉट पर जाएगी: " + " | ".join(e["headline"] for e in breaking))
     text = "\n".join(lines).strip()
@@ -538,7 +537,7 @@ def cmd_digest(a):
         msg = telegram._api("sendMessage", data={
             "chat_id": TELEGRAM_CHAT_ID, "text": text[:4000], "disable_web_page_preview": "true",
             "disable_notification": "true" if (free is not None and free <= 0) else "false",
-            "reply_markup": json.dumps({"inline_keyboard": [reel_row, post_row]})})
+            "reply_markup": json.dumps({"inline_keyboard": [reel_row]})})
         state["list_msg"] = msg["message_id"]
         store.save("state", state)
     offered = store.load("offered", {})

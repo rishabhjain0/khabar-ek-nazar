@@ -65,13 +65,17 @@ def _audio_48k(video_path) -> str:
 
 def post_reel(video_path, caption) -> str:
     """Upload + publish. Instagram sometimes refuses an upload ('ProcessingFailedError'): then try again with a fresh
-    container — 2nd try with the audio re-encoded at 48 kHz, 3rd after a pause (some refusals are temporary)."""
+    container — 3 retries (owner 2026-12-21): 2nd try with the audio re-encoded at 48 kHz, then after 20 s and 45 s
+    pauses (some refusals are temporary). A refused upload is never published, so retrying cannot double-post."""
     import time
     last = ""
-    for attempt in range(3):
-        path = video_path if attempt == 0 else _audio_48k(video_path)
-        if attempt == 2:
-            time.sleep(20)
+    fixed = None
+    for attempt in range(4):
+        if attempt:
+            fixed = fixed or _audio_48k(video_path)
+        path = fixed or video_path
+        if attempt >= 2:
+            time.sleep(20 if attempt == 2 else 45)
         c = _ok(requests.post(G + f"{IG_USER_ID}/media", timeout=60,
                               data={"media_type": "REELS", "upload_type": "resumable", "share_to_feed": "true",
                                     "caption": caption[:2200], "access_token": FB_PAGE_TOKEN}))
@@ -82,7 +86,7 @@ def post_reel(video_path, caption) -> str:
         if r.status_code == 200 and r.json().get("success"):
             return _publish(c["id"])
         last = r.text[:200]
-        print(f"  Instagram upload refused (try {attempt + 1}/3): {last[:120]}")
+        print(f"  Instagram upload refused (try {attempt + 1}/4): {last[:120]}")
     raise RuntimeError(f"Instagram reel upload failed: {last}")
 
 

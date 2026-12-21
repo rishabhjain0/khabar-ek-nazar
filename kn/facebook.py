@@ -61,27 +61,50 @@ def comment(post_id, text) -> str:
     return r.json().get("id", "")
 
 
+def _retry(step, what, tries=4):
+    """Run step() up to `tries` times (3 retries, owner 2026-12-21) with growing pauses; re-raise the last error."""
+    import time
+    for k in range(tries):
+        try:
+            return step()
+        except Exception as e:
+            if k == tries - 1:
+                raise
+            print(f"  {what} failed (try {k + 1}/{tries}): {str(e)[:120]} — trying again")
+            time.sleep(10 * (k + 1))
+
+
 def post_reel(video_path, caption, state="PUBLISHED") -> str:
     """Publish a Reel on the Page (3 steps: start -> upload bytes -> finish). Returns the video id.
     state="DRAFT" uploads without publishing (used to test permissions)."""
     import os
     base = f"{_base()}{FB_PAGE_ID}/video_reels"
-    r = requests.post(base, data={"upload_phase": "start", "access_token": FB_PAGE_TOKEN}, timeout=60)
-    if r.status_code != 200:
-        raise RuntimeError(f"Reel start failed ({r.status_code}): {r.text[:300]}")
-    video_id = r.json()["video_id"]
     size = os.path.getsize(video_path)
-    with open(video_path, "rb") as f:
-        r = requests.post(f"https://rupload.facebook.com/video-upload/{FB_GRAPH_VERSION or 'v23.0'}/{video_id}",
-                          headers={"Authorization": f"OAuth {FB_PAGE_TOKEN}", "offset": "0", "file_size": str(size)},
-                          data=f, timeout=300)
-    if r.status_code != 200 or not r.json().get("success"):
-        raise RuntimeError(f"Reel upload failed ({r.status_code}): {r.text[:300]}")
-    r = requests.post(base, data={"upload_phase": "finish", "video_id": video_id, "video_state": state,
-                                  "description": caption, "access_token": FB_PAGE_TOKEN}, timeout=120)
-    if r.status_code != 200 or not r.json().get("success"):
-        raise RuntimeError(f"Reel publish failed ({r.status_code}): {r.text[:300]}")
-    return video_id
+
+    def start_and_upload():   # nothing is published yet: safe to repeat with a fresh upload
+        r = requests.post(base, data={"upload_phase": "start", "access_token": FB_PAGE_TOKEN}, timeout=60)
+        if r.status_code != 200:
+            raise RuntimeError(f"Reel start failed ({r.status_code}): {r.text[:300]}")
+        vid = r.json()["video_id"]
+        with open(video_path, "rb") as f:
+            r = requests.post(f"https://rupload.facebook.com/video-upload/{FB_GRAPH_VERSION or 'v23.0'}/{vid}",
+                              headers={"Authorization": f"OAuth {FB_PAGE_TOKEN}", "offset": "0", "file_size": str(size)},
+                              data=f, timeout=300)
+        if r.status_code != 200 or not r.json().get("success"):
+            raise RuntimeError(f"Reel upload failed ({r.status_code}): {r.text[:300]}")
+        return vid
+
+    video_id = _retry(start_and_upload, "Facebook reel upload")
+    for k in range(4):   # publish: repeated only when Facebook clearly answered "not done" (a timeout may have published)
+        r = requests.post(base, data={"upload_phase": "finish", "video_id": video_id, "video_state": state,
+                                      "description": caption, "access_token": FB_PAGE_TOKEN}, timeout=120)
+        if r.status_code == 200 and r.json().get("success"):
+            return video_id
+        if k == 3:
+            raise RuntimeError(f"Reel publish failed ({r.status_code}): {r.text[:300]}")
+        print(f"  Facebook reel publish refused (try {k + 1}/4): {r.text[:120]} — trying again")
+        import time
+        time.sleep(15 * (k + 1))
 
 
 def reach(obj_id, fmt="photo"):
