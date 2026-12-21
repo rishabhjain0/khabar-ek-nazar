@@ -13391,7 +13391,10 @@
     "commented": true,
     "own_comments": [
       "1045376761238440_2888722578197171"
-    ]
+    ],
+    "story_at": "2026-12-21T18:32:32.945948+05:30",
+    "story_fb": "1438072131446670",
+    "story_ig": ""
   },
   {
     "id": "2ac09776910b",
@@ -13493,5 +13496,41 @@
     "story_at": "2026-12-21T17:01:41.677262+05:30",
     "story_fb": "1895462988402109",
     "story_ig": "18032126624702392"
+  },
+  {
+    "id": "2db2e94f2838",
+    "status": "pending",
+    "created": "2026-12-21T18:30:55.202072+05:30",
+    "image": "output/2026-12-21_1830/2db2e94f2838.jpg",
+    "caption": "🎬 बिग बॉस 20: काज़ी के रनर-अप रहने पर उमर-महबूबा की तारीफ\n📍 श्रीनगर, जम्मू और कश्मीर\n\nरियलिटी शो बिग बॉस 20 में काज़ी तौक़ीर के रनर-अप रहने पर उमर अब्दुल्ला और महबूबा मुफ़्ती ने प्रतिक्रिया दी है।\nUmar Abdullah and Mehbooba Mufti reacted to Qazi Tauqeer becoming the runner-up in Bigg Boss 20.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BiggBoss20 #QaziTauqeer #SalmanKhan #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1fZUZoSGhGMy1pVV9JNFdfaG1iV3VwdmgzTnA1Z21CbkRmR0ZuNV9vMHFKUnQ3MzhHRFBjaVRCUEJELWNGUU9ibTBFUVRnMmNFWUxaUGxvSDhlclN20gFiQVVfeXFMTzlMb3BrMVJ2dXN4Wkd5NjN5X2Z2NVMydnJ2S3FfcEd3Q2twUndVMWdIemhYNEpHRUpiemNrRlR3VFM4NHkzRFQ3Y3JFRFEwc1VpemxlUEt3MkJWV2I0eEE0Q2c?oc=5",
+    "category": "entertainment",
+    "headline": "बिग बॉस 20: काज़ी के रनर-अप रहने पर उमर-महबूबा की तारीफ",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "सेलिब्रिटी और राजनीतिक प्रतिक्रिया से जुड़ी मनोरंजन ख़बर",
+    "gemini_calls": 5,
+    "photo": "tv_streaming",
+    "media": [],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: सवाल 'क्यों छिड़ी बहस' का साफ़ जवाब नहीं दिया गया; असर या आगे क्या की जानकारी नहीं है"
+    ],
+    "first_comment": "📌 महाराष्ट्र के रैपर यंग डीएसए (हर्ष विजय मचारे) इस शो के विजेता रहे। क्या आपने बिग बॉस 20 का ग्रैंड फिनाले देखा?",
+    "format": "reel",
+    "video": "output/2026-12-21_1830/2db2e94f2838.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बिग बॉस बीस के नतीजों पर | क्यों छिड़ी बहस? | गायक काज़ी तौक़ीर फ़र्स्ट रनर-अप रहे | और यंग डीएसए ने पचास लाख रुपये और ट्रॉफ़ी जीती | इस पर उमर अब्दुल्ला और महबूबा मुफ़्ती ने | काज़ी की तारीफ़ की है |",
+    "auto": true,
+    "cost_usd": 0.039462,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-21T18:50:55.202072+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFlWspI2fZZ_bEVSnCvS-uhyv4KGZDAAJHJgACscRIVVnBjct_18mePQQ",
+    "tg_msg": 1429
   }
 ]
