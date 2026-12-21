@@ -13394,7 +13394,9 @@
     ],
     "story_at": "2026-12-21T18:32:32.945948+05:30",
     "story_fb": "1438072131446670",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "Y_yD_IQnvzM",
+    "yt_at": "2026-12-21T19:32:56.156983+05:30"
   },
   {
     "id": "2ac09776910b",
@@ -13499,7 +13501,7 @@
   },
   {
     "id": "2db2e94f2838",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-21T18:30:55.202072+05:30",
     "image": "output/2026-12-21_1830/2db2e94f2838.jpg",
     "caption": "🎬 बिग बॉस 20: काज़ी के रनर-अप रहने पर उमर-महबूबा की तारीफ\n📍 श्रीनगर, जम्मू और कश्मीर\n\nरियलिटी शो बिग बॉस 20 में काज़ी तौक़ीर के रनर-अप रहने पर उमर अब्दुल्ला और महबूबा मुफ़्ती ने प्रतिक्रिया दी है।\nUmar Abdullah and Mehbooba Mufti reacted to Qazi Tauqeer becoming the runner-up in Bigg Boss 20.\n\nस्रोत: BBC\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BiggBoss20 #QaziTauqeer #SalmanKhan #TrendingIndia",
@@ -13528,14 +13530,23 @@
     "voice_text": "बिग बॉस बीस के नतीजों पर | क्यों छिड़ी बहस? | गायक काज़ी तौक़ीर फ़र्स्ट रनर-अप रहे | और यंग डीएसए ने पचास लाख रुपये और ट्रॉफ़ी जीती | इस पर उमर अब्दुल्ला और महबूबा मुफ़्ती ने | काज़ी की तारीफ़ की है |",
     "auto": true,
     "cost_usd": 0.039462,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-21T18:50:55.202072+05:30",
     "tg_file": "BAACAgUAAxkDAAIFlWspI2fZZ_bEVSnCvS-uhyv4KGZDAAJHJgACscRIVVnBjct_18mePQQ",
-    "tg_msg": 1429
+    "tg_msg": 1429,
+    "fb_post_id": "40872791685702118",
+    "posted": "2026-12-21T19:30:51.375779+05:30",
+    "ig_id": "18124511260955622",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "40872791685702118_29460548016935664",
+      "18040681358906687"
+    ]
   },
   {
     "id": "e8002c8d6d51",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-21T18:33:57.194509+05:30",
     "image": "output/2026-12-21_1833/e8002c8d6d51.jpg",
     "caption": "🏏 गावस्कर बोले- ऑस्ट्रेलिया को सैंडपेपर कांड याद दिलाओ\n📍 भारत\n\nसुनील गावस्कर ने बॉर्डर-गावस्कर ट्रॉफी से पहले ऑस्ट्रेलियाई टीम पर मानसिक दबाव बनाने की सलाह दी है।\nSunil Gavaskar suggests putting mental pressure on Australia ahead of the Border-Gavaskar Trophy.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SunilGavaskar #BorderGavaskarTrophy #CricketNews #TrendingIndia",
@@ -13562,6 +13573,18 @@
     "voice_text": "गावस्कर का बड़ा दांव? | पूर्व कप्तान ने कहा- | प्रेस कॉन्फ्रेंस में ऑस्ट्रेलिया को | दो हज़ार अट्ठारह का सैंडपेपर कांड याद दिलाएं। | इक्कीस जनवरी दो हज़ार सत्ताईस से शुरू टेस्ट सीरीज में | कंगारुओं पर मानसिक दबाव बनाएं।",
     "cost_usd": 0.023072,
     "tg_file": "BAACAgUAAxkDAAIFl2spJAZ7OUh4uIf5064EbmkZzFNTAAJIJgACscRIVRP3LMKOG_YwPQQ",
-    "tg_msg": 1431
+    "tg_msg": 1431,
+    "fb_post_id": "29552070674452850",
+    "posted": "2026-12-21T19:32:03.656294+05:30",
+    "ig_id": "18103400264455818",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "29552070674452850_1832683644636171",
+      "18206083618378617"
+    ],
+    "story_at": "2026-12-21T19:33:00.400180+05:30",
+    "story_fb": "2752506101887284",
+    "story_ig": "18653665690022867"
   }
 ]
