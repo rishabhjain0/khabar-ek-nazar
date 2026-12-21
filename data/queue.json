@@ -13249,7 +13249,7 @@
   },
   {
     "id": "2b971ea74448",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-21T14:30:49.674323+05:30",
     "image": "output/2026-12-21_1430/2b971ea74448.jpg",
     "caption": "💰 दिल्ली में सोना ₹1,27,620, चांदी के दाम भी गिरे\n📍 नई दिल्ली, भारत\n\nदिल्ली में 24 कैरेट सोने का भाव 1,27,620 रुपये प्रति 10 ग्राम हुआ। Gold and silver prices fall in India on MCX.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverRate #MCX #TrendingIndia",
@@ -13290,11 +13290,12 @@
       "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIFgWso6x74d2cLRMoWfuzSfo1nZJPvAAIpJQACscRIVZDZxsSd2iVnPQQ",
-    "tg_msg": 1409
+    "tg_msg": 1409,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "30a3ef9e316e",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-21T15:35:05.834028+05:30",
     "image": "output/2026-12-21_1535/30a3ef9e316e.jpg",
     "caption": "🏏 ट्रांस-तस्मान ट्रॉफी: ऑस्ट्रेलिया और न्यूजीलैंड का टेस्ट मैच\n📍 एडिलेड, ऑस्ट्रेलिया\n\nऑस्ट्रेलिया और न्यूजीलैंड के बीच ट्रांस-तस्मान ट्रॉफी टेस्ट मैच का लाइव स्कोर अपडेट।\nAustralia vs New Zealand Trans-Tasman Trophy Test match live score update.\n\nस्रोत: Jansatta\n📷 फ़ाइल फोटो: Simeon King / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TransTasmanTrophy #AustraliaVsNewZealand #CricketNews #BreakingNews",
@@ -13334,6 +13335,99 @@
     ],
     "cost_usd": 0.024435,
     "tg_file": "BAACAgUAAxkDAAIFh2so-jqXaTUdvAuQDCqVImbEbtWeAAJXJQACscRIVVBxR23dPo9aPQQ",
-    "tg_msg": 1415
+    "tg_msg": 1415,
+    "fb_post_id": "2426086241260979",
+    "posted": "2026-12-21T15:37:53.182481+05:30",
+    "ig_id": "17934872877431380",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2426086241260979_1868349261026189",
+      "18236773651332986"
+    ]
+  },
+  {
+    "id": "852307149b93",
+    "status": "pending",
+    "created": "2026-12-21T16:24:52.094139+05:30",
+    "image": "output/2026-12-21_1624/852307149b93.jpg",
+    "caption": "🏏 वैभव सूर्यवंशी करेंगे डेब्यू? भारत-श्रीलंका पहला टी20\n📍 राजकोट, गुजरात\n\nभारत और श्रीलंका के बीच 22 दिसंबर 2026 को राजकोट में पहला टी20 मुकाबला खेला जाएगा।\nFirst T20 match between India and Sri Lanka will be played in Rajkot on 22 December 2026.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndvsSl #VaibhavSuryavanshi #TeamIndia #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNajltNldULUNrWXlRVjh5b3BFLU9TZFl6dUM2WHZfYWN3eko0OGRvS25SWDVjdmNQOU1xdDlUZWNlemxuOWw4bkVHS2dKMllFMURjWkxuYjRfTjIxQ2xZZTd5NzFEd0NQYnFkR01lSUo2Q1RFTlEzTmFCZ00xY1p2aGVQYmVSNTRPaHEwMTZOVVk0XzBkZ3piNDB6dFJWZjdSREE5LU9SbjVJRkU3bkVvWmhlMTZKSnpXZmtRUThVODdpSFcyUlhucU1tM3prVENxdU5GVVJUUmdSN3JoSk1XX1RCUmhaUFprblJPSmZZcTlYVDBjdDByTE1EUzNOTjJVcGNYVFdrOS1BZ1pDVkZvOHc1QW9weEZUWl9DOVRXLXlNZGs?oc=5",
+    "category": "sports",
+    "headline": "वैभव सूर्यवंशी करेंगे डेब्यू? भारत-श्रीलंका पहला टी20",
+    "score": 17,
+    "rank": 7,
+    "rank_why": "युवा खिलाड़ी के डेब्यू और भारत-श्रीलंका मैच पर प्रशंसकों की नजर है।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-35618/",
+        "credit": "Hans",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस सीरीज में युवा बल्लेबाज वैभव सूर्यवंशी का अंतरराष्ट्रीय डेब्यू हो सकता है। क्या आप इस युवा खिलाड़ी को खेलते देखने के लिए उत्साहित हैं?",
+    "format": "reel",
+    "video": "output/2026-12-21_1624/852307149b93.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "वैभव सूर्यवंशी का डेब्यू? | भारत और श्रीलंका के बीच | पहला टी20 मुकाबला | बाइस दिसंबर को | राजकोट में खेला जाएगा। | युवा बल्लेबाज वैभव सूर्यवंशी | अपना अंतरराष्ट्रीय डेब्यू कर सकते हैं। | सीधा प्रसारण स्टार स्पोर्ट्स | और जियोस्टार पर होगा।",
+    "cost_usd": 0.038488,
+    "tg_file": "BAACAgUAAxkDAAIFiGspBgLT2NgZshxxPoJ-mfIzM4TeAAKDJQACscRIVbyA-Y_CPDg2PQQ",
+    "tg_msg": 1416
+  },
+  {
+    "id": "2ac09776910b",
+    "status": "pending",
+    "created": "2026-12-21T16:24:52.094139+05:30",
+    "image": "output/2026-12-21_1624/2ac09776910b.jpg",
+    "caption": "📋 सीएम कमल योजना: क्या 22 दिसंबर को आएंगे 10,000?\n📍 उत्तर प्रदेश\n\nउत्तर प्रदेश में सीएम कमल योजना के तहत 10,000 रुपये की पहली किस्त मिलने की चर्चा है।\nUttar Pradesh CM Kamal Yojana first installment of 10000 rupees discussion.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CMKamalYojana #UttarPradesh #WomensSchemes #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQQnNCZXBZeG1mclZxaG1qTTJSUEg5TXFpUlktWnA5YmM4clBmNlEtcW5IQVNNUlJ6aEpYdV8wTG0yN0JaM00wSkExcmM3ako2cjMwcFRZNVZRcXF2dk16TmVPRGFkb2pfZDRiOVZMeGFudjcxVVFtbEhNR2daMGJieVp0UldnOEQ1WWdTbXhwY1Z5cllqeVNuNHU0NmlHcnpfdjVMZlZ1ZlFzS0JWZkNKUW9KR0pzMEFha1VwbWRDQzhDZU0weEVJTDB1UHRGSXJhRGlPQ2lYVDJkd1JRNEhJYmdiVVRyQ2V1aWl5ay1OSHRrejRhc0lBMUM5bml3ZmNXZ0Z1QnM4Z3ZrZ1VNMlJJQ1UwQ2s3dEVRaWZVWg?oc=5",
+    "category": "yojana",
+    "headline": "सीएम कमल योजना: क्या 22 दिसंबर को आएंगे 10,000?",
+    "score": 16,
+    "rank": 7,
+    "rank_why": "सरकारी योजना और महिलाओं को मिलने वाले पैसों से जुड़ी बड़ी खबर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + government_documents",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3188/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्या आपका फॉर्म स्वीकार हुआ या रिजेक्ट? आधिकारिक पोर्टल पर जाकर अपना स्टेटस ज़रूर चेक करें।",
+    "format": "reel",
+    "video": "output/2026-12-21_1624/2ac09776910b.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उत्तर प्रदेश में | सीएम कमल योजना के तहत | महिलाओं को बाईस दिसंबर को | दस हज़ार रुपये की | पहली किस्त मिल सकती है | लाभार्थी पोर्टल पर जाकर | अपना आवेदन स्टेटस | आसानी से चेक कर सकती हैं",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🕰️ Gemini के हिसाब से शायद पुरानी ख़बर (पहली बार 2026-12-14) — यह अंदाज़ा ग़लत भी हो सकता है, देखकर ✅ करें"
+    ],
+    "cost_usd": 0.024058,
+    "tg_file": "BAACAgUAAxkDAAIFiWspBmkU-ghvtF4Ipk7IkKq5SbWUAAKHJQACscRIVY307wpMgcZxPQQ",
+    "tg_msg": 1417
   }
 ]
