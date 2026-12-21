@@ -2806,5 +2806,19 @@
   "d82e22b5d481": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "2501c62373ba": {
+    "status": "posted",
+    "fb_post_id": "1178102324803394",
+    "posted": "2026-12-21T10:30:51.363096+05:30",
+    "format": "reel",
+    "ig_id": "18002033532024967",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1178102324803394_2689085204854443",
+      "18442098490146768"
+    ],
+    "auto_wait": false
   }
 }

@@ -12604,7 +12604,9 @@
     ],
     "story_at": "2026-12-21T07:31:45.251801+05:30",
     "story_fb": "",
-    "story_ig": "17895495906527529"
+    "story_ig": "17895495906527529",
+    "yt_id": "4RXMRLglMjg",
+    "yt_at": "2026-12-21T10:02:51.797639+05:30"
   },
   {
     "id": "d6ad18f5ca08",
@@ -12847,7 +12849,7 @@
   },
   {
     "id": "2501c62373ba",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-21T10:01:06.186979+05:30",
     "image": "output/2026-12-21_1001/2501c62373ba.jpg",
     "caption": "🗞️ यंग डीएसए बने 'बिग बॉस-20' के विनर, क़ाज़ी तौक़ीर रनर-अप!\n📍 मुंबई, महाराष्ट्र\n\nरैपर यंग डीएसए ने बिग बॉस-20 का खिताब जीता।\nRapper Young DSA wins Bigg Boss-20 title.\n\nस्रोत: BBC हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BiggBoss20 #YoungDSA #QaziTauqeer #TrendingIndia",
@@ -12883,9 +12885,108 @@
     "voice_text": "बिग बॉस-20 का विनर कौन? | रियलिटी शो के ग्रैंड फिनाले में | रैपर यंग डीएसए बने विजेता, | क़ाज़ी तौक़ीर को हराकर | ट्रॉफी अपने नाम की।",
     "auto": true,
     "cost_usd": 0.019655,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-21T10:21:06.186979+05:30",
     "tg_file": "BAACAgUAAxkDAAIFamsoq_IxDBV85UyBTYz7w0KzCkHEAAJ_JAACscRIVVjKapYN7iTXPQQ",
-    "tg_msg": 1386
+    "tg_msg": 1386,
+    "fb_post_id": "1178102324803394",
+    "posted": "2026-12-21T10:30:51.363096+05:30",
+    "ig_id": "18002033532024967",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1178102324803394_2689085204854443",
+      "18442098490146768"
+    ]
+  },
+  {
+    "id": "d18e31d7bbe3",
+    "status": "approved",
+    "created": "2026-12-21T10:31:37.323045+05:30",
+    "image": "output/2026-12-21_1031/d18e31d7bbe3.jpg",
+    "caption": "💰 सेंसेक्स 350 अंक लुढ़का, IndiGo समेत 10 शेयरों में बड़ी गिरावट\n📍 भारत\n\nसेंसेक्स 350 अंक लुढ़का, IndiGo समेत 10 शेयरों में बड़ी गिरावट।\nSensex falls over 350 points, major decline in IndiGo and 9 other stocks.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: BloombergQuint / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShareMarket #Sensex #IndiGo #StockMarketIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPWWhlalZqT3cycTJ3bHg4MVg5TnlvVDRYcnJFYXd4SWtZbGJLRFZZeVo0b2FXWEFDTWdEaUJIak1wanJna1U5ay1DeWhZNGR0N1FCX2JGaEdhYnFmWjhBLWlEeGlMc1JlRnZqZ01MR1BrcWRHbThFc3U2cVRWeEhQSVllaGVlekkxZG1LSUxXODM0VmdDMF9ROVp3TmFfb1N5cWVZWmFDc0tleUZ2UmMtcHhSS0FoUDAtVTM5WkEyUURyWE1JV0lZVEs0RXFtcXNhSUZKUjVMU3ZwRXBtb3U40gHkAUFVX3lxTFBWcWltaGZaUDhybkRNY3RoaWZKMm5ZMzhGMDU3dEt1Sm9Cd1pHeENIbnBNYS1RdENkaHVfellJb1dSU2k5dDU4MmxOREhUaFFBRm5FalhueU12cklnSXpyWHBYTnZETkRpTWR6QTE2dUY2R2ktb2FBQzRITEIwR1JkWHJjamFPdnlNaUpRUWdjUnE1RVFlMzRMQ3pycGtQbWNxUGp5WFJobXBPUUZVejZVR09jNF92RVJrYjhkY1VLMkNBN1RuaDVielRtaUFCaUV0M3ZzdEdqUFFRSTNhcU5mV2J5Vw?oc=5",
+    "category": "business",
+    "headline": "सेंसेक्स 350 अंक लुढ़का, IndiGo समेत 10 शेयरों में बड़ी गिरावट",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "शेयर बाजार की गिरावट से निवेशकों की संपत्ति प्रभावित होती है।",
+    "gemini_calls": 4,
+    "photo": "commons: NSE Building 2.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:NSE_Building_2.jpg",
+        "credit": "BloombergQuint / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सप्ताह के पहले दिन शेयर बाजार की इस कमजोरी से निवेशकों की पोर्टफोलियो वैल्यू पर असर पड़ा है। क्या आपने भी आज कोई शेयर बेचा?",
+    "format": "reel",
+    "video": "output/2026-12-21_1031/d18e31d7bbe3.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शुरुआती कारोबार में | लाल निशान पर खुला बाज़ार! | सेंसेक्स, साढ़े तीन सौ अंक लुढ़का | और निफ्टी, एक सौ पैंतालीस अंक फिसला।",
+    "cost_usd": 0.013562,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFbGsosua3sKOMmZgqphDlpodhyiqLAAKBJAACscRIVen5EpbxS_vOPQQ",
+    "tg_msg": 1388
+  },
+  {
+    "id": "756c9b14cc00",
+    "status": "pending",
+    "created": "2026-12-21T10:31:37.323045+05:30",
+    "image": "output/2026-12-21_1031/756c9b14cc00.jpg",
+    "caption": "🏛️ पीएम मोदी बोले, राज्यों में बीजेपी सरकार जरूरी!\n📍 नई दिल्ली, दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी ने नई दिल्ली में बीजेपी राष्ट्रीय कार्यकारिणी की बैठक को संबोधित किया। PM Modi addressed the BJP national executive meeting in New Delhi.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BJP #NarendraModi #NewDelhi #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcWxUTkhsQ3Z4eVItX3FUeHpUSFQ3NHdLS3VNeEl4OXdMX2tCN3Q0Z1V1MnZXeTF5cWFrVjZXYlZJZW1FNl9acVVGaGVDQXNjTEJrT2hYb3E0ZUJEOFJMZjhHeXhUcnZSaEozZEdEMkRKaDVTc0szUjZkSUxFMVBWYXliUS1razF0YW54SThfcngzUE5sZmJfMEUxMUFPbzJWby1vRVg3NXFTbHRuUmRodFdsXzN6Z01GQ29KOUlUS3VYVmdVcDZURjRub9IB0AFBVV95cUxNMDZUcFlxZTJvN2lNM2tPTkdkdlZaNF94aFZIcG0zZ3dLcXdFeXlybTR3RlpNdFFFb3ZGdWVpUGZhZUhaMXlOOHRnZXV1ODZINHdWcFJmeThSMEIzRFdFR1VMRlJ0dVZXRHJSS1F2NmFqb0RhUUtyVExjZlVTcEljSUJvVHpzTmV1UXY3VGN5NEUzNDR3RGtqR0Job2M4eDJRZzQ5T28xM0N4V1ZqTTRieUgzdFpMQ3RBOVhrQ3dTWF84RmlVOGVQdnhrRG1SeWht?oc=5",
+    "category": "politics",
+    "headline": "पीएम मोदी बोले, राज्यों में बीजेपी सरकार जरूरी!",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री का बड़ा राजनीतिक बयान और विजन।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1035/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "voice में 27 शब्द हैं; ज़्यादा से ज़्यादा 24 शब्द (करीब 9 सेकंड) — छोटा करो, सबसे ज़रूरी बात रखो"
+    ],
+    "first_comment": "📌 बैठक में महिला आरक्षण और ट्रेड डील पर धन्यवाद प्रस्ताव पारित किया गया। क्या राज्यों में ऐसी सरकार होना विकास के लिए सबसे अहम है?",
+    "format": "reel",
+    "video": "output/2026-12-21_1031/756c9b14cc00.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "राज्यों में क्यों जरूरी है ये पार्टी? | प्रधानमंत्री नरेंद्र मोदी ने कहा कि | जनकल्याण और संविधान संशोधन के लिए",
+    "cost_usd": 0.012249,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFbWsos2MHWnAlRzhzigmFSKQPVPyUAAKCJAACscRIVaV-PFtcOfETPQQ",
+    "tg_msg": 1389
   }
 ]
