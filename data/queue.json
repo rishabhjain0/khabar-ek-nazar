@@ -14442,5 +14442,38 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFwWsqWR6hKPGVWcL3QtIymdRjcGTjAAKXJAACD21RVZvQw0k65vhWPQQ",
     "tg_msg": 1473
+  },
+  {
+    "id": "0c4402e0a86b",
+    "status": "pending",
+    "created": "2026-12-22T16:37:28.810205+05:30",
+    "image": "output/2026-12-22_1637/0c4402e0a86b.jpg",
+    "caption": "🏏 राजकोट में भारत बनाम श्रीलंका टी20 मैच कब और कहां देखें फ्री?\n📍 राजकोट, गुजरात\n\nराजकोट में भारत और श्रीलंका के बीच खेले जाने वाले टी20 मैच को टीवी और मोबाइल पर लाइव देखने के तरीके।\nIndia TV Hindi reports how to watch India vs Sri Lanka T20 match live on TV and mobile.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndVsSl #TeamIndia #CricketLive #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUHRSRE9RUEZIUUozNmlDNmhOSllIak8wRlVvNHN4R3ZreGxRaEpQcFE2OW5DWWVadl9HY2NLbEdINWp5MlQ1NkJyd3J2QWJPeEppMnk2Y2pzeFItOEdDSGNwRnAzQ0hjZnBWbEJYR2tZSmo5eHktWTFoVlRQNW50MEVyQlBRUnctaFdubWhqc3hCQ3h2Y0pKRUdkLWM2MVlvaWFLMERiQ2VEanJiaHQxaHJORGRRb2k5Y3NHLWR6NGNNSHY5Z0pScFo3TGpZampRTlJBZGRGcms?oc=5",
+    "category": "sports",
+    "headline": "राजकोट में भारत बनाम श्रीलंका टी20 मैच कब और कहां देखें फ्री?",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "क्रिकेट मैच देखने के तरीके से जुड़ा है",
+    "gemini_calls": 5,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: हुक के सवाल का सीधा जवाब दूसरे वाक्य में नहीं है; मैच की तारीख (कब) नहीं बताई गई है; असर या आगे क्या होने वाला है इसका ज़िक्र नहीं है"
+    ],
+    "first_comment": "📌 यह मुकाबला राजकोट के निरंजन शाह स्टेडियम में खेला जा रहा है। क्या आप इस मैच को टीवी पर देखेंगे या मोबाइल पर?",
+    "format": "reel",
+    "video": "output/2026-12-22_1637/0c4402e0a86b.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "भारत श्रीलंका मैच | फ्री में कैसे देखें? | राजकोट में | पहले टी20 का | सीधा प्रसारण | स्टार स्पोर्ट्स पर होगा। | डीडी फ्री डिश दर्शक | इसे डीडी स्पोर्ट्स पर | बिना किसी शुल्क | लाइव देख सकते हैं।",
+    "cost_usd": 0.021406,
+    "tg_file": "BAACAgUAAxkDAAIFw2sqWkSPl3eKvnN11wqWFHSBd2daAAKZJAACD21RVZxvzVTb0iXpPQQ",
+    "tg_msg": 1475
   }
 ]
