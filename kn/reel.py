@@ -1411,9 +1411,9 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     global LAST_FORMAT
     fmt = pick_format(post, remember=not style) if variant == "B" else reel_format(post)
     LAST_FORMAT = fmt if variant == "B" else ""
-    if not style and variant == "B":   # B = the clean split formats, the reel's format chosen by Gemini (checked)
+    if not style:   # owner 2026-12-22: every news reel uses template A or C only (C when the first picture is busy)
         first = video or photo
-        style = "clean_three" if fmt == "three" else ("clean_glass" if (first and busy(first)) else "clean_full")
+        style = "clean_glass" if (first and busy(first)) else "clean_full"
     style = style or pick_style(item, post, moving=bool(video and credit))
     LAST_STYLE = style
     if video and style == "compare":
