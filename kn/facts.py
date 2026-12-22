@@ -56,6 +56,8 @@ JSON भरो:
 - points: ठीक 3 छोटे बिंदु (4-8 शब्द); description: 2 छोटे हिंदी वाक्य (। से) फिर 1 छोटा English वाक्य (. से)
 - photo_topic: नीचे की सूची से एक key; photo_search: 1-4 ENGLISH शब्द (जगह/चीज़ का नाम, Wikimedia Commons के लिए)
 - broll: 2-4 ENGLISH शब्द, stock video के लिए (जैसे "railway station train", "planet space stars")
+- visual_queries: 2-3 ठोस ENGLISH खोज-शब्द जो फ़ैक्ट की असली चीज़/जगह दिखाएँ (जैसे ["Venus planet", "Venus surface"],
+  ["Hikkim post office", "Spiti valley"]) — धुंधले शब्द नहीं
 - hashtags: ठीक 4 (# के साथ); first_comment: "📌" से शुरू, 1 छोटी बात + दर्शकों से 1 आसान सवाल
 - value: {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}} — फ़ैक्ट से (जो लागू न हो वो "")
 - fact_tags: 2-3 स्क्रीन टैग, emoji + 1-4 शब्द, आख़िरी टैग स्रोत: "📚 {source}"
@@ -64,7 +66,7 @@ JSON भरो:
   "नमस्कार", "दोस्तों", follow/like की अपील नहीं (आख़िरी लाइन हम जोड़ते हैं)।
 - voice_tone: "warm, curious and lively"; rank: 7; rank_why: 6-10 शब्द
 केवल JSON:
-{{"headline": "", "highlight": "", "points": [], "description": "", "photo_topic": "", "photo_search": "", "broll": "",
+{{"headline": "", "highlight": "", "points": [], "description": "", "photo_topic": "", "photo_search": "", "broll": "", "visual_queries": [],
 "hashtags": [], "first_comment": "", "reel_format": "question", "reel_format_2": "plain", "hook_type": "question",
 "hook_number": "", "reel_hook": "", "value": {{}}, "fact_tags": [], "voice": "", "voice_tone": "", "rank": 7, "rank_why": ""}}
 photo_topic सूची:

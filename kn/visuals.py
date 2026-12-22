@@ -88,6 +88,31 @@ def _openverse(q, n=3):
     return out
 
 
+def _nasa(q, n=3):
+    """NASA Image Library (public domain) — space and science pictures."""
+    try:
+        r = requests.get("https://images-api.nasa.gov/search", headers=UA, timeout=30, params={"q": q, "media_type": "image"})
+        items = (r.json().get("collection") or {}).get("items", []) if r.ok else []
+    except Exception:
+        return []
+    out = []
+    for x in items[:12]:
+        d = (x.get("data") or [{}])[0]
+        link = next((l["href"] for l in x.get("links") or [] if l.get("render") == "image"), "")
+        if not link:
+            continue
+        big = link.replace("~thumb", "~large").replace("~small", "~large")
+        out.append({"vis": "nasa", "kind": "photo", "url": big, "thumb": link, "source": "NASA",
+                    "about": f"NASA: {d.get('title', q)}", "credit": "📷 NASA", "page": f"https://images.nasa.gov/details/{d.get('nasa_id', '')}",
+                    "license": "NASA public domain"})
+        if len(out) >= n:
+            break
+    return out
+
+
+SPACE = re.compile(r"planet|moon|mars|venus|jupiter|saturn|sun\b|star|galaxy|space|nasa|isro|rocket|asteroid|comet|orbit|earth from", re.I)
+
+
 def candidates(item, post):
     """(photos, videos) for the media check. Person accounts first, then the category list, then Openverse."""
     photos, videos = [], []
@@ -99,7 +124,7 @@ def candidates(item, post):
     story = _words(post.get("headline", "")) | _words(" ".join(post.get("visual_queries") or [])) | _words(item.get("title", ""))
     seen = set(people)
     budget = 10   # Instagram allows only so many look-ups an hour: at most 10 category accounts per story
-    for lst in CAT_LISTS.get(item.get("category", ""), []):
+    for lst in ([] if item.get("fact") else CAT_LISTS.get(item.get("category", ""), [])):   # facts: no news accounts
         for u in ACCOUNTS.get(lst, [])[:12]:
             if u in seen:
                 continue
@@ -111,6 +136,8 @@ def candidates(item, post):
                 if c["age_h"] <= 48 and len(_words(c["about"]) & story) >= 2:
                     (videos if c["kind"] == "video" else photos).append(c)
     for q in [str(x) for x in (post.get("visual_queries") or [])][:3]:
+        if SPACE.search(q):
+            photos += _nasa(q)
         photos += _openverse(q)
     return photos[:10], videos[:8]
 
