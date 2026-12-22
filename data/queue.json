@@ -14257,7 +14257,7 @@
   },
   {
     "id": "t3705ff3f650",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T16:03:23.042605+05:30",
     "image": "output/2026-12-22_1603/t3705ff3f650.jpg",
     "caption": "🗞️ अजमेर कोर्ट में फायरिंग, हिस्ट्रीशीटर समेत दो की मौत\n📍 अजमेर, राजस्थान\n\nअजमेर जिला न्यायालय परिसर में मंगलवार को वकीलों के वेश में आए हमलावरों ने अंधाधुंध गोलीबारी की। इस घटना में एक हिस्ट्रीशीटर समेत दो लोगों की मौत हो गई। Two people, including a history-sheeter, were killed in a shootout at Ajmer court. Police have launched an investigation into the incident.\n\nस्रोत: आज तक / द हिंदू / द स्टेट्समैन\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Ajmer #CrimeNews #RajasthanNews #BreakingNews",
@@ -14288,6 +14288,79 @@
     ],
     "cost_usd": 0.020865,
     "tg_file": "BAACAgUAAxkDAAIFvmsqUjcyiBBa5cXAKUemLP--XIEqAAKLJAACD21RVY-A7B24D4uLPQQ",
-    "tg_msg": 1470
+    "tg_msg": 1470,
+    "fb_post_id": "2378188609648244",
+    "posted": "2026-12-22T16:07:22.155736+05:30",
+    "ig_id": "18003939180047235",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2378188609648244_1176535271890469",
+      "18127309322052220"
+    ]
+  },
+  {
+    "id": "9f49bf195b23",
+    "status": "pending",
+    "created": "2026-12-22T16:09:04.350990+05:30",
+    "image": "output/2026-12-22_1609/9f49bf195b23.jpg",
+    "caption": "🏛️ उत्तर प्रदेश की 1 करोड़ महिलाओं के खाते में आए ₹10,000\n📍 वाराणसी, उत्तर प्रदेश\n\nउत्तर प्रदेश की एक करोड़ महिलाओं के खाते में आए 10,000 रुपये।\n10000 transferred to 1 crore UP women accounts from Varanasi.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Marcin Białek / Wikimedia Commons (CC BY-SA 3.0)\n🎥 वीडियो सौजन्य: DD News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UPWomen #CMKamalYojana #VaranasiNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRWE0c3UzU0xsMEVhWjVadDFzZHpSNmhYRW1ESGRfb0ZWSmt6V2RWTGR4bkJNWGhaYlVRaEo1N2U3cHI2cXNnOXNLOVZxMUZhSDB3WWI1R3Y4c0FpNkxIS3VCS1FFTTNkYXUydFVMQzBrUFV3WVZWWG12OFJuWHZjRGIwazhhY0NhZVBoRHUybDFMX3NMUzUzSkNjSnU0akdVaXVmRU9rLUw5bEkyZndtM0Z4ZVo5Q0c5WGxXeFJlYXBBUk5TOExZWlpR?oc=5",
+    "category": "politics",
+    "headline": "उत्तर प्रदेश की 1 करोड़ महिलाओं के खाते में आए ₹10,000",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "एक करोड़ महिलाओं को सीधा वित्तीय लाभ मिलने की बड़ी खबर।",
+    "gemini_calls": 6,
+    "photo": "DD News video + commons: Varanasi Munshi Ghat3.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Varanasi_Munshi_Ghat3.jpg",
+        "credit": "Marcin Białek / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "video",
+        "source": "DD News",
+        "url": "https://www.instagram.com/reel/DhPz8YdyjId/",
+        "title": "Prime Minister narendramodi greets the gathering at the Nari Samman Karyakram in Varanasi ahead of transferring the first ₹10,000 instalment under the CM KAMAL ",
+        "credit": "वीडियो: DD News",
+        "license": "Prasar Bharati — owner's written permission",
+        "kind": "pb",
+        "official": true,
+        "platform": "instagram",
+        "representative": false,
+        "seconds": 30.0,
+        "height": 1280
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: योजना का उद्देश्य या असर (स्वरोजगार/आत्मनिर्भरता) नहीं बताया"
+    ],
+    "first_comment": "📌 प्रधानमंत्री नरेंद्र मोदी ने 22 दिसंबर 2026 को वाराणसी से यह पहली किस्त ट्रांसफर की। क्या आपको इस योजना की जानकारी थी?",
+    "format": "reel",
+    "video": "output/2026-12-22_1609/9f49bf195b23.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उत्तर प्रदेश की | एक करोड़ महिलाओं के खाते में | दस हज़ार रुपये की | पहली किस्त आ गई है। | प्रधानमंत्री नरेंद्र मोदी ने | वाराणसी से डीबीटी के ज़रिए | मुख्यमंत्री कर्मशील आत्मनिर्भर महिला योजना की | राशि ट्रांसफर की।",
+    "footage": "official",
+    "footage_source": "DD News",
+    "footage_kind": "pb",
+    "footage_title": "Prime Minister narendramodi greets the gathering at the Nari Samman Karyakram in Varanasi ahead of transferring the firs",
+    "footage_url": "https://www.instagram.com/reel/DhPz8YdyjId/",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें",
+      "🎥 असली फ़ुटेज: DD News — Prime Minister narendramodi greets the gathering at the Nari Samman Ka"
+    ],
+    "cost_usd": 0.023737,
+    "tg_file": "BAACAgUAAxkDAAIFv2sqU9jGoq6Pwu-zUz3HzTACTwyWAAKPJAACD21RVdgZ25h5MMgjPQQ",
+    "tg_msg": 1471
   }
 ]
