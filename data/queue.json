@@ -14465,7 +14465,9 @@
     ],
     "story_at": "2026-12-22T18:32:48.544576+05:30",
     "story_fb": "",
-    "story_ig": "18660353014025548"
+    "story_ig": "18660353014025548",
+    "yt_id": "VKyFrTzA7bs",
+    "yt_at": "2026-12-22T19:30:49.761061+05:30"
   },
   {
     "id": "0c4402e0a86b",
@@ -14509,7 +14511,7 @@
   },
   {
     "id": "911308ddf9b8",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T18:33:21.341272+05:30",
     "image": "output/2026-12-22_1833/911308ddf9b8.jpg",
     "caption": "🏛️ खदान के अंदर नहीं जा सकते राहुल: CM शुभेंदु\n📍 आसनसोल, पश्चिम बंगाल\n\nराहुल गांधी के आसनसोल दौरे और चिनाकुड़ी खदान जाने पर मुख्यमंत्री शुभेंदु अधिकारी का बयान। CM Shuvendu Adhikari says Rahul Gandhi cannot enter Asansol coal mine.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Asansol #WestBengal #BreakingNews",
@@ -14558,6 +14560,94 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIFx2sqdZD_0J5RFwNPv5YpF9wnRYmhAALoJAACD21RVU1J5GeE3npTPQQ",
-    "tg_msg": 1479
+    "tg_msg": 1479,
+    "fb_post_id": "1641989414278208",
+    "posted": "2026-12-22T19:14:51.218056+05:30",
+    "ig_id": "18149978263583635",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1641989414278208_1690594096412488",
+      "18139280455743301"
+    ]
+  },
+  {
+    "id": "133835c61872",
+    "status": "pending",
+    "created": "2026-12-22T19:30:54.586120+05:30",
+    "image": "output/2026-12-22_1930/133835c61872.jpg",
+    "caption": "🏏 स्टीव स्मिथ को PSL में 27 करोड़ मिलेंगे?\n📍 मुल्तान, पाकिस्तान\n\nस्टीव स्मिथ ने पाकिस्तान सुपर लीग की मुल्तान सुल्तांस टीम के साथ 3 साल का करार किया है।\nSteve Smith signed a 3-year contract with Pakistan Super League team Multan Sultans.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SteveSmith #PSL2027 #MultanSultans #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZVRYb184R3JkQXdqbE9pTHRKdkRfU3lrbHBKXzhaRzBVeGQ1eDltMVExRFRvUUt6ZFF2Ti1wZWhOektBMlZUaDNrSTZ3c0Q0ZEJvLUNId0NJUkl4WWhSNUdRN0paYjByZi1Yd25kNUpMaTltbWQ2VlBwaG5mVzQwRXptSURlMDV1TURsWkd0cTZzbWJjSWQwWFR4ak5CSlA3ektseDltLWxILUdhSTRWSUV2VkZ2N19CTFc2U0ZBSTZPcTDSAcgBQVVfeXFMT0JrNVNWZlg2VXktUEhYSGRGMVhjMVF2R0YtS3hxbWs0V1J6QkdKSVB6dEVVYXYwNnZTSVhkckc0bWYwTjd2YUpmTFJxanFzLXM1SmxLTFdacFR1d1dYRDF1dlAtUUl2M1dEZU9Qa2w4X1I2Q3FBTC1RcC1xN3BCajlZOEFuMEdyMDJuVXdfQmNZbG5HWmt1ZHo3YXBkRUxrSXFuTjh3Q0pMUE5nc0xZYWJHNjFLRWVRZUttZXBpb2xwRGd3QzlVN1Q?oc=5",
+    "category": "sports",
+    "headline": "स्टीव स्मिथ को PSL में 27 करोड़ मिलेंगे?",
+    "score": 20,
+    "rank": 5,
+    "rank_why": "खिलाड़ी की बड़ी डील से जुड़ी दिलचस्प खेल खबर",
+    "gemini_calls": 5,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में हुक (27 करोड़) से शुरुआत नहीं की गई; 'तीन साल' और 'तीन सीजन' बात दोहराई गई है, साल (2027-2029) गायब हैं"
+    ],
+    "first_comment": "📌 यह तीन साल का कॉन्ट्रैक्ट 2027 से 2029 तक के सीजन के लिए है। क्या आप इस डील के बारे में जानते थे?",
+    "format": "reel",
+    "video": "output/2026-12-22_1930/133835c61872.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ऑस्ट्रेलिया के दिग्गज स्टीव स्मिथ ने | पाकिस्तान सुपर लीग की टीम | मुल्तान सुल्तांस से बड़ा करार किया। | तीन साल के इस कॉन्ट्रैक्ट में | उन्हें सत्ताईस करोड़ रुपये मिलेंगे | और वह तीन सीजन खेलेंगे।",
+    "cost_usd": 0.023674,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFy2sqgvLyburQkgSNIVdOaeDgqxKxAAIEJQACD21RVSzuLesj2uL8PQQ",
+    "tg_msg": 1483
+  },
+  {
+    "id": "7cc06640fe92",
+    "status": "pending",
+    "created": "2026-12-22T19:30:54.586120+05:30",
+    "image": "output/2026-12-22_1930/7cc06640fe92.jpg",
+    "caption": "🎬 शाहरुख की 'किंग' पर बवाल, मिथुन चक्रवर्ती का बड़ा भरोसा!\n📍 कोलकाता, पश्चिम बंगाल\n\nअभिनेता मिथुन चक्रवर्ती ने पश्चिम बंगाल में शाहरुख खान की फिल्म 'किंग' की रिलीज का भरोसा दिया है। Actor Mithun Chakraborty assured the smooth release of Shah Rukh Khan's film King in West Bengal.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #MithunChakraborty #KingMovie #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNT3RndzNNN0dsUFNSLWdHTk53cjFkOXRyZ1VtTkxNX1pUM0psc1NyQ3VERndMQ2UwMUo2YlIwWUlvTUo3WEpXV1ZuLUxrRUU2ZXhjWEJfVzdyTWNDTUJqLUNTV0J1eHhtS3pHaHJkcVNRVWNZTG8wb2JITFZHVzBHSzIwdC0yMWNNRjZXTnV4bmlTRWVXWHAwNDJBV21LT0xWazh3REhCbnBkam5OeHVaeHY5RUxqdGZpX0RPNmUtNkh3R3k1bW1mVmFiNHE4dUYtLWZDMGEzTHpyOHpBQ3Q5MXFNdzNrUmdMMm5Cd0V2MXBzVTFXeHfSAfsBQVVfeXFMUGdCU0JocUZnQi1YaEc5QUJhMVV6NHZNc2FMV0QtMDZ4Vm9mOEEwblRVTXNFTVNTX1dVSmdWSFktVVl1WGpxRkI4bE9JMDltQ3Z5aTNSVzlHS3lGcGt3R0NnZ05XanlqTXJLSzZpWXdYS29YU2cxWU9XcW5EOEttOG16VTdsaEJPT1d3WW9qNDV6d092MHItMmhtRnVyQU5TbHNxenlrbXRpODFiQWg3SmVDX0pfQnVpUm5UTnVkVVJsZ2plUmhVbGZhN3kwbF9JaTlXSEd2ZVQtZXRXYTBvYXF3Y2FqX29JX0ZhWm5XUTAxSHp1UE9LSmxmblE?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख की 'किंग' पर बवाल, मिथुन चक्रवर्ती का बड़ा भरोसा!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "शाहरुख खान और मिथुन चक्रवर्ती से जुड़ी बड़ी फिल्मी खबर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + cinema_movie",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-26537/",
+        "credit": "ninosouza",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह विवाद कोलकाता के मल्टीप्लेक्सों में बंगाली फिल्मों को प्राइम-टाइम शो मिलने की जांच से जुड़ा है। क्या आप सिनेमाघरों में यह फिल्म देखने जाएंगे?",
+    "format": "reel",
+    "video": "output/2026-12-22_1930/7cc06640fe92.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शाहरुख की 'किंग' पर बवाल? | पश्चिम बंगाल में स्क्रीनिंग विवाद पर | मिथुन चक्रवर्ती ने शाहरुख खान से बात की। | उन्होंने राज्य में फिल्म की रिलीज का पूरा भरोसा दिलाया। | यह फिल्म चौबीस दिसंबर को सिनेमाघरों में आएगी।",
+    "cost_usd": 0.020314,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFzGsqg3r7I9T1sNE7il3C9YAdh5RpAAIFJQACD21RVblHBXecbu2mPQQ",
+    "tg_msg": 1484
   }
 ]
