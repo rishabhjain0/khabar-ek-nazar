@@ -13864,5 +13864,41 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFp2sqBIs-nQFKtuU8ZypugB1DYWOkAAIiIwACD21RVaWnRKz0B8RKPQQ",
     "tg_msg": 1447
+  },
+  {
+    "id": "6236dba10da1",
+    "status": "pending",
+    "created": "2026-12-22T11:55:59.910594+05:30",
+    "image": "output/2026-12-22_1155/6236dba10da1.jpg",
+    "caption": "🗞️ ग्रेटर नोएडा में कोहरा बना आफत, सात वाहन भिड़े\n📍 ग्रेटर नोएडा, उत्तर प्रदेश\n\nग्रेटर नोएडा के दादरी बाईपास पर घने कोहरे के कारण सात से अधिक वाहन आपस में टकरा गए। Dense fog in Greater Noida leads to a multi-vehicle pileup on Dadri bypass.\n\nस्रोत: Amar Ujala\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GreaterNoida #DenseFog #RoadSafety #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSEFHN0llOWt3TFpSOG1UM0tvc1lncUdFeUJRcHl4OFhjMm1aZm4tN3dkY2JDSlgzRG5ITDRxeGlvUHZPc19KRkJ6ZWRseldNcE1ETWdxVlJ0Sl80OEpIS0JseE9OVktRTXl3cVZUdGVtdDZ2YmNDUmYxaTNUNlhxTE9sWW04MHFHYlFUMmo2akRGZEhRMVdHeHFoN2piRDV1cGRsSkRLbUtTZkQ0dHZlUTJwOERzUHZaWUpyRnpvcXJza1hoUGRF0gHMAUFVX3lxTE16TVg3Smk4SzZqaHU1eU1IREd5eEQ4LW5MRHJ0a0hnQy1uUVVNR3R2dXFrRkNKcXNvTTNYVVB2R2lzVGRYdU1RMm04Y0R4NHhwN3pGRlJIYmZ3NUtpVUJjSGd5OFU5VkY3YzFuYWI1d2tpWUliY1hVQXNKdlpIUTJlY0owN1VjdFpnLTBKY3RPTUJTdlpNamdVT29EVmdwTzRrdE5YVExyOS04SUFjZ3Nralh4ZGhmX2dLZFM3bmFOWlZ5Z01rRUJlWDB2Zw?oc=5",
+    "category": "india",
+    "headline": "ग्रेटर नोएडा में कोहरा बना आफत, सात वाहन भिड़े",
+    "score": 16,
+    "rank": 6,
+    "rank_why": "सड़क हादसे और कोहरे की बड़ी घटना",
+    "gemini_calls": 5,
+    "photo": "road_traffic",
+    "media": [],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: घटना का समय (मंगलवार सुबह) गायब है"
+    ],
+    "first_comment": "📌 पुलिस ने खराब मौसम को देखते हुए चालकों के लिए ट्रैफिक एडवाइजरी जारी की है। क्या आप इस मौसम में लंबी यात्रा करने से बचते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-22_1155/6236dba10da1.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ग्रेटर नोएडा के दादरी बाईपास पर | घने कोहरे के कारण | सात से अधिक वाहन | आपस में टकराए। | हादसे में एक रोडवेज बस | और छह कारें क्षतिग्रस्त हुईं। | पुलिस ने क्रेन की मदद से | जाम खुलवाया।",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.028123,
+    "tg_file": "BAACAgUAAxkDAAIFrGsqGFo_zyP1YVdHrXKcGqhm5udnAAJ0IwACD21RVaNOkn1PTk0EPQQ",
+    "tg_msg": 1452
   }
 ]
