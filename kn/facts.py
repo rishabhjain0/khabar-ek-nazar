@@ -98,10 +98,19 @@ def _same(a, b):
 
 
 def _grounded_json(prompt):
+    """A Google-grounded call: searching many facts can take minutes, so a long timeout and one retry."""
+    import time
     from .rewrite import _call, VALUE_MODEL
-    text = _call(prompt, grounding=True, json_mode=False, kind="facts", model=VALUE_MODEL)
-    m = re.search(r"\{.*\}", text, re.S)
-    return json.loads(m.group(0)) if m else {}
+    for k in range(2):
+        try:
+            text = _call(prompt, grounding=True, json_mode=False, kind="facts", model=VALUE_MODEL, timeout=240)
+            m = re.search(r"\{.*\}", text, re.S)
+            return json.loads(m.group(0)) if m else {}
+        except Exception as e:
+            if k:
+                raise
+            print(f"  fact search slow/failed ({str(e)[:80]}) — trying once more")
+            time.sleep(5)
 
 
 def find(n_find=12, keep=MENU_SIZE):

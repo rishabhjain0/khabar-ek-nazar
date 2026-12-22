@@ -266,13 +266,14 @@ class GeminiError(RuntimeError):
     pass
 
 
-def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write", model=None, price=None) -> str:
+def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write", model=None, price=None,
+          timeout=90) -> str:
     body = {"contents": [{"parts": [{"text": prompt}]}], "generationConfig": {"temperature": 0.4}}
     if grounding:
         body["tools"] = [{"google_search": {}}]  # JSON mode can't be combined with tools
     elif json_mode:
         body["generationConfig"]["responseMimeType"] = "application/json"
-    r = requests.post(API.format(model or GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
+    r = requests.post(API.format(model or GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=timeout)
     if r.status_code != 200:
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()

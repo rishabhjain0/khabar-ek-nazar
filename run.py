@@ -508,14 +508,17 @@ def _fact_turn(now, dry_run=False):
         if n:
             print(f"Facts: {n} added to the fact line ({len(facts.line())} waiting)")
     if facts.menu_due(now) and not dry_run:
-        new = facts.find()
-        if new:
-            facts.offer(now, new)
-            telegram.send_fact_menu(facts.menu_text(new, len(facts.line())), new)
-            facts.menu_sent(now)
-            print(f"Facts: menu of {len(new)} sent")
-        else:
-            print("Facts: no new verified facts this time — the menu is tried again next run")
+        try:   # a failed menu never blocks the fact post below (and is tried again next run)
+            new = facts.find()
+            if new:
+                facts.offer(now, new)
+                telegram.send_fact_menu(facts.menu_text(new, len(facts.line())), new)
+                facts.menu_sent(now)
+                print(f"Facts: menu of {len(new)} sent")
+            else:
+                print("Facts: no new verified facts this time — the menu is tried again next run")
+        except Exception as e:
+            print(f"Facts: menu failed ({str(e)[:120]}) — tried again next run")
     if not facts.due(now) or dry_run:
         return
     line = facts.line()
