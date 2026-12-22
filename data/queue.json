@@ -14019,7 +14019,9 @@
     ],
     "story_at": "2026-12-22T14:34:08.082674+05:30",
     "story_fb": "1888328885535958",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "K4vWzojqwm0",
+    "yt_at": "2026-12-22T15:02:47.242962+05:30"
   },
   {
     "id": "bbc2f60ed090",
@@ -14156,7 +14158,7 @@
   },
   {
     "id": "cb1bfe43950d",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T15:00:49.355223+05:30",
     "image": "output/2026-12-22_1500/cb1bfe43950d.jpg",
     "caption": "🗞️ जलगांव में ₹1000 में 14 शर्ट के ऑफर पर भगदड़, 30 घायल\n📍 जलगांव, महाराष्ट्र\n\nमहाराष्ट्र के जलगांव में दुकान के उद्घाटन पर 1000 रुपये में 14 शर्ट के ऑफर के दौरान भगदड़ से 30 घायल।\nStampede at clothing shop opening in Jalgaon Maharashtra over 1000 rupees for 14 shirts offer, 30 injured.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Jalgaon #Maharashtra #ShopOpening #ViralNews",
@@ -14199,9 +14201,18 @@
     "voice_text": "एक हजार रुपये में चौदह शर्ट का ऑफर? | महाराष्ट्र के जलगांव में | एक दुकान पर भारी भीड़ उमड़ने से | भगदड़ मच गई। | रेलिंग टूटने से | तीस से ज्यादा लोग नीचे गिरकर घायल हो गए।",
     "auto": true,
     "cost_usd": 0.02491,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-22T15:20:49.355223+05:30",
     "tg_file": "BAACAgUAAxkDAAIFtWsqQ73KUIZBo7lKwIjibYu6ob7dAAJyJAACD21RVcdJPnQ7vjyHPQQ",
-    "tg_msg": 1461
+    "tg_msg": 1461,
+    "fb_post_id": "1519142670165962",
+    "posted": "2026-12-22T15:30:46.132939+05:30",
+    "ig_id": "18028319576954339",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1519142670165962_1506415881625248",
+      "18474634456136881"
+    ]
   }
 ]
