@@ -3128,5 +3128,16 @@
     "story_at": "2026-12-22T17:03:07.365718+05:30",
     "story_fb": "2462802044548538",
     "story_ig": "18132157042905983"
+  },
+  "0c4402e0a86b": {
+    "status": "posted",
+    "fb_post_id": "1529163635730154",
+    "posted": "2026-12-22T17:38:55.637298+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1529163635730154_1358820519666444"
+    ]
   }
 }
