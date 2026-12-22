@@ -277,6 +277,8 @@ def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write",
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()
     searches = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or []) if grounding else 0
+    if price is None and model and model == SMART_MODEL:   # the stronger model costs more: never under-report
+        price = SMART_PRICE
     usage.add(kind, j, searches, price)
     if meta is not None:   # how many Google searches Gemini actually ran
         meta["searches"] = searches

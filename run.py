@@ -487,9 +487,70 @@ def cmd_digest(a):
 
     q = store.queue()
     store.save_queue(q)
+    try:
+        _fact_turn(now, a.dry_run)       # daily facts: menu, your ✅, and the 2 fact reels a day
+    except Exception as e:
+        print(f"fact turn failed: {e}")
     usage.save()
     telegram.refresh_dashboard()
     _cleanup()
+
+
+def _fact_turn(now, dry_run=False):
+    """Daily facts (owner 2026-12-22): read your ✅ taps, send the morning menu, and at the day's 2 random times post
+    the oldest fact from the fact line as a reel (directly — you already chose it). Extra posts: they are not part
+    of the news slots and do not count toward Facebook's daily news limit."""
+    from kn import facts
+    picked = telegram.fact_decisions()
+    if picked:
+        n = facts.apply_decisions(picked)
+        telegram.fact_done(picked)
+        if n:
+            print(f"Facts: {n} added to the fact line ({len(facts.line())} waiting)")
+    if facts.menu_due(now) and not dry_run:
+        new = facts.find()
+        if new:
+            facts.offer(now, new)
+            telegram.send_fact_menu(facts.menu_text(new, len(facts.line())), new)
+            facts.menu_sent(now)
+            print(f"Facts: menu of {len(new)} sent")
+        else:
+            print("Facts: no new verified facts this time — the menu is tried again next run")
+    if not facts.due(now) or dry_run:
+        return
+    line = facts.line()
+    if not line:
+        st = store.load("facts_state", {})
+        if st.get("empty_told") != now.strftime("%Y-%m-%d"):
+            telegram.note("📊 फ़ैक्ट लाइन खाली — मेन्यू से ✅ चुनें")
+            st["empty_told"] = now.strftime("%Y-%m-%d")
+            store.save("facts_state", st)
+        return
+    f = line[0]
+    print(f"Fact post: {f['hook_hi']}")
+    usage.start_item()
+    try:
+        post = facts.to_post(f)
+        folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+        entry = _build(facts.item_for(f), post, 0, folder, now, remember=True, reel=True)
+    except Exception as e:
+        print(f"  fact reel failed: {e}")
+        facts.mark_done(now, f["id"])   # this time is used up; the fact stays in the line for the next time
+        return
+    if entry.get("format") != "reel" or not entry.get("video"):
+        print("  fact reel not made — the fact stays in the line")
+        facts.mark_done(now, f["id"])
+        return
+    entry.update(status="approved", fact=True, cost_usd=usage.item_cost())
+    q = store.queue()
+    q.append(entry)
+    store.save_queue(q)
+    _publish(entry, now, False, fb=True)
+    ok = store.load("posts_log", {}).get(entry["id"], {}).get("status") == "posted"
+    facts.mark(f["id"], status="posted" if ok else "failed", posted=now.isoformat())
+    facts.mark_done(now, f["id"])
+    usage.save()
+    telegram.note(f"📊 फ़ैक्ट {'पोस्ट हुआ' if ok else 'पोस्ट नहीं हो पाया ⚠️'}: {f['hook_hi'][:40]} (लाइन में {len(facts.line())})")
 
 
 def _next_slot(now):
@@ -1024,8 +1085,9 @@ def cmd_summary(a):
 
 def _fb_done_today(now):
     today = now.strftime("%Y-%m-%d")
-    return sum(1 for v in store.load("posts_log", {}).values()
-               if v.get("status") == "posted" and v.get("fb_post_id") and (v.get("posted") or "").startswith(today))
+    return sum(1 for k, v in store.load("posts_log", {}).items()
+               if v.get("status") == "posted" and v.get("fb_post_id") and (v.get("posted") or "").startswith(today)
+               and not k.startswith("z"))   # "z…" = daily fact reels (extra, owner 2026-12-22)
 
 
 def _publish_ig_only(entry, now):

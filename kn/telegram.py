@@ -163,6 +163,34 @@ def note(text):
         send_text(text, silent=True)
 
 
+def send_fact_menu(text, facts):
+    """The daily fact menu: numbered facts + one ✅n button per fact (the Worker remembers your taps)."""
+    if not enabled():
+        return None
+    btns = [{"text": f"✅{i}", "callback_data": f"fa:{f['id']}"} for i, f in enumerate(facts, 1)]
+    rows = [btns[i:i + 4] for i in range(0, len(btns), 4)]
+    return _api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text, "disable_web_page_preview": "true",
+                                     "reply_markup": json.dumps({"inline_keyboard": rows})})
+
+
+def fact_decisions() -> set:
+    """Facts you tapped ✅ on (ids)."""
+    if worker_enabled():
+        try:
+            return set(_worker("GET", "/api/factdecs").get("ids", []))
+        except Exception as e:
+            print(f"  fact decisions not read: {e}")
+    return set()
+
+
+def fact_done(ids):
+    if worker_enabled() and ids:
+        try:
+            _worker("POST", "/api/factdone", json={"ids": sorted(ids)})
+        except Exception as e:
+            print(f"  fact decisions not cleared: {e}")
+
+
 def clear_preview(entry):
     """The preview has done its job (posted / stale): remove it from the chat. The bot keeps the record; the
     Telegram file id stays usable for the YouTube upload."""

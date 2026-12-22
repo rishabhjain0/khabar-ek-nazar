@@ -10,7 +10,7 @@ Prices live in config.py (GEMINI_PRICE_*); update them there if Google changes p
 from . import store
 from .config import (GEMINI_PRICE_IN, GEMINI_PRICE_OUT, SEARCH_PRICE, USD_INR)
 
-KINDS = ("research", "write", "photo_check", "tip_read", "quiz", "reply", "voice")
+KINDS = ("research", "write", "photo_check", "tip_read", "quiz", "reply", "voice", "facts", "check")
 _day: dict = {}          # this run's totals, merged into the file by save()
 _item = {"usd": 0.0}     # cost of the story being worked on right now
 

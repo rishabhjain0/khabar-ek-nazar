@@ -60,6 +60,13 @@ whole reel (`hook_plain`), so no stranger looks like that person. Voice fix (bug
 
 **2026-12-21 (owner):** the daily quiz ('आज का सवाल') was removed completely (it got no engagement).
 
+**2026-12-22 (owner): daily facts.** Each morning (first news run after 08:00) `kn/facts.py` finds ~12 true,
+surprising, easy facts with Google (India + world, no country comparisons), checks them in a separate Google call
+and sends 8 to Telegram with ✅n buttons (Worker: `fa:` callback, /api/factdecs, /api/factdone). ✅ = the fact line
+(`data/facts.json`). At 2 random news-run times a day (`facts_state.json`, ≥3 h apart, 09:30-21:30) `run.py
+_fact_turn` turns the oldest fact into a reel and posts it directly. Fact ids start with "z"; fact reels do not
+count toward Facebook's daily news limit.
+
 ## Review on 8 Jan 2027
 Compare: format A vs B (`opening`) and the B formats (`reel_format`), end cards (`end_cta`), reel looks (`reel_style`), real footage vs stock (`footage`), voice vs no voice, time slots, Instagram-only vs shared posts, hashtags, Gemini
 rank vs real views, politics vs other topics. Then change ONE thing at a time, each for 1–2 weeks.

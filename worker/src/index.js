@@ -117,7 +117,7 @@ async function snapshot(env) {
   const weekAgo = Date.now() - 7 * DAY * 1000;
   return {
     approved, postingNow, expiring, pending, rejected, posted,
-    postedToday: posted.filter((p) => istDay(p.at) === today && p.fb !== false),   // Facebook only (max 8)
+    postedToday: posted.filter((p) => istDay(p.at) === today && p.fb !== false && !p.id.startsWith("z")),   // "z…" = fact reels (extra)   // Facebook only (max 8)
     igOnlyToday: posted.filter((p) => istDay(p.at) === today && p.fb === false),
     postedWeek: posted.filter((p) => p.at > weekAgo).length,
     tipsWaiting: reqKeys.length,
@@ -307,7 +307,7 @@ async function onQuestion(env, msg, q, decide) {
 const PRICE_IN = 0.30 / 1e6, PRICE_OUT = 2.50 / 1e6, SEARCH_FREE = 5000, SEARCH_PRICE = 14 / 1000, USD_INR = 88;
 const KIND_LABEL = {
   research: "🔎 ख़बर की जाँच (Google search)", write: "✍️ पोस्ट लिखना", photo_check: "🖼️ फोटो चुनना",
-  tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", quiz: "❓ आज का सवाल", bot: "💬 bot के जवाब",
+  tip_read: "📨 आपकी भेजी ख़बरें पढ़ना", facts: "📊 रोज़ के फ़ैक्ट", check: "📰 एडिटर जाँच", quiz: "❓ आज का सवाल", bot: "💬 bot के जवाब",
   reply: "🗨️ कमेंट के जवाब", voice: "🎙️ रील की आवाज़",
 };
 const inr = (usd) => `₹${(usd * USD_INR).toFixed(usd * USD_INR < 10 ? 2 : 0)}`;
@@ -498,6 +498,7 @@ async function onCallback(env, cb) {
   }
   const parts = (cb.data || "").split(":");
   if (parts[0] === "k") return onPick(env, cb, parts[1], parts[2]);
+  if (parts[0] === "fa") return onFactPick(env, cb, parts[1]);
   if (parts[0] === "t") return onTipFormat(env, cb, parts[1], parts[2]);
   if (parts[0] === "d") {
     await tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
@@ -651,6 +652,20 @@ async function refreshDashboard(env, repost = false, snap = null) {
 }
 
 // ---------- hourly news list: you pick 🎬 Reel / 🖼️ Post / ❌ (Gemini works only on picked stories) ----------
+// ---------- daily facts (owner 2026-12-22): ✅n on the fact menu puts that fact in the fact line ----------
+async function onFactPick(env, cb, id) {
+  if (!id) return tg(env, "answerCallbackQuery", { callback_query_id: cb.id });
+  await env.KV.put(`factdec:${id}`, "approved", { expirationTtl: DAY * 7 });
+  const rows = (cb.message.reply_markup && cb.message.reply_markup.inline_keyboard) || [];
+  for (const r of rows) for (const b of r) {
+    if (b.callback_data === `fa:${id}`) { b.text = b.text.replace("✅", "✔️"); b.callback_data = "x"; }
+  }
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "✔️ फ़ैक्ट लाइन में जुड़ गया" });
+  return tg(env, "editMessageReplyMarkup", {
+    chat_id: cb.message.chat.id, message_id: cb.message.message_id, reply_markup: { inline_keyboard: rows },
+  });
+}
+
 async function onPick(env, cb, fmt, id) {
   const rows = (cb.message.reply_markup && cb.message.reply_markup.inline_keyboard) || [];
   const kind = fmt === "r" ? "🎬 Reel" : "🖼️ Post";
@@ -903,6 +918,15 @@ export default {
           metadata: { at: Date.now(), headline: (headline || "").slice(0, 150), status: status || "posted", ...(fb === false ? { fb: false } : {}) },
         });
         await refreshDashboard(env);
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/factdecs" && request.method === "GET") {
+        const keys = await listAll(env, "factdec:");
+        return json({ ids: keys.map((k) => k.name.slice(8)) });
+      }
+      if (url.pathname === "/api/factdone" && request.method === "POST") {
+        const { ids } = await request.json();
+        await Promise.all((ids || []).map((id) => env.KV.delete(`factdec:${id}`)));
         return json({ ok: true });
       }
       if (url.pathname === "/api/note" && request.method === "POST") {   // owner 2026-12-21: info notes live in the dashboard
