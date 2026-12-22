@@ -13900,5 +13900,48 @@
     "cost_usd": 0.028123,
     "tg_file": "BAACAgUAAxkDAAIFrGsqGFo_zyP1YVdHrXKcGqhm5udnAAJ0IwACD21RVaNOkn1PTk0EPQQ",
     "tg_msg": 1452
+  },
+  {
+    "id": "58f38efd6afb",
+    "status": "pending",
+    "created": "2026-12-22T12:00:50.599101+05:30",
+    "image": "output/2026-12-22_1200/58f38efd6afb.jpg",
+    "caption": "🎬 सोनारिका की बिकिनी तस्वीरों ने लगाई आग!\n\nसोनारिका भदौरिया की बिकिनी तस्वीरें सोशल मीडिया पर चर्चा में हैं। Sonarika Bhadoria bikini photos viral on social media.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SonarikaBhadoria #DevonKeDevMahadev #TVActress #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPSWlSaUNReHI2RjhJYWU0OFBQVG1jMGZMMnNHUUp6dHlrSFUzeTQ4cFpOQnprdllzMEdWOVJieEZTcExyUERsa3ZBUElZTEhlODVCTnBzaWZRdkJvSG9yend2TXR3QmhzNnZ0UC1lNjNhNXFHU3ZTUXRaRG1Xb3pyejhSMmlvVE1leHM4UEI0QTlXQlFYeFl5Q2VOME1JVkxlNFAtcTFPWkJ0cEJlYzE0MVlKR2hQVUpRWTRlVkJlS2ViRlg2SHZXOXdiNTZuQ3BaaVpqYnVSRUcwUHp0RGl0eDdiaVFNNlRFV1Y3ZUpadHFhaU1wekRyX0dzQXU2SFVB0gGGAkFVX3lxTE9qY2JJR3UtRk52RHlndmxRQ0tYTVdJazNBeTBXcjVMRkpGMGZEaWxXSERkcjJ3RmpBbXViN2ZQZUtuV08xWXlnSFk0UFBzRjBIM2pWZDc4M243aENaSjRYanlMUmU4ZU1VdTJiMUpEa21KZTNFZnZ6QTlYZVVJM3BtNTQyQlhwYjZmTTJDRkxvNkR6cWJsTTBmWGJFaFJIZFVicGxaeGFKdmlXX3M4ZWcxbGR5NDJpek4xc29EOVlsNDhNdGhvSFRKVUpYVnJ1WXEtZEd5aUJ0NXlsNU5wbkU3ME9ZNkpfS3pNTWwzQWpRTkZaQmJYMjladHBaajV1QkVjVFkwWmc?oc=5",
+    "category": "entertainment",
+    "headline": "सोनारिका की बिकिनी तस्वीरों ने लगाई आग!",
+    "score": 16,
+    "rank": 5,
+    "rank_why": "टीवी अभिनेत्री की वायरल तस्वीरें फैंस के बीच चर्चा में हैं।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-65560/",
+        "credit": "missdeena",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह रिपोर्ट 22 दिसंबर 2026 की है। क्या आपको अभिनेत्रियों के ऐसे वेकेशन लुक्स पसंद आते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-22_1200/58f38efd6afb.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सोनारिका की बिकिनी तस्वीरें वायरल? | देवों के देव महादेव में | माता पार्वती का रोल निभाने वाली | सोनारिका भदौरिया चर्चा में हैं। | उनकी बोल्ड तस्वीरें और वेकेशन लुक | सोशल मीडिया पर फैंस द्वारा | काफी पसंद किया जा रहा है।",
+    "auto": true,
+    "cost_usd": 0.020943,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-22T12:20:50.599101+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFrWsqGa6KVM5x7PhBND4HRPZ0tOu6AAJ2IwACD21RVZ875kSZL-LuPQQ",
+    "tg_msg": 1453
   }
 ]
