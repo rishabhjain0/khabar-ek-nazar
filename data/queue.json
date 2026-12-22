@@ -13969,7 +13969,7 @@
   },
   {
     "id": "401912ab9357",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T13:30:50.897898+05:30",
     "image": "output/2026-12-22_1330/401912ab9357.jpg",
     "caption": "💰 सोना ₹1,190 तक सस्ता, खरीदने का मौका?\n📍 भारत\n\n22 दिसंबर को देश भर के सर्राफा बाजार में सोने और चांदी की कीमतों में गिरावट दर्ज की गई। Gold and silver prices dropped across India's bullion market on December 22.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: फोटो: Navbharat Live\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverPrice #SarrafaBazaar #BreakingNews",
@@ -14004,10 +14004,22 @@
     "voice_text": "सोना खरीदने की सोच रहे हैं? | बाइस दिसंबर को | सोने और चांदी के दाम गिरे हैं। | चौबीस कैरेट सोना | ग्यारह सौ नब्बे रुपये प्रति दस ग्राम सस्ता हुआ। | शादी के सीजन में | यह बड़ी राहत है।",
     "auto": true,
     "cost_usd": 0.052128,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-22T13:50:50.897898+05:30",
     "tg_file": "BAACAgUAAxkDAAIFr2sqLoY7t_l6qkOsmhjSTW5NZO7AAALVIwACD21RVb0T0phSA7SBPQQ",
-    "tg_msg": 1455
+    "tg_msg": 1455,
+    "fb_post_id": "2434700110605342",
+    "posted": "2026-12-22T14:30:48.695392+05:30",
+    "ig_id": "18006861126002232",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2434700110605342_1182864337526219",
+      "17961841452316229"
+    ],
+    "story_at": "2026-12-22T14:34:08.082674+05:30",
+    "story_fb": "1888328885535958",
+    "story_ig": ""
   },
   {
     "id": "bbc2f60ed090",
@@ -14096,5 +14108,50 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFsWsqL0f-1KLwC6A1kE3oA_w_o5EKAALaIwACD21RVbl-7Xbok3dgPQQ",
     "tg_msg": 1457
+  },
+  {
+    "id": "a1142b11d72f",
+    "status": "pending",
+    "created": "2026-12-22T14:34:47.966201+05:30",
+    "image": "output/2026-12-22_1434/a1142b11d72f.jpg",
+    "caption": "🗞️ संसद में हंगामा, लोकसभा अधिकारियों के केबिन में विपक्ष?\n📍 नई दिल्ली, दिल्ली\n\nसंसद के शीतकालीन सत्र में आदिवासियों के अधिकारों पर हंगामा और कार्यवाही स्थगित।\nParliament winter session disrupted over tribal rights protest and adjournment.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianParliament #WinterSession #LokSabha #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeE9jSWh5ME9GTksxUGFkel9RYncyR0VyVzdKcTcxSFcxT0ZIb0JRWGpJR1Rfcm5JaG8wT25aN3gtekUzbFJDN1hLaFE5QV96N1FSMEFPSEQyRTJINzF2NjYxRlJhQkRhcFRleTFaVVdoUzZpbUNlMFhXOVNIcXJlSThnR2J2ZlhyODk5TXRLTk5ENjNId0VCX2RPc2NMNkJNdVNWdGQ2YnZPMnNuRlBGUkEtTUdfZnJncndMN21JbEpmTnFVZS1Eek80VmpMWFFxVWZV0gHYAUFVX3lxTFB5ckdlZXdnUXI5WEpEOUVnM1lnVTBtX1NnVWJoQ1V3dEFZSk5HaDFxTG5YT0pwMUYxeWI5ZktWUzU5VXhqTXA0eVIxSUdGWTZSMVc2UU96N05Qbk03Q01vMFZuM1AxZTFLeXAweXc3TGJudzR3ekZnMnBjRGJJallTUS0zcFVraU5SVUYtUlZSdmExY0M3dEpYWVNENUYyY3JaQ09TekNQVDNoeFBKVFhra2pCU1BGY0dJSWl0QjFmVW1JenY0cTFPT0FCUkFsZUltUmYzT21meg?oc=5",
+    "category": "india",
+    "headline": "संसद में हंगामा, लोकसभा अधिकारियों के केबिन में विपक्ष?",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "संसद में हंगामे और कार्यवाही स्थगन की बड़ी राजनीतिक खबर",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/news/story/parliament-winter-session-tribal-rights-protest-loksabha-disruption-ntcpvp-dskc-2728024-2026-12-22",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: हंगामे का मुख्य कारण (आदिवासियों के अधिकारों का मुद्दा) नहीं बताया; 'मंत्रियों ने निशाना साधा' अधूरी और अस्पष्ट बात है, मंत्रियों के नाम नहीं हैं"
+    ],
+    "first_comment": "📌 केंद्रीय मंत्री अर्जुन राम मेघवाल और किरेन रिजिजू ने इस हंगामे को लेकर विपक्ष पर तीखा हमला बोला है। क्या संसद में इस तरह के हंगामे से जरूरी विधायी कार्यों में देरी होना सही है?",
+    "format": "reel",
+    "video": "output/2026-12-22_1434/a1142b11d72f.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शीतकालीन सत्र के दूसरे दिन | लोकसभा में भारी हंगामा हुआ। | विपक्षी सांसदों पर | अधिकारियों के केबिन में | घुसने का आरोप लगा। | इसके बाद कार्यवाही | दोपहर दो बजे तक | स्थगित हुई। | मंत्रियों ने विपक्ष पर | निशाना साधा।",
+    "cost_usd": 0.024489,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFs2sqPYx3BHmR4CqCQJdlTaDPqB-jAAJQJAACD21RVYHCojkNW4ZzPQQ",
+    "tg_msg": 1459
   }
 ]
