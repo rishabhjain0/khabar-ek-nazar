@@ -15010,5 +15010,77 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIF7Wsqu7jbJMc8TWTwwiY-PQlwgCPtAAJEIgACD21ZVezyXCl_QAduPQQ",
     "tg_msg": 1517
+  },
+  {
+    "id": "c7bfe6a8146d",
+    "status": "pending",
+    "created": "2026-12-22T23:36:12.965073+05:30",
+    "image": "output/2026-12-22_2336/c7bfe6a8146d.jpg",
+    "caption": "💰 शेयर बाजार में 6 कंपनियों के शेयरों में 20% की बड़ी गिरावट!\n📍 भारत\n\nशेयर बाजार में 22 दिसंबर 2026 को छह कंपनियों के शेयरों में 20% का लोअर सर्किट लगा।\nStock market crash on 22 December 2026 with 20% lower circuit in six companies.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 Niyantha / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShareMarket #StockMarketIndia #EDRaids #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNFN5dVg3c3pfV2tHR0t4MDRYUTU4WDliekpTQ0tkOUZMOXhWTDFaZG1GTTEwSVVsOTJKN1ZUM2VkX2JhVVJWYlhJNjJaczAwLXNpSjNyVGJ1WC1ocldXMGVOV2EyT0hhOVhlWFFORGNfZUkzVElfbUEtdWdNM29Bd1JmTDNEUXg5YUJKQUM0Nld2Z0NrR1dRQjhDSjJVT2M0THA4Q3p1d3JsSlRybllLM3Q5bThFOW1ZYlVVNkw4dXZBN3FrNGJCU9IBzgFBVV95cUxQM1FHQXpBRFFlaF9WSGdfMXVTUERnNGVKakZRZnJ0R1BSSmdCLWZfa2Y5UnBDVkpBeXlZVmE0ajFMRGRsUUpWMlJTYklCYTNIWkpXeERFMDFDMHdKWU9FaEtxUFZYVTVkUWk0WUg2VjlpVl94MjRKN2dXTGJ3U0NlZENxVHdkZXpTbGNsRExvOXdtbkFlVW5SRGI1VUlQMml4ZHVoTV9idzJWcHMtUDdudmVKU2s5Ql9ZVEpmUjlza2xHRE1NZ1dXOWt1djJEZw?oc=5",
+    "category": "business",
+    "headline": "शेयर बाजार में 6 कंपनियों के शेयरों में 20% की बड़ी गिरावट!",
+    "score": 16,
+    "rank": 7,
+    "rank_why": "शेयर बाजार में बड़ी गिरावट से निवेशकों पर सीधा असर।",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/10038095@N02/2134853158",
+        "credit": "📷 Niyantha / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/90025943@N00/1165639279",
+        "credit": "📷 anappaiah / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/63764308@N00/347951365",
+        "credit": "📷 Kumar Appaiah / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/90025943@N00/1165639279",
+        "credit": "📷 anappaiah / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: आगे क्या (कंपनियों का स्पष्टीकरण या सेबी की जांच) या निवेशकों पर इसका क्या असर होगा, यह नहीं बताया"
+    ],
+    "first_comment": "📌 पंजाब में एजीआई इंफ्रा से जुड़े ठिकानों पर ईडी की तलाशी की खबरों के बाद बाजार में पैनिक फैला। क्या सोशल मीडिया की अफवाहों से शेयर बाजार में निवेश करना सुरक्षित है?",
+    "format": "reel",
+    "video": "output/2026-12-22_2336/c7bfe6a8146d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शेयर बाजार में अचानक बीस प्रतिशत गिरावट? | बाइस दिसंबर दो हज़ार छब्बीस को | मोतीसंस और मार्सन्स समेत | छह कंपनियों में लोअर सर्किट लगा। | ईडी छापों की खबरों से | बाजार में भारी पैनिक फैला।",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.050078,
+    "tg_file": "BAACAgUAAxkDAAIF72sqvJnjIBo_HIH-nqimT_6MBFMtAAJFIgACD21ZVVfTndNZBG1oPQQ",
+    "tg_msg": 1519
   }
 ]
