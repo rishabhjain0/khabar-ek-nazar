@@ -14254,5 +14254,40 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFvGsqUdsxLxpQSRhRuWX6XFXlhvluAAKKJAACD21RVYSdlIrWR04dPQQ",
     "tg_msg": 1468
+  },
+  {
+    "id": "t3705ff3f650",
+    "status": "pending",
+    "created": "2026-12-22T16:03:23.042605+05:30",
+    "image": "output/2026-12-22_1603/t3705ff3f650.jpg",
+    "caption": "🗞️ अजमेर कोर्ट में फायरिंग, हिस्ट्रीशीटर समेत दो की मौत\n📍 अजमेर, राजस्थान\n\nअजमेर जिला न्यायालय परिसर में मंगलवार को वकीलों के वेश में आए हमलावरों ने अंधाधुंध गोलीबारी की। इस घटना में एक हिस्ट्रीशीटर समेत दो लोगों की मौत हो गई। Two people, including a history-sheeter, were killed in a shootout at Ajmer court. Police have launched an investigation into the incident.\n\nस्रोत: आज तक / द हिंदू / द स्टेट्समैन\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Ajmer #CrimeNews #RajasthanNews #BreakingNews",
+    "source_link": "",
+    "category": "india",
+    "headline": "अजमेर कोर्ट में फायरिंग, हिस्ट्रीशीटर समेत दो की मौत",
+    "score": 0,
+    "rank": 7,
+    "rank_why": "अदालत परिसर में गोलीबारी और दो हत्याओं की बड़ी आपराधिक घटना।",
+    "gemini_calls": 5,
+    "photo": "news_generic",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 इस घटना में मारे गए हिस्ट्रीशीटर की पहचान संजय मीणा और उसके साथी के रूप में हुई है। क्या अदालतों की सुरक्षा को लेकर और कड़े कदम उठाने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-22_1603/t3705ff3f650.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अजमेर जिला अदालत में | मंगलवार को अंधाधुंध फायरिंग हुई। | वकीलों के वेश में आए बदमाशों ने | हिस्ट्रीशीटर समेत दो लोगों की हत्या कर दी। | गोलीबारी में एक वकील भी घायल हुआ है। | पुलिस जांच में जुटी है।",
+    "tip": "u1464",
+    "flags": [
+      "✅ पुष्टि हुई: विश्वसनीय समाचार रिपोर्टों ने अजमेर कोर्ट परिसर में हुई गोलीबारी की घटना की पुष्टि की है।"
+    ],
+    "cost_usd": 0.020865,
+    "tg_file": "BAACAgUAAxkDAAIFvmsqUjcyiBBa5cXAKUemLP--XIEqAAKLJAACD21RVY-A7B24D4uLPQQ",
+    "tg_msg": 1470
   }
 ]
