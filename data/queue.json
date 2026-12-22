@@ -14758,7 +14758,7 @@
   },
   {
     "id": "z107d35d4d54",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-22T20:18:10.482102+05:30",
     "image": "output/2026-12-22_2018/z107d35d4d54.jpg",
     "caption": "🗞️ भारत का अनोखा रेलवे स्टेशन जो दो राज्यों में बंटा है\n\nनवापुर रेलवे स्टेशन का आधा हिस्सा महाराष्ट्र के नंदुरबार और आधा हिस्सा गुजरात के तापी जिले में स्थित है। यहाँ की एक बेंच के बीच से दोनों राज्यों की सीमा गुजरती है। Navapur railway station is geographically divided between Maharashtra and Gujarat.\n\nस्रोत: The Statesman\n📷 फ़ाइल फोटो: फोटो: The Statesman\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianRailways #NavapurStation #RailwayFacts #GKFacts",
@@ -14794,6 +14794,104 @@
     "voice_name": "Kore",
     "voice_text": "क्या आप जानते हैं कौन सा अनोखा स्टेशन दो राज्यों में बंटा है? यह है नवापुर रेलवे स्टेशन, जहाँ आने वाले रेलवे यात्री हैरान रह जाते हैं। यह महाराष्ट्र के नंदुरबार और गुजरात के तापी जिले की सीमा पर है।",
     "fact": true,
-    "cost_usd": 0.039968
+    "cost_usd": 0.039968,
+    "fb_post_id": "1657220779217836",
+    "posted": "2026-12-22T20:18:10.482102+05:30",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1657220779217836_1522468920946672"
+    ]
+  },
+  {
+    "id": "4dc74bdecc31",
+    "status": "approved",
+    "created": "2026-12-22T20:30:50.579606+05:30",
+    "image": "output/2026-12-22_2030/4dc74bdecc31.jpg",
+    "caption": "💰 ₹19.99 लाख में इनोवा हायक्रॉस लिमो लॉन्च!\n📍 भारत\n\nटोयोटा ने 19.99 लाख रुपये की शुरुआती कीमत में इनोवा हायक्रॉस लिमो लॉन्च की है। Toyota Innova Hycross Limo commercial MPV launched in India starting at 19.99 lakh rupees.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#InnovaHycross #ToyotaIndia #CarLaunch #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPWjZPeld0UHl3TDBGN3FDaXhjTVJJbkYyaDFkNUxZSDI3Mk9RYWVZNE92bmpieUVKMkRxOFhDUVBUd1g4dmhfY0s0N1dVbTUtSDBKX1A0ZXc4OE5FemJNT3dKdXdZaVVVa2NNZTFEaFpVX2RVVExoaHBISXlLMXBURERzVGhDTF9tWmlXSlIxYnNaM0xWeERhaWp2d1d2dEhoelFwREFUb2J0NHkycFVGVnpGOVBrUdIBuwFBVV95cUxQTVdMWjY0aHhqX1BYZTgyWGRrSUZoczlISWNQakJaUGdyaUtXNWxCcGZ5aTZwWjh1TUJRZGxha3VXQ2VnSDgzSEJQMEdaZWlOTFo0Q214ZVlPVC1SVmlMVTF5WndndHJLLWE2RDB6Rm5MX1pISWNFc0d6dHNZOGpxY3pMa3ZWS0dNd3ZZWF8wVEZ5c25jQkQzNThOTjdCUGlqZ3o0YnJ6WTMycDZGOV9BTUd5dHUtY2lRX3pn?oc=5",
+    "category": "business",
+    "headline": "₹19.99 लाख में इनोवा हायक्रॉस लिमो लॉन्च!",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "लोकप्रिय गाड़ी का कमर्शियल वर्जन आने से टैक्सी चालकों में चर्चा रहेगी।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/auto/news/story/toyota-innova-hycross-limo-launch-price-features-auam-dskc-2728385-2026-12-22",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-23232/",
+        "credit": "bellergy",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 इस गाड़ी में 2.0 लीटर हाइब्रिड इंजन दिया गया है, जो 197.13 hp पावर जनरेट करता है। क्या आप इसे कमर्शियल इस्तेमाल के लिए खरीदना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-22_2030/4dc74bdecc31.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "इन्नोवा का नया कमर्शियल अवतार? | टोयोटा ने भारतीय बाजार में | इनोवा हायक्रॉस लिमो लॉन्च कर दी है। | शुरुआती एक्स-शोरूम कीमत | उन्नीस लाख निन्यानवे हजार रुपये है। | यह गाड़ी टैक्सी और फ्लीट के लिए | बेहतर माइलेज देगी।",
+    "cost_usd": 0.018478,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप कल 06:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIF2GsqkSfvkq1JN1sBU75Fexu83BvoAAIxJQACD21RVYTctP7IWX6APQQ",
+    "tg_msg": 1496
+  },
+  {
+    "id": "zbee756dfd1e",
+    "status": "approved",
+    "created": "2026-12-22T20:30:50.579606+05:30",
+    "image": "output/2026-12-22_2030/zbee756dfd1e.jpg",
+    "caption": "🗞️ दुनिया का सबसे ऊंचा डाकघर कहां है?\n\nहिमाचल प्रदेश के हिक्किम में दुनिया का सबसे ऊंचा डाकघर स्थित है। यह समुद्र तल से 4,440 मीटर की ऊंचाई पर है। Hikkim houses the world's highest post office.\n\nस्रोत: Guinness World Records\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Hikkim #SpitiValley #IndianPostOffice #IncredibleIndia",
+    "source_link": "https://www.guinnessworldrecords.com/world-records/highest-post-office",
+    "category": "india",
+    "headline": "दुनिया का सबसे ऊंचा डाकघर कहां है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "विश्व रिकॉर्ड और भारत के अनोखे स्थान का रोचक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + tourism_monument",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-114906/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह डाकघर चार हज़ार मीटर से भी ज़्यादा ऊंचाई पर है। क्या आप कभी स्पीति घूमने गए हैं?",
+    "format": "reel",
+    "video": "output/2026-12-22_2030/zbee756dfd1e.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दुनिया का सबसे ऊंचा डाकघर | हिमाचल प्रदेश के स्पीति में स्थित | हिक्किम डाकघर है। | समुद्र तल से चार हज़ार चार सौ चालीस मीटर ऊंचा यह डाकघर | उन्नीस सौ तिरासी से सुदूर गांवों को जोड़े हुए है।",
+    "fact": true,
+    "cost_usd": 0.026339
   }
 ]

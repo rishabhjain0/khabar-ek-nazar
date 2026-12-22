@@ -3192,5 +3192,16 @@
     "own_comments": [
       "1657220779217836_1522468920946672"
     ]
+  },
+  "zbee756dfd1e": {
+    "status": "posted",
+    "fb_post_id": "1466158819014458",
+    "posted": "2026-12-22T20:30:50.579606+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "1466158819014458_1216989480909985"
+    ]
   }
 }
