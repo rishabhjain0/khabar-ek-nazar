@@ -545,6 +545,14 @@ def _fact_turn(now, dry_run=False):
         facts.mark_done(now, f["id"])
         return
     entry.update(status="approved", fact=True, cost_usd=usage.item_cost())
+    try:   # the Telegram copy is the file later jobs download (output/ is not in git); the message goes at once
+        msg = telegram.send_media(OUTPUT.parent / entry["video"], "📊 fact reel", video=True, silent=True)
+        if msg and (msg.get("video") or {}).get("file_id"):
+            entry["tg_file"] = msg["video"]["file_id"]
+        if msg and msg.get("message_id"):
+            telegram.delete_message(msg["message_id"])
+    except Exception as e:
+        print(f"  fact reel copy not stored in Telegram: {e}")
     q = store.queue()
     q.append(entry)
     store.save_queue(q)
@@ -675,6 +683,10 @@ def cmd_post(a):
         _clean_previews(now, a.dry_run)
     except Exception as e:
         print(f"preview clean-up failed: {e}")
+    try:
+        _retry_instagram(now, a.dry_run)
+    except Exception as e:
+        print(f"Instagram retry failed: {e}")
     ids = set((getattr(a, "ids", "") or "").split(",")) - {""}
     key = None if (a.now_only or ids) else _slot_key(now)
     runs = store.load("slot_runs", {})
@@ -913,6 +925,28 @@ AUTO_SKIP = set()   # owner 2026-12-16: politics may be auto-posted too (was {"p
 
 AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)
 EARLY_AUTO_SLOTS = ("06:30", "07:30")   # owner 2026-12-15: you are asleep — best reel, posted at once, silent note
+
+
+IG_RETRY_HOURS, IG_RETRY_MAX = 6, 3
+
+
+def _retry_instagram(now, dry_run=False):
+    """A reel that went to Facebook but not Instagram (upload refused): try Instagram again in later runs — at most
+    IG_RETRY_MAX more times within IG_RETRY_HOURS of posting (Instagram's refusals are random and pass later)."""
+    if dry_run or not instagram.enabled():
+        return
+    log = store.load("posts_log", {})
+    todo = [e for e in store.queue() if e.get("format") == "reel" and e.get("status") == "posted"
+            and log.get(e["id"], {}).get("fb_post_id") and not log.get(e["id"], {}).get("ig_id")
+            and log.get(e["id"], {}).get("ig_error") and log.get(e["id"], {}).get("ig_retries", 0) < IG_RETRY_MAX
+            and (now - datetime.fromisoformat(log[e["id"]].get("posted") or e["created"])).total_seconds() < IG_RETRY_HOURS * 3600]
+    for e in todo[:2]:
+        n = log[e["id"]].get("ig_retries", 0) + 1
+        store.log_post(e["id"], ig_retries=n)
+        print(f"Instagram retry {n}/{IG_RETRY_MAX}: {e['headline']}")
+        if _post_instagram(e):
+            store.log_post(e["id"], ig_error="")
+            telegram.note(f"📸 Instagram पर अब गई: {e['headline'][:40]}")
 
 
 PREVIEW_KEEP_HOURS = 12   # owner 2026-12-21: an untouched preview leaves the chat after 12 h (still in /queue)
@@ -1227,8 +1261,7 @@ def _post_instagram(entry):
     except Exception as e:
         store.log_post(entry["id"], ig_error=str(e)[:300])
         print(f"  Instagram failed: {e}")
-        telegram.send_text(f"⚠️ Instagram पर नहीं गई (Facebook पर गई है): {entry['headline']}\n{str(e)[:200]}",
-                           silent=True)
+        telegram.note(f"⚠️ Instagram पर नहीं गई, बाद में फिर कोशिश होगी: {entry['headline'][:36]}")   # retried later
         return False
 
 
