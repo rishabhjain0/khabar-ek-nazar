@@ -14503,11 +14503,13 @@
     "tg_msg": 1475,
     "fb_post_id": "1529163635730154",
     "posted": "2026-12-22T17:38:55.637298+05:30",
-    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "ig_error": "",
     "commented": true,
     "own_comments": [
       "1529163635730154_1358820519666444"
-    ]
+    ],
+    "ig_retries": 1,
+    "ig_id": "18104438492460251"
   },
   {
     "id": "911308ddf9b8",
@@ -14797,15 +14799,16 @@
     "cost_usd": 0.039968,
     "fb_post_id": "1657220779217836",
     "posted": "2026-12-22T20:18:10.482102+05:30",
-    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "ig_error": "video file missing and no Telegram copy: output/2026-12-22_2018/z107d35d4d54.mp4",
     "commented": true,
     "own_comments": [
       "1657220779217836_1522468920946672"
-    ]
+    ],
+    "ig_retries": 2
   },
   {
     "id": "4dc74bdecc31",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-22T20:30:50.579606+05:30",
     "image": "output/2026-12-22_2030/4dc74bdecc31.jpg",
     "caption": "💰 ₹19.99 लाख में इनोवा हायक्रॉस लिमो लॉन्च!\n📍 भारत\n\nटोयोटा ने 19.99 लाख रुपये की शुरुआती कीमत में इनोवा हायक्रॉस लिमो लॉन्च की है। Toyota Innova Hycross Limo commercial MPV launched in India starting at 19.99 lakh rupees.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#InnovaHycross #ToyotaIndia #CarLaunch #TrendingIndia",
@@ -14853,11 +14856,20 @@
       "🚨 BREAKING — अपने-आप कल 06:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIF2GsqkSfvkq1JN1sBU75Fexu83BvoAAIxJQACD21RVYTctP7IWX6APQQ",
-    "tg_msg": 1496
+    "tg_msg": 1496,
+    "fb_post_id": "1046588148490983",
+    "posted": "2026-12-22T20:40:23.701479+05:30",
+    "ig_id": "18012532511790714",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1046588148490983_1139215315819018",
+      "18132425254891470"
+    ]
   },
   {
     "id": "zbee756dfd1e",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-22T20:30:50.579606+05:30",
     "image": "output/2026-12-22_2030/zbee756dfd1e.jpg",
     "caption": "🗞️ दुनिया का सबसे ऊंचा डाकघर कहां है?\n\nहिमाचल प्रदेश के हिक्किम में दुनिया का सबसे ऊंचा डाकघर स्थित है। यह समुद्र तल से 4,440 मीटर की ऊंचाई पर है। Hikkim houses the world's highest post office.\n\nस्रोत: Guinness World Records\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Hikkim #SpitiValley #IndianPostOffice #IncredibleIndia",
@@ -14892,6 +14904,14 @@
     "voice_name": "Kore",
     "voice_text": "दुनिया का सबसे ऊंचा डाकघर | हिमाचल प्रदेश के स्पीति में स्थित | हिक्किम डाकघर है। | समुद्र तल से चार हज़ार चार सौ चालीस मीटर ऊंचा यह डाकघर | उन्नीस सौ तिरासी से सुदूर गांवों को जोड़े हुए है।",
     "fact": true,
-    "cost_usd": 0.026339
+    "cost_usd": 0.026339,
+    "fb_post_id": "1466158819014458",
+    "posted": "2026-12-22T20:30:50.579606+05:30",
+    "ig_error": "video file missing and no Telegram copy: output/2026-12-22_2030/zbee756dfd1e.mp4",
+    "commented": true,
+    "own_comments": [
+      "1466158819014458_1216989480909985"
+    ],
+    "ig_retries": 1
   }
 ]

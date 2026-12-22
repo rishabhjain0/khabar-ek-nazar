@@ -148,8 +148,9 @@
     "claim_en": "The Chenab Rail Bridge in Jammu and Kashmir, standing 359 meters above the riverbed, is the world's highest railway arch bridge.",
     "source_url2": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
     "id": "zaa6b54270d7",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590527+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं पृथ्वी पर जमीन से सबसे दूर स्थित बिंदु कौन सा है?",
@@ -162,8 +163,9 @@
     "claim_en": "Point Nemo in the South Pacific Ocean is the oceanic pole of inaccessibility, situated about 2,688 kilometers away from the nearest land.",
     "source_url2": "https://oceanservice.noaa.gov/facts/nemo.html",
     "id": "z16cc0fa3d88",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590536+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं मोतियाबिंद की सर्जरी का पहला लिखित विवरण किसने दिया था?",
@@ -176,8 +178,9 @@
     "claim_en": "Ancient Indian physician Maharshi Sushruta recorded the earliest known description of cataract surgery (couching) around the 6th century BCE in the Sushruta Samhita.",
     "source_url2": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2916044/",
     "id": "z039755bc771",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590538+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं किस जानवर का मल चौकोर आकार का होता है?",
@@ -190,8 +193,9 @@
     "claim_en": "Wombats are the only known animals in the world that produce cube-shaped feces.",
     "source_url2": "https://www.britannica.com/one-good-fact/what-is-unique-about-wombat-poop",
     "id": "z94c01b06377",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590540+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान कहां है?",
@@ -204,8 +208,9 @@
     "claim_en": "Keibul Lamjao National Park on Loktak Lake in Manipur, India, is officially recognized as the world's only floating national park.",
     "source_url2": "https://whc.unesco.org/en/tentativelists/6086/",
     "id": "z375931b9e62",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590541+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं आंख की कॉर्निया को ऑक्सीजन सीधे हवा से मिलती है?",
@@ -218,8 +223,9 @@
     "claim_en": "The human cornea contains no blood vessels and absorbs oxygen directly from the surrounding air and tear fluid.",
     "source_url2": "https://www.britannica.com/science/cornea",
     "id": "zf626f70c7de",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590542+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं भारत के पहले रॉकेट को किस पर ढोया गया था?",
@@ -232,8 +238,9 @@
     "claim_en": "On November 21, 1963, parts and payloads of India's first sounding rocket launched from Thumba were transported to the launch pad on bicycles and bullock carts.",
     "source_url2": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=165749",
     "id": "zc02de0eaf86",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590544+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं हमारे सौरमंडल का कौन सा ग्रह पानी पर तैर सकता है?",
@@ -246,7 +253,8 @@
     "claim_en": "Saturn is the only planet in the solar system whose average density is less than that of water, which would allow it to float in a large enough body of water.",
     "source_url2": "https://science.nasa.gov/saturn/facts/",
     "id": "z0deef7f8038",
-    "status": "offered",
-    "offered": "2026-12-22T20:18:10.482102+05:30"
+    "status": "approved",
+    "offered": "2026-12-22T20:18:10.482102+05:30",
+    "approved": "2026-12-22T21:31:13.590545+05:30"
   }
 ]
