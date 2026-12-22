@@ -14113,7 +14113,7 @@
   },
   {
     "id": "a1142b11d72f",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-22T14:34:47.966201+05:30",
     "image": "output/2026-12-22_1434/a1142b11d72f.jpg",
     "caption": "🗞️ संसद में हंगामा, लोकसभा अधिकारियों के केबिन में विपक्ष?\n📍 नई दिल्ली, दिल्ली\n\nसंसद के शीतकालीन सत्र में आदिवासियों के अधिकारों पर हंगामा और कार्यवाही स्थगित।\nParliament winter session disrupted over tribal rights protest and adjournment.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianParliament #WinterSession #LokSabha #BreakingNews",
@@ -14154,7 +14154,8 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIFs2sqPYx3BHmR4CqCQJdlTaDPqB-jAAJQJAACD21RVYHCojkNW4ZzPQQ",
-    "tg_msg": 1459
+    "tg_msg": 1459,
+    "error": "('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
   },
   {
     "id": "cb1bfe43950d",
@@ -14213,6 +14214,45 @@
     "own_comments": [
       "1519142670165962_1506415881625248",
       "18474634456136881"
-    ]
+    ],
+    "story_at": "2026-12-22T16:00:53.253599+05:30",
+    "story_fb": "1359947022896181",
+    "story_ig": ""
+  },
+  {
+    "id": "62f151bafef7",
+    "status": "approved",
+    "created": "2026-12-22T16:01:40.090238+05:30",
+    "image": "output/2026-12-22_1601/62f151bafef7.jpg",
+    "caption": "🏏 जेक फ्रेजर-मैकगर्क: 32 गेंदों में सबसे तेज शतक!\n📍 सिडनी, ऑस्ट्रेलिया\n\nजेक फ्रेजर-मैकगर्क ने बिग बैश लीग में 32 गेंदों में सबसे तेज शतक जड़ा।\nJake Fraser-McGurk scored the fastest century in BBL history in 32 balls.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JakeFraserMcGurk #BBL #MelbourneRenegades #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNaHJfLW15bWY1R0RpWTNfd1dydktaVVBfOW9wcEtoU3FNUVNDMnFqVkRZZ0EzNTF1QkllYXUzdGlHYlpwaDdocGlhQ3dlalBPWFFxM2JMaDJLZmJlNG4zbnNlVF9BbmN4Ym9ncE1JeDNPSWMwTkZUbEtocEotX2RzVWpKMFE5ZWNmVkNTQW1lZXB5b2JQT1NLZUNBNi0tX2tRS1ZidFJuSG1JV1VjYXFpbU9CTjZDeEZUdGhSNDNScEtuN2t6dUtTazU3WXFiLVNaNU1YUzFnY054cmdodm9MaTFEZEZiMzRZTzVmcktR?oc=5",
+    "category": "sports",
+    "headline": "जेक फ्रेजर-मैकगर्क: 32 गेंदों में सबसे तेज शतक!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "टी20 क्रिकेट में सबसे तेज शतक का बड़ा रिकॉर्ड।",
+    "gemini_calls": 5,
+    "photo": "cricket",
+    "media": [],
+    "warnings": [],
+    "first_comment": "📌 जेक फ्रेजर-मैकगर्क ने हाल ही में पीएसएल के मुल्तान सुल्तांस की ओर रुख करने से पहले आईपीएल से नाम वापस लिया था। क्या आप इस खिलाड़ी को अपनी पसंदीदा टी20 टीम में देखना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-22_1601/62f151bafef7.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "like",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सिर्फ बत्तीस गेंदों में शतक? | जेक फ्रेजर-मैकगर्क ने | बिग बैश लीग में | इतिहास रच दिया। | मेलबर्न रेनेगेड्स की ओर से | सिडनी सिक्सर्स के खिलाफ | उन्होंने यह तूफानी पारी खेली। | यह लीग का | सबसे तेज शतक है।",
+    "cost_usd": 0.021785,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 17:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFvGsqUdsxLxpQSRhRuWX6XFXlhvluAAKKJAACD21RVYSdlIrWR04dPQQ",
+    "tg_msg": 1468
   }
 ]
