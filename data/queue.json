@@ -14652,7 +14652,7 @@
   },
   {
     "id": "4f3a4c25d215",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T20:11:41.396535+05:30",
     "image": "output/2026-12-22_2011/4f3a4c25d215.jpg",
     "caption": "🏏 अक्षर पटेल ने एक ही ओवर में श्रीलंका को दिए दो झटके\n📍 राजकोट, गुजरात\n\nराजकोट में खेले जा रहे पहले टी20 मैच में अक्षर पटेल ने श्रीलंका को शुरुआती झटके दिए।\nIndia and Sri Lanka 1st T20 match in Rajkot, Axar Patel took two wickets.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: Anand Anil / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AxarPatel #INDvSL #TeamIndia #TrendingIndia",
@@ -14692,7 +14692,16 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIF0WsqjHL9Da6AZtLsZkgoTwf5IQ0UAAIlJQACD21RVbcLIwRbtTZHPQQ",
-    "tg_msg": 1489
+    "tg_msg": 1489,
+    "fb_post_id": "1165793176057912",
+    "posted": "2026-12-22T20:17:00.591850+05:30",
+    "ig_id": "18106873643643283",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1165793176057912_1926591098426961",
+      "18151455046594695"
+    ]
   },
   {
     "id": "407f5c14965d",
@@ -14746,5 +14755,45 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIF02sqjO5YixLZm6wiy8dVd7Nd6iJKAAIpJQACD21RVTNzEUeQgL9vPQQ",
     "tg_msg": 1491
+  },
+  {
+    "id": "z107d35d4d54",
+    "status": "approved",
+    "created": "2026-12-22T20:18:10.482102+05:30",
+    "image": "output/2026-12-22_2018/z107d35d4d54.jpg",
+    "caption": "🗞️ भारत का अनोखा रेलवे स्टेशन जो दो राज्यों में बंटा है\n\nनवापुर रेलवे स्टेशन का आधा हिस्सा महाराष्ट्र के नंदुरबार और आधा हिस्सा गुजरात के तापी जिले में स्थित है। यहाँ की एक बेंच के बीच से दोनों राज्यों की सीमा गुजरती है। Navapur railway station is geographically divided between Maharashtra and Gujarat.\n\nस्रोत: The Statesman\n📷 फ़ाइल फोटो: फोटो: The Statesman\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianRailways #NavapurStation #RailwayFacts #GKFacts",
+    "source_link": "https://www.thestatesman.com/features/this-unique-station-is-separated-by-states-united-by-indian-railways-1503170792.html",
+    "category": "india",
+    "headline": "भारत का अनोखा रेलवे स्टेशन जो दो राज्यों में बंटा है",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भारतीय रेलवे का बेहद अनोखा और रोचक भौगोलिक तथ्य",
+    "gemini_calls": 4,
+    "photo": "og_image: The Statesman",
+    "media": [
+      {
+        "type": "photo",
+        "source": "The Statesman",
+        "url": "https://www.thestatesman.com/features/this-unique-station-is-separated-by-states-united-by-indian-railways-1503170792.html",
+        "credit": "फोटो: The Statesman",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "voice में 57 शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो"
+    ],
+    "first_comment": "📌 नवापुर स्टेशन की एक बेंच पर बैठकर आप दो राज्यों में एक साथ होते हैं। क्या आप यहाँ गए हैं?",
+    "format": "reel",
+    "video": "output/2026-12-22_2018/z107d35d4d54.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप जानते हैं कौन सा अनोखा स्टेशन दो राज्यों में बंटा है? यह है नवापुर रेलवे स्टेशन, जहाँ आने वाले रेलवे यात्री हैरान रह जाते हैं। यह महाराष्ट्र के नंदुरबार और गुजरात के तापी जिले की सीमा पर है।",
+    "fact": true,
+    "cost_usd": 0.039968
   }
 ]
