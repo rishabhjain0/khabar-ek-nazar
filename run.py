@@ -13,18 +13,20 @@ Commands:
 
 import argparse
 import json
+import re
+import urllib.parse
 import sys
 from datetime import datetime, timedelta
 
 from pathlib import Path
 
-from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, youtube, media, comments, stories, voice, official
+from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
-                       CARRY_MAX, PHOTO_POSTS, YT_COPY_MIN_RANK, YT_COPY_A)
+                       CARRY_MAX, PHOTO_POSTS, MONTAGE_ON, YT_COPY_MIN_RANK, YT_COPY_A)
 
 sys.stdout.reconfigure(encoding="utf-8")
 
@@ -146,21 +148,65 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 photo_cands = commons.photo_candidates(photo_query, person=post.get("photo_person", ""), limit=3)
             except Exception as e:
                 print(f"    commons photo search skipped ({photo_query}): {str(e)[:120]}")
-        og_cand = media.og_image_candidate(item.get("link", ""), item.get("source", ""))
-        if og_cand:
-            photo_cands.append(og_cand)
+        # owner 2026-12-22: the photo of EVERY article about the story (the news link + the pages the writer read)
+        links = [item.get("link", "")] + list((post.get("_facts") or {}).get("_links") or [])
+        from concurrent.futures import ThreadPoolExecutor
+        with ThreadPoolExecutor(5) as ex:
+            ogs = list(ex.map(lambda l: media.og_image_candidate(l, item.get("source", "") if l == item.get("link") else ""), links[:6]))
+        seen_og = set()
+        for og_cand in ogs:
+            if og_cand and og_cand["thumb"] not in seen_og:
+                seen_og.add(og_cand["thumb"])
+                if og_cand.get("source") in ("", "Publisher"):
+                    og_cand["source"] = re.sub(r"^www\.", "", urllib.parse.urlparse(og_cand.get("page", "")).netloc) or "Publisher"
+                photo_cands.append(og_cand)
+        if seen_og:
+            print(f"  article photos offered: {len(seen_og)}")
     video_cands = media.video_candidates(video_query, photo_query=photo_query) if (reel and video_query) else []
     if reel and official.enabled():   # real footage of the event from official channels, offered to Gemini first
         try:
             video_cands = official.candidates(item, post) + video_cands
         except Exception as e:
             print(f"    official footage search skipped: {str(e)[:120]}")
+    if reel and GEMINI_API_KEY:   # owner 2026-12-22: the story's people on Instagram, the category accounts, Openverse
+        try:
+            vp, vv = visuals.candidates(item, post)
+            photo_cands = vp + photo_cands
+            video_cands = video_cands[:0] + [c for c in video_cands if c.get("official")] + vv + \
+                          [c for c in video_cands if not c.get("official")]
+            if vp or vv:
+                print(f"  real visuals offered: {len(vp)} photos, {len(vv)} videos (Instagram / Openverse)")
+        except Exception as e:
+            print(f"    real-visual search skipped: {str(e)[:120]}")
     best_p, best_v = -1, -1
-    if (photo_cands or video_cands) and GEMINI_API_KEY:
+    picks = store.load("media_picks", {})
+    key = lambda c: c.get("thumb") or c.get("url") or ""
+    old = picks.get(item["id"])
+    if old and reel:   # the same story built again (retry / YouTube copy): the same pictures, no new check
+        pk = {key(c): i for i, c in enumerate(photo_cands)}
+        vk = {key(c): i for i, c in enumerate(video_cands)}
+        commons.LAST_GOOD_PHOTOS = [pk[k] for k in old.get("photos", []) if k in pk]
+        commons.LAST_GOOD_VIDEOS = [vk[k] for k in old.get("videos", []) if k in vk]
+        best_p = commons.LAST_GOOD_PHOTOS[0] if commons.LAST_GOOD_PHOTOS else -1
+        best_v = commons.LAST_GOOD_VIDEOS[0] if commons.LAST_GOOD_VIDEOS else -1
+        print(f"  pictures reused from the earlier build: {len(commons.LAST_GOOD_PHOTOS)} photos, {len(commons.LAST_GOOD_VIDEOS)} videos")
+    elif (photo_cands or video_cands) and GEMINI_API_KEY:
         try:
             best_p, best_v = commons.pick_media(post["headline"], photo_query=photo_query, photo_cands=photo_cands,
                                                 video_query=video_query, video_cands=video_cands)
             post["_calls"] = post.get("_calls", 0) + 1
+            # real pictures always first: every article photo the check looked at and did not reject
+            real = [i for i, c in enumerate(photo_cands) if c.get("is_og") and i in commons.LAST_SEEN_PHOTOS
+                    and i not in commons.LAST_REJECTED_PHOTOS]
+            commons.LAST_GOOD_PHOTOS = real + [i for i in commons.LAST_GOOD_PHOTOS if i not in real]
+            if commons.LAST_GOOD_PHOTOS and (best_p < 0 or best_p not in commons.LAST_GOOD_PHOTOS[:1]):
+                best_p = commons.LAST_GOOD_PHOTOS[0]
+            if reel and (commons.LAST_GOOD_PHOTOS or commons.LAST_GOOD_VIDEOS or best_v >= 0):
+                vids = ([best_v] if best_v >= 0 else []) + [i for i in commons.LAST_GOOD_VIDEOS if i != best_v]
+                picks[item["id"]] = {"photos": [key(photo_cands[i]) for i in commons.LAST_GOOD_PHOTOS],
+                                     "videos": [key(video_cands[i]) for i in vids], "at": store.now_ist().isoformat()}
+                cutoff = (store.now_ist() - timedelta(days=3)).isoformat()
+                store.save("media_picks", {k: v for k, v in picks.items() if v.get("at", "") >= cutoff}) if remember else None
         except Exception as e:
             print(f"    media check skipped: {str(e)[:120]}")
     n_off = sum(1 for c in video_cands if c.get("official"))
@@ -170,7 +216,14 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     if not bg and best_p >= 0:
         try:
             found = photo_cands[best_p]
-            if found.get("is_og"):
+            if found.get("vis"):
+                bg, vinfo = visuals.download(found, folder / f"{item['id']}_photo.jpg")
+                if not bg:
+                    raise RuntimeError("download failed")
+                post["_photo_credit"] = found["credit"]
+                bg_src = found["source"]
+                used.append(vinfo)
+            elif found.get("is_og"):
                 ext = {"image/png": ".png", "image/webp": ".webp"}.get(found.get("mime", ""), ".jpg")
                 bg = folder / f"{item['id']}_photo{ext}"
                 bg.parent.mkdir(parents=True, exist_ok=True)
@@ -214,6 +267,11 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                     clip_credit = cand["credit"]
                     footage = {"footage": "official", "footage_source": cand["source"], "footage_kind": cand["kind"],
                                "footage_title": cand["title"][:120], "footage_url": cand["url"]}
+            elif cand.get("vis"):
+                clip, vinfo = visuals.download(cand, folder / f"{item['id']}_clip.mp4")
+                if clip:
+                    clip_credit = ""   # an Instagram post of the person: a normal reel, credited in the caption
+                    post["_video_credit"] = cand["credit"]
             else:
                 clip, vinfo = media.download_candidate(cand, folder / f"{item['id']}_clip.mp4", remember=remember)
             if clip:
@@ -227,6 +285,52 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             used.append(vinfo)
             clip_repr = bool(vinfo.get("representative", True))
             bg_src = f"{vinfo['source']} video + {bg_src}"
+    # owner 2026-12-22: several real shots per reel — every photo/video the media check found fitting (Instagram,
+    # Openverse, Commons, article photo), then stock clips only for stories that are not about a named person.
+    extras = []
+    if reel and not clip_credit and MONTAGE_ON:
+        named_story = bool(str(post.get("photo_person") or "").strip()) or bool(post.get("instagram"))
+        good = [("p", i) for i in commons.LAST_GOOD_PHOTOS if i != best_p] + \
+               [("v", i) for i in commons.LAST_GOOD_VIDEOS if i != best_v and not video_cands[i].get("official")]
+        for kind, i in good:
+            if len(extras) >= 3:
+                break
+            cand = photo_cands[i] if kind == "p" else video_cands[i]
+            dest = folder / f"{item['id']}_x{len(extras)}.{'jpg' if kind == 'p' else 'mp4'}"
+            try:
+                if cand.get("vis"):
+                    x, xinfo = visuals.download(cand, dest)
+                elif kind == "p" and cand.get("is_og"):
+                    dest.write_bytes(cand["bytes"]); x, xinfo = dest, {"type": "photo", "source": cand.get("source", "Publisher")}
+                elif kind == "p":
+                    x = commons.download_photo(cand, dest, remember=remember); xinfo = {"type": "photo", "source": "Wikimedia Commons"}
+                else:
+                    x, xinfo = media.download_candidate(cand, dest, remember=remember)
+            except Exception as e:
+                print(f"    extra shot skipped: {str(e)[:80]}")
+                x = None
+            if x:
+                extras.append(x)
+                used.append({**(xinfo or {}), "role": "extra shot"})
+        if len(extras) < 2 and not named_story:   # topic stories (weather, prices…): stock motion as filler
+            for cand in [c for c in video_cands if not c.get("official") and not c.get("vis")][:4]:
+                if len(extras) >= 2:
+                    break
+                try:
+                    x, xinfo = media.download_candidate(cand, folder / f"{item['id']}_s{len(extras)}.mp4", remember=remember)
+                except Exception:
+                    x = None
+                if x and x != clip:
+                    extras.append(x)
+                    used.append({**(xinfo or {}), "role": "extra shot"})
+        if clip and bg and (found or bg_src == "PIB") and bg not in extras:   # the real photo joins the clip
+            extras.insert(0, bg)
+        stock_src = lambda m: "pixabay" in str((m or {}).get("source", "")).lower() or "pexels" in str((m or {}).get("source", "")).lower()
+        post["_stock_files"] = [str(folder / f"{item['id']}_s{k}.mp4") for k in range(4)] + \
+            ([str(clip)] if clip and stock_src(next((m for m in used if m.get("type") == "video" and m.get("role") != "extra shot"), {})) else []) + \
+            [str(folder / f"{item['id']}_x{k}.mp4") for k, m in enumerate([m for m in used if m.get("role") == "extra shot"][:3]) if stock_src(m)]
+        if extras:
+            print(f"  shots: {1 + len(extras)} ({'clip' if clip else 'photo'} + {len(extras)} more)")
     vo, vo_secs, vo_name = None, 0.0, ""
     if reel and (bg or clip) and voice.enabled() and str(post.get("voice") or "").strip():
         try:   # the anchor's voice-over; the reel is made as long as it
@@ -250,11 +354,12 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             # a real photo of the story's person (not a topic stock photo): shown on the opening cover
             named = bool(str(post.get("photo_person") or "").strip())   # the story is about one person
             face = bool(bg and (found or bg_src == "PIB") and named)
+            face = face or bool(post.get("_video_credit", "").startswith("📷 @"))   # their own Instagram video counts too
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
                                       representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit,
                                       cta_at=voice.LAST_OUTRO_AT if vo else 0.0, hook_photo=face,
-                                      hook_plain=named and not face)
+                                      hook_plain=named and not face, extras=extras)
             main = {"reel_style": reels.LAST_STYLE, "opening": reels.LAST_OPENING, "end_cta": reels.LAST_CTA,
                     "reel_format": reels.LAST_FORMAT, "hook_hide": reels.LAST_HIDE}
             # owner 2026-12-20: Facebook/Instagram get "B"; YouTube (only the best-ranked reels, no real footage) an
@@ -284,6 +389,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         vo.unlink(missing_ok=True)
     if clip:
         clip.unlink(missing_ok=True)
+    for x in extras:
+        if x != bg:
+            Path(x).unlink(missing_ok=True)
     if bg and (found or bg_src == "PIB"):
         bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),

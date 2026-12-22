@@ -34,8 +34,15 @@ News headline: {headline}
 Rules:
 - For PHOTOS (if any): pick the photo that best and truthfully shows the subject (actual person, place, team, object or event type). For a person, the file description must name THAT person — never pick a different person. REJECT any photo with a visible TV channel logo/bug (Aaj Tak, ABP, Zee, NDTV, News18, Republic, TV9, BBC, etc.), publisher watermark/text banner, or news-agency watermark (ANI, PTI, Getty, Reuters, AP, AFP). Also reject logos, maps, charts, screenshots, drawings, collages, blurry/tiny subjects, anything misleading, violent, or embarrassing. If a clean Wikimedia Commons photo and an article og:image both fit, prefer Wikimedia Commons.
 - For VIDEOS (if any): pick the video clip whose preview thumbnail best matches the news scene/subject (e.g. parliament/politician for politics, stadium/cricket for sports, rain/flood for weather, market/money for business, hospital/tech/police/etc. as relevant). Reject anything clearly unrelated, misleading, animated/cartoon, or off-topic.
+- Photos/videos from Instagram are the real posts of the person/organisation named (e.g. "Instagram @iamsrk"): for a
+  story about that person they are the best choice — but ONLY if the preview clearly shows THAT person (an account
+  also posts other people, brand events and posters: never pick those). Reject any Instagram post whose preview has
+  big on-screen text, a title card, a poster/logo design or a promo graphic (our reel puts its own text on top).
 {official_rule}If none fit in a category, return -1 for that category.
-Return ONLY JSON: {{"best_photo": index or -1, "best_video": index or -1, {backup_field}"why": "few words"}}"""
+good_photos / good_videos: ALL indexes that clearly fit this story (the reel cuts between several shots), best first;
+never include anything that shows a different person, a TV logo, a watermark, text graphics or something off-topic.
+rejected_photos: indexes of photos that must NOT be shown (TV logo, watermark, text banner, a different person, graphic/violent, off-topic).
+Return ONLY JSON: {{"best_photo": index or -1, "best_video": index or -1, "good_photos": [..], "good_videos": [..], "rejected_photos": [..], {backup_field}"why": "few words"}}"""
 OFFICIAL_RULE = """- VIDEOS marked OFFICIAL are real footage from official channels. Pick an OFFICIAL video as best_video ONLY if its title AND thumbnail show THE SAME event as the headline (same occasion and place, not just the same person or topic). Never pick one that is a studio/anchor/debate/graphic thumbnail. If an OFFICIAL video fits, prefer it over stock.
 - backup_video: the best NON-official video (stock) for this news, or -1. It is used if the official clip fails later checks.
 """
@@ -154,11 +161,17 @@ def _small(url: str) -> bytes:
     return r.content
 
 
+LAST_REJECTED_PHOTOS, LAST_SEEN_PHOTOS = set(), set()   # what the check refused / actually looked at
+LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS = [], []   # every candidate the media check found fitting (for several shots)
+
+
 def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (),
                video_query: str = "", video_cands: list[dict] = ()) -> tuple[int, int]:
     """One merged Gemini Vision call to pick the best photo and/or video from candidates. Returns (photo_idx, video_idx)."""
-    global LAST_BACKUP_VIDEO
+    global LAST_BACKUP_VIDEO, LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS
     LAST_BACKUP_VIDEO = -1
+    LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS = [], []
+    LAST_REJECTED_PHOTOS.clear(); LAST_SEEN_PHOTOS.clear()
     if not GEMINI_API_KEY or (not photo_cands and not video_cands):
         return -1, -1
     parts, sections = [], []
@@ -214,6 +227,10 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
     best_v = v_map[bv] if isinstance(bv, int) and 0 <= bv < len(v_map) else -1
     global LAST_PICK_WHY
     LAST_PICK_WHY = str(res.get("why", ""))[:160]
+    LAST_GOOD_PHOTOS = [p_map[i] for i in (res.get("good_photos") or []) if isinstance(i, int) and 0 <= i < len(p_map)]
+    LAST_GOOD_VIDEOS = [v_map[i] for i in (res.get("good_videos") or []) if isinstance(i, int) and 0 <= i < len(v_map)]
+    LAST_REJECTED_PHOTOS.update({p_map[i] for i in (res.get("rejected_photos") or []) if isinstance(i, int) and 0 <= i < len(p_map)})
+    LAST_SEEN_PHOTOS.clear(); LAST_SEEN_PHOTOS.update(p_map)
     bk = res.get("backup_video", -1)
     LAST_BACKUP_VIDEO = v_map[bk] if isinstance(bk, int) and 0 <= bk < len(v_map) else -1
     if LAST_BACKUP_VIDEO >= 0 and video_cands[LAST_BACKUP_VIDEO].get("official"):

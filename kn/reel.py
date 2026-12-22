@@ -44,22 +44,27 @@ OPENING_AB = os.environ.get("OPENING_AB", "1") != "0"
 LAST_OPENING = ""
 # End card (owner 2026-12-14): the anchor SAYS one call to action as her last line, and the screen shows it with a
 # matching visual at that moment. One per reel, rotating by story id (queue entries record end_cta).
-END_CTAS = [
-    {"key": "follow", "text": "ऐसी ही और ख़बरों के लिए", "say": "ऐसी ही और ख़बरों के लिए फ़ॉलो और सब्सक्राइब कीजिए।"},
-    {"key": "share", "icon": "📤", "text": "ये ख़बर उन्हें भेजिए जिन्हें जाननी चाहिए",
-     "say": "ये ख़बर उन्हें भेजिए, जिन्हें ये जाननी चाहिए।"},
-    {"key": "daily", "icon": "🔔", "text": "रोज़ की बड़ी ख़बरें, एक नज़र में — Follow करें",
-     "say": "रोज़ की बड़ी ख़बरों के लिए, फ़ॉलो कीजिए ख़बर एक नज़र।"},
-    {"key": "like", "icon": "❤️", "text": "ख़बर काम की लगी? Like और Share करें", "say": "ख़बर काम की लगी? लाइक और शेयर कीजिए।"},
+END_CTAS = [   # owner 2026-12-22 (V4): one short line (~1 s), picked by the kind of story
+    {"key": "follow", "icon": "👤", "text": "Follow", "say": "ऐसी ख़बरों के लिए फ़ॉलो करें।"},
+    {"key": "comment", "icon": "💬", "text": "कमेंट करें", "say": "आप क्या सोचते हैं? कमेंट करें।"},
+    {"key": "share", "icon": "📤", "text": "शेयर करें", "say": "ये ख़बर शेयर ज़रूर करें।"},
 ]
+CTA_CRIME = ["हत्या", "मर्डर", "गिरफ्तार", "गिरफ़्तार", "हादसा", "हादसे", "भगदड़", "आग", "फायरिंग", "गोली", "ठगी", "धोखाधड़ी",
+             "लूट", "अपहरण", "एक्सीडेंट", "टक्कर", "पुलिस", "घायल", "मौत"]
 COMMENT_BADGE = "कमेंट में बताइए — आपकी क्या राय है?"   # blinks in mid-reel on every reel (owner 2026-12-14)
 MAX_REEL = 25.0   # owner 2026-12-21: full news, max ~25 s (was 17.5, which made reels say only the headline)
 LAST_CTA = ""
 
 
 def end_cta(item):
-    """The call to action for this story (dict with key / icon / text on screen / say = the anchor's last line)."""
-    return END_CTAS[int(hashlib.md5((str(item["id"]) + "cta").encode()).hexdigest(), 16) % len(END_CTAS)]
+    """The call to action (key / icon / pill text / say = the anchor's last line): crime and accidents ask for a
+    comment, useful news (jobs, schemes, money) asks for a share, the rest ask for a follow."""
+    title = str(item.get("title", ""))
+    if any(w in title for w in CTA_CRIME):
+        return END_CTAS[1]
+    if item.get("category") in ("jobs", "yojana", "business"):
+        return END_CTAS[2]
+    return END_CTAS[0]
 
 
 def opening_variant(item):
@@ -850,20 +855,38 @@ window.setT = (t0) => { const t = t0 === 0 ? 1.2 : t0;
 # ------------------------------------------------------------------ CLEAN formats (owner 2026-12-14: less TV clutter)
 # One big visual (moving), big captions of what the anchor is saying (one short phrase at a time), small logo.
 # No ticker / LIVE / date / tags. v["caps"] = [[start s, end s, text], ...] on the reel's own clock (see captions()).
-CLEAN = {"clean_sub", "clean_chip", "clean_split", "clean_three"}
+CLEAN = {"clean_sub", "clean_chip", "clean_split", "clean_three", "clean_full", "clean_glass"}
 CLEAN_JS = """
-const CAPS = %(CAPS)s, CHD = %(H)s;
+const CAPS = %(CAPS)s, CHD = %(H)s, KW = %(KW)s, CUTS = %(CUTS)s;
 function capAt(T) { for (let i = 0; i < CAPS.length; i++) if (T >= CAPS[i][0] && T < CAPS[i][1]) return i; return -1; }
-let _ci = -2;
+let _ci = -2, _ws = [];
+// owner 2026-12-22: words appear as the anchor says them; numbers, names and places pop in yellow
+function wordsHtml(s) { const ws = s.split(/\\s+/).filter(Boolean), L = s.length || 1; let pos = 0;
+  return ws.map((w) => { const o = pos / L; pos += w.length + 1; const bare = w.replace(/[!?,।.'"“”‘’:]/g, '');
+    const kw = /[0-9०-९₹%%]/.test(w) || KW.some((k) => k && (bare === k || (bare.length > 3 && k.includes(bare))));
+    return `<span class="w${kw ? ' kw' : ''}" data-o="${o.toFixed(3)}">${esc(w)}</span>`; }).join(' ').replace(/^/, '<span class="ws">') + '</span>'; }
 function caption(T, el, pop) { const i = capAt(T);
-  if (i !== _ci) { el.innerHTML = i < 0 ? '' : esc(CAPS[i][2]); _ci = i; }
+  if (i !== _ci) { el.innerHTML = i < 0 ? '' : wordsHtml(CAPS[i][2]); _ci = i; _ws = Array.from(el.querySelectorAll('.w')); }
   if (i < 0) { el.style.opacity = 0; return; }
-  const a = ease((T - CAPS[i][0]) / 0.14);   // quick pop in, no fade out: the next phrase simply replaces it
-  el.style.opacity = Math.min(1, 0.35 + a); el.style.transform = pop(a); }"""
+  const a = ease((T - CAPS[i][0]) / 0.14), span = Math.max(0.3, (CAPS[i][1] - CAPS[i][0]) * 0.8);
+  el.style.opacity = 1; el.style.transform = pop(a);
+  _ws.forEach((w) => { const p = ease((T - CAPS[i][0] - span * w.dataset.o) / 0.12);
+    w.style.opacity = 0.15 + 0.85 * p;
+    if (w.classList.contains('kw')) w.style.transform = `scale(${p >= 1 ? 1 : 1.35 - 0.35 * p})`; }); }
+function cutFlash(T) { const f = document.getElementById('cutfl'); if (!f) return; let o = 0;
+  CUTS.forEach((c) => { const d = T - c; if (d >= 0 && d < 0.16) o = Math.max(o, 0.45 * (1 - d / 0.16)); });
+  f.style.opacity = o; }"""
+
+
+CLEAN_WORD_CSS = """
+.w { display: inline-block; } .w.kw { color: #ffd400; }
+#cutfl { position: absolute; inset: 0; background: #fff; opacity: 0; z-index: 20; pointer-events: none; }"""
 
 
 def _clean_js(v, body_js):
-    return (CLEAN_JS % {"CAPS": json.dumps(v.get("caps") or [], ensure_ascii=False), "H": HOOK}) + body_js
+    return (CLEAN_JS % {"CAPS": json.dumps(v.get("caps") or [], ensure_ascii=False), "H": HOOK,
+                        "KW": json.dumps(v.get("keywords") or [], ensure_ascii=False),
+                        "CUTS": json.dumps(v.get("cuts") or [])}) + body_js
 
 
 def clean_sub(v):
@@ -1021,6 +1044,125 @@ def reel_format(post, key="reel_format"):
     return f
 
 
+# ------------------------------------------------------------------ MODERN templates A + C (owner 2026-12-22)
+# The picture fills the screen; one font; words appear as the anchor says them, key words on a yellow marker; small
+# logo; fact tags. A = big white words on the picture (calm pictures), C = the words in a soft dark glass panel (busy
+# pictures) — chosen by busy(). No separate hook cover: the hook is the first big line of the same design.
+NO_COVER = {"clean_full", "clean_glass"}
+MODERN_CSS = """
+#phwrap, #img.photo { inset: 0; } #img { background-position: center 28%; }
+.logo2 { position: absolute; top: 120px; left: 70px; z-index: 6; font-size: 38px; font-weight: 800; color: #fff;
+         text-shadow: 0 2px 12px rgba(0,0,0,.55); }
+.logo2 b { color: #ffd400; }
+.tg { display: inline-block; font-size: 34px; font-weight: 600; padding: 6px 18px 0; border-radius: 30px; color: #fff;
+      white-space: nowrap; opacity: 0; margin: 0 12px 12px 0; }
+#hk { font-size: 92px; font-weight: 800; line-height: 1.16; }
+#cap { font-size: 74px; font-weight: 800; line-height: 1.26; min-height: 190px; }
+#txt .w { display: inline-block; } #txt .w.kw { background: #ffd400; color: #111; padding: 0 10px; border-radius: 8px; text-shadow: none; }"""
+MODERN_JS = """
+window.setT = (t) => { const T = t;   // no hook cover: the page clock is the reel clock
+  const im = $('img'); if (im) im.style.transform = `scale(${1.04 + 0.08 * T / REEL_S})`;
+  const hk = $('hk'), cap = $('cap');
+  if (T < CHD) { const a = ease(T / 0.3); hk.style.opacity = t === 0 ? 1 : Math.min(1, a) * (1 - ease((T - CHD + 0.2) / 0.2));
+    hk.style.transform = `scale(${t === 0 ? 1 : 0.9 + 0.1 * a})`; hk.style.display = 'block'; cap.style.display = 'none'; }
+  else { hk.style.display = 'none'; cap.style.display = 'block'; caption(T, cap, (a) => `translateY(${(1 - a) * 30}px)`); }
+  document.querySelectorAll('.tg').forEach((g, i) => show(g, (T - CHD - 0.4 - i * 0.3) / 0.3, 0, 20, 0.85)); };"""
+
+
+def _modern_parts(v):
+    tags = "".join(f'<div class="tg" id="tg{i}">{_emoji_spans(html.escape(x))}</div>' for i, x in enumerate(v.get("fact_tags") or []))
+    hook = v.get("hooktext") or v["headline"]
+    return tags, hook
+
+
+def clean_full(v):
+    """A · full-screen: big white words on the picture, a soft dark fade at the bottom."""
+    tags, hook = _modern_parts(v)
+    css = MODERN_CSS + """
+.sh { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.4), rgba(0,0,0,0) 22%, rgba(0,0,0,0) 44%, rgba(0,0,0,.86) 80%); }
+#txt { position: absolute; left: 70px; right: 150px; bottom: 470px; color: #fff; text-shadow: 0 4px 20px rgba(0,0,0,.6); }
+#tags { margin-bottom: 18px; } .tg { border: 2px solid rgba(255,255,255,.8); background: rgba(0,0,0,.25); }"""
+    body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div>'
+            f'<div class="logo2" id="logo">ख़बर <b>एक नज़र</b></div>'
+            f'<div id="txt"><div id="tags">{tags}</div><div id="hk"></div><div id="cap"></div></div>')
+    js = _clean_js(v, MODERN_JS + "\n$('hk').innerHTML = wordsHtml(" + json.dumps(hook, ensure_ascii=False) + ");")
+    return css, body, js
+
+
+def clean_glass(v):
+    """C · glass: the full picture, the words inside a soft dark rounded panel (readable on busy pictures)."""
+    tags, hook = _modern_parts(v)
+    css = MODERN_CSS + """
+.sh { position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.32), rgba(0,0,0,0) 25%, rgba(0,0,0,.2)); }
+#txt { position: absolute; left: 50px; right: 130px; bottom: 420px; padding: 40px 46px 30px; border-radius: 44px; color: #fff;
+       background: rgba(12,12,16,.66); border: 1px solid rgba(255,255,255,.18); box-shadow: 0 20px 60px rgba(0,0,0,.35); }
+#tags { margin-bottom: 14px; } .tg { background: rgba(255,255,255,.14); font-size: 30px; }
+#hk { font-size: 86px; } #cap { font-size: 68px; min-height: 172px; }"""
+    body = (f'{_photo(v, "")}<div class="sh"></div><div class="prog" id="prog" style="display:none"></div>'
+            f'<div class="logo2" id="logo">ख़बर <b>एक नज़र</b></div>'
+            f'<div id="txt"><div id="tags">{tags}</div><div id="hk"></div><div id="cap"></div></div>')
+    js = _clean_js(v, MODERN_JS + "\n$('hk').innerHTML = wordsHtml(" + json.dumps(hook, ensure_ascii=False) + ");")
+    return css, body, js
+
+
+def busy(path) -> bool:
+    """A 'busy' picture (crowds, stadium, lots of detail) gets the glass panel (C); a calm one gets A."""
+    from PIL import Image, ImageFilter, ImageStat
+    p = Path(path)
+    try:
+        if p.suffix.lower() in (".mp4", ".mov", ".webm"):
+            frame = p.with_name(p.stem + "_busy.jpg")
+            subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-ss", "1", "-i", str(p), "-frames:v", "1", str(frame)], check=True)
+            p = frame
+        im = Image.open(p).convert("L").resize((270, 480))
+        edges = ImageStat.Stat(im.crop((0, 230, 270, 480)).filter(ImageFilter.FIND_EDGES)).mean[0]   # where the words sit
+        return edges > 18
+    except Exception:
+        return True
+
+
+def cut_times(caps, total, min_len=2.8, max_len=5.5):
+    """Where the background cuts to the next shot: at the start of a caption phrase (after the 2 s hook), never
+    sooner than min_len after the last cut; a long phrase gets a cut in its middle too. Returns [0, c1, …, total]."""
+    marks, last = [0.0], 0.0
+    starts = [c[0] for c in caps if c[0] >= HOOK - 0.05] or [HOOK]
+    for s in starts + [total]:
+        while s - last > max_len:          # nothing new for a long time: cut anyway
+            last += max_len * 0.8
+            marks.append(round(last, 2))
+        if s - last >= min_len and total - s >= 1.2:
+            marks.append(round(s, 2)); last = s
+    if total - marks[-1] < 1.2 and len(marks) > 1:
+        marks.pop()
+    return marks + [round(total, 2)]
+
+
+def build_montage(sources, marks, out):
+    """One background video from several shots (videos and photos): shot k runs from marks[k] to marks[k+1]; every
+    shot slowly pans in its own direction (photos too). Sources repeat if there are fewer shots than cuts."""
+    W2, H2 = int(W * 1.12) // 2 * 2, int(H * 1.12) // 2 * 2
+    pans = [("(iw-ow)*t/D", "(ih-oh)/2"), ("(iw-ow)*(1-t/D)", "(ih-oh)/2"), ("(iw-ow)/2", "(ih-oh)*t/D"),
+            ("(iw-ow)/2", "(ih-oh)*(1-t/D)"), ("(iw-ow)*t/D", "(ih-oh)*t/D")]
+    ins, chains, labels = [], [], []
+    for k in range(len(marks) - 1):
+        d = round(marks[k + 1] - marks[k], 3)
+        src = Path(sources[k % len(sources)])
+        reuse = k // len(sources)
+        if src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            ins += ["-loop", "1", "-t", f"{d + 0.2:.2f}", "-i", str(src)]
+        else:
+            ins += ["-stream_loop", "-1", "-ss", f"{reuse * 2.5:.2f}", "-t", f"{d + 0.2:.2f}", "-i", str(src)]
+        x, y = pans[k % len(pans)]
+        chains.append(f"[{k}:v]fps={FPS},scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},setsar=1,"
+                      f"crop={W}:{H}:x='{x.replace('D', str(d))}':y='{y.replace('D', str(d))}',"
+                      f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        labels.append(f"[s{k}]")
+    fc = ";".join(chains) + f";{''.join(labels)}concat=n={len(labels)}:v=1:a=0[v]"
+    subprocess.run([_ffmpeg(), "-y", "-loglevel", "error"] + ins + ["-filter_complex", fc, "-map", "[v]", "-an",
+                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", str(out)], check=True)
+    return out
+
+
 def three_times(post, voice_secs, outro, cta_at):
     """When the anchor starts each of the 3 facts: where 'पहली/पहला', 'दूसरी/दूसरा', 'तीसरी/तीसरा' fall in her script
     (share of the spoken characters). Without those words: spread evenly between the hook and the call to action."""
@@ -1036,6 +1178,45 @@ def three_times(post, voice_secs, outro, cta_at):
             return out
     span = (end - HOOK) / 3
     return [round(HOOK + i * span, 2) for i in range(3)]
+
+
+# owner 2026-12-22: subtitles show numbers as digits ("IPL 2027", "30 घायल") while she still says them in words.
+# Lone एक/दो stay words (एक नज़र, "दो" = give); लाख/करोड़ stay words after the digits ("7 लाख करोड़").
+_HN = ("एक दो तीन चार पांच छह सात आठ नौ दस ग्यारह बारह तेरह चौदह पंद्रह सोलह सत्रह अठारह उन्नीस बीस इक्कीस बाईस तेईस "
+       "चौबीस पच्चीस छब्बीस सत्ताईस अट्ठाईस उनतीस तीस इकतीस बत्तीस तैंतीस चौंतीस पैंतीस छत्तीस सैंतीस अड़तीस उनतालीस "
+       "चालीस इकतालीस बयालीस तैंतालीस चवालीस पैंतालीस छियालीस सैंतालीस अड़तालीस उनचास पचास इक्यावन बावन तिरेपन चौवन "
+       "पचपन छप्पन सत्तावन अट्ठावन उनसठ साठ इकसठ बासठ तिरेसठ चौंसठ पैंसठ छियासठ सड़सठ अड़सठ उनहत्तर सत्तर इकहत्तर "
+       "बहत्तर तिहत्तर चौहत्तर पचहत्तर छिहत्तर सतहत्तर अठहत्तर उन्यासी अस्सी इक्यासी बयासी तिरासी चौरासी पचासी छियासी "
+       "सत्तासी अट्ठासी नवासी नब्बे इक्यानवे बानवे तिरानवे चौरानवे पचानवे छियानवे सत्तानवे अट्ठानवे निन्यानवे").split()
+HINDI_NUM = {w: i + 1 for i, w in enumerate(_HN)}
+HINDI_NUM.update({"पाँच": 5, "छः": 6, "पन्द्रह": 15, "छे": 6})
+_MULT = {"सौ": 100, "हज़ार": 1000, "हजार": 1000}
+
+
+def digits(text: str) -> str:
+    """'दो हज़ार सत्ताईस' -> '2027', 'तीस से अधिक' -> '30 से अधिक' (subtitles only)."""
+    toks, out, i = str(text).split(" "), [], 0
+    while i < len(toks):
+        j, total, cur, used, tail = i, 0, 0, 0, ""
+        while j < len(toks):
+            w = toks[j]; bare = w.rstrip("!?,।.:;'\"”’")
+            if bare in HINDI_NUM and not cur % 100 and not (cur and HINDI_NUM[bare] >= 100):
+                cur += HINDI_NUM[bare]
+            elif bare in _MULT and (cur or bare == "सौ"):
+                m = _MULT[bare]
+                if m == 100: cur = (cur or 1) * 100
+                else: total += (cur or 1) * m; cur = 0
+            else:
+                break
+            used += 1; tail = w[len(bare):]; j += 1
+            if tail:
+                break
+        words = toks[i:i + used]
+        if used and not (used == 1 and words[0].rstrip("!?,।.:;'\"”’") in ("एक", "दो")):
+            out.append(f"{total + cur}{tail}"); i += used
+        else:
+            out.append(toks[i]); i += 1
+    return " ".join(out)
 
 
 def captions(post, voice_secs, outro, cta_at):
@@ -1067,7 +1248,7 @@ def captions(post, voice_secs, outro, cta_at):
             pos = i + len(ph)
             if b < HOOK + 0.3:
                 continue
-            out.append([round(max(a, HOOK), 2), round(min(b + 0.15, cta_at or SECONDS), 2), ph.rstrip("।,")])
+            out.append([round(max(a, HOOK), 2), round(min(b + 0.15, cta_at or SECONDS), 2), digits(ph.rstrip("।,"))])
         for j in range(len(out) - 1):           # no gaps: a phrase stays until the next one starts
             out[j][1] = out[j + 1][0]
         return out
@@ -1084,7 +1265,7 @@ html, body { background: transparent !important; }
 #img { filter: none !important; transform: none !important; }
 """
 # where the footage shows, per layout: (cover height, story height); the rest of the frame is #0b0b0b
-VIDEO_BOX = {"clean_three": 900, "clean_sub": H, "clean_chip": H, "clean_split": 1000, "story": 720, "bignum": 720, "cards": H, "classic": 1000, "ticker": 960, "cinematic": H, "marker": 860}
+VIDEO_BOX = {"clean_full": H, "clean_glass": H, "clean_three": 900, "clean_sub": H, "clean_chip": H, "clean_split": 1000, "story": 720, "bignum": 720, "cards": H, "classic": 1000, "ticker": 960, "cinematic": H, "marker": 860}
 COVER_BOX = 1160
 
 
@@ -1092,16 +1273,21 @@ def _composite(frames_glob, video, style, out_args, track_args):
     """Footage scaled into the layout's photo box (cover box for the first HOOK seconds), page frames on top."""
     box = VIDEO_BOX.get(style, 720)
     dim = ",eq=brightness=-0.42:saturation=0.8" if style == "cards" else ""   # cards: text sits on the footage
-    fc = (f"[0:v]fps={FPS},split[a][b];"
-          f"[a]scale={W}:{COVER_BOX}:force_original_aspect_ratio=increase,crop={W}:{COVER_BOX},setsar=1[cv];"
-          f"[b]scale={W}:{box}:force_original_aspect_ratio=increase,crop={W}:{box},setsar=1{dim}[sv];"
-          f"color=c=0x0b0b0b:s={W}x{H}:r={FPS}:d={SECONDS}[base];"
-          f"[base][sv]overlay=0:0[s1];[s1][cv]overlay=0:0:enable='lt(t,{HOOK + 0.05})'[s2];"
-          f"[s2][1:v]overlay=0:0:format=auto[v]")
+    if style in NO_COVER:   # full-screen from frame 1 (no split: an unused looping branch never ends)
+        fc = (f"[0:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1[sv];"
+              f"color=c=0x0b0b0b:s={W}x{H}:r={FPS}:d={SECONDS}[base];"
+              f"[base][sv]overlay=0:0:shortest=1[s2];[s2][1:v]overlay=0:0:format=auto[v]")
+    else:
+        fc = (f"[0:v]fps={FPS},split[a][b];"
+              f"[a]scale={W}:{COVER_BOX}:force_original_aspect_ratio=increase,crop={W}:{COVER_BOX},setsar=1[cv];"
+              f"[b]scale={W}:{box}:force_original_aspect_ratio=increase,crop={W}:{box},setsar=1{dim}[sv];"
+              f"color=c=0x0b0b0b:s={W}x{H}:r={FPS}:d={SECONDS}[base];"
+              f"[base][sv]overlay=0:0[s1];[s1][cv]overlay=0:0:enable='lt(t,{HOOK + 0.05})'[s2];"
+              f"[s2][1:v]overlay=0:0:format=auto[v]")
     return (["-stream_loop", "-1", "-i", str(video), "-framerate", str(FPS), "-i", frames_glob] + track_args[0]
             + ["-filter_complex", fc + track_args[1], "-map", "[v]"] + track_args[2] + out_args)
 
-BUILDERS = {"clean_three": clean_three, "clean_sub": clean_sub, "clean_chip": clean_chip, "clean_split": clean_split, "story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
+BUILDERS = {"clean_full": clean_full, "clean_glass": clean_glass, "clean_three": clean_three, "clean_sub": clean_sub, "clean_chip": clean_chip, "clean_split": clean_split, "story": story, "classic": classic, "ticker": ticker, "cards": cards, "bignum": bignum, "cinematic": cinematic,
             "marker": marker, "compare": compare, "alert": alert, "live": live, "paper": paper,
             "split": split, "glass": glass}
 
@@ -1210,7 +1396,7 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
                 track: Path | None = None, tall=False, style: str | None = None, video: Path | None = None,
                 representative: bool = False, voice: Path | None = None, voice_secs: float = 0.0,
                 credit: str = "", opening: str | None = None, cta_at: float = 0.0, hook_photo: bool = False,
-                hook_plain: bool = False) -> Path:
+                hook_plain: bool = False, extras: list | None = None) -> Path:
     """video = moving footage for the photo areas (frames are then drawn see-through and laid over it).
     credit = on-screen credit for real event footage (e.g. 'वीडियो: DD News'), shown where 'प्रतीकात्मक' would be.
     voice = the anchor's voice-over (.wav, starts at 0 s); the reel is then as long as the voice (min 12 s)."""
@@ -1226,7 +1412,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     fmt = pick_format(post, remember=not style) if variant == "B" else reel_format(post)
     LAST_FORMAT = fmt if variant == "B" else ""
     if not style and variant == "B":   # B = the clean split formats, the reel's format chosen by Gemini (checked)
-        style = "clean_three" if fmt == "three" else "clean_split"
+        first = video or photo
+        style = "clean_three" if fmt == "three" else ("clean_glass" if (first and busy(first)) else "clean_full")
     style = style or pick_style(item, post, moving=bool(video and credit))
     LAST_STYLE = style
     if video and style == "compare":
@@ -1249,7 +1436,31 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(photo), "-vf", "gblur=sigma=38,eq=brightness=-0.08",
                         "-q:v", "3", str(blurred)], check=True)
         photo = blurred
+    montage, cuts = None, []
+    if style in CLEAN and extras and not credit and not hook_plain:
+        # owner 2026-12-22: several shots instead of one static picture, cut at the anchor's phrases
+        caps0 = captions(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
+        srcs = [s for s in ([video] if video else []) + ([photo] if photo and not video else []) + list(extras) if s]
+        stock = {str(s) for s in (post.get("_stock_files") or [])}
+        srcs = sorted(srcs, key=lambda s: str(s) in stock)   # real pictures of the story first, stock motion after
+        if len(srcs) >= 2:
+            marks = cut_times(caps0, SECONDS)
+            montage = out_path.parent / f"{out_path.stem}_montage.mp4"
+            out_path.parent.mkdir(parents=True, exist_ok=True)
+            try:
+                build_montage(srcs, marks, montage)
+                video, cuts = montage, marks[1:-1]
+                representative = representative or True
+            except Exception as e:
+                print(f"  montage failed, single shot instead: {str(e)[:160]}")
+                montage = None
     v = _vars(item, post, photo, tall, date_text)
+    v["cuts"] = cuts
+    val = post.get("value") if isinstance(post.get("value"), dict) else {}
+    kws = " ".join([str(post.get("highlight") or ""), str(val.get("who") or ""), str(val.get("when_where") or ""),
+                    str(post.get("location") or ""), " ".join(str(x) for x in (post.get("fact_tags") or []))])
+    v["keywords"] = sorted({w.strip("!?,।.'\"“”‘’:()") for w in kws.split() if len(w.strip("!?,।.'\"“”‘’:()")) >= 3
+                            and not any(ch in w for ch in "📅💰📍🏏📚🗣️🌊☄️")})[:30]
     v["video"], v["representative"] = bool(video), bool(video and representative) or representative == "photo"
     v["hook_photo"] = bool(hook_photo and photo and video and not credit)   # person's photo over a stock clip
     v["hide"] = hide
@@ -1262,6 +1473,11 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         v["caps"] = captions(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
         v["three_t"] = three_times(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
     css, body, js = BUILDERS["story" if style == "bignum" else style](v)
+    if style in CLEAN:
+        css += CLEAN_WORD_CSS
+        body += '<div id="cutfl"></div>'
+        js += ("\nconst _cutT = window.setT; window.setT = (t) => { _cutT(t); cutFlash(t" + ("" if style in NO_COVER else " + CHD")
+               + "); };")   # story time in the older clean looks, reel time in the modern ones
     kind = hook_kind(post)
     if style == "bignum" and hook_number(post) and not hide:
         kind = "number"
@@ -1277,6 +1493,8 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         js = js.replace("(REEL_S - 1.2) / 10", f"(REEL_S - 1.2 - {HOOK}) / 10")   # story starts after the hook
         css, body, js = _with_hook(v, css, body, js, kind=kind, num=hook_number(post) if kind == "number" else None,
                                    cta_pos="low", cta=False)
+    elif style in NO_COVER:      # modern templates: the hook is part of the design, no cover, no follow taps
+        pass
     elif style in OWN_OPENING:   # their own opening: no shared hook cover, no follow/subscribe animation
         kind = "breaking" if style == "alert" else "question"
     else:
@@ -1285,74 +1503,24 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     cta = end_cta(item)
     LAST_CTA = cta["key"]
     at = cta_at - 0.15 if voice and cta_at else SECONDS - 2.6   # the moment she starts saying it
-    if cta["key"] == "follow":
-        visual = ('<div class="ebtn"><div class="eb b1" id="eb1"><span class="emoji">👤</span> <b id="eb1t">Follow</b></div>'
-                  '<div class="eb b2" id="eb2"><span class="emoji">🔔</span> <b id="eb2t">Subscribe</b></div></div>')
-    else:
-        visual = f'<div class="eicon" id="eicon">{_emoji_spans(cta["icon"])}</div>'
-    badge_at = round(max(HOOK + 1.6, SECONDS * 0.42), 2)   # mid-reel comment badge, clear of the hook and the end card
     css += """
-/* full branded end card: red wipe up, logo, big animated icon / buttons, the line she is saying */
-#endcta { position: absolute; inset: 0; z-index: 30; overflow: hidden; pointer-events: none; visibility: hidden; }
-#endcta .ebg { position: absolute; inset: 0; background: radial-gradient(circle at 50% 38%, #b3121d 0, #6d0a12 45%, #0b0b0b 92%); }
-#endcta .eray { position: absolute; left: 50%; top: 38%; width: 2400px; height: 2400px; margin: -1200px 0 0 -1200px;
-  background: repeating-conic-gradient(rgba(255,255,255,.06) 0 8deg, transparent 8deg 22deg); }
-#endcta .ein { position: absolute; left: 100px; right: 140px; top: 260px; bottom: 380px; display: flex; flex-direction: column;
-  align-items: center; justify-content: center; gap: 46px; text-align: center; }
-#endcta .elogo { position: static; transform: scale(1.7); margin-bottom: 40px; box-shadow: 0 10px 40px rgba(0,0,0,.5); }
-#endcta .eicon { font-size: 230px; line-height: 1; filter: drop-shadow(0 16px 36px rgba(0,0,0,.55)); }
-#endcta .ec { color: #fff; font-size: 74px; font-weight: 800; line-height: 1.24; text-shadow: 0 6px 26px rgba(0,0,0,.6); }
-#endcta .ebar { width: 220px; height: 10px; border-radius: 5px; background: #ffd400; }
-#endcta .ebtn { display: flex; gap: 28px; }
-#endcta .eb { white-space: nowrap; min-width: 380px; text-align: center; padding: 28px 36px 18px; border-radius: 70px; font-size: 54px; font-weight: 800; box-shadow: 0 12px 40px rgba(0,0,0,.5); }
-#endcta .b1 { background: #fff; color: #111; } #endcta .b2 { background: #ffd400; color: #111; }
-#endcta .eb.done { background: #2b2b2b; color: #e6e6e6; }
-/* mid-reel comment badge: red pill near the top blinks twice, then opens with the line */
-#cbadge { position: absolute; top: 330px; left: 90px; z-index: 25; display: flex; align-items: center; gap: 16px;
-  background: #e11d2a; color: #fff; border-radius: 60px; padding: 16px 30px 8px 22px; font-size: 46px; font-weight: 800;
-  box-shadow: 0 8px 30px rgba(0,0,0,.5), 0 0 0 0 rgba(255,255,255,.7); opacity: 0; white-space: nowrap; overflow: hidden; }
-#cbadge .cd { width: 26px; height: 26px; border-radius: 13px; background: #fff; flex: none; }
-#cbadge .ct { overflow: hidden; }"""
-    body += (f'<div id="endcta"><div class="ebg"></div><div class="eray" id="eray"></div><div class="ein">'
-             f'<div class="logo elogo"><div class="a">ख़बर</div><div class="b">एक नज़र</div></div>{visual}'
-             f'<div class="ebar" id="ebar"></div><div class="ec" id="ectx">{_emoji_spans(html.escape(cta["text"]))}</div>'
-             f'</div></div>'
-             f'<div id="cbadge"><div class="cd" id="cbd"></div><span class="emoji">💬</span>'
-             f'<div class="ct" id="cbt">{html.escape(COMMENT_BADGE)}</div></div>')
+/* owner 2026-12-22 (D1): no end screen — the last picture stays, a white pill slides up at the bottom */
+#endpill { position: absolute; left: 0; right: 0; bottom: 250px; z-index: 30; display: flex; justify-content: center;
+  pointer-events: none; opacity: 0; }
+#endpill .ep { display: flex; align-items: center; gap: 18px; background: #fff; color: #111; border-radius: 80px;
+  padding: 22px 44px 12px; font-size: 52px; font-weight: 800; box-shadow: 0 14px 44px rgba(0,0,0,.45); white-space: nowrap; }
+#endpill .ep i { font-style: normal; color: #888; } #endpill .ep b { color: #e11d2a; }"""
+    body += (f'<div id="endpill"><div class="ep" id="ep"><span class="emoji">{_emoji_spans(cta["icon"])}</span>'
+             f'<span id="ept">{html.escape(cta["text"])}</span><i>·</i><b>ख़बर एक नज़र</b></div></div>')
     js += """
-const _endT = window.setT, EAT = %(AT)s, EKEY = '%(K)s', BAT = %(BAT)s;
+const _endT = window.setT, EAT = %(AT)s, EKEY = '%(K)s';
 window.setT = (t0) => { _endT(t0);
-  // comment badge: blink, blink, open, hold, close
-  const cb = $('cbadge'), b = t0 - BAT;
-  if (t0 === 0 || b < 0 || b > 3.4) cb.style.opacity = 0; else {
-    const blink = b < 0.7 ? (Math.floor(b / 0.175) %% 2 === 0 ? 1 : 0.15) : 1, out = ease((b - 3.0) / 0.3);
-    cb.style.opacity = blink * (1 - out);
-    const open = ease((b - 0.75) / 0.35); $('cbt').style.maxWidth = (open * 900) + 'px';
-    cb.style.boxShadow = `0 8px 30px rgba(0,0,0,.5), 0 0 0 ${b < 0.9 ? 18 * (b / 0.9) : 0}px rgba(255,255,255,${b < 0.9 ? 0.5 * (1 - b / 0.9) : 0})`;
-    $('cbd').style.opacity = Math.floor(b * 3) %% 2 ? 0.3 : 1;
-    cb.style.transform = `translateX(${(1 - ease(b / 0.2)) * -60}px)`; }
-  // end card: red wipe from the bottom, then logo, icon/buttons and the line
-  const u = t0 - EAT, e = $('endcta');
-  if (t0 === 0 || u < 0) { e.style.visibility = 'hidden'; return; }
-  e.style.visibility = 'visible';
-  const w = ease(u / 0.35); e.style.clipPath = `inset(${(1 - w) * 100}%% 0 0 0)`;
-  $('eray').style.transform = `rotate(${u * 14}deg)`;
-  show(e.querySelector('.elogo'), (u - 0.15) / 0.3, 0, -50, 1.4);
-  e.querySelector('.elogo').style.transform += ' scale(1.7)';
-  const ln = ease((u - 0.45) / 0.35); $('ectx').style.opacity = ln; $('ectx').style.transform = `translateY(${(1 - ln) * 60}px)`;
-  $('ebar').style.transform = `scaleX(${ease((u - 0.35) / 0.4)})`;
-  const ic = $('eicon');
-  if (ic) { const pop = ease((u - 0.25) / 0.3); let tr = `scale(${(0.2 + 0.8 * pop) * (u < 0.55 ? 1 : 1)})`;
-    if (u > 0.6) { const k = u - 0.6;
-      if (EKEY === 'share') tr += ` translate(${22 * Math.sin(k * 6)}px, ${-22 * Math.sin(k * 6)}px)`;
-      if (EKEY === 'daily') tr += ` rotate(${18 * Math.sin(k * 18) * Math.max(0, 1 - (k %% 1.2) / 0.6)}deg)`;
-      if (EKEY === 'like') tr += ` scale(${1 + 0.16 * Math.max(0, Math.sin(k * 8))})`; }
-    ic.style.transform = tr; ic.style.opacity = pop; }
-  if (EKEY === 'follow') [['eb1', 'Following ✓', 1.0], ['eb2', 'Subscribed ✓', 1.6]].forEach(([id, done, tp], i) => {
-    const bb = $(id), p = ease((u - 0.25 - i * 0.12) / 0.3), press = Math.abs(u - tp) < 0.08;
-    bb.style.opacity = p; bb.style.transform = `scale(${(0.5 + 0.5 * p) * (press ? 0.9 : 1)})`;
-    bb.classList.toggle('done', u >= tp); $(id + 't').textContent = u >= tp ? done : (i ? 'Subscribe' : 'Follow'); }); };""" % {
-        "AT": round(at, 2), "K": cta["key"], "BAT": badge_at}
+  const u = t0 - EAT, e = $('endpill');
+  if (t0 === 0 || u < 0) { e.style.opacity = 0; return; }
+  const a = ease(u / 0.3); e.style.opacity = a; e.style.transform = `translateY(${(1 - a) * 120}px)`;
+  const pop = u > 0.55 && u < 0.75 ? 0.94 : 1;   // a small "tap" on the pill
+  $('ep').style.transform = `scale(${pop})`;
+  if (EKEY === 'follow' && u >= 0.7) $('ept').textContent = 'Following ✓'; };""" % {"AT": round(at, 2), "K": cta["key"]}
     data = {"before": v["before"], "hl": v["hl"], "after": v["after"]}
     page = (f"<!doctype html><html lang='hi'><head><meta charset='utf-8'><style>"
             f"{_font_css().replace('width: 1080px; height: 1350px;', f'width: {W}px; height: {H}px;')}{COMMON_CSS}{css}"
@@ -1387,7 +1555,7 @@ window.setT = (t0) => { _endT(t0);
         out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
         events = sfx_events(kind) + ([("impact", hide["rev"] - 0.03, 1.0)] if hide else [])
-        if style in OWN_OPENING or style in CLEAN:   # no follow/subscribe taps in these looks
+        if style in OWN_OPENING or style in CLEAN or style in NO_COVER:   # no follow/subscribe taps in these looks
             events = [e for e in events if e[1] < CTA_IN - 0.1]
         if voice:   # the anchor's first word is on frame 1: opening sounds stay under it
             events = [(n, at, round(vol * (0.4 if at < HOOK else 0.7), 2)) for n, at, vol in events]
@@ -1408,6 +1576,8 @@ window.setT = (t0) => { _endT(t0);
         subprocess.run(cmd, check=True)
     if still:
         still.unlink(missing_ok=True)
+    if montage:
+        montage.unlink(missing_ok=True)
     if blurred:
         blurred.unlink(missing_ok=True)
     if voice:   # strict: the whole voice must be in the finished reel

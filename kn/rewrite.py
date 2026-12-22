@@ -119,6 +119,12 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    टीम, संस्था की इमारत या चीज़ (जैसे "Virat Kohli", "Dal Lake Srinagar snow", "ISRO PSLV launch", "Taj Mahal",
    "Indian Railways Vande Bharat")। आम विषय हो (दाम, नियम, टिप्स) जिसकी कोई ख़ास फोटो नहीं बनती, तो ""।
    photo_person — अगर फोटो किसी ख़ास व्यक्ति की होनी चाहिए तो उसका पूरा नाम ENGLISH में (जैसे "Vaibhav Suryavanshi"), वरना ""।
+8ख. visual_queries — reel की तस्वीरें/वीडियो ढूँढने के लिए 2-3 ठोस ENGLISH खोज-शब्द, ख़बर का इरादा समझकर: असली नाम
+   (व्यक्ति, जगह, इमारत, टीम, कंपनी, फ़िल्म) और ठोस चीज़ें — हेडलाइन के शब्द नहीं, जो कैमरे में दिखे वो।
+   जैसे सेंसेक्स गिरा → ["Bombay Stock Exchange", "Dalal Street Mumbai"]; जलगांव भगदड़ → ["Jalgaon market crowd", "Jalgaon"];
+   स्मृति मंधाना नंबर-1 → ["Smriti Mandhana", "India women cricket team"]। "stock market chart falling" जैसे धुंधले शब्द नहीं।
+   instagram — ख़बर के मुख्य व्यक्ति/संस्था के असली Instagram username (बिना @), ज़्यादा से ज़्यादा 3 — सिर्फ़ जो पक्का पता हो
+   (जैसे "smriti_mandhana", "iamsrk", "mumbaipolice", "hyundaiindia"); TV चैनल, न्यूज़ पेज, BCCI/ICC/IPL कभी नहीं; पता न हो तो []।
 9. first_comment — पोस्ट होते ही पेज ख़ुद पहला कमेंट करेगा: 1-2 छोटी पंक्तियाँ, शुरुआत "📌" से।
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
    एक आसान सवाल। कोई लिंक, हैशटैग या "Follow करें" नहीं। नई बात न हो तो सिर्फ़ एक सवाल।
@@ -222,7 +228,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -281,8 +287,10 @@ def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write",
     if price is None and model and model == SMART_MODEL:   # the stronger model costs more: never under-report
         price = SMART_PRICE
     usage.add(kind, j, searches, price)
-    if meta is not None:   # how many Google searches Gemini actually ran
+    if meta is not None:   # how many Google searches Gemini actually ran, and the pages it read
         meta["searches"] = searches
+        gm = j["candidates"][0].get("groundingMetadata") or {}
+        meta["links"] = [c["web"]["uri"] for c in gm.get("groundingChunks") or [] if (c.get("web") or {}).get("uri")][:8]
     parts = j["candidates"][0]["content"].get("parts", [])
     return "".join(p.get("text", "") for p in parts)
 
@@ -354,7 +362,7 @@ def research(item) -> dict:
                              "You did not search last time. Use the Google Search tool first.\n\n" + prompt,
                              grounding=True, meta=meta, kind="research", **big)
                 if meta["searches"]:
-                    return {**_parse_report(text), "_searched": meta["searches"]}
+                    return {**_parse_report(text), "_searched": meta["searches"], "_links": meta.get("links", [])}
                 print("    Gemini answered without searching — asking again")
             return {**_parse_report(text), "_searched": 0}
         except GeminiError as e:
@@ -535,7 +543,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
             problems += value_check(post, facts)             # (a fail now only shows as a warning on the preview)
             calls += 1
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning

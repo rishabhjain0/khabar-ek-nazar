@@ -67,7 +67,13 @@ FEEDS = [
 ]
 
 # These don't trend on Google News Top stories as often but get lots of shares; small score bonus so they show up
-CATEGORY_BOOST = {"jobs": 4, "yojana": 4, "defence": 3, "inspiring": 3, "politics": 2}
+CATEGORY_BOOST = {"jobs": 4, "yojana": 4, "defence": 3, "inspiring": 3, "politics": 2, "entertainment": 3}
+# owner 2026-12-22: hot topics (crime, accidents, Bollywood) get a push in the news lists. Legal limits stay in the
+# writer and research rules: no sexual-crime victim identity, no minors, no graphic images, no communal topics.
+HOT_WORDS = ["हत्या", "मर्डर", "गिरफ्तार", "गिरफ़्तार", "हादसा", "हादसे", "भगदड़", "आग ", "फायरिंग", "गोली", "एनकाउंटर",
+             "ठगी", "धोखाधड़ी", "लूट", "डकैती", "अपहरण", "एक्सीडेंट", "टक्कर", "पुलिस", "छापा", "रेड", "सीबीआई", "ईडी",
+             "बॉलीवुड", "एक्ट्रेस", "अभिनेत्री", "शादी", "तलाक", "ब्रेकअप", "डेटिंग", "वायरल", "बयान पर बवाल"]
+HOT_BOOST = 3
 
 CATEGORIES = {
     #  key:            (Hindi label,   emoji, accent colour)
@@ -176,6 +182,8 @@ VOICE_PRICE = (1.00 / 1_000_000, 18.00 / 1_000_000)   # in (text) / out (audio, 
 # owner 2026-12-20 (freeze override): image posts reached 1-13 views on Instagram, so every post is a reel and a
 # post whose reel failed is not posted (KN_PHOTO_POSTS=1 brings photos back). The quiz was removed on 2026-12-21.
 PHOTO_POSTS = os.environ.get("KN_PHOTO_POSTS", "0") == "1"
+# owner 2026-12-22: news reels cut between several shots (clip + up to 2 more + the real photo); KN_MONTAGE=0 = one shot
+MONTAGE_ON = os.environ.get("KN_MONTAGE", "1") != "0"
 # owner 2026-12-20 (later): YouTube uses B too; the "A" copy is PARKED until the owner says to bring it back (KN_YT_COPY_A=1)
 YT_COPY_A = os.environ.get("KN_YT_COPY_A", "0") == "1"
 YT_COPY_MIN_RANK = 6   # owner 2026-12-20: reels ranked this or higher also get a YouTube "A" copy (YouTube takes the best)
