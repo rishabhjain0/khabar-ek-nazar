@@ -13642,7 +13642,9 @@
     ],
     "story_at": "2026-12-22T11:30:49.496081+05:30",
     "story_fb": "1838426200537664",
-    "story_ig": "18022802045972683"
+    "story_ig": "18022802045972683",
+    "yt_id": "fUqHIoKJuRY",
+    "yt_at": "2026-12-22T12:03:20.390627+05:30"
   },
   {
     "id": "b343d68e6325",
@@ -13867,7 +13869,7 @@
   },
   {
     "id": "6236dba10da1",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T11:55:59.910594+05:30",
     "image": "output/2026-12-22_1155/6236dba10da1.jpg",
     "caption": "🗞️ ग्रेटर नोएडा में कोहरा बना आफत, सात वाहन भिड़े\n📍 ग्रेटर नोएडा, उत्तर प्रदेश\n\nग्रेटर नोएडा के दादरी बाईपास पर घने कोहरे के कारण सात से अधिक वाहन आपस में टकरा गए। Dense fog in Greater Noida leads to a multi-vehicle pileup on Dadri bypass.\n\nस्रोत: Amar Ujala\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GreaterNoida #DenseFog #RoadSafety #BreakingNews",
@@ -13899,11 +13901,20 @@
     ],
     "cost_usd": 0.028123,
     "tg_file": "BAACAgUAAxkDAAIFrGsqGFo_zyP1YVdHrXKcGqhm5udnAAJ0IwACD21RVaNOkn1PTk0EPQQ",
-    "tg_msg": 1452
+    "tg_msg": 1452,
+    "fb_post_id": "1113874381668792",
+    "posted": "2026-12-22T12:16:48.185710+05:30",
+    "ig_id": "18185236417446659",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1113874381668792_1637841527620128",
+      "18430551439157703"
+    ]
   },
   {
     "id": "58f38efd6afb",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-22T12:00:50.599101+05:30",
     "image": "output/2026-12-22_1200/58f38efd6afb.jpg",
     "caption": "🎬 सोनारिका की बिकिनी तस्वीरों ने लगाई आग!\n\nसोनारिका भदौरिया की बिकिनी तस्वीरें सोशल मीडिया पर चर्चा में हैं। Sonarika Bhadoria bikini photos viral on social media.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SonarikaBhadoria #DevonKeDevMahadev #TVActress #ViralNews",
@@ -13939,9 +13950,18 @@
     "voice_text": "सोनारिका की बिकिनी तस्वीरें वायरल? | देवों के देव महादेव में | माता पार्वती का रोल निभाने वाली | सोनारिका भदौरिया चर्चा में हैं। | उनकी बोल्ड तस्वीरें और वेकेशन लुक | सोशल मीडिया पर फैंस द्वारा | काफी पसंद किया जा रहा है।",
     "auto": true,
     "cost_usd": 0.020943,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-22T12:20:50.599101+05:30",
     "tg_file": "BAACAgUAAxkDAAIFrWsqGa6KVM5x7PhBND4HRPZ0tOu6AAJ2IwACD21RVZ875kSZL-LuPQQ",
-    "tg_msg": 1453
+    "tg_msg": 1453,
+    "fb_post_id": "1642618330886986",
+    "posted": "2026-12-22T12:30:54.036870+05:30",
+    "ig_id": "17956684758049060",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1642618330886986_29554671494161529",
+      "18006455934101575"
+    ]
   }
 ]
