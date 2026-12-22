@@ -13747,5 +13747,51 @@
     "story_at": "2026-12-22T07:36:46.814557+05:30",
     "story_fb": "1655636749937894",
     "story_ig": "18126596809940208"
+  },
+  {
+    "id": "7436a6c3b03f",
+    "status": "pending",
+    "created": "2026-12-22T09:30:52.724352+05:30",
+    "image": "output/2026-12-22_0930/7436a6c3b03f.jpg",
+    "caption": "📋 खाते में ₹10,000 आए या नहीं? घर बैठे ऐसे करें चेक\n📍 वाराणसी, उत्तर प्रदेश\n\nउत्तर प्रदेश में सीएम कमल योजना के तहत 10,000 रुपये की किस्त और फॉर्म स्टेटस की जांच घर बैठे ऑनलाइन करें।\nCheck online status and first installment of 10,000 rupees under CM Kamal Yojana in UP.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CMKamalYojana #UttarPradesh #GovtSchemes #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOODZVdUVlNzdwMUFOTlFKVjN4dE0yTTdCZV9XckZ1bjJERnJlbk8tQlh4RXZ4UThWSVFCVnROUG0yWkpnMkY2OWdjOHQ2NUpKd2EwZHN6c1c3NkJ2MjJPdUZwa1VzenpXMUY2R0k3akRMd0o0RF9HdjkxRVljRGEzOGJFd0xnaXQ4ZDBueXAwcXpTSXBsUi1IUFM0aDVOVGFwTjJ4S2RLTFZCWUNQb0o1VUpxWVI2VUFZMWNFT3FkZmJoRHhMNGg0WjA4ZWFlVzlscEFDbEJqMkZvbHBWRWdJ0gHkAUFVX3lxTE53NTdyWXdRU3A2WVBmR24zbHE3X0g3emVUbjQ4UVZIWFBCNWk3SE1XTkJPeEMyVDZWdUNUM1Z2MG5velZ6c3ZkU3JCMk5hOGRYdm84MUJCMDFGRjEtRHRleVlNeUgwR0swSTNxSUZXQ0dwR2lwV29UTmNCcy1BUUZFZHZSTW12WlBCZjBLOXdTekdQYUo2cFlqLVhsb2haTjdpQ094ZVJfWEFUWUpJR2JCMGl3b3NZb1FMZG92MkxQbDJVbk1KWTFhazBaLTJHTkxZNF9xQUM2N0FfYkZhWkNRUmJIZA?oc=5",
+    "category": "yojana",
+    "headline": "खाते में ₹10,000 आए या नहीं? घर बैठे ऐसे करें चेक",
+    "score": 20,
+    "rank": 8,
+    "rank_why": "सीधा महिलाओं के खातों में पैसे आने से जुड़ा है।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + government_documents",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-93550/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: योजना का नाम (सीएम कमल योजना) गायब है; पोर्टल का नाम स्पष्ट नहीं बताया गया"
+    ],
+    "first_comment": "📌 क्या आपके बैंक खाते में डीबीटी सक्रिय है? हमें कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-22_0930/7436a6c3b03f.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "daily",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दस हज़ार रुपये | आपके खाते में आए या नहीं? | उत्तर प्रदेश में महिलाओं को मिल रही है पहली किस्त। | पीएम मोदी वाराणसी से भेज रहे हैं यह राशि। | पोर्टल पर जाकर फॉर्म और डीबीटी की स्थिति जांचें।",
+    "cost_usd": 0.017059,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIFpWsp9nx6d10LDRMTWc2jMMDODw_eAAL0IgACD21RVVPbvF-ar522PQQ",
+    "tg_msg": 1445
   }
 ]
