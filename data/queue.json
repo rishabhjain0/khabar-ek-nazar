@@ -14153,5 +14153,55 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIFs2sqPYx3BHmR4CqCQJdlTaDPqB-jAAJQJAACD21RVYHCojkNW4ZzPQQ",
     "tg_msg": 1459
+  },
+  {
+    "id": "cb1bfe43950d",
+    "status": "pending",
+    "created": "2026-12-22T15:00:49.355223+05:30",
+    "image": "output/2026-12-22_1500/cb1bfe43950d.jpg",
+    "caption": "🗞️ जलगांव में ₹1000 में 14 शर्ट के ऑफर पर भगदड़, 30 घायल\n📍 जलगांव, महाराष्ट्र\n\nमहाराष्ट्र के जलगांव में दुकान के उद्घाटन पर 1000 रुपये में 14 शर्ट के ऑफर के दौरान भगदड़ से 30 घायल।\nStampede at clothing shop opening in Jalgaon Maharashtra over 1000 rupees for 14 shirts offer, 30 injured.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Jalgaon #Maharashtra #ShopOpening #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMjBvOUpwNlItanctRTJCc1h6a0FEbi1TNVpnUnRMTmNydDlPUElSYzhFcm0yUzByOG5yYmRhX2ZZUjFyeERMYXI1NG8zWUhLOVVaV1ItbzZCeDhDN0lYLVZDVnV6TWs1Q3QyLXN0eXVfUVdzbWVXMlVpYzhjMVVjYzBLaVc3NmRpa0ViRTdlSE95SGJLazJic29OOFdMRkxnVjAzZEZZQ016RlU3dmt1aC1ETjd2dU1LaDZTYTZKV0JWUEFFazlNd2VvMA?oc=5",
+    "category": "india",
+    "headline": "जलगांव में ₹1000 में 14 शर्ट के ऑफर पर भगदड़, 30 घायल",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "अनोखा ऑफर और भगदड़ की बड़ी घटना।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/maharashtra/mumbai-dozens-injured-as-14-shirts-for-rs-1000-offer-triggers-chaos-in-maharashtra-40477228.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-23258/",
+        "credit": "RafterJr72",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह घटना महाराष्ट्र के जलगांव जिले के चालीसगांव शहर में हुई। क्या ऐसे ऑफर्स पर भारी भीड़ को नियंत्रित करने के लिए कड़े कदम उठाए जाने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-22_1500/cb1bfe43950d.mp4",
+    "reel_style": "clean_split",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "एक हजार रुपये में चौदह शर्ट का ऑफर? | महाराष्ट्र के जलगांव में | एक दुकान पर भारी भीड़ उमड़ने से | भगदड़ मच गई। | रेलिंग टूटने से | तीस से ज्यादा लोग नीचे गिरकर घायल हो गए।",
+    "auto": true,
+    "cost_usd": 0.02491,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-22T15:20:49.355223+05:30",
+    "tg_file": "BAACAgUAAxkDAAIFtWsqQ73KUIZBo7lKwIjibYu6ob7dAAJyJAACD21RVcdJPnQ7vjyHPQQ",
+    "tg_msg": 1461
   }
 ]
