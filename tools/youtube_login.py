@@ -19,7 +19,9 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-SCOPES = "https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly"
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")   # Hindi channel name on a Windows terminal
+SCOPES = ("https://www.googleapis.com/auth/youtube.upload https://www.googleapis.com/auth/youtube.readonly "
+          "https://www.googleapis.com/auth/yt-analytics.readonly")   # owner 2026-12-23: retention data for reports
 client = json.loads((ROOT / "client_secret.json").read_text())["installed"]
 state = secrets.token_urlsafe(16)
 got = {}

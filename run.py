@@ -23,7 +23,7 @@ from pathlib import Path
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
 from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS,
+                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
                        CARRY_MAX, PHOTO_POSTS, MONTAGE_ON, YT_COPY_MIN_RANK, YT_COPY_A)
@@ -491,6 +491,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 **({"video_yt": str(video_yt.relative_to(OUTPUT.parent)).replace("\\", "/")} if video_yt else {})}
                if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
+            **({"reel_secs": round(reels.SECONDS, 1)} if video else {}),
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
@@ -992,7 +993,7 @@ def _youtube_turn(now, dry_run=False):
         print(f"YouTube: {YT_DAILY_LIMIT} Shorts already today")
         return
     last = max(ups, default="")
-    if last and (now - datetime.fromisoformat(last)).total_seconds() < YT_MIN_GAP_HOURS * 3600:
+    if last and (now - datetime.fromisoformat(last)).total_seconds() < YT_MIN_GAP_HOURS * 3600 - 20 * 60:
         print("YouTube: last Short was less than", YT_MIN_GAP_HOURS, "hours ago")
         return
     cands = [e for e in store.queue() if e.get("status") == "posted" and e.get("format") == "reel"
@@ -1002,7 +1003,14 @@ def _youtube_turn(now, dry_run=False):
     if not cands:
         print("YouTube: no new reel to upload")
         return
-    best = max(cands, key=lambda e: (e.get("rank") or 5, e["posted"]))
+    def tier(e):   # the topic group: 0 = sports/politics/entertainment … 2 = business/tech/jobs/schemes
+        return next((k for k, cats in enumerate(YT_TOPIC_TIERS) if e.get("category") in cats), 1)
+
+    def long_enough(e):   # the reel's length (kept since 23 Dec), else guessed from the script (~2.8 words a second)
+        secs = e.get("reel_secs") or (len(str(e.get("voice_text") or "").replace("|", " ").split()) / 2.8 + 1.5)
+        return secs >= YT_MIN_SECONDS
+
+    best = max(cands, key=lambda e: (-tier(e), long_enough(e), e.get("rank") or 5, e["posted"]))
     print(f"YouTube pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
     if dry_run:
         return
