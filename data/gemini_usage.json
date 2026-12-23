@@ -806,36 +806,36 @@
       "usd": 0.060473
     },
     "write": {
-      "calls": 29,
-      "in": 153721,
-      "out": 32760,
+      "calls": 30,
+      "in": 155338,
+      "out": 33335,
       "searches": 0,
-      "usd": 0.226419
+      "usd": 0.231486
     },
     "check": {
-      "calls": 14,
-      "in": 19940,
-      "out": 10714,
+      "calls": 15,
+      "in": 20428,
+      "out": 11369,
       "searches": 0,
-      "usd": 0.084224
+      "usd": 0.088642
     },
     "_skipped": {
       "n": 4,
       "usd": 0.022743
     },
     "photo_check": {
-      "calls": 15,
-      "in": 163070,
-      "out": 1958,
+      "calls": 16,
+      "in": 178231,
+      "out": 2104,
       "searches": 0,
-      "usd": 0.053816
+      "usd": 0.058729
     },
     "voice": {
-      "calls": 30,
-      "in": 9778,
-      "out": 11590,
+      "calls": 32,
+      "in": 10512,
+      "out": 13191,
       "searches": 0,
-      "usd": 0.117901
+      "usd": 0.128943
     },
     "_previews": {
       "n": 12,

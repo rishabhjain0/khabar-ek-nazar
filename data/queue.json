@@ -15222,7 +15222,7 @@
   },
   {
     "id": "230f2d96e858",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-23T09:31:04.506875+05:30",
     "image": "output/2026-12-23_0931/230f2d96e858.jpg",
     "caption": "🗞️ भारत-चीन सीमा पर 62 में से 55 सड़कें पूरी\n📍 नई दिल्ली, भारत\n\nभारत-चीन सीमा पर बनी 62 में से 55 सड़कें, PAC रिपोर्ट में बड़ा दावा।\n55 out of 62 roads completed on India-China border, PAC report claims.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndiaChinaBorder #IndianArmy #DefenceNews #BreakingNews",
@@ -15281,7 +15281,19 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIF9msrR_BsukSkEzhvTB2tFmvEmAuCAAL0IgACD21ZVTJI18QCx6n5PQQ",
-    "tg_msg": 1526
+    "tg_msg": 1526,
+    "fb_post_id": "2265280277758918",
+    "posted": "2026-12-23T17:01:23.912503+05:30",
+    "ig_id": "17922761919554723",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2265280277758918_2196178544352978",
+      "18121519370606771"
+    ],
+    "story_at": "2026-12-23T17:02:33.948711+05:30",
+    "story_fb": "4613133918966302",
+    "story_ig": "17890390626514187"
   },
   {
     "id": "ab56fb374eec",
@@ -16022,5 +16034,71 @@
     "own_comments": [
       "18137922670766599"
     ]
+  },
+  {
+    "id": "z5b74ab52946",
+    "status": "approved",
+    "created": "2026-12-23T17:31:15.417336+05:30",
+    "image": "output/2026-12-23_1731/z5b74ab52946.jpg",
+    "caption": "🗞️ चांद पर पानी किसने खोजा?\n\nइसरो के चंद्रयान-1 ने चांद पर पानी की पुष्टि की थी। मून मिनरॉलॉजी मैपर उपकरण ने यह ऐतिहासिक खोज की। Chandrayaan-1 confirmed water molecules on the Moon.\n\nस्रोत: NASA Science\n📷 फ़ाइल फोटो: 📷 NASA\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandrayaan1 #ISRO #MoonWater #SpaceFacts",
+    "source_link": "https://www.nasa.gov/news-release/nasa-instruments-reveal-water-molecules-on-lunar-surface/",
+    "category": "india",
+    "headline": "चांद पर पानी किसने खोजा?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भारत की ऐतिहासिक अंतरिक्ष खोज का रोचक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Wikimedia Commons video + NASA",
+    "media": [
+      {
+        "type": "photo",
+        "source": "NASA",
+        "url": "https://images.nasa.gov/details/PIA25626",
+        "credit": "📷 NASA",
+        "license": "NASA public domain",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_Pragyan_Rover_Operation_of_Alpha_Particle_Xray_Spectroscope.webm",
+        "credit": "Indian Space Research Organisation / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_Pragyan_rapid_deployment_of_the_ramp_and_rover_solar_panel.webm",
+        "credit": "Indian Space Research Organisation / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chandrayaan-3_Pragyan_Rover_Operation_of_Alpha_Particle_Xray_Spectroscope.webm",
+        "credit": "Indian Space Research Organisation / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 चंद्रयान-1 ने अंतरिक्ष विज्ञान की दिशा बदल दी थी। क्या आप इसरो के इस मिशन के बारे में जानते थे?",
+    "format": "reel",
+    "video": "output/2026-12-23_1731/z5b74ab52946.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप जानते हैं चांद पर पानी की पुष्टि किसने की? | यह कमाल भारत के चंद्रयान-एक मिशन ने किया। | यान पर लगे मून मिनरॉलॉजी मैपर उपकरण ने चंद्रमा के खनिजों में पानी और हाइड्रॉक्सिल के अणुओं की पुष्टि की थी।",
+    "fact": true,
+    "cost_usd": 0.02544,
+    "tg_file": "BAACAgUAAxkDAAIGHGsruKWP85b_N-kdz5uMVkcUvRXYAAI4IgACD21hVS-7eLu50ae-PQQ"
   }
 ]

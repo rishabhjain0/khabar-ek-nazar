@@ -140,5 +140,17 @@
     ],
     "videos": [],
     "at": "2026-12-23T14:33:35.910467+05:30"
+  },
+  "z5b74ab52946": {
+    "photos": [
+      "https://images-assets.nasa.gov/image/PIA25626/PIA25626~medium.jpg",
+      "https://images-assets.nasa.gov/image/PIA24161/PIA24161~small.jpg",
+      "https://images-assets.nasa.gov/image/PIA12231/PIA12231~thumb.jpg"
+    ],
+    "videos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Chandrayaan-3_Pragyan_Rover_Operation_of_Alpha_Particle_Xray_Spectroscope.webm/960px-Chandrayaan-3_Pragyan_Rover_Operation_of_Alpha_Particle_Xray_Spectroscope.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Chandrayaan-3_Pragyan_rapid_deployment_of_the_ramp_and_rover_solar_panel.webm/960px-Chandrayaan-3_Pragyan_rapid_deployment_of_the_ramp_and_rover_solar_panel.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+    ],
+    "at": "2026-12-23T17:32:00.913686+05:30"
   }
 }

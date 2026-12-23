@@ -572,5 +572,70 @@
       "source": "AajTak",
       "score": 21
     }
+  },
+  "z5b74ab52946": {
+    "at": "2026-12-23T17:31:15.417336+05:30",
+    "post": {
+      "headline": "चांद पर पानी किसने खोजा?",
+      "highlight": "पानी किसने खोजा",
+      "points": [
+        "चंद्रयान-1 ने की पुष्टि",
+        "एम-3 उपकरण से खोज",
+        "चांद पर मिले पानी के अणु"
+      ],
+      "description": "इसरो के चंद्रयान-1 ने चांद पर पानी की पुष्टि की थी। मून मिनरॉलॉजी मैपर उपकरण ने यह ऐतिहासिक खोज की। Chandrayaan-1 confirmed water molecules on the Moon.",
+      "photo_topic": "space_rocket",
+      "photo_search": "Chandrayaan 1 Moon",
+      "broll": "chandrayaan moon space",
+      "visual_queries": [
+        "Chandrayaan 1 spacecraft",
+        "Moon Mineralogy Mapper",
+        "Moon surface water NASA"
+      ],
+      "cta": {
+        "type": "share",
+        "say": "अंतरिक्ष प्रेमियों के साथ शेयर करें।"
+      },
+      "hashtags": [
+        "#Chandrayaan1",
+        "#ISRO",
+        "#MoonWater",
+        "#SpaceFacts"
+      ],
+      "first_comment": "📌 चंद्रयान-1 ने अंतरिक्ष विज्ञान की दिशा बदल दी थी। क्या आप इसरो के इस मिशन के बारे में जानते थे?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "चांद पर पानी किसने ढूंढा?",
+      "value": {
+        "what": "चांद पर पानी के अणुओं की पुष्टि",
+        "who": "इसरो का चंद्रयान-1 और एम3 उपकरण",
+        "when_where": "चंद्रमा की सतह",
+        "number": "",
+        "why": "चंद्रमा के खनिजों में पानी और हाइड्रॉक्सिल की मौजूदगी मिली"
+      },
+      "fact_tags": [
+        "🚀 चंद्रयान-1",
+        "🌕 चांद पर पानी",
+        "📚 NASA Science"
+      ],
+      "voice": "क्या आप जानते हैं चांद पर पानी की पुष्टि किसने की? | यह कमाल भारत के चंद्रयान-एक मिशन ने किया। | यान पर लगे मून मिनरॉलॉजी मैपर उपकरण ने चंद्रमा के खनिजों में पानी और हाइड्रॉक्सिल के अणुओं की पुष्टि की थी।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "भारत की ऐतिहासिक अंतरिक्ष खोज का रोचक तथ्य",
+      "sensitive": false,
+      "_photo_credit": "📷 NASA",
+      "_facts": {}
+    },
+    "item": {
+      "id": "z5b74ab52946",
+      "category": "india",
+      "title": "क्या आप जानते हैं चांद पर पानी की पुष्टि में किस भारतीय मिशन की अहम भूमिका थी?",
+      "link": "https://www.nasa.gov/news-release/nasa-instruments-reveal-water-molecules-on-lunar-surface/",
+      "source": "NASA Science",
+      "score": 20,
+      "fact": true
+    }
   }
 }
