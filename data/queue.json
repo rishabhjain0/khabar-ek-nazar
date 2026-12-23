@@ -16115,7 +16115,7 @@
   },
   {
     "id": "7a29c7fe01d9",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-23T18:31:22.601564+05:30",
     "image": "output/2026-12-23_1831/7a29c7fe01d9.jpg",
     "caption": "🏛️ आसनसोल में राहुल गांधी का काफिला रोका\n📍 आसनसोल, पश्चिम बंगाल\n\nपश्चिम बंगाल के आसनसोल में खदान हादसे के पीड़ितों से मिलने जा रहे राहुल गांधी का काफिला पुलिस ने रोका।\nRahul Gandhi's convoy was stopped by police in Asansol while heading to meet coal mine accident victims.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: indiatv.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Asansol #WestBengal #BreakingNews",
@@ -16168,10 +16168,24 @@
     "voice_text": "आसनसोल में राहुल गांधी का काफिला पुलिस ने अचानक क्यों रोका? दरअसल, वे चिनाकुड़ी कोयला खदान हादसे के पीड़ितों से मिलने जा रहे थे, जहाँ बयालीस लोगों की जान गई थी।",
     "auto": true,
     "cost_usd": 0.056604,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-23T18:51:22.601564+05:30",
     "tg_file": "BAACAgUAAxkDAAIGHWsrxpCKv1iMxW7H1wntciEq8BDDAAJgIgACD21hVW9n2-ng1O-nPQQ",
-    "tg_msg": 1565
+    "tg_msg": 1565,
+    "fb_post_id": "3364271207097826",
+    "posted": "2026-12-23T19:32:10.050692+05:30",
+    "ig_id": "18114141803228089",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "3364271207097826_1169364962656575",
+      "18116519396256170"
+    ],
+    "yt_id": "8zadpjWY-w0",
+    "yt_at": "2026-12-23T19:35:55.531725+05:30",
+    "story_at": "2026-12-23T19:36:01.823409+05:30",
+    "story_fb": "3602784049902808",
+    "story_ig": "17982453461931351"
   },
   {
     "id": "27fa413f991c",
@@ -16288,5 +16302,171 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGH2srx9h09X0cXm7aebjpLxoaoIf1AAJmIgACD21hVXFIksuyGc1NPQQ",
     "tg_msg": 1567
+  },
+  {
+    "id": "84bbd39cea53",
+    "status": "pending",
+    "created": "2026-12-23T19:33:56.805754+05:30",
+    "image": "output/2026-12-23_1933/84bbd39cea53.jpg",
+    "caption": "🎬 नसीरुद्दीन शाह पर राकेश बेदी का तीखा सवाल\n📍 भारत\n\nनसीरुद्दीन शाह के बयान पर राकेश बेदी का पलटवार। Rakesh Bedi slams Naseeruddin Shah over Dhurandhar film comments.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RakeshBedi #NaseeruddinShah #Dhurandhar #BollywoodNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbnppNXFOUm0zUFV5cUFCdkNxMnBzSnJ2SlFOdXY5X2lHZExCZDA3ZHdVcHBXaXJfcHBBYjZKcDRHcThkY1htMmxiZDRBNDFsdlczdGh1Ql9YWUtxT2ZzVEw4dlNvaFZheWxkSzFjc1NXMFk3WEdIMkQ5X0VMMkljUHNNWWRZcTBEZHJjVmpfdzlKZGE3cFNSMWZfS0xTaGFEdDczZmhwcUg0NVRIU0pGeGNrS0dWSzcyQ1B5VWVhSjZCNFRTUnVINDNxb1FmR1pyVkJLbXI3bU1xb3lzVUEzUWtCRVdQTHZsQmFsMmpiTWVUUElWSTBvc2J0N0hCbG5jWDR3eFo0VExPU1HSAZACQVVfeXFMT3o1WFZ0dnNGQnVkcURqcy15SDBxTTFQVzBlV3JwQVZoaVp6QzZyclJYU1JydEhuUEhNdUUteXJVTkdkRjdzdVB4R3VPTUx6aElJQXJQU0xHT29ETzFoZzRibV9zd3daUklJMmpxX01HZThpNmliZHBKcS1KZTB1cU1XMHA0S0VIWEZocmdnSjZxYWt0UTBubWdfNXVmb0JxWWhheElpVWZwZk5GTHNLelVRdEt4d2lGOGU3R1hyS2R3anYtLXJYMzZEbElPX20ybW0wcnlWZkxnRzlpc0pDaFEtMDBFZmlVRUk1MXBYT0t3Z1R2SWNnQUxxUEI1WkhkZHAteURtT2lQZllzNTdxM0s?oc=5",
+    "category": "entertainment",
+    "headline": "नसीरुद्दीन शाह पर राकेश बेदी का तीखा सवाल",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "दिग्गज अभिनेताओं के बीच बयानबाजी से बॉलीवुड में चर्चा तेज है।",
+    "gemini_calls": 5,
+    "photo": "og_image: aajtak.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "aajtak.in",
+        "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-dhurandhar-comment-sparks-controversy-fwice-iftda-demands-apology-rakesh-bedi-reaction-aditya-dhar-tmovj-dskc-2728391-2026-12-22",
+        "credit": "फोटो: aajtak.in",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Rakesh Bedi, Naseeruddin Shah"
+    ],
+    "first_comment": "📌 22 दिसंबर 2026 को राकेश बेदी ने नसीरुद्दीन शाह के बयान पर सवाल उठाया था। क्या आपको लगता है कि कलाकारों के बीच ऐसी बहस से फिल्मों पर असर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-23_1933/84bbd39cea53.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "नसीरुद्दीन शाह ने | धुरंधर फिल्म की | तीखी आलोचना की। | इस पर पलटवार कर | राकेश बेदी ने पूछा | कि उन्हें यह फिल्म | ऑफर किसने की थी। | अब बॉलीवुड में | यह विवाद | तेज हो गया है।",
+    "auto": true,
+    "cost_usd": 0.096051,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-23T19:53:56.805754+05:30",
+    "tg_file": "BAACAgUAAxkDAAIGIWsr1UHOpeKa4dZVWZU-Mw4sLUTfAAKRIgACD21hVSqURAG-8AUdPQQ",
+    "tg_msg": 1569
+  },
+  {
+    "id": "0fa7d3d7dbf2",
+    "status": "pending",
+    "created": "2026-12-23T19:36:49.013541+05:30",
+    "image": "output/2026-12-23_1936/0fa7d3d7dbf2.jpg",
+    "caption": "🎬 धुरंधर फ़िल्म पर नसीरुद्दीन शाह के बयान से विवाद\n\nअभिनेता नसीरुद्दीन शाह के बयान पर बॉलीवुड में विवाद और माफी की मांग। Naseeruddin Shah statement on film Dhurandhar sparks controversy.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NaseeruddinShah #KaranJohar #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9oU09JbHJPQnZQeUItcWNkOXlEZ1ZEaUZPSzBnNFZqRmpWbkIzcC13S2txRnJBU2M1aEZ0M0tSTklPUWM3SGJqaTJHZUFKSktneGJXQmVxNW5ySzA00gFiQVVfeXFMUFpwSm5sZ183alJCcVg0QmhDc1ZlSW1tN0ZpTFlKQWdOcXk4T2dPRXVBV0ZFS2JjellGOGRkNTJQbm1ZaVc0dFRzb0lQNy10SjRmT25ISHptcENwclEzZGRiYWc?oc=5",
+    "category": "entertainment",
+    "headline": "धुरंधर फ़िल्म पर नसीरुद्दीन शाह के बयान से विवाद",
+    "score": 23,
+    "rank": 6,
+    "rank_why": "बॉलीवुड के बड़े कलाकारों से जुड़ा बड़ा विवाद है।",
+    "gemini_calls": 5,
+    "photo": "og_image: amarujala.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "url": "https://www.amarujala.com/entertainment/karan-johar-shares-cryptic-post-did-take-dig-on-naseeruddin-shah-dhurandhar-row-2026-12-23",
+        "credit": "फोटो: amarujala.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "abplive.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: नसीरुद्दीन शाह ने असल में क्या बयान दिया था, यह नहीं बताया (अधूरी/गोल बात); पहले वाक्य के सवाल 'किस बयान पर' का साफ़ जवाब नहीं मिला",
+      "👤 इनकी फ़ोटो नहीं मिली: Rakesh Bedi"
+    ],
+    "first_comment": "📌 नसीरुद्दीन शाह के बयान के बाद फिल्म संगठनों ने उनसे सार्वजनिक माफी की मांग की है। इस विवाद पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-23_1936/0fa7d3d7dbf2.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "नसीरुद्दीन शाह के | किस बयान पर | बवाल मचा है? | फिल्म 'धुरंधर' पर | अभिनेता की तीखी टिप्पणी पर | करण जौहर ने | आपत्ति जताई है। | वहीं फिल्म संगठनों ने | नसीरुद्दीन शाह से | सार्वजनिक माफी की | मांग की है।",
+    "cost_usd": 0.043031,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGJmsr1fUrefAi8fJvEJj-vd10AAGTxQACkiIAAg9tYVW0NtytbfAXxD0E",
+    "tg_msg": 1574
+  },
+  {
+    "id": "3082d177613d",
+    "status": "approved",
+    "created": "2026-12-23T19:36:49.013541+05:30",
+    "image": "output/2026-12-23_1936/3082d177613d.jpg",
+    "caption": "💰 सेबी ने बदले SME IPO नियम, खुदरा निवेशकों को राहत\n📍 नई दिल्ली, भारत\n\nभारतीय प्रतिभूति एवं विनिमय बोर्ड ने SME IPO नियमों में बदलाव कर न्यूनतम निवेश ₹1 लाख किया। SEBI modified SME IPO rules, reducing minimum investment to 1 lakh rupees.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SEBI #SMEIPO #StockMarket #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNHREOWxxSEk4NXY3eUVzd2gtMzNqM1hibUNJRVg1cjZ6bU9wTTBuWkc3aUl3dnNWckRLOE02R2ZsNnFneG41ajlVVnd1Y1UzQld2ZHRjS0hmZU1DcU9hVy1USWljQXVKaHpJTTlsS21sZWdyTzNOdTEwem5fZV9aX0NkdlNZMTl1SVBNNFQ4QWRadDNCT1BkYUZHd2U3cm1mRTcyd2FVLWhSZFJPa0M4MHBnc242Qi15OHZpNC1Bc3M3U1XSAcgBQVVfeXFMUE9QR1BKeUZQeDFhOGdRVlpoemdUMEwxeWYzN1dhcDQ4cjVVSkZSZGt3cVZxOXdXaWFyaDQtNWc4MTR3cmc4UWE4bFEtd3FZRGtSd2JHMzJyZjFKcmJ4ZTRXS0NiQm1wczVQN1UzQ2lyRDdnTnNGZzdlVU0zbjJEVjY0RlU4dTJteUQ0cDNYMlBfX2xER1E3UG9SVV9TMHJGb2tlZVdRRnJNb2V0dWhHU1EySlZ2TnZuOHpSYU9DOWdfd0JZWm5MaDY?oc=5",
+    "category": "business",
+    "headline": "सेबी ने बदले SME IPO नियम, खुदरा निवेशकों को राहत",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "खुदरा निवेशकों और शेयर बाजार से जुड़ी बड़ी खबर।",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/business/news/story/sebi-rules-change-sme-ipo-minimum-size-cut-to-one-lakh-tutd-dskc-2728914-2026-12-23",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-14924/",
+        "credit": "VariousPhotography",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-44598/",
+        "credit": "MingMedia",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सेबी की बोर्ड बैठक में यह बड़ा फैसला बाइस दिसंबर दो हज़ार छब्बीस को लिया गया। क्या आप एसएमई आईपीओ में निवेश करते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-23_1936/3082d177613d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सेबी ने एसएमई आईपीओ | नियमों में बड़ा बदलाव किया है। | खुदरा निवेशकों के लिए | न्यूनतम निवेश सीमा | दो लाख से घटाकर | एक लाख रुपये कर दी गई है। | अब सेकेंडरी मार्केट में | सिंगल शेयर ट्रेडिंग भी | होगी।",
+    "cost_usd": 0.038274,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 20:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGJ2sr1l-H-eeMhz8hw22Ox54JTiLxAAKTIgACD21hVYs_V42BD7_9PQQ",
+    "tg_msg": 1575
   }
 ]
