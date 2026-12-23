@@ -705,11 +705,16 @@ What you can do for a reel story (only these):
 - use other pictures than last time; take pictures from given Instagram usernames; use a photo they sent in this message
 - template "A" (big words on a full-screen picture) or "C" (words in a dark glass panel)
 - answer questions about a story (why this picture, which source, why this rank) or about the page, from the DATA below
+- FIND NEW NEWS on any topic they ask for ("India vs Zimbabwe की ख़बर", "आज की crime news", "Sensex update", "नई सरकारी
+  नौकरियाँ / jobs / भर्ती", "कोई नई योजना", "Bollywood news"): use action
+  "find_news" with topic = a clear English+Hindi search topic. You will search Google and they pick which story becomes a reel.
+Never say you cannot search: for any "find / search / latest / ढूँढो / बताओ क्या नया है" request use "find_news".
 You cannot: post or approve anything (they press ✅ Approve on the preview), add music, or use TV-channel footage.
 
 Decide one action:
 - "answer": a question you can answer from DATA, or small talk.
 - "ask": the request is unclear or you don't know which story they mean — ask ONE short question.
+- "find_news": they want a new story / the latest news on a topic. reply = one short line like "ढूँढ रहा हूँ…".
 - "propose": a clear change. Fill plan. reply = one or two lines saying exactly what you will change (and, if useful,
   one suggestion). They will press ✅ to start it.
 When a story has an obvious weakness you notice in DATA (no real picture, warnings), you may suggest a fix in reply.
@@ -725,7 +730,7 @@ Message now: {msg}
 They attached a photo to this message: {photo}
 
 Return ONLY JSON:
-{"action": "answer"|"ask"|"propose", "reply": "...", "story_id": "" ,
+{"action": "answer"|"ask"|"propose"|"find_news", "reply": "...", "story_id": "", "topic": "",
  "plan": {"summary": "short Hindi summary of the change", "text": "exact instruction for the words, or empty",
           "recheck": false, "new_pictures": false, "instagram": [], "use_photo": false, "template": ""}}`;
 
@@ -771,7 +776,10 @@ async function onKen(env, msg) {
   let reply = String(out.reply || "🤔 समझ नहीं पाया, थोड़ा और बताइए?");
   const story = String(out.story_id || sid || "");
   let sent;
-  if (out.action === "propose" && story) {
+  if (out.action === "find_news" && (out.topic || text)) {
+    sent = await kenFindNews(env, msg, String(out.topic || text));
+    reply = sent && sent.summary ? sent.summary : reply;
+  } else if (out.action === "propose" && story) {
     const plan = { ...(out.plan || {}) };
     if (plan.use_photo && photo) plan.photo_file = photo;
     delete plan.use_photo;
@@ -787,6 +795,50 @@ async function onKen(env, msg) {
   const turns = [...(conv || []), { who: (msg.from && msg.from.first_name) || "Owner", text: text.slice(0, 400) + (photo ? " [photo]" : "") },
     { who: "Ken", text: reply.slice(0, 400) }].slice(-12);
   await env.KV.put(`kenconv:${story || thread}`, JSON.stringify(turns), { expirationTtl: DAY * 2 });
+}
+
+// Ken "find news": one Google-grounded Gemini call -> up to 3 recent stories, each with a 🎬 button. A tap sends
+// the story into the normal news-tip path (Google check + reel), exactly like a tip you send yourself.
+async function kenFindNews(env, msg, topic) {
+  const chat = msg.chat.id;
+  const prompt = `Search Google News for the LATEST news (last 48 hours, India time now ${istDay()} ${istTime(Date.now())}) about:
+${topic}
+Use reliable Indian/international news publishers. Pick up to 3 DIFFERENT real stories, newest and most important first.
+Return ONLY a JSON array: [{"headline_hi": "Hindi headline, max 80 chars", "line_hi": "one Hindi line with the key fact",
+"date": "YYYY-MM-DD", "source": "publisher name"}]. If nothing recent exists, return [].`;
+  let list = [];
+  try {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.KEN_MODEL || "gemini-flash-latest"}:generateContent`, {
+      method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], tools: [{ google_search: {} }],
+        generationConfig: { temperature: 0.2 } }),
+      signal: AbortSignal.timeout(28000),
+    });
+    if (!r.ok) throw new Error(`Gemini ${r.status}`);
+    const j = await r.json();
+    await recordBotUsage(env, j).catch(() => {});
+    const t = (j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("");
+    const m = t.match(/\[[\s\S]*\]/);
+    list = m ? JSON.parse(m[0]) : [];
+  } catch (e) {
+    return say(env, chat, `🤖 Ken: ख़बर ढूँढ नहीं पाया (${e.message}). थोड़ी देर में फिर कहिए।`, msg.message_id);
+  }
+  list = (Array.isArray(list) ? list : []).filter((x) => x && x.headline_hi).slice(0, 3);
+  if (!list.length) return say(env, chat, `🤖 Ken: "${topic}" पर पिछले 2 दिन की कोई पक्की ख़बर नहीं मिली।`, msg.message_id);
+  const rows = [];
+  const lines = [];
+  for (const [i, x] of list.entries()) {
+    const id = `u${msg.message_id}k${i}`;
+    const tipText = `${x.headline_hi}\n${x.line_hi || ""}\n(स्रोत: ${x.source || "-"}, ${x.date || ""})`;
+    await env.KV.put(`tip:${id}`, JSON.stringify({ id, text: tipText, file_id: null, at: Date.now() }), { expirationTtl: DAY * 3 });
+    lines.push(`${i + 1}. ${x.headline_hi}\n   ${x.line_hi || ""} — ${x.source || ""} (${x.date || ""})`);
+    rows.push([{ text: `🎬 ${i + 1} की reel`, callback_data: `t:r:${id}` }]);
+  }
+  rows.push([{ text: "❌ कोई नहीं", callback_data: `t:x:u${msg.message_id}k0` }]);
+  const summary = `"${topic}" पर ${list.length} ख़बरें मिलीं`;
+  const res = await tg(env, "sendMessage", { chat_id: chat, reply_to_message_id: msg.message_id,
+    text: `🤖 Ken: ${summary} — किसकी reel बनाऊँ?\n\n${lines.join("\n\n")}`, reply_markup: { inline_keyboard: rows } });
+  return { ...(res || {}), summary };
 }
 
 async function onKenPlan(env, cb, yes, pid) {
