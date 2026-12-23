@@ -870,17 +870,56 @@ async function onKenPlan(env, cb, yes, pid) {
 }
 
 // ---------- news tips ----------
-async function startWorkflow(env, file, inputs) {
-  // start a GitHub Actions workflow immediately
+const GH_HEADERS = (env) => ({ Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
+  "User-Agent": "khabar-ek-nazar-bot", "Content-Type": "application/json" });
+
+// Owner 2026-12-23: jobs run on the owner's PC (a GitHub runner named "pc" in Docker) whenever it is online — no
+// GitHub minutes — and on GitHub's machines otherwise. The answer is kept 2 minutes (one GitHub call per burst).
+async function pickRunner(env) {
+  if (env.PC_RUNNER === "off") return "ubuntu-latest";
+  const cached = await env.KV.get("runner:pick");
+  if (cached) return cached;
+  let pick = "ubuntu-latest";
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/runners`, { headers: GH_HEADERS(env) });
+    if (r.ok) {
+      const pc = ((await r.json()).runners || []).find((x) => x.name === "pc");
+      if (pc && pc.status === "online") pick = "pc";
+    }
+  } catch (e) { /* GitHub busy: use its machines */ }
+  await env.KV.put("runner:pick", pick, { expirationTtl: 120 });
+  return pick;
+}
+
+async function startWorkflow(env, file, inputs, runner) {
+  // start a GitHub Actions workflow immediately (on the PC when it is online)
+  const where = runner || (await pickRunner(env));
+  if (where === "pc") await env.KV.put(`lastinputs:${file}`, JSON.stringify(inputs || {}), { expirationTtl: 7200 });   // for the rescue
   const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/workflows/${file}/dispatches`, {
-    method: "POST",
-    headers: {
-      Authorization: `Bearer ${env.GH_TOKEN}`, Accept: "application/vnd.github+json",
-      "User-Agent": "khabar-ek-nazar-bot", "Content-Type": "application/json",
-    },
-    body: JSON.stringify({ ref: "main", ...(inputs ? { inputs } : {}) }),
+    method: "POST", headers: GH_HEADERS(env),
+    body: JSON.stringify({ ref: "main", inputs: { ...(inputs || {}), runner: where } }),
   });
   return r.status === 204;
+}
+
+// Safety net (every 30 min): a job waiting for the PC more than 5 minutes (PC went to sleep / offline) is cancelled
+// and started again on GitHub's machines with the same inputs.
+async function rescueStuckRuns(env) {
+  try {
+    const r = await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/runs?status=queued&per_page=30`, { headers: GH_HEADERS(env) });
+    if (!r.ok) return;
+    for (const run of (await r.json()).workflow_runs || []) {
+      if (Date.now() - Date.parse(run.created_at) < 5 * 60 * 1000) continue;
+      const jr = await fetch(run.jobs_url, { headers: GH_HEADERS(env) });
+      const jobs = jr.ok ? (await jr.json()).jobs || [] : [];
+      if (!jobs.some((j) => (j.labels || []).includes("pc") && j.status === "queued")) continue;
+      const file = String(run.path || "").split("/").pop();
+      const inputs = (await env.KV.get(`lastinputs:${file}`, "json")) || {};   // the GitHub API does not return a run's inputs
+      await fetch(`https://api.github.com/repos/${env.GH_REPO}/actions/runs/${run.id}/cancel`, { method: "POST", headers: GH_HEADERS(env) });
+      await env.KV.put("runner:pick", "ubuntu-latest", { expirationTtl: 1800 });   // trust GitHub for the next half hour
+      if (file) await startWorkflow(env, file, inputs, "ubuntu-latest");
+    }
+  } catch (e) { console.log("rescue failed", e && e.message); }
 }
 
 async function onNewsTip(env, msg, textOverride) {
@@ -1192,6 +1231,7 @@ export default {
       const reqs = await Promise.all(waiting.keys.map((k) => env.KV.get(k.name, "json")));
       if (reqs.some((r) => r && Date.now() - r.at > 10 * 60 * 1000)) jobs.push(startWorkflow(env, "custom.yml"));
     }
+    jobs.push(rescueStuckRuns(env));
     ctx.waitUntil(Promise.all(jobs));
   },
 };

@@ -3,7 +3,11 @@ name: News tips from Telegram
 # Started instantly by the Cloudflare Worker when you send news to the bot.
 # The Worker clock also restarts it if a tip waits more than 10 minutes.
 on:
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      runner:
+        description: "where to run: ubuntu-latest (GitHub) or pc (the owner's PC, chosen by the Cloudflare clock when it is online)"
+        default: ubuntu-latest
 
 concurrency:
   group: khabar-state
@@ -14,7 +18,7 @@ permissions:
 
 jobs:
   tips:
-    runs-on: ubuntu-latest
+    runs-on: ${{ inputs.runner || 'ubuntu-latest' }}   # owner 2026-12-23: 'pc' = the owner's PC (free minutes)
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
@@ -28,7 +32,7 @@ jobs:
         id: venv
         with:
           path: .venv
-          key: venv-${{ runner.os }}-${{ steps.py.outputs.python-version }}-${{ hashFiles('requirements.txt') }}
+          key: venv-${{ runner.os }}-${{ runner.environment }}-${{ steps.py.outputs.python-version }}-${{ hashFiles('requirements.txt') }}
       - if: steps.venv.outputs.cache-hit != 'true'
         run: python -m venv .venv && .venv/bin/pip install -q -r requirements.txt
       - run: echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
