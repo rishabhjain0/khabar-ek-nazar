@@ -56,9 +56,23 @@ MAX_REEL = 25.0   # owner 2026-12-21: full news, max ~25 s (was 17.5, which made
 LAST_CTA = ""
 
 
+def story_cta(post):
+    """Owner 2026-12-23: Gemini's ending line for THIS story (post["cta"]), checked; None -> the fixed lines."""
+    c = post.get("cta") if isinstance(post.get("cta"), dict) else {}
+    kind, say = str(c.get("type") or "").strip().lower(), " ".join(str(c.get("say") or "").split())
+    base = {e["key"]: e for e in END_CTAS}.get(kind)
+    if not base or not (8 <= len(say) <= 60) or len(say.split()) > 9:
+        return None
+    if say[-1] not in "।?!.":
+        say += "।"
+    return {**base, "say": say}
+
+
 def end_cta(item):
     """The call to action (key / icon / pill text / say = the anchor's last line): crime and accidents ask for a
     comment, useful news (jobs, schemes, money) asks for a share, the rest ask for a follow."""
+    if item.get("_cta"):
+        return item["_cta"]
     title = str(item.get("title", ""))
     if any(w in title for w in CTA_CRIME):
         return END_CTAS[1]
@@ -1443,6 +1457,9 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         srcs = [s for s in ([video] if video else []) + ([photo] if photo and not video else []) + list(extras) if s]
         stock = {str(s) for s in (post.get("_stock_files") or [])}
         srcs = sorted(srcs, key=lambda s: str(s) in stock)   # real pictures of the story first, stock motion after
+        first = str(post.get("_first_shot") or "")
+        if first:   # the people picture (or the photo of them together) opens the reel
+            srcs = [s for s in srcs if str(s) == first] + [s for s in srcs if str(s) != first]
         if len(srcs) >= 2:
             marks = cut_times(caps0, SECONDS)
             montage = out_path.parent / f"{out_path.stem}_montage.mp4"

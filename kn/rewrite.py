@@ -37,7 +37,8 @@ WHY_IT_MATTERS: 1-2 sentences for ordinary Indian families
 WHAT_NEXT: what happens next / date to watch, or -
 LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
 MAIN_SOURCE: the most reliable publisher that reported it, or -
-INSTAGRAM: the verified Instagram username(s) of the main person / team / company / police force in the story — find them with a Google search like '<name> instagram' (the instagram.com/<username> result); up to 3, comma-separated, without @; never TV channels, news pages, fan pages or BCCI/ICC/IPL; or -
+INSTAGRAM: the verified Instagram username(s) of the main person / team / company / police force in the story — find them with a Google search like '<name> instagram' (the instagram.com/<username> result); up to 3, comma-separated, without @, in the SAME ORDER as PEOPLE (write none for a person without one); never TV channels, news pages, fan pages or BCCI/ICC/IPL; or -
+PEOPLE: the famous / named people central to this story (players, actors, politicians, officials) — up to 3 full names in English, comma-separated, most important first; or -
 FOUND: yes / no  (did you find reports of this exact story?)
 SENSITIVE: yes / no  (ONLY these: religion/caste/community clash or hate, riots, mob lynching, communal tension;
   war, terror attack or border firing details that come from unofficial or unconfirmed sources; a sexual crime where the
@@ -126,6 +127,12 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    स्मृति मंधाना नंबर-1 → ["Smriti Mandhana", "India women cricket team"]। "stock market chart falling" जैसे धुंधले शब्द नहीं।
    instagram — ख़बर के मुख्य व्यक्ति/संस्था के असली Instagram username (बिना @), ज़्यादा से ज़्यादा 3 — सिर्फ़ जो पक्का पता हो
    (जैसे "smriti_mandhana", "iamsrk", "mumbaipolice", "hyundaiindia"); TV चैनल, न्यूज़ पेज, BCCI/ICC/IPL कभी नहीं; पता न हो तो []।
+9क. cta — reel की आख़िरी बोली जाने वाली लाइन (एंकर voice के बाद बोलेगी), इसी ख़बर के हिसाब से:
+   {{"type": "follow" | "comment" | "share", "say": "..."}} — say 3-7 शब्द, आसान हिंदी, "।" या "?" पर ख़त्म।
+   comment = ख़बर पर लोगों की राय बनती हो (विवाद, अपराध, बड़ा फ़ैसला) — say में ख़बर से जुड़ा सीधा सवाल,
+   जैसे "क्या विराट वर्ल्ड कप जिताएंगे? कमेंट करें।"; share = काम की ख़बर (नौकरी, योजना, दाम, चेतावनी), जैसे
+   "किसान दोस्तों को ज़रूर भेजें।"; follow = बाक़ी, जैसे "क्रिकेट की हर ख़बर के लिए फ़ॉलो करें।"
+   voice में call-to-action मत लिखो — वह सिर्फ़ cta.say में।
 9. first_comment — पोस्ट होते ही पेज ख़ुद पहला कमेंट करेगा: 1-2 छोटी पंक्तियाँ, शुरुआत "📌" से।
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
    एक आसान सवाल। कोई लिंक, हैशटैग या "Follow करें" नहीं। नई बात न हो तो सिर्फ़ एक सवाल।
@@ -229,7 +236,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -332,7 +339,9 @@ def _parse_report(text: str) -> dict:
         "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
         "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
-        "instagram": [u.strip().lstrip("@").split("/")[-1] for u in val("INSTAGRAM").split(",") if u.strip()][:3],
+        "instagram": [u.strip().lstrip("@").split("/")[-1] for u in val("INSTAGRAM").split(",")
+                      if u.strip() and u.strip().lower() not in ("none", "-", "na", "n/a")][:3],
+        "people": [p.strip() for p in val("PEOPLE").split(",") if p.strip() and p.strip() != "-"][:3],
         "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "crime": yes("CRIME"), "breaking": yes("BREAKING"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
         "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),
@@ -545,7 +554,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
             problems += value_check(post, facts)             # (a fail now only shows as a warning on the preview)
             calls += 1
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning

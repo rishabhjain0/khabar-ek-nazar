@@ -164,17 +164,18 @@ def _small(url: str) -> bytes:
     return r.content
 
 
-LAST_REJECTED_PHOTOS, LAST_SEEN_PHOTOS = set(), set()   # what the check refused / actually looked at
+LAST_REJECTED_PHOTOS, LAST_SEEN_PHOTOS = set(), set()
+LAST_PEOPLE_IN = {}   # ("p"|"v", candidate index) -> names of the story's people visible in it   # what the check refused / actually looked at
 LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS = [], []   # every candidate the media check found fitting (for several shots)
 
 
 def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (),
-               video_query: str = "", video_cands: list[dict] = ()) -> tuple[int, int]:
+               video_query: str = "", video_cands: list[dict] = (), people: list[str] = ()) -> tuple[int, int]:
     """One merged Gemini Vision call to pick the best photo and/or video from candidates. Returns (photo_idx, video_idx)."""
     global LAST_BACKUP_VIDEO, LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS
     LAST_BACKUP_VIDEO = -1
     LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS = [], []
-    LAST_REJECTED_PHOTOS.clear(); LAST_SEEN_PHOTOS.clear()
+    LAST_REJECTED_PHOTOS.clear(); LAST_SEEN_PHOTOS.clear(); LAST_PEOPLE_IN.clear()
     if not GEMINI_API_KEY or (not photo_cands and not video_cands):
         return -1, -1
     parts, sections = [], []
@@ -214,9 +215,16 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
     if not sections:
         return -1, -1
     has_official = any(video_cands[i].get("official") for i in v_map)
+    people = [str(p) for p in people if str(p).strip()][:3]
+    people_rule = ("" if len(people) < 2 else
+        f"\nPEOPLE in this story: {', '.join(people)}. For EVERY photo and video you list in good_photos / good_videos, "
+        "say which of these people are clearly visible (recognisable face) in people_in, e.g. "
+        '{"P0": ["' + people[0] + '"], "V2": ["' + people[0] + '", "' + people[1] + '"]}. '
+        "A photo showing them TOGETHER is the best best_photo. Never name a person who is not clearly visible.\n")
     parts.append({"text": MEDIA_CHECK_PROMPT.format(
         headline=headline, sections="\n\n".join(sections), official_rule=OFFICIAL_RULE if has_official else "",
-        backup_field='"backup_video": index or -1, ' if has_official else "")})
+        backup_field='"backup_video": index or -1, ' if has_official else "")
+        + (people_rule + 'Also return "people_in": {...} in the same JSON.' if people_rule else "")})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
     for attempt in range(2):   # 2026-12-23: a garbled reply ("Invalid \\uXXXX escape") once skipped the whole check
@@ -240,6 +248,14 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
     LAST_PICK_WHY = str(res.get("why", ""))[:160]
     LAST_GOOD_PHOTOS = [p_map[i] for i in (res.get("good_photos") or []) if isinstance(i, int) and 0 <= i < len(p_map)]
     LAST_GOOD_VIDEOS = [v_map[i] for i in (res.get("good_videos") or []) if isinstance(i, int) and 0 <= i < len(v_map)]
+    LAST_PEOPLE_IN.clear()
+    for k, who in (res.get("people_in") or {}).items():   # "P3" / "V1" -> names (multi-person stories)
+        try:
+            kind, i = str(k)[0].upper(), int(str(k)[1:])
+            idx = (p_map if kind == "P" else v_map)[i]
+            LAST_PEOPLE_IN[(kind.lower(), idx)] = {str(w) for w in (who or []) if str(w) in people}
+        except (ValueError, IndexError):
+            continue
     LAST_REJECTED_PHOTOS.update({p_map[i] for i in (res.get("rejected_photos") or []) if isinstance(i, int) and 0 <= i < len(p_map)})
     LAST_SEEN_PHOTOS.clear(); LAST_SEEN_PHOTOS.update(p_map)
     bk = res.get("backup_video", -1)

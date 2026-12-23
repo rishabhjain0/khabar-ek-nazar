@@ -119,9 +119,24 @@ def candidates(item, post):
     found = list((post.get("_facts") or {}).get("instagram") or [])   # from the research Google search (23 Dec)
     people = list(dict.fromkeys(str(u).strip().lstrip("@") for u in found + list(post.get("instagram") or []) if str(u).strip()))[:3]
     people = [u for u in people if re.fullmatch(r"[A-Za-z0-9._]{2,30}", u) and not BAD_HANDLE.search(u)]
+    names = [str(n) for n in ((post.get("_facts") or {}).get("people") or []) if str(n).strip()][:3]
+    multi = len(names) >= 2   # owner 2026-12-23: every famous person of the story must be in the pictures
+    per_person = []
     for u in people:                                   # the story's own people: their latest posts show them
-        for c in _ig_media(u)[:6]:
-            (videos if c["kind"] == "video" else photos).append(c)
+        mine = _ig_media(u)[:6]
+        if multi:   # posts of one that mention another person of the story first (often a photo of them together)
+            others = [n for n in names if u.lower().replace("_", "").replace(".", "") not in n.lower().replace(" ", "")]
+            key = lambda c: -sum(1 for n in others for part in n.split() if len(part) >= 4 and part.lower() in c["about"].lower())
+            mine.sort(key=key)
+        per_person.append(mine)
+    if multi:   # Openverse: both together first, then each person
+        per_person.append(_openverse(" ".join(names[:2]), n=3))
+        for n in names:
+            per_person.append(_openverse(n, n=2))
+    for k in range(max((len(x) for x in per_person), default=0)):   # take turns, so nobody is crowded out
+        for lst in per_person:
+            if k < len(lst):
+                (videos if lst[k]["kind"] == "video" else photos).append(lst[k])
     story = _words(post.get("headline", "")) | _words(" ".join(post.get("visual_queries") or [])) | _words(item.get("title", ""))
     seen = set(people)
     budget = 10   # Instagram allows only so many look-ups an hour: at most 10 category accounts per story
@@ -140,7 +155,38 @@ def candidates(item, post):
         if SPACE.search(q):
             photos += _nasa(q)
         photos += _openverse(q)
-    return photos[:10], videos[:8]
+    return photos[:14 if multi else 10], videos[:8]
+
+
+def people_picture(files, dest: Path, W=1080, H=1920, gap=8) -> Path:
+    """Owner 2026-12-23: when no photo shows the story's people together, one clean picture of them side by side
+    (2 people: left | right; 3 people: one on top, two below). Each photo is cropped around its upper middle, where
+    faces usually are. A thin white line between them — made by us, not a publisher's collage."""
+    from PIL import Image, ImageOps
+    ims = [ImageOps.exif_transpose(Image.open(f)).convert("RGB") for f in list(files)[:3]]
+    canvas = Image.new("RGB", (W, H), "white")
+
+    def fill(im, w, h):
+        scale = max(w / im.width, h / im.height)
+        im = im.resize((max(w, int(im.width * scale + 0.5)), max(h, int(im.height * scale + 0.5))), Image.LANCZOS)
+        x = (im.width - w) // 2
+        y = max(0, min(im.height - h, int(im.height * 0.38) - h // 2))   # keep the upper part (faces)
+        return im.crop((x, y, x + w, y + h))
+
+    if len(ims) == 2:
+        w = (W - gap) // 2
+        canvas.paste(fill(ims[0], w, H), (0, 0))
+        canvas.paste(fill(ims[1], W - w - gap, H), (w + gap, 0))
+    else:
+        top = (H - gap) // 2
+        canvas.paste(fill(ims[0], W, top), (0, 0))
+        w = (W - gap) // 2
+        canvas.paste(fill(ims[1], w, H - top - gap), (0, top + gap))
+        canvas.paste(fill(ims[2], W - w - gap, H - top - gap), (w + gap, top + gap))
+    dest = Path(dest)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    canvas.save(dest, "JPEG", quality=92)
+    return dest
 
 
 def download(cand, dest: Path):

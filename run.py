@@ -126,7 +126,7 @@ def cmd_generate(a):
     _cleanup()
 
 
-KEEP_FACTS = ("what_happened", "key_facts", "why_it_matters", "what_next", "location", "main_source", "crime", "breaking",
+KEEP_FACTS = ("what_happened", "key_facts", "why_it_matters", "what_next", "location", "main_source", "crime", "breaking", "people",
               "sensitive", "politics", "instagram", "_links", "verdict")
 
 
@@ -147,6 +147,11 @@ def _save_story(item, post, now):
 
 def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
+    from kn import reel as _reels
+    item = dict(item)
+    cta = _reels.story_cta(post)   # owner 2026-12-23: Gemini's ending line for this story (else the fixed ones)
+    if cta:
+        item["_cta"] = cta
     reel = reel or not PHOTO_POSTS   # owner 2026-12-20: no image posts, every post is a reel
     img = folder / f"{item['id']}.jpg"
     used = []   # where every picture/clip came from + its licence (kept with the post)
@@ -221,7 +226,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     elif (photo_cands or video_cands) and GEMINI_API_KEY:
         try:
             best_p, best_v = commons.pick_media(post["headline"], photo_query=photo_query, photo_cands=photo_cands,
-                                                video_query=video_query, video_cands=video_cands)
+                                                video_query=video_query, video_cands=video_cands,
+                                                people=(post.get("_facts") or {}).get("people") or [])
             post["_calls"] = post.get("_calls", 0) + 1
             # real pictures always first: every article photo the check looked at and did not reject
             real = [i for i, c in enumerate(photo_cands) if c.get("is_og") and i in commons.LAST_SEEN_PHOTOS
@@ -229,6 +235,35 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             commons.LAST_GOOD_PHOTOS = real + [i for i in commons.LAST_GOOD_PHOTOS if i not in real]
             if commons.LAST_GOOD_PHOTOS and (best_p < 0 or best_p not in commons.LAST_GOOD_PHOTOS[:1]):
                 best_p = commons.LAST_GOOD_PHOTOS[0]
+            people = [str(p) for p in ((post.get("_facts") or {}).get("people") or [])][:3]
+            if reel and len(people) >= 2:   # owner 2026-12-23: every famous person of the story in the pictures
+                cover = commons.LAST_PEOPLE_IN
+                main = set(people[:2])   # "together" = the two main people; anyone else gets a shot of their own
+                together = [i for i in commons.LAST_GOOD_PHOTOS if cover.get(("p", i), set()) >= main]
+                together.sort(key=lambda i: -len(cover.get(("p", i), set())))   # the photo with the most of them first
+                singles = {}
+                shown = set().union(*[cover.get(("p", i), set()) for i in together[:1]] or [set()])
+                for p in people:   # each person's best own photo (one without the others first)
+                    if together and p in shown:
+                        continue   # already in the photo of them together
+                    mine = [i for i in commons.LAST_GOOD_PHOTOS if p in cover.get(("p", i), set()) and i not in together]
+                    if mine:
+                        singles[p] = mine[0]
+                order = together + [i for i in singles.values() if i not in together]
+                commons.LAST_GOOD_PHOTOS = order + [i for i in commons.LAST_GOOD_PHOTOS if i not in order]
+                if together:
+                    best_p = together[0]
+                    print(f"  people: a photo of {', '.join(people)} together found")
+                elif commons.LAST_GOOD_PHOTOS:
+                    best_p = commons.LAST_GOOD_PHOTOS[0]
+                post["_people_plan"] = {"people": people, "together": bool(together),
+                                        "singles": {p: i for p, i in singles.items()}}
+                seen_in = set().union(*[cover.get(("p", i), set()) for i in commons.LAST_GOOD_PHOTOS] or [set()],
+                                      *[cover.get(("v", i), set()) for i in commons.LAST_GOOD_VIDEOS] or [set()])
+                missing = [p for p in people if p not in seen_in]
+                if missing:
+                    post["_problems"] = list(post.get("_problems") or []) + [f"👤 इनकी फ़ोटो नहीं मिली: {', '.join(missing)}"]
+                    print(f"  people: no picture of {', '.join(missing)}")
             if reel and (commons.LAST_GOOD_PHOTOS or commons.LAST_GOOD_VIDEOS or best_v >= 0):
                 vids = ([best_v] if best_v >= 0 else []) + [i for i in commons.LAST_GOOD_VIDEOS if i != best_v]
                 picks[item["id"]] = {"photos": [key(photo_cands[i]) for i in commons.LAST_GOOD_PHOTOS],
@@ -320,8 +355,12 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         named_story = bool(str(post.get("photo_person") or "").strip()) or bool(post.get("instagram"))
         good = [("p", i) for i in commons.LAST_GOOD_PHOTOS if i != best_p] + \
                [("v", i) for i in commons.LAST_GOOD_VIDEOS if i != best_v and not video_cands[i].get("official")]
+        plan = post.get("_people_plan") or {}
+        got = {}   # ("p", index) -> downloaded file (to build the people picture)
+        if bg and best_p >= 0:
+            got[("p", best_p)] = bg
         for kind, i in good:
-            if len(extras) >= 3:
+            if len(extras) >= (4 if plan else 3):
                 break
             cand = photo_cands[i] if kind == "p" else video_cands[i]
             dest = folder / f"{item['id']}_x{len(extras)}.{'jpg' if kind == 'p' else 'mp4'}"
@@ -339,7 +378,20 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 x = None
             if x:
                 extras.append(x)
+                got[(kind, i)] = x
                 used.append({**(xinfo or {}), "role": "extra shot"})
+        if plan and not plan.get("together"):   # no photo of them together: our own side-by-side picture opens the reel
+            files = [got[("p", i)] for p, i in plan.get("singles", {}).items() if ("p", i) in got]
+            if len(files) >= 2:
+                try:
+                    duo = visuals.people_picture(files, folder / f"{item['id']}_people.jpg")
+                    extras.insert(0, duo)
+                    post["_first_shot"] = str(duo)
+                    print(f"  people: side-by-side picture of {len(files)} people made (then each one alone)")
+                except Exception as e:
+                    print(f"    people picture failed: {str(e)[:100]}")
+        elif plan and plan.get("together") and bg:
+            post["_first_shot"] = str(bg)
         if len(extras) < 2 and not named_story:   # topic stories (weather, prices…): stock motion as filler
             for cand in [c for c in video_cands if not c.get("official") and not c.get("vis")][:4]:
                 if len(extras) >= 2:
