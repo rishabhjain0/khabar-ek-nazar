@@ -355,6 +355,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             named = bool(str(post.get("photo_person") or "").strip())   # the story is about one person
             face = bool(bg and (found or bg_src == "PIB") and named)
             face = face or bool(post.get("_video_credit", "").startswith("📷 @"))   # their own Instagram video counts too
+            if not bg and not clip and not extras:   # 2026-12-23: never a reel on an empty background
+                raise RuntimeError("no picture found for this story (no photo, no clip)")
             video = reels.render_reel(item, post, folder / f"{item['id']}.mp4", date_hi(now), photo=bg,
                                       tall=render._is_tall(bg) if bg else False, video=clip,
                                       representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit,

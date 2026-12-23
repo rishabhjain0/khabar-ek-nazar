@@ -219,12 +219,20 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
         backup_field='"backup_video": index or -1, ' if has_official else "")})
     body = {"contents": [{"parts": parts}],
             "generationConfig": {"temperature": 0.1, "responseMimeType": "application/json"}}
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
-                      headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
-    r.raise_for_status()
-    usage.add("photo_check", r.json())
-    text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", []))
-    res = json.loads(text.strip().strip("`").removeprefix("json"))
+    for attempt in range(2):   # 2026-12-23: a garbled reply ("Invalid \\uXXXX escape") once skipped the whole check
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent",
+                          headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=90)
+        r.raise_for_status()
+        usage.add("photo_check", r.json())
+        text = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"].get("parts", []))
+        text = re.sub(r"\\u(?![0-9a-fA-F]{4})", r"\\\\u", text.strip().strip("`").removeprefix("json"))
+        try:
+            res = json.loads(text)
+            break
+        except ValueError:
+            if attempt:
+                raise
+            print("    media check reply was garbled — asking again")
     bp, bv = res.get("best_photo", -1), res.get("best_video", -1)
     best_p = p_map[bp] if isinstance(bp, int) and 0 <= bp < len(p_map) else -1
     best_v = v_map[bv] if isinstance(bv, int) and 0 <= bv < len(v_map) else -1

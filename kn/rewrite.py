@@ -37,6 +37,7 @@ WHY_IT_MATTERS: 1-2 sentences for ordinary Indian families
 WHAT_NEXT: what happens next / date to watch, or -
 LOCATION: where it happened ('शहर, राज्य' / the state / 'भारत' only if it applies across India / the country if abroad), or - if the story has no real place (film collections, interviews, gadgets, apps, records)
 MAIN_SOURCE: the most reliable publisher that reported it, or -
+INSTAGRAM: the verified Instagram username(s) of the main person / team / company / police force in the story — find them with a Google search like '<name> instagram' (the instagram.com/<username> result); up to 3, comma-separated, without @; never TV channels, news pages, fan pages or BCCI/ICC/IPL; or -
 FOUND: yes / no  (did you find reports of this exact story?)
 SENSITIVE: yes / no  (ONLY these: religion/caste/community clash or hate, riots, mob lynching, communal tension;
   war, terror attack or border firing details that come from unofficial or unconfirmed sources; a sexual crime where the
@@ -331,6 +332,7 @@ def _parse_report(text: str) -> dict:
         "key_facts": [x.strip() for x in val("KEY_FACTS").split("|") if x.strip()],
         "why_it_matters": val("WHY_IT_MATTERS"), "what_next": val("WHAT_NEXT"),
         "location": val("LOCATION"), "main_source": val("MAIN_SOURCE"),
+        "instagram": [u.strip().lstrip("@").split("/")[-1] for u in val("INSTAGRAM").split(",") if u.strip()][:3],
         "sensitive": yes("SENSITIVE"), "politics": yes("POLITICS"), "crime": yes("CRIME"), "breaking": yes("BREAKING"), "confidence": f.get("CONFIDENCE", "medium").lower().split()[0],
         "verdict": verdict.strip(".,"), "verdict_reason": val("VERDICT_REASON"),
         "first_reported": val("FIRST_REPORTED"), "is_new": not f.get("IS_NEW", "yes").lower().startswith("no"),

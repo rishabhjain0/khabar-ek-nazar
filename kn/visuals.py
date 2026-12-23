@@ -116,7 +116,8 @@ SPACE = re.compile(r"planet|moon|mars|venus|jupiter|saturn|sun\b|star|galaxy|spa
 def candidates(item, post):
     """(photos, videos) for the media check. Person accounts first, then the category list, then Openverse."""
     photos, videos = [], []
-    people = [str(u).strip().lstrip("@") for u in (post.get("instagram") or []) if str(u).strip()][:3]
+    found = list((post.get("_facts") or {}).get("instagram") or [])   # from the research Google search (23 Dec)
+    people = list(dict.fromkeys(str(u).strip().lstrip("@") for u in found + list(post.get("instagram") or []) if str(u).strip()))[:3]
     people = [u for u in people if re.fullmatch(r"[A-Za-z0-9._]{2,30}", u) and not BAD_HANDLE.search(u)]
     for u in people:                                   # the story's own people: their latest posts show them
         for c in _ig_media(u)[:6]:
