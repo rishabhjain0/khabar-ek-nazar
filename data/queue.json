@@ -15660,7 +15660,7 @@
   },
   {
     "id": "095ecf41059c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-23T12:30:45.431196+05:30",
     "image": "output/2026-12-23_1234/095ecf41059c.jpg",
     "caption": "🗞️ ओडिशा में जनरेटर के धुएं से 9 मजदूरों की मौत\n📍 कंधमाल, ओडिशा\n\nओडिशा के कंधमाल जिले में जनरेटर के धुएं से नौ मजदूरों की दम घुटने से मौत।\nNine workers died due to suffocation from generator smoke in Kandhamal, Odisha.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Kandhamal #OdishaNews #AccidentNews #BreakingNews",
@@ -15716,7 +15716,14 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIGD2srcwx7V2rT9bjE3fuplxxG8gFkAAJ7IwACD21ZVUK8a1t9WKNFPQQ",
-    "tg_msg": 1551
+    "tg_msg": 1551,
+    "ig_id": "18100100213488923",
+    "ig_only": true,
+    "posted": "2026-12-23T14:01:02.295838+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18175227883482588"
+    ]
   },
   {
     "id": "z84cbaf8b7e8",
@@ -15896,5 +15903,103 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGE2srgGmZieu04DheCRjBAY5d5pjeAAKiIwACD21ZVRxuYs7YgsewPQQ",
     "tg_msg": 1555
+  },
+  {
+    "id": "bb8069a5f505",
+    "status": "pending",
+    "created": "2026-12-23T14:30:52.540337+05:30",
+    "image": "output/2026-12-23_1430/bb8069a5f505.jpg",
+    "caption": "🏏 15 साल के वैभव ने गुजराती में की बात, अक्षर पटेल हुए लोटपोट\n📍 राजकोट, गुजरात\n\n15 साल के वैभव सूर्यवंशी ने गुजराती में बात की जिससे अक्षर पटेल हंस पड़े। \nVaibhav Suryavanshi spoke in Gujarati after the match, making Axar Patel laugh.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: deshajtimes.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #AxarPatel #TeamIndia #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTGwySGVaTnd3WjdSamRXb3dkR1FTaFBYSG1ISmxMQWppdEZwTWczV3FYN3BjNmdzNFREaUUzYWgtVGlZVWxhZ0pVc2V4TDBEbmpSVXNtS1NLbUVwSlNIX19LSE9jYks0M2hfVTVCaXF6Z2djdVQ5SkVSU0dHRjdSZHdHbjlYeEUtMmNqUWUwbDF1bkU4SnlSVTBOSjcyNHUyaGtlSjdTV1NzRXpRaGtvc1JndFRUcTRzeXBaNFFCeTNnMUtqclNuelJpSm5SUk1qRWJIamhvQnVBSFI3MEVfYU44dmE2bVBJWGMyeHRZVULSAfYBQVVfeXFMTl85TmtIZHNRSk1QZkNHMHpOWmhLRXlnZmJfNFg2dEFOMlk0NjZ6ajdzSjItbFY2SHRNSmhBOExSR0VZRzhuamRQNldRVGJBbEs0NngyVHJJYXFiRlFlbGx1SXdKSDhvZGtIc05LMHA0ODVwcTBoX1JNUHAtSVZtWk5MTHZHQzM1YjBfSUdiODRlM0FTel9BdHNudklfbjR4MjdJM2lxNDI5LXotOEpBSE1HOWtBNEZlSDZOOTdqQWd0N0hxUW45ZERhWmVtYVpCVGx3Z1lVZ1hqZTFNcnJNRmFDTDNyQ0tVQTVpZUFNUDA3d2tkeF93?oc=5",
+    "category": "sports",
+    "headline": "15 साल के वैभव ने गुजराती में की बात, अक्षर पटेल हुए लोटपोट",
+    "score": 23,
+    "rank": 6,
+    "rank_why": "युवा खिलाड़ी का मजेदार वीडियो फैंस को पसंद आया।",
+    "gemini_calls": 5,
+    "photo": "og_image: deshajtimes.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "deshajtimes.com",
+        "url": "https://deshajtimes.com/news/sports/vaibhav-suryavanshi-axar-patel-video-gujarati-rajkot-t20/366266/",
+        "credit": "फोटो: deshajtimes.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "in.headtopics.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: ड्रेसिंग रूम और वायरल वीडियो का संदर्भ गायब है; असर या सोशल मीडिया पर वीडियो वायरल होने की बात नहीं बताई गई"
+    ],
+    "first_comment": "📌 भारत और श्रीलंका के बीच पहले टी20 मैच के बाद ड्रेसिंग रूम का यह मजेदार वीडियो सामने आया। क्या आपको भी थोड़ी-थोड़ी गुजराती आती है?",
+    "format": "reel",
+    "video": "output/2026-12-23_1430/bb8069a5f505.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "वैभव की गुजराती | सुनकर हंसे अक्षर? | 15 साल के वैभव सूर्यवंशी ने | राजकोट में गुजराती में बात की। | अक्षर पटेल के पूछने पर | उन्होंने कहा कि थोड़ी-थोड़ी गुजराती आवे छे। | यह सुनकर सभी साथी खिलाड़ी हंस पड़े।",
+    "cost_usd": 0.036281,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGFWsrjjRK8BLh58cymXUXbE2wSmtKAALrIwACD21ZVVPPAyDBpSoPPQQ",
+    "tg_msg": 1557
+  },
+  {
+    "id": "2714a96176b0",
+    "status": "pending",
+    "created": "2026-12-23T14:30:52.540337+05:30",
+    "image": "output/2026-12-23_1430/2714a96176b0.jpg",
+    "caption": "🎬 अनन्या पांडे और जयपुर के महाराजा सवाई पद्मनाभ सिंह की दोस्ती?\n📍 नई दिल्ली, दिल्ली\n\nबॉलीवुड अभिनेत्री अनन्या पांडे और जयपुर के महाराजा सवाई पद्मनाभ सिंह की नजदीकियों की चर्चा।\nAnanya Panday and Jaipur Maharaja Sawai Padmanabh Singh friendship discussions.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: freepressjournal.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AnanyaPanday #JaipurRoyals #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeFNkN0FzcTVWRldUTVNrQzBFcU10MzJUS2UyYU55UFI4VjVSU2UwRWswRzEtbkowa0poUzQwTXRoTzVXejdVYTRIWDZNRmdTWGtpZWJ3dkQ3UUZuQ1VQczAxekZ2NmI3d1BiNWJKS2I4SG15QjJNNHFzMnZKMVI4cnBRUnlwNjc3MDBGR01UdGtRODlHNEpUcFFZRDl2SzNxQUFmazFUdEdCcWFUNDQzTFNPSFpHZjUtOV93X0Q3Ty1NR0JrN0ZmNTZsTllHRk11akJxSXRQX29NZzBiQnRZLVVIMEhxV21qZVIxNW5Ua2lmMkNMVVowWkk1dHNaaHdNR1M4b0xYQi05Q3VO0gGSAkFVX3lxTE5FQ0txaTNTdkhSX3RibUJlckRDTlducmRUR0JKU2t0bm5wWGFzZ0tHQm5udEktQ3ZjNUdUaEtiWmF2VWtzMkVCQ2tWZHZBSnRTMTlzNnhvNnQyYk1ubkpQNHdRdDh0ckJsUDZIc0V4R0pCamtick9hbkZZVEpub05tYXJYYkhQWl9KYjU1M1pLU3poVjhUN0RTZ09JWlAxSDBQQkxIb0ZHSnZ4bk9EQVpnZDJRTk91eVRpb1hIMTFITVF4LWFIRm5PdG5MdXlFbGhEMmZIM3BYTHZtX3A2TWZ2aF9WSHV3eXhINW5CM2hReDU5Z3lLZk5NYTRqeElSWjF3cFhvNkdoX21WWTk3QUo0NXc?oc=5",
+    "category": "entertainment",
+    "headline": "अनन्या पांडे और जयपुर के महाराजा सवाई पद्मनाभ सिंह की दोस्ती?",
+    "score": 21,
+    "rank": 5,
+    "rank_why": "सेलिब्रिटी और शाही घराने के बीच नजदीकियों की चर्चा।",
+    "gemini_calls": 5,
+    "photo": "og_image: freepressjournal.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/entertainment/is-jaipurs-maharaja-sawai-padmanabh-singh-allegedly-new-friend-of-ananya-panday-fpj-exclusive",
+        "credit": "फोटो: freepressjournal.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "aajkaal.in",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या (जैसे सोशल मीडिया पर चर्चा या पुष्टि बाकी होना) नहीं बताया गया"
+    ],
+    "first_comment": "📌 दिसंबर के मध्य में नई दिल्ली में एक हाई-प्रोफाइल शादी के दौरान दोनों की मुलाकात हुई थी। क्या आपको लगता है कि बॉलीवुड और शाही घरानों की दोस्ती आम बात हो गई है?",
+    "format": "reel",
+    "video": "output/2026-12-23_1430/2714a96176b0.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अनन्या पांडे और जयपुर के महाराजा? | बॉलीवुड अभिनेत्री अनन्या पांडे और | जयपुर के महाराजा सवाई पद्मनाभ सिंह की | नजदीकियों की चर्चा तेज है। | दिसंबर में नई दिल्ली की | एक शाही शादी में | दोनों की मुलाकात हुई थी।",
+    "cost_usd": 0.039098,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGFmsrjqaBbVtbx210n-JYRwFMWbbDAALtIwACD21ZVf0Cz2XOeTltPQQ",
+    "tg_msg": 1558
   }
 ]
