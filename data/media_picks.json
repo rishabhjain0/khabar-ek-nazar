@@ -95,17 +95,6 @@
     ],
     "at": "2026-12-23T11:47:51.694029+05:30"
   },
-  "095ecf41059c": {
-    "photos": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/OrissaKandhamal.png/1280px-OrissaKandhamal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Kandamal_Zilla%2C_Odisha.jpg/1280px-Kandamal_Zilla%2C_Odisha.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2021/11/28/99182-653447840_medium.jpg",
-      "https://cdn.pixabay.com/video/2017/01/07/7087-198564791_medium.jpg"
-    ],
-    "at": "2026-12-23T12:31:22.834254+05:30"
-  },
   "z84cbaf8b7e8": {
     "photos": [],
     "videos": [
@@ -113,5 +102,12 @@
       "https://cdn.pixabay.com/video/2023/07/09/170717-843752839_medium.jpg"
     ],
     "at": "2026-12-23T12:32:38.369076+05:30"
+  },
+  "095ecf41059c": {
+    "photos": [
+      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798007369959/sizes/featured-image-edited-cc44cf-hero.webp"
+    ],
+    "videos": [],
+    "at": "2026-12-23T12:34:58.080458+05:30"
   }
 }

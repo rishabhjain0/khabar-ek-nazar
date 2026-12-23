@@ -15648,44 +15648,40 @@
   },
   {
     "id": "095ecf41059c",
-    "status": "approved",
+    "status": "pending",
     "created": "2026-12-23T12:30:45.431196+05:30",
-    "image": "output/2026-12-23_1230/095ecf41059c.jpg",
-    "caption": "🗞️ ओडिशा में जनरेटर के धुएं से 9 मजदूरों की मौत\n📍 कंधमाल, ओडिशा\n\nओडिशा के कंधमाल जिले में जनरेटर के धुएं से नौ मजदूरों की दम घुटने से मौत।\nNine workers died due to suffocation from generator smoke in Kandhamal, Odisha.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: Antur / Wikimedia Commons (CC BY-SA 3.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Kandhamal #OdishaNews #AccidentNews #BreakingNews",
+    "image": "output/2026-12-23_1234/095ecf41059c.jpg",
+    "caption": "🗞️ ओडिशा में जनरेटर के धुएं से 9 मजदूरों की मौत\n📍 कंधमाल, ओडिशा\n\nओडिशा के कंधमाल जिले में जनरेटर के धुएं से नौ मजदूरों की दम घुटने से मौत।\nNine workers died due to suffocation from generator smoke in Kandhamal, Odisha.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Kandhamal #OdishaNews #AccidentNews #BreakingNews",
     "source_link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLW5ueUd6Q19Ya0JsQVN2bk56X1hta05NUnF3RDQ4SEFKMm54aF8zQW1YTkdtdTJCSjlueGZSZVRKY3lFT3Q1LUthR3FDVy1qTGQtdm56QVlvdXRUX1Vmd05BaVdZZVNwWHRic0lXSV9hQXg3cVRaVjFfNHpqLVVKRVFELVJnMzBXNlZReXpkb2t6VkRoMjlQV2VTRlgyaV85WHpRZzRoeGNkMnJiWmpGTnlB?oc=5",
     "category": "india",
     "headline": "ओडिशा में जनरेटर के धुएं से 9 मजदूरों की मौत",
     "score": 19,
     "rank": 7,
     "rank_why": "नौ मजदूरों की दर्दनाक मौत और सरकारी मुआवजे की बड़ी खबर।",
-    "gemini_calls": 5,
-    "photo": "Pixabay video + commons: OrissaKandhamal.png",
+    "gemini_calls": 1,
+    "photo": "og_image: prabhatkhabar.com",
     "media": [
       {
         "type": "photo",
-        "source": "Wikimedia Commons",
-        "url": "https://commons.wikimedia.org/wiki/File:OrissaKandhamal.png",
-        "credit": "Antur / Wikimedia Commons (CC BY-SA 3.0)",
-        "license": "CC BY-SA 3.0"
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/state/odisha/odisha-9-migrant-workers-die-of-suffocation-due-to-generator-fumes",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
       },
       {
         "type": "video",
         "source": "Pixabay",
-        "url": "https://pixabay.com/videos/id-99182/",
-        "credit": "Nightwolfone",
+        "url": "https://pixabay.com/videos/id-67358/",
+        "credit": "Engin_Akyurt",
         "license": "Pixabay Content License (free use)",
-        "representative": true
-      },
-      {
-        "type": "photo",
-        "source": "Wikimedia Commons",
+        "representative": true,
         "role": "extra shot"
       },
       {
         "type": "video",
         "source": "Pixabay",
-        "url": "https://pixabay.com/videos/id-7087/",
-        "credit": "Hans",
+        "url": "https://pixabay.com/videos/id-44699/",
+        "credit": "GermanSu",
         "license": "Pixabay Content License (free use)",
         "representative": true,
         "role": "extra shot"
@@ -15694,8 +15690,8 @@
     "warnings": [],
     "first_comment": "📌 मुख्यमंत्री मोहन चरण माझी ने इस दुर्घटना की आरडीसी स्तर पर जांच के आदेश दिए हैं। क्या ठंड में हीटर या जनरेटर इस्तेमाल करते समय ऐसी सावधानियों को लेकर और सख्ती होनी चाहिए?",
     "format": "reel",
-    "video": "output/2026-12-23_1230/095ecf41059c.mp4",
-    "reel_style": "clean_full",
+    "video": "output/2026-12-23_1234/095ecf41059c.mp4",
+    "reel_style": "clean_glass",
     "opening": "B",
     "end_cta": "comment",
     "reel_format": "plain",
@@ -15703,19 +15699,16 @@
     "voiced": true,
     "voice_name": "Kore",
     "voice_text": "ओडिशा के कंधमाल में | कमरे में जनरेटर का जहरीला धुआं भरने से | नौ मजदूरों की दम घुटने से मौत हो गई। | ठंड के चलते जनरेटर चलाया गया था। | मुख्यमंत्री ने चार-चार लाख मुआवजे | और जांच के आदेश दिए।",
-    "cost_usd": 0.038317,
-    "breaking": true,
-    "auto": true,
+    "cost_usd": 0.009548,
     "flags": [
-      "🚨 BREAKING — अपने-आप 13:30 बजे पोस्ट होगी (रोकना हो तो ❌)",
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
-    "tg_file": "BAACAgUAAxkDAAIGCmsrcf2_NODlOx-Har4DhUNcImBwAAJ2IwACD21ZVTcLB64FCelzPQQ",
-    "tg_msg": 1546
+    "tg_file": "BAACAgUAAxkDAAIGD2srcwx7V2rT9bjE3fuplxxG8gFkAAJ7IwACD21ZVUK8a1t9WKNFPQQ",
+    "tg_msg": 1551
   },
   {
     "id": "z84cbaf8b7e8",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-23T12:30:45.431196+05:30",
     "image": "output/2026-12-23_1230/z84cbaf8b7e8.jpg",
     "caption": "🗞️ दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म कहां?\n\nकर्नाटक के हुबली रेलवे स्टेशन पर दुनिया का सबसे लंबा प्लेटफॉर्म स्थित है। इसकी कुल लंबाई 1,507 मीटर है। Hubballi holds the world record for the longest platform.\n\nस्रोत: Press Information Bureau (PIB)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianRailways #HubliStation #WorldRecord #GKFacts",
@@ -15769,6 +15762,15 @@
     "voice_text": "क्या आप जानते हैं दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म कहां है? | यह कर्नाटक के हुबली रेलवे स्टेशन पर है। | इसकी लंबाई पंद्रह सौ सात मीटर है। | इसका नाम गिनीज बुक ऑफ वर्ल्ड रिकॉर्ड्स में दर्ज है।",
     "fact": true,
     "cost_usd": 0.017597,
-    "tg_file": "BAACAgUAAxkDAAIGDmsrckaQ0npmXjfQ4BEfYn8BznSeAAJ4IwACD21ZVVS6hjfzL-2aPQQ"
+    "tg_file": "BAACAgUAAxkDAAIGDmsrckaQ0npmXjfQ4BEfYn8BznSeAAJ4IwACD21ZVVS6hjfzL-2aPQQ",
+    "fb_post_id": "1061593720304904",
+    "posted": "2026-12-23T12:30:45.431196+05:30",
+    "ig_id": "18042815075899040",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1061593720304904_2255821858692296",
+      "18104302418555359"
+    ]
   }
 ]
