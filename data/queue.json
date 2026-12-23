@@ -15300,5 +15300,72 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIF92srSFVEkJP8H2_fxC6lGzy7ZozDAAL1IgACD21ZVco08XpgJBBCPQQ",
     "tg_msg": 1527
+  },
+  {
+    "id": "579e14cb0e4d",
+    "status": "pending",
+    "created": "2026-12-23T10:00:50.268106+05:30",
+    "image": "output/2026-12-23_1000/579e14cb0e4d.jpg",
+    "caption": "🗞️ दुर्गापुर प्लांट में गैस से 4 मौतें, धनबाद में 15 घायल\n📍 दुर्गापुर और धनबाद\n\nदुर्गापुर स्टील प्लांट और धनबाद खदान में हुए हादसों में 4 मजदूरों की मौत और 15 घायल।\nFour workers died and fifteen injured in industrial accidents at Durgapur plant and Dhanbad mine.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Durgapur #Dhanbad #IndustrialAccident #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQVpaS0dYcUI4aG1nVktrUWJDUFFtSFp0bmh6NWZXNlFJNEZkNFJJS1NIOEt0NG9GaDNTTGxSbXdwa1JHWFpjdjh4NkFhVU1qOW52R2U2ZzNhWlNiLWstd0FJeEYyVWZGTkpzMk1TZDNvaUVpajh0Y3A0eW9zd2MtZExta1lhdDBLanV0NXNJS0d0enhCUVZmZ0VBdTlqQTAtRDl1eUVXWUdEdjJPOXo2eEpnMkVwRDR4dENVWVVfTkZPUUNYQ0ZoWWZQc1IyaFk0MkVTb3J6bnFUcXNvWDVTLW0tQ1laaWZO0gHuAUFVX3lxTE8zQ211Uk9kZVQyakxUQk1xaHJfV1VuRzNLY3VLZWo4cUNpbHRwTm1xZ2FvS19qSHdYci1xbDNTZFJEUWNQU0FON1hYSlJ4RG5UNTRaMEZ2YkpsN2RBakJGMVplUEhoOWV5N1pQWF9OVE9MSVZiZnFTOVowT2o5aklaX2xYeFhQbjdpTmhuVnY2RTh5UHkzU1lIc09kQWJkZE51SkFncG96TW1MNUZ6UTdBN3h4eGU3VmF4LTFRRlZGTkF2MktkNndUaFdZLWREWEMtVHZWWXFFUUZPN2c2REEzUUEtM2lrZzBqRjlCMkE?oc=5",
+    "category": "india",
+    "headline": "दुर्गापुर प्लांट में गैस से 4 मौतें, धनबाद में 15 घायल",
+    "score": 22,
+    "rank": 7,
+    "rank_why": "मजदूरों की सुरक्षा और बड़े औद्योगिक हादसों से जुड़ी गंभीर खबर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/news/story/asansol-mine-accident-durgapur-steel-plant-four-dead-dhanbad-bccl-mine-15-injured-ntc-vhrw-dskc-2728484-2026-12-23",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-10447/",
+        "credit": "2427999",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "peoplesupdate.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-88239/",
+        "credit": "Digital_Expert",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं",
+      "📰 voice में पूरी ख़बर नहीं: 'सुरक्षा मानकों पर सवाल उठे' जैसी गोल बात की जगह आगे क्या (जांच/इलाज) ठोस रूप से नहीं बताया"
+    ],
+    "first_comment": "📌 यह हादसा 22 दिसंबर 2026 को सामने आया। क्या उद्योगों में मजदूरों की सुरक्षा के पुख्ता इंतजाम होने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-23_1000/579e14cb0e4d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दुर्गापुर स्टील प्लांट में | जहरीली गैस से | चार मजदूरों की मौत हो गई। | वहीं धनबाद खदान में | केबल फटने से | पंद्रह मजदूर घायल हुए। | इन हादसों से | सुरक्षा मानकों पर | गंभीर सवाल उठे हैं।",
+    "auto": true,
+    "cost_usd": 0.068161,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-23T10:20:50.268106+05:30",
+    "tg_file": "BAACAgUAAxkDAAIF-WsrTuVaqZuKB4cSPrAgtl0R9vTKAAIFIwACD21ZVT5QY5a0XgFnPQQ",
+    "tg_msg": 1529
   }
 ]
