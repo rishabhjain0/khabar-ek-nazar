@@ -159,7 +159,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 seen_og.add(og_cand["thumb"])
                 if og_cand.get("source") in ("", "Publisher"):
                     og_cand["source"] = re.sub(r"^www\.", "", urllib.parse.urlparse(og_cand.get("page", "")).netloc) or "Publisher"
-                photo_cands.append(og_cand)
+                photo_cands += media.split_collage(og_cand)   # two photos joined side by side -> two photos
         if seen_og:
             print(f"  article photos offered: {len(seen_og)}")
     video_cands = media.video_candidates(video_query, photo_query=photo_query) if (reel and video_query) else []

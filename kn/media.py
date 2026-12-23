@@ -282,3 +282,57 @@ def og_image_candidate(url: str, source: str = "") -> dict | None:
     except Exception:
         return None
 
+
+
+
+def _seam(px, lo=75, hi=225):
+    for x in range(lo, hi):
+        hits = sum(1 for y in range(300) if abs(px[x, y] - px[x - 1, y]) > 28)
+        near = sum(1 for y in range(300) if abs(px[x - 3, y] - px[x - 4, y]) > 28)
+        if hits > 180 and near < 105:
+            return x / 300
+    return None
+
+
+def stacked_seam(data: bytes) -> bool:
+    """A straight line across the whole width near the middle: in 133 real article photos (23 Dec 2026) these were
+    text-banner thumbnails, never a real two-photo stack — such a picture is dropped, not cut."""
+    import io
+    from PIL import Image
+    try:
+        g = Image.open(io.BytesIO(data)).convert("L").resize((300, 300)).transpose(Image.Transpose.ROTATE_90)
+    except Exception:
+        return False
+    return _seam(g.load()) is not None
+
+
+def collage_seam(data: bytes):
+    """Owner 2026-12-23: news sites often publish two photos joined side by side. Returns where the joining line
+    is (0-1 across the picture), or None. A seam = a straight sharp line through the whole height near the middle,
+    with calm picture right beside it (a busy area is not a seam). Side by side only: a horizon is a straight line too."""
+    import io
+    from PIL import Image
+    try:
+        g = Image.open(io.BytesIO(data)).convert("L").resize((300, 300))
+    except Exception:
+        return None
+    return _seam(g.load())
+
+
+def split_collage(cand: dict) -> list[dict]:
+    """[cand] for a normal photo; the two halves for a side-by-side collage; [] for a top-bottom one."""
+    import io
+    from PIL import Image
+    seam = collage_seam(cand.get("bytes") or b"")
+    if seam is None:
+        return [] if stacked_seam(cand.get("bytes") or b"") else [cand]   # banner thumbnail: dropped
+    im = Image.open(io.BytesIO(cand["bytes"])).convert("RGB")
+    cut, out = int(im.width * seam), []
+    for k, box in enumerate(((0, 0, cut - 2, im.height), (cut + 2, 0, im.width, im.height))):
+        part = im.crop(box)
+        if part.width < 250:
+            continue
+        buf = io.BytesIO(); part.save(buf, "JPEG", quality=92)
+        out.append({**cand, "bytes": buf.getvalue(), "mime": "image/jpeg", "thumb": f"{cand.get('thumb', '')}#half{k}",
+                    "about": cand.get("about", "") + f" (one half of a two-photo collage, {'left' if k == 0 else 'right'})"})
+    return out or [cand]
