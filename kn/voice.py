@@ -17,7 +17,12 @@ import requests
 
 from . import usage
 from .config import (GEMINI_API_KEY, VOICE_NAME, VOICE_MODEL, VOICE_MODEL_BACKUP, VOICE_PRICE, VOICE_OUTRO, VOICE_MALE,
-                     VOICE_MALE_CATEGORIES)
+                     VOICE_MALE_CATEGORIES, VOICE_SET, VOICE_SET_FROM)
+
+
+def _new_voices() -> bool:
+    from .store import now_ist
+    return bool(VOICE_SET) and now_ist().strftime("%Y-%m-%d") >= VOICE_SET_FROM
 
 API = "https://generativelanguage.googleapis.com/v1beta/models/{}:generateContent"
 
@@ -27,13 +32,26 @@ def enabled() -> bool:
     return bool(VOICE_ON and GEMINI_API_KEY)
 
 
-def pick(category, serious_beat=False):
-    """Which anchor reads this story: Charon (male) for politics, defence, sports, business and any political or
-    crime/accident story (serious_beat), whatever its category."""
+def pick(category, serious_beat=False, story_id=""):
+    """Which voice reads this story. From VOICE_SET_FROM: one of VOICE_SET, about a third each, fixed per story id
+    (a rebuild keeps the same voice). Before that: Charon (male) for politics, defence, sports, business and any
+    political or crime/accident story (serious_beat) when VOICE_MALE is set, else VOICE_NAME."""
+    if _new_voices() and story_id:
+        import hashlib
+        return VOICE_SET[int(hashlib.md5(str(story_id).encode()).hexdigest(), 16) % len(VOICE_SET)]
     return VOICE_MALE if VOICE_MALE and (category in VOICE_MALE_CATEGORIES or serious_beat) else VOICE_NAME
 
 
 def _prompt(text, tone, male=False):
+    if _new_voices():   # owner 2026-12-23: between the loud anchor and casual chat (sample 11, Sulafat, picked)
+        return ("### DIRECTOR'S NOTES\n"
+                f"Style: a {'male' if male else 'female'} Hindi digital-news presenter (like a popular YouTube / Instagram news "
+                "channel) — clear, confident and credible like news, but warm and human, not a loud TV anchor and not "
+                "casual chit-chat. Steady medium energy; slightly lift the key names and numbers instead of hitting them "
+                f"hard. The first line sounds intriguing, not shouted. Feeling for this story (keep it subtle): {tone or 'informative'}.\n"
+                "Pace: natural news-reading pace, a short pause after the first line and a small breath between sentences; "
+                "clean Indian Hindi diction.\n\n"
+                f"#### TRANSCRIPT\n{text}")
     return ("### DIRECTOR'S NOTES\n"
             f"Style: {'male' if male else 'female'} Hindi TV news anchor. Punchy, confident and authoritative; hits the key words and numbers "
             f"hard; the first sentence lands strong. Mood for this story: {tone or 'confident and lively'}.\n"

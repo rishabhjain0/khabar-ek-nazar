@@ -173,6 +173,11 @@ VOICE_ON = os.environ.get("KN_VOICE", "1") != "0"
 VOICE_NAME = "Kore"
 VOICE_MALE = ""   # owner 2026-12-10: female voice (Kore) only. Set to "Charon" to bring back the male anchor
 VOICE_MALE_CATEGORIES = {"politics", "defence", "sports", "business"}
+# owner 2026-12-23: from 24 Dec every reel is read in the "in-between" style (digital news presenter: clear and
+# credible, warm, not a loud anchor) by one of 3 voices, about a third each (by story id): Sulafat (owner's pick),
+# Achernar, Kore. The voice used is kept on the queue entry (voice_name) to compare them later.
+VOICE_SET = ["Sulafat", "Achernar", "Kore"]
+VOICE_SET_FROM = "2026-12-24"
 VOICE_OUTRO = "जुड़े रहिए ख़बर एक नज़र के साथ।"   # always the last words of every voice-over
 # 2026-12-18 gemini-3.8-flash-tts broke (about 1 word/s, repeats the script, reads style notes): almost every reel went
 # out silent. Tested 2026-12-20: 3.1 Flash TTS preview ~2.9 words/s, script right 2/2; 2.5 Flash TTS the backup.
