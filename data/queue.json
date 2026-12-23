@@ -15148,7 +15148,9 @@
     ],
     "story_at": "2026-12-23T08:30:53.807610+05:30",
     "story_fb": "1129412363478209",
-    "story_ig": "18348844732275830"
+    "story_ig": "18348844732275830",
+    "yt_id": "W7YwY7pSXDc",
+    "yt_at": "2026-12-23T10:02:38.951059+05:30"
   },
   {
     "id": "f26a3f38e5ac",
@@ -15303,7 +15305,7 @@
   },
   {
     "id": "579e14cb0e4d",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-23T10:00:50.268106+05:30",
     "image": "output/2026-12-23_1000/579e14cb0e4d.jpg",
     "caption": "🗞️ दुर्गापुर प्लांट में गैस से 4 मौतें, धनबाद में 15 घायल\n📍 दुर्गापुर और धनबाद\n\nदुर्गापुर स्टील प्लांट और धनबाद खदान में हुए हादसों में 4 मजदूरों की मौत और 15 घायल।\nFour workers died and fifteen injured in industrial accidents at Durgapur plant and Dhanbad mine.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Durgapur #Dhanbad #IndustrialAccident #BreakingNews",
@@ -15363,9 +15365,155 @@
     "voice_text": "दुर्गापुर स्टील प्लांट में | जहरीली गैस से | चार मजदूरों की मौत हो गई। | वहीं धनबाद खदान में | केबल फटने से | पंद्रह मजदूर घायल हुए। | इन हादसों से | सुरक्षा मानकों पर | गंभीर सवाल उठे हैं।",
     "auto": true,
     "cost_usd": 0.068161,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-23T10:20:50.268106+05:30",
     "tg_file": "BAACAgUAAxkDAAIF-WsrTuVaqZuKB4cSPrAgtl0R9vTKAAIFIwACD21ZVT5QY5a0XgFnPQQ",
-    "tg_msg": 1529
+    "tg_msg": 1529,
+    "fb_post_id": "1809528243435401",
+    "posted": "2026-12-23T10:30:49.045565+05:30",
+    "ig_id": "18086306915725738",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1809528243435401_945690301963660",
+      "18342073765274254"
+    ]
+  },
+  {
+    "id": "e3ab7e9044d3",
+    "status": "approved",
+    "created": "2026-12-23T10:33:10.127278+05:30",
+    "image": "output/2026-12-23_1033/e3ab7e9044d3.jpg",
+    "caption": "🎬 ऑस्कर विनर क्लिंट ईस्टवुड का 96 की उम्र में निधन\n📍 कारमेल, कैलिफोर्निया\n\nहॉलीवुड अभिनेता और ऑस्कर विजेता निर्देशक क्लिंट ईस्टवुड का 96 वर्ष की आयु में निधन हो गया।\nHollywood actor and Oscar-winning director Clint Eastwood has passed away at the age of 96.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ClintEastwood #Hollywood #OscarWinner #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOMHl4aEI0dVY1U2hFWk1zREpva1E5M196WDBFa0VDVHJoQ0FpdUFIWXdkVlFGQ1FBS3pYOUM0cUY2ME82QndSVmVLZ2ZDdWJVeU5PTXFwLWJ3MmRtY0pVVkp6ZF9VZUtrUzBXWG81dTRpSXVkaDFGZXhRVTNqVzFTa0x3bjRDLWs2YncxYzRJc0VCUENWYjh6aVM5VEFBUWI4NlJoeHkzNHppZ1BMNWdSdHlhczlkbm1BUmJwTXlMcmhzUDdRUmp4UjVvWVJkOTNBWnBYNXlCTW94aEJ2eEJWN1dXTHY3RDlrZzVkR1dFeWNtbzVYV3RKZ3Q3Z9IBgAJBVV95cUxOM0hjVm9odDVvMktsODRLU3RTdnItMU5mN3JjUXpRUlVnS2ZRRUhSdzdmaVRjdjRybF9mNUJ5bm9ySEd5NF9pU0pOc0F0Y3pIMmpQc1BwM3JtcmRmMkZ6NHhtVWVYMndqZnJEUWZqekhibFFMVTdrQl9tMTRqYnYxaWV6ZWM3VFo2eC1mOHd5WEFBcWs1eG5wNmJ6UVBzaXR5UEV6SVRtOER3OFlVMWRPa0E4eE5oNWFBZ0MzLVgtemJHdG56RFduZi1tTUdVOF9YdlNvYU1pUWRFWnNGLTktMnJDVFBuTXRscFV1ZDZvdWtIUlF6dnRPbzhtdTVTT2xz?oc=5",
+    "category": "entertainment",
+    "headline": "ऑस्कर विनर क्लिंट ईस्टवुड का 96 की उम्र में निधन",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "दिग्गज हॉलीवुड अभिनेता के निधन से दुनियाभर में शोक।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/entertainment/hollywood/story/clint-eastwood-passes-away-oscar-winner-director-last-breath-at-96-fans-celebs-mourns-tmovh-dskc-2728565-2026-12-23",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-219637/",
+        "credit": "KittyPark",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "indiatoday.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/45463710@N00/475003437",
+        "credit": "📷 Siebbi / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 क्लिंट ईस्टवुड ने कैलिफोर्निया के कारमेल स्थित अपने फॉर्महाउस पर अंतिम सांस ली। सिनेमा जगत को उनकी कौन-सी फ़िल्म सबसे ज़्यादा पसंद आई?",
+    "format": "reel",
+    "video": "output/2026-12-23_1033/e3ab7e9044d3.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "हॉलीवुड के दिग्गज अभिनेता | और ऑस्कर विजेता निर्देशक | क्लिंट ईस्टवुड का निधन हो गया। | छियानवे साल की उम्र में | उन्होंने कैलिफोर्निया के कारमेल में | अंतिम सांस ली। | उनके जाने से | सिनेमा जगत में | शोक की लहर है।",
+    "cost_usd": 0.033864,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIF-msrVnAdclJlsJXf5frSlESQ0KEYAAIfIwACD21ZVfMn8XE_6i1VPQQ",
+    "tg_msg": 1530
+  },
+  {
+    "id": "783964eeda06",
+    "status": "approved",
+    "created": "2026-12-23T10:33:10.127278+05:30",
+    "image": "output/2026-12-23_1033/783964eeda06.jpg",
+    "caption": "💰 पेट्रोल ₹5 और डीजल ₹3 हुआ सस्ता\n📍 भारत\n\nनायरा एनर्जी ने देश में पेट्रोल ₹5 और डीजल ₹3 सस्ता किया।\nNayara Energy cut petrol by ₹5 and diesel by ₹3 in India.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: 📷 paulhami / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NayaraEnergy #PetrolPrice #DieselPrice #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPaXZVZzFLMjJ6VWxOQ240R2x0Y1lNN0docGlMd29JRWJLeHVGS3p0dGROMEk4Z1daQkNZVEhVaFNXZU51Zm1RNlNUd2thSVcwN2hGdW1McWViRVRlZXlqSVRKR3VrcHNaRWZEWlNOSlQyMmlKSzlaNjhKdnUyeVQwRGljdzNPTlJ0bkg0bkhYb2Q4cjFaRGk1elhfTEkwbjFReXRkSkhXcUs5V2syT0FCN3hBYlhqd2VZOW9BS3JvcWZLdVVweG4xX2w0enctaEZIWXRpZNIB2gFBVV95cUxQNV9YaEpZdjdwOFdkVGd3RmJsMDloV2hOcEFody0xR0t0U0xZVjdpQm1FS3Fxd1lONWtVV2xPN1ltMW5wcjFMSlA3ay1yQ2xNV29rZHRYblFtSlhXU3BuaThWX1B5eUp1WDdNSUdfeklnUU0xVWRTZ3lLdFhvd0x1Yi1EWmhIc0VlTXk4dTlCYWZIS1NWQW02d2dQbm9GMDNUcDVzNHprdjVXdXpXV2Q0cE40NmN6UEQyTVEzMWFUUkFPUFJRMW9lMXgwZ2FpcGdDQXhJSDA3MHY2QQ?oc=5",
+    "category": "business",
+    "headline": "पेट्रोल ₹5 और डीजल ₹3 हुआ सस्ता",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "ईंधन के दाम घटने से सीधे आम जनता पर असर पड़ता है",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/8306673@N02/5273372426",
+        "credit": "📷 paulhami / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-43629/",
+        "credit": "GreenCardShow",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/8787706@N04/3506215413",
+        "credit": "📷 rabanito / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/8787706@N04/3507386396",
+        "credit": "📷 rabanito / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 नायरा एनर्जी के देशभर में करीब सात हज़ार दो सौ पेट्रोल पंप हैं। क्या आपके शहर में भी दाम कम हुए?",
+    "format": "reel",
+    "video": "output/2026-12-23_1033/783964eeda06.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "गाड़ी चलाने वालों के लिए राहत की खबर है। | नायरा एनर्जी ने देशभर में | पेट्रोल पाँच रुपये | और डीजल तीन रुपये प्रति लीटर सस्ता किया है। | कच्चे तेल के दाम गिरने के बाद | यह कटौती लागू हुई है।",
+    "cost_usd": 0.043971,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIF-2srVtQAAXpKdH_rBLa4aG3poXJBOQACICMAAg9tWVXdzdoI74Ip9D0E",
+    "tg_msg": 1531
   }
 ]
