@@ -15772,5 +15772,61 @@
       "1061593720304904_2255821858692296",
       "18104302418555359"
     ]
+  },
+  {
+    "id": "t71d1b90b2f1",
+    "status": "pending",
+    "created": "2026-12-23T12:38:53.410873+05:30",
+    "image": "output/2026-12-23_1238/t71d1b90b2f1.jpg",
+    "caption": "🏏 जिम्बाब्वे वनडे: रोहित-विराट शामिल, गिल-राहुल को आराम\n📍 भारत\n\nजिम्बाब्वे के खिलाफ तीन मैचों की वनडे सीरीज के लिए भारतीय टीम का ऐलान, रोहित-विराट हुए शामिल।\nBCCI announced 15-member Indian squad for Zimbabwe ODI series featuring Rohit and Virat.\n\nस्रोत: अमर उजाला\n📷 फ़ाइल फोटो: 📷 Mike Prince / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #RohitSharma #ViratKohli #TrendingIndia",
+    "source_link": "",
+    "category": "sports",
+    "headline": "जिम्बाब्वे वनडे: रोहित-विराट शामिल, गिल-राहुल को आराम",
+    "score": 0,
+    "rank": 7,
+    "rank_why": "रोहित और विराट के खेलने से क्रिकेट फैंस में चर्चा है",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/70804987@N00/14777916552",
+        "credit": "📷 Mike Prince / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/29057345@N04/43462362334",
+        "credit": "📷 It's No Game / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं",
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में हुक वाली बात से सीधा और उत्सुकता जगाने वाला जुड़ाव नहीं है; आगे क्या/सीरीज कब से खेली जाएगी (तारीख़) का ज़िक्र नहीं है"
+    ],
+    "first_comment": "📌 इस सीरीज के मुकाबले तीन जनवरी दो हज़ार सत्ताईस से नौ जनवरी दो हज़ार सत्ताईस के बीच खेले जाएंगे। क्या रोहित और विराट का खेलना टीम को जिता पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-23_1238/t71d1b90b2f1.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बीसीसीआई ने | जिम्बाब्वे के खिलाफ | वनडे सीरीज के लिए | टीम घोषित कर दी। | रोहित शर्मा और विराट कोहली | टीम में शामिल हैं, | जबकि श्रेयस अय्यर | कप्तान बने हैं। | गिल और राहुल को | आराम दिया गया है।",
+    "tip": "u1552k1",
+    "flags": [
+      "✅ पुष्टि हुई: इस खबर की पुष्टि विश्वसनीय समाचार रिपोर्टों द्वारा की जाती है।"
+    ],
+    "cost_usd": 0.034538,
+    "tg_file": "BAACAgUAAxkDAAIGEmsrc-1SllHUwZ8h9HsJMBYl0WeYAAKAIwACD21ZVZAHCFkDvBV6PQQ",
+    "tg_msg": 1554
   }
 ]
