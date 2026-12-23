@@ -15216,7 +15216,9 @@
     ],
     "story_at": "2026-12-23T13:31:41.644213+05:30",
     "story_fb": "3797643443738076",
-    "story_ig": "18364019095170480"
+    "story_ig": "18364019095170480",
+    "yt_id": "sMDd3sHW0uE",
+    "yt_at": "2026-12-23T15:02:42.201841+05:30"
   },
   {
     "id": "230f2d96e858",
@@ -15723,7 +15725,10 @@
     "ig_commented": true,
     "own_comments": [
       "18175227883482588"
-    ]
+    ],
+    "story_at": "2026-12-23T15:02:53.825115+05:30",
+    "story_fb": "",
+    "story_ig": "18149752219515115"
   },
   {
     "id": "z84cbaf8b7e8",
@@ -15859,7 +15864,7 @@
   },
   {
     "id": "2b73b5d4aeaf",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-23T13:32:15.155020+05:30",
     "image": "output/2026-12-23_1332/2b73b5d4aeaf.jpg",
     "caption": "🏛️ चिनाकुड़ी खदान हादसे के पीड़ितों से मिलने पहुंचे राहुल गांधी\n📍 आसनसोल, पश्चिम बंगाल\n\nचिनाकुड़ी कोयला खदान हादसे के पीड़ितों का दर्द बांटने राहुल गांधी पश्चिम बंगाल पहुंचे। अंडाल एयरपोर्ट से सीधे आसनसोल जाकर वह पीड़ित परिवारों से मिलेंगे। Rahul Gandhi reached West Bengal to meet the families affected by the Chinakuri coal mine accident.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: english.mathrubhumi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #WestBengal #Asansol #CoalMine",
@@ -15902,7 +15907,16 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIGE2srgGmZieu04DheCRjBAY5d5pjeAAKiIwACD21ZVRxuYs7YgsewPQQ",
-    "tg_msg": 1555
+    "tg_msg": 1555,
+    "fb_post_id": "1196842436208361",
+    "posted": "2026-12-23T15:01:41.274207+05:30",
+    "ig_id": "18125148356057358",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1196842436208361_3325447807641137",
+      "17911735299341280"
+    ]
   },
   {
     "id": "bb8069a5f505",
