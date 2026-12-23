@@ -19,9 +19,10 @@ def _api(method, **kw):
     return r.json()["result"]
 
 
-def send_text(text, silent=False):
+def send_text(text, silent=False, reply_to=None):
     if enabled():
         return _api("sendMessage", data={"chat_id": TELEGRAM_CHAT_ID, "text": text,
+                                         **({"reply_to_message_id": reply_to, "allow_sending_without_reply": "true"} if reply_to else {}),
                                          "disable_notification": "true" if silent else "false"})
 
 
@@ -49,7 +50,7 @@ def refresh_dashboard(repost=False):
             print(f"    dashboard not refreshed: {e}")
 
 
-def send_preview(entry, note="", buttons=None, silent=False):
+def send_preview(entry, note="", buttons=None, silent=False, reply_to=None):
     """note = a line on top (e.g. the auto-fill countdown); buttons = rows of (text, action) instead of the usual 4."""
     keyboard = {"inline_keyboard": [[{"text": tx, "callback_data": f"{act}:{entry['id']}"} for tx, act in row]
                                     for row in buttons]} if buttons else {"inline_keyboard": [[
@@ -76,7 +77,7 @@ def send_preview(entry, note="", buttons=None, silent=False):
         caption = caption[:1000] + "…"
     if entry.get("format") == "reel":
         with open(entry["video"], "rb") as f:
-            msg = _api("sendVideo", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption, "supports_streaming": "true",
+            msg = _api("sendVideo", data={"chat_id": TELEGRAM_CHAT_ID, **({"reply_to_message_id": reply_to, "allow_sending_without_reply": "true"} if reply_to else {}), "caption": caption, "supports_streaming": "true",
                                           "width": 1080, "height": 1920, "reply_markup": json.dumps(keyboard),
                                           "disable_notification": "true" if silent else "false"},
                        files={"video": f})
@@ -84,12 +85,30 @@ def send_preview(entry, note="", buttons=None, silent=False):
         store_yt_copy(entry)
     else:
         with open(entry["image"], "rb") as f:
-            msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, "caption": caption,
+            msg = _api("sendPhoto", data={"chat_id": TELEGRAM_CHAT_ID, **({"reply_to_message_id": reply_to, "allow_sending_without_reply": "true"} if reply_to else {}), "caption": caption,
                                           "reply_markup": json.dumps(keyboard),
                                           "disable_notification": "true" if silent else "false"},
                        files={"photo": f})
         entry["tg_file"] = msg["photo"][-1]["file_id"]   # largest size; the post job downloads it from here
+    register_preview(entry, msg["message_id"])
     return msg["message_id"]
+
+
+def register_preview(entry, message_id):
+    """Owner 2026-12-23: tell the Worker which story this preview is, and what it is made of — Ken (the helper you
+    call by name in the group) answers about it and changes it when you reply to the preview."""
+    if not worker_enabled():
+        return
+    ctx = {"id": entry["id"], "headline": entry.get("headline", ""), "category": entry.get("category", ""),
+           "status": entry.get("status", ""), "voice": " ".join(str(entry.get("voice_text") or "").replace("|", " ").split()),
+           "style": {"clean_full": "A (full-screen)", "clean_glass": "C (glass panel)"}.get(entry.get("reel_style", ""), entry.get("reel_style", "")),
+           "pictures": [f"{m.get('role', 'main')}: {m.get('type', '')} from {m.get('source', '')}" for m in entry.get("media", [])][:8],
+           "rank": entry.get("rank"), "rank_why": entry.get("rank_why", ""), "warnings": entry.get("warnings", [])[:4],
+           "flags": entry.get("flags", [])[:3], "end_cta": entry.get("end_cta", ""), "source": entry.get("source_link", "")}
+    try:
+        _worker("POST", "/api/kenctx", json={"msg": message_id, "ctx": ctx})
+    except Exception as e:
+        print(f"    Ken context not sent: {str(e)[:80]}")
 
 
 def store_yt_copy(entry):

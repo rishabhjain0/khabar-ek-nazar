@@ -126,6 +126,25 @@ def cmd_generate(a):
     _cleanup()
 
 
+KEEP_FACTS = ("what_happened", "key_facts", "why_it_matters", "what_next", "location", "main_source", "crime", "breaking",
+              "sensitive", "politics", "instagram", "_links", "verdict")
+
+
+def _save_story(item, post, now):
+    """data/posts.json: the item + the written post of every story of the last 4 days (for Ken's rebuilds)."""
+    try:
+        posts = store.load("posts", {})
+        keep_post = {k: v for k, v in post.items() if not k.startswith("_") or k in ("_photo_credit", "_video_credit")}
+        keep_post["_facts"] = {k: v for k, v in (post.get("_facts") or {}).items() if k in KEEP_FACTS}
+        posts[item["id"]] = {"at": now.isoformat(), "post": keep_post,
+                             "item": {k: item.get(k) for k in ("id", "category", "title", "summary", "link", "source", "score",
+                                                               "fact", "tip") if item.get(k) is not None}}
+        cutoff = (now - timedelta(days=4)).isoformat()
+        store.save("posts", {k: v for k, v in posts.items() if v.get("at", "") >= cutoff})
+    except Exception as e:
+        print(f"    story not saved for Ken: {str(e)[:100]}")
+
+
 def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
     reel = reel or not PHOTO_POSTS   # owner 2026-12-20: no image posts, every post is a reel
@@ -136,9 +155,14 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     # 0) a real photo of the event from today's government release (PIB, only when PIB_ENABLED=1)
     bg, info = media.pib_photo(post["headline"], photo_query, folder / f"{item['id']}_pib.jpg")
     found, bg_src = None, ""
+    if post.get("_user_photo") and Path(post["_user_photo"]).exists():   # Ken: a photo you sent in the group
+        bg, bg_src = Path(post["_user_photo"]), "Telegram"
+        found = {"source": "Telegram", "user": True}
+        info = {"type": "photo", "source": "आपकी भेजी फ़ोटो (Telegram)", "license": "owner-provided"}
     if bg:
         used.append(info)
-        post["_photo_credit"] = "फोटो: PIB"
+        if bg_src != "Telegram":
+            post["_photo_credit"] = "फोटो: PIB"
         bg_src = "PIB"
     # 1) gather photo + video candidates, then verify both in ONE merged Gemini Vision call
     photo_cands = []
@@ -178,6 +202,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 print(f"  real visuals offered: {len(vp)} photos, {len(vv)} videos (Instagram / Openverse)")
         except Exception as e:
             print(f"    real-visual search skipped: {str(e)[:120]}")
+    if post.get("_exclude"):   # Ken: "use other pictures" — never the ones the last version used
+        ex = set(post["_exclude"])
+        photo_cands = [c for c in photo_cands if (c.get("thumb") or c.get("url") or "") not in ex]
+        video_cands = [c for c in video_cands if (c.get("thumb") or c.get("url") or "") not in ex]
     best_p, best_v = -1, -1
     picks = store.load("media_picks", {})
     key = lambda c: c.get("thumb") or c.get("url") or ""
@@ -361,7 +389,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                                       tall=render._is_tall(bg) if bg else False, video=clip,
                                       representative=clip_repr, voice=vo, voice_secs=vo_secs, credit=clip_credit,
                                       cta_at=voice.LAST_OUTRO_AT if vo else 0.0, hook_photo=face,
-                                      hook_plain=named and not face, extras=extras)
+                                      hook_plain=named and not face, extras=extras, style=post.get("_style") or None)
             main = {"reel_style": reels.LAST_STYLE, "opening": reels.LAST_OPENING, "end_cta": reels.LAST_CTA,
                     "reel_format": reels.LAST_FORMAT, "hook_hide": reels.LAST_HIDE}
             # owner 2026-12-20: Facebook/Instagram get "B"; YouTube (only the best-ranked reels, no real footage) an
@@ -396,6 +424,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             Path(x).unlink(missing_ok=True)
     if bg and (found or bg_src == "PIB"):
         bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
+    if remember:   # owner 2026-12-23: Ken (the Telegram helper) rebuilds a story from what it was made of
+        _save_story(item, post, now)
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
             "image": str(img.relative_to(OUTPUT.parent)).replace("\\", "/"),
             "caption": rewrite.build_caption(item, post), "source_link": item["link"],
@@ -429,6 +459,67 @@ def cmd_tips(a):
         _do_requests(reqs)
 
 
+def _ken_job(req, q, folder, now):
+    """Rebuild one story the way Ken's plan says (owner 2026-12-23). Never posts: the new version waits for ✅."""
+    from kn import ken
+    sid, plan = req["story"], req.get("plan") or {}
+    reply_to = req.get("reply_to")
+    saved = store.load("posts", {}).get(sid)
+    old = next((e for e in q if e["id"] == sid), None)
+    if not old:
+        telegram.send_text("🤖 Ken: यह ख़बर बॉट की सूची में नहीं मिली (शायद पुरानी हो गई) — इसे बदल नहीं सकता।", reply_to=reply_to)
+        return
+    if old.get("status") == "posted":
+        telegram.send_text("🤖 Ken: यह ख़बर पोस्ट हो चुकी है — अब इसे बदला नहीं जा सकता।", reply_to=reply_to)
+        return
+    usage.start_item()
+    if saved:
+        item, post = dict(saved["item"]), dict(saved["post"])
+    else:   # made before Ken existed: write it again from its headline and source, then change it
+        from urllib.parse import urlparse
+        item = {"id": sid, "category": old.get("category", "india"), "title": old.get("headline", ""), "summary": "",
+                "link": old.get("source_link", ""), "source": urlparse(old.get("source_link", "")).netloc.replace("www.", "") or "News",
+                "score": old.get("score", 10)}
+        post = rewrite.rewrite(item, picked=True)
+    before = dict(post)
+    if plan.get("recheck"):   # a fresh Google check; the edit below must follow the new facts
+        post["_facts"] = rewrite.research(item)
+    change = str(plan.get("text") or "").strip()
+    if plan.get("recheck"):
+        change = (change + "\n" if change else "") + "सभी नंबर, नाम और तारीख़ें नए FACTS से मिलाओ; जो ग़लत हो उसे ठीक करो।"
+    if change:
+        post = ken.edit_post(post, change)
+    picks = store.load("media_picks", {})
+    redo_pictures = bool(plan.get("new_pictures") or plan.get("instagram") or plan.get("photo_file"))
+    if redo_pictures:
+        old_pick = picks.pop(sid, None) or {}
+        store.save("media_picks", picks)
+        if plan.get("new_pictures"):
+            post["_exclude"] = list(old_pick.get("photos", [])) + list(old_pick.get("videos", []))
+    if plan.get("instagram"):
+        handles = [str(h).strip().lstrip("@") for h in plan["instagram"] if str(h).strip()][:3]
+        post["instagram"] = handles
+        post["_facts"] = {**(post.get("_facts") or {}), "instagram": handles}
+    if plan.get("photo_file"):
+        post["_user_photo"] = str(telegram.download(plan["photo_file"], folder / f"{sid}_user.jpg"))
+    if plan.get("template") in ("A", "C"):
+        post["_style"] = "clean_full" if plan["template"] == "A" else "clean_glass"
+    new = _build(item, post, 0, folder, now, reel=True)
+    if new.get("format") != "reel" or not new.get("video"):
+        raise RuntimeError("नई reel नहीं बन पाई (कोई तस्वीर नहीं मिली)")
+    new["cost_usd"] = usage.item_cost()
+    new.update(status="pending", created=old.get("created", new["created"]), score=old.get("score", new.get("score")),
+               flags=[f for f in old.get("flags", []) if "अपने-आप" not in f])
+    lines = ken.changed_lines(before, post)
+    note = "🔁 Ken: नया वर्ज़न — " + str(plan.get("summary") or "बदलाव किया")[:200] + ("\n" + "\n".join(lines) if lines else "") \
+           + "\n(पुराना approve रद्द — यह ✅ दबाने पर जाएगी)"
+    new["tg_msg"] = telegram.send_preview(new, note=note[:600], reply_to=reply_to)
+    telegram.mark_preview(old, "🔁 इसका नया वर्ज़न नीचे है")
+    q[:] = [new if e["id"] == sid else e for e in q]
+    store.save_queue(q)
+    print(f"  Ken rebuilt {sid}: {plan.get('summary', '')[:80]}")
+
+
 def _do_requests(reqs):
     print(f"{len(reqs)} pick(s)/tip(s) waiting")
     now = store.now_ist()
@@ -438,6 +529,16 @@ def _do_requests(reqs):
     q = store.queue()
     for req in sorted(reqs, key=lambda r: r["at"]):
         reply = None
+        if req.get("kind") == "ken":           # Ken: change a story the way you asked in the group
+            try:
+                _ken_job(req, q, folder, now)
+            except Exception as e:
+                import traceback
+                traceback.print_exc()
+                telegram.send_text(f"🤖 Ken: बदलाव नहीं हो पाया — {str(e)[:200]}\nदोबारा बताइए, मैं फिर कोशिश करूँगा।",
+                                   reply_to=req.get("reply_to"))
+            tips.done(req["id"])
+            continue
         if req.get("kind") == "pick":          # a story you picked from the hourly news list
             try:
                 if _make_pick(req, q, tpl, folder, now):

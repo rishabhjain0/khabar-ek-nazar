@@ -498,6 +498,7 @@ async function onCallback(env, cb) {
   }
   const parts = (cb.data || "").split(":");
   if (parts[0] === "k") return onPick(env, cb, parts[1], parts[2]);
+  if (parts[0] === "kp" || parts[0] === "kx") return onKenPlan(env, cb, parts[0] === "kp", parts[1]);
   if (parts[0] === "fa") return onFactPick(env, cb, parts[1]);
   if (parts[0] === "t") return onTipFormat(env, cb, parts[1], parts[2]);
   if (parts[0] === "d") {
@@ -688,6 +689,134 @@ async function onPick(env, cb, fmt, id) {
   });
 }
 
+// ---------- Ken: the helper you call by name in the group (owner 2026-12-23) ----------
+// Ken answers only messages that contain "Ken"/"केन". Reply to a reel preview and Ken knows which story you mean.
+// It answers questions, asks when something is unclear, suggests, and for a change it shows a plan with ✅/❌;
+// ✅ puts a {kind: "ken"} request in the same queue as news tips (run.py _ken_job rebuilds the story and replies
+// in the thread). Ken never posts anything: the new version waits for the normal ✅ Approve.
+const KEN_RE = /(^|[^a-z\u0900-\u097f])(ken|केन)(?=$|[^a-z\u0900-\u097f])/i;
+const KEN_PROMPT = `You are Ken, the helper inside the Telegram group of "ख़बर एक नज़र" (an automated Hindi news page that
+posts short news reels on Facebook, Instagram and YouTube). Two owners talk to you. Reply in the language they use
+(usually Hinglish / Hindi), short and friendly, like a smart teammate. Never use the word "AI".
+
+What you can do for a reel story (only these):
+- change the words: headline, hook (first line), the spoken script (shorter/longer, tone, simpler, add/remove a point)
+- re-check the facts with a fresh Google search and correct numbers/names
+- use other pictures than last time; take pictures from given Instagram usernames; use a photo they sent in this message
+- template "A" (big words on a full-screen picture) or "C" (words in a dark glass panel)
+- answer questions about a story (why this picture, which source, why this rank) or about the page, from the DATA below
+You cannot: post or approve anything (they press ✅ Approve on the preview), add music, or use TV-channel footage.
+
+Decide one action:
+- "answer": a question you can answer from DATA, or small talk.
+- "ask": the request is unclear or you don't know which story they mean — ask ONE short question.
+- "propose": a clear change. Fill plan. reply = one or two lines saying exactly what you will change (and, if useful,
+  one suggestion). They will press ✅ to start it.
+When a story has an obvious weakness you notice in DATA (no real picture, warnings), you may suggest a fix in reply.
+story_id must be the id of a story in DATA (the replied-to story, or one they clearly mean from the recent list).
+
+DATA:
+{data}
+
+Conversation so far (oldest first):
+{conv}
+
+Message now: {msg}
+They attached a photo to this message: {photo}
+
+Return ONLY JSON:
+{"action": "answer"|"ask"|"propose", "reply": "...", "story_id": "" ,
+ "plan": {"summary": "short Hindi summary of the change", "text": "exact instruction for the words, or empty",
+          "recheck": false, "new_pictures": false, "instagram": [], "use_photo": false, "template": ""}}`;
+
+async function onKen(env, msg) {
+  const chat = msg.chat.id;
+  const text = (msg.text || msg.caption || "").trim();
+  const photo = msg.photo ? msg.photo[msg.photo.length - 1].file_id
+    : (msg.document && (msg.document.mime_type || "").startsWith("image/") ? msg.document.file_id : null);
+  if (!env.GEMINI_API_KEY) return say(env, chat, "🤖 Ken: Gemini key सेट नहीं है।", msg.message_id);
+  const rt = msg.reply_to_message;
+  const sid = rt ? await env.KV.get(`kenmsg:${rt.message_id}`) : null;
+  const thread = sid || "chat";
+  const [ctx, conv, s] = await Promise.all([
+    sid ? env.KV.get(`kenctx:${sid}`, "json") : null, env.KV.get(`kenconv:${thread}`, "json"), snapshot(env)]);
+  const recent = [...s.pending, ...s.approved].slice(0, 25).map((r) => ({ id: r.id, headline: r.headline,
+    state: s.pending.includes(r) ? "waiting for approval" : "approved" }));
+  const data = {
+    now: `${istDay()} ${istTime(Date.now())}`,
+    replied_story: ctx || (sid ? { id: sid } : null),
+    replied_message_text: rt && !sid ? String(rt.text || rt.caption || "").slice(0, 600) : undefined,
+    recent_stories: recent,
+    posted_today: s.postedToday.map((p) => ({ time: istTime(p.at), headline: p.headline })),
+  };
+  const convText = (conv || []).map((c) => `${c.who}: ${c.text}`).join("\n") || "(none)";
+  const prompt = KEN_PROMPT.replace("{data}", () => JSON.stringify(data, null, 1)).replace("{conv}", () => convText)
+    .replace("{msg}", () => text || "(no text)").replace("{photo}", photo ? "yes" : "no");   // functions: no "$" surprises
+  let out;
+  try {
+    const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${env.KEN_MODEL || "gemini-flash-latest"}:generateContent`, {
+      method: "POST", headers: { "content-type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+      body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }],
+        generationConfig: { temperature: 0.3, responseMimeType: "application/json" } }),
+      signal: AbortSignal.timeout(28000),
+    });
+    if (!r.ok) throw new Error(`Gemini ${r.status}`);
+    const j = await r.json();
+    await recordBotUsage(env, j).catch(() => {});
+    out = JSON.parse((j.candidates?.[0]?.content?.parts || []).map((p) => p.text || "").join("")
+      .replace(/^```(json)?|```$/g, "").trim());
+  } catch (e) {
+    return say(env, chat, `🤖 Ken: अभी जवाब नहीं बन पाया (${e.message}). एक बार फिर लिखिए।`, msg.message_id);
+  }
+  let reply = String(out.reply || "🤔 समझ नहीं पाया, थोड़ा और बताइए?");
+  const story = String(out.story_id || sid || "");
+  let sent;
+  if (out.action === "propose" && story) {
+    const plan = { ...(out.plan || {}) };
+    if (plan.use_photo && photo) plan.photo_file = photo;
+    delete plan.use_photo;
+    const pid = `${Date.now().toString(36)}${Math.floor(Math.random() * 1e4)}`;
+    await env.KV.put(`kenplan:${pid}`, JSON.stringify({ story, plan, reply_to: msg.message_id }), { expirationTtl: DAY });
+    sent = await tg(env, "sendMessage", { chat_id: chat, reply_to_message_id: msg.message_id, text: `🤖 Ken: ${reply}`,
+      reply_markup: { inline_keyboard: [[{ text: "✅ बनाओ", callback_data: `kp:${pid}` }, { text: "❌ रहने दो", callback_data: `kx:${pid}` }]] } });
+  } else {
+    sent = await say(env, chat, `🤖 Ken: ${reply}`, msg.message_id);
+  }
+  const mid = sent && sent.result && sent.result.message_id;
+  if (mid && story) await env.KV.put(`kenmsg:${mid}`, story, { expirationTtl: DAY * 5 });   // replies to Ken keep the story
+  const turns = [...(conv || []), { who: (msg.from && msg.from.first_name) || "Owner", text: text.slice(0, 400) + (photo ? " [photo]" : "") },
+    { who: "Ken", text: reply.slice(0, 400) }].slice(-12);
+  await env.KV.put(`kenconv:${story || thread}`, JSON.stringify(turns), { expirationTtl: DAY * 2 });
+}
+
+async function onKenPlan(env, cb, yes, pid) {
+  const chat = cb.message.chat.id, mid = cb.message.message_id;
+  const p = await env.KV.get(`kenplan:${pid}`, "json");
+  if (!p) {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "यह प्लान पुराना हो गया — Ken को फिर से बताइए" });
+    return tg(env, "editMessageReplyMarkup", { chat_id: chat, message_id: mid, reply_markup: { inline_keyboard: [] } });
+  }
+  await env.KV.delete(`kenplan:${pid}`);
+  const base = String(cb.message.text || "");
+  if (!yes) {
+    await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "ठीक है, कुछ नहीं बदला" });
+    return tg(env, "editMessageText", { chat_id: chat, message_id: mid, text: `${base}\n\n❌ रहने दिया` });
+  }
+  await env.KV.delete(`decision:${p.story}`);   // the old approval is for the old version: the new one waits for ✅
+  const req = { id: `ken${pid}`, kind: "ken", story: p.story, plan: p.plan, reply_to: p.reply_to, at: Date.now() };
+  await env.KV.put(`request:${req.id}`, JSON.stringify(req), { expirationTtl: DAY * 3 });
+  const last = Number((await env.KV.get("custom:last")) || 0);
+  let started = true;
+  if (Date.now() - last > 60 * 1000) {
+    started = await startWorkflow(env, "custom.yml");
+    if (started) await env.KV.put("custom:last", String(Date.now()), { expirationTtl: 600 });
+  }
+  await tg(env, "answerCallbackQuery", { callback_query_id: cb.id, text: "बना रहा हूँ" });
+  await refreshDashboard(env).catch(() => {});
+  return tg(env, "editMessageText", { chat_id: chat, message_id: mid,
+    text: `${base}\n\n🔁 बना रहा हूँ — ${started ? "लगभग 5 मिनट" : "अगले run में"}। नया वर्ज़न इसी thread में आएगा।` });
+}
+
 // ---------- news tips ----------
 async function startWorkflow(env, file, inputs) {
   // start a GitHub Actions workflow immediately
@@ -759,6 +888,7 @@ async function onMessage(env, msg) {
   }
   if (String(msg.chat.id) !== String(env.TELEGRAM_CHAT_ID) || !isAllowed(env, msg.from && msg.from.id)) return;
   const chat = msg.chat.id;
+  if (KEN_RE.test(msg.text || msg.caption || "")) return onKen(env, msg);   // "Ken, …" (also with a photo)
   if (msg.photo || msg.document) return onNewsTip(env, msg);
   const text = (msg.text || "").trim();
   if (!text) return;
@@ -959,6 +1089,14 @@ export default {
         const { day, totals, posted_by_day } = await request.json();
         if (day && totals) await env.KV.put(`usage:py:${day}`, JSON.stringify(totals), { expirationTtl: DAY * 400 });
         if (posted_by_day) await env.KV.put("stat:posted_by_day", JSON.stringify(posted_by_day));
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/kenctx" && request.method === "POST") {   // which story a preview is (for Ken)
+        const { msg, ctx } = await request.json();
+        if (ctx && ctx.id) {
+          await env.KV.put(`kenctx:${ctx.id}`, JSON.stringify(ctx), { expirationTtl: DAY * 5 });
+          if (msg) await env.KV.put(`kenmsg:${msg}`, String(ctx.id), { expirationTtl: DAY * 5 });
+        }
         return json({ ok: true });
       }
       if (url.pathname === "/api/queued" && request.method === "POST") {
