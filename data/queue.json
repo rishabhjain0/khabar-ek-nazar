@@ -16307,32 +16307,37 @@
     "id": "84bbd39cea53",
     "status": "pending",
     "created": "2026-12-23T19:33:56.805754+05:30",
-    "image": "output/2026-12-23_1933/84bbd39cea53.jpg",
-    "caption": "🎬 नसीरुद्दीन शाह पर राकेश बेदी का तीखा सवाल\n📍 भारत\n\nनसीरुद्दीन शाह के बयान पर राकेश बेदी का पलटवार। Rakesh Bedi slams Naseeruddin Shah over Dhurandhar film comments.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RakeshBedi #NaseeruddinShah #Dhurandhar #BollywoodNews",
+    "image": "output/2026-12-23_1941/84bbd39cea53.jpg",
+    "caption": "🎬 नसीरुद्दीन शाह पर राकेश बेदी का तीखा सवाल\n📍 भारत\n\nनसीरुद्दीन शाह के बयान पर राकेश बेदी का पलटवार। Rakesh Bedi slams Naseeruddin Shah over Dhurandhar film comments.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RakeshBedi #NaseeruddinShah #Dhurandhar #BollywoodNews",
     "source_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQbnppNXFOUm0zUFV5cUFCdkNxMnBzSnJ2SlFOdXY5X2lHZExCZDA3ZHdVcHBXaXJfcHBBYjZKcDRHcThkY1htMmxiZDRBNDFsdlczdGh1Ql9YWUtxT2ZzVEw4dlNvaFZheWxkSzFjc1NXMFk3WEdIMkQ5X0VMMkljUHNNWWRZcTBEZHJjVmpfdzlKZGE3cFNSMWZfS0xTaGFEdDczZmhwcUg0NVRIU0pGeGNrS0dWSzcyQ1B5VWVhSjZCNFRTUnVINDNxb1FmR1pyVkJLbXI3bU1xb3lzVUEzUWtCRVdQTHZsQmFsMmpiTWVUUElWSTBvc2J0N0hCbG5jWDR3eFo0VExPU1HSAZACQVVfeXFMT3o1WFZ0dnNGQnVkcURqcy15SDBxTTFQVzBlV3JwQVZoaVp6QzZyclJYU1JydEhuUEhNdUUteXJVTkdkRjdzdVB4R3VPTUx6aElJQXJQU0xHT29ETzFoZzRibV9zd3daUklJMmpxX01HZThpNmliZHBKcS1KZTB1cU1XMHA0S0VIWEZocmdnSjZxYWt0UTBubWdfNXVmb0JxWWhheElpVWZwZk5GTHNLelVRdEt4d2lGOGU3R1hyS2R3anYtLXJYMzZEbElPX20ybW0wcnlWZkxnRzlpc0pDaFEtMDBFZmlVRUk1MXBYT0t3Z1R2SWNnQUxxUEI1WkhkZHAteURtT2lQZllzNTdxM0s?oc=5",
     "category": "entertainment",
     "headline": "नसीरुद्दीन शाह पर राकेश बेदी का तीखा सवाल",
     "score": 21,
     "rank": 6,
     "rank_why": "दिग्गज अभिनेताओं के बीच बयानबाजी से बॉलीवुड में चर्चा तेज है।",
-    "gemini_calls": 5,
-    "photo": "og_image: aajtak.in",
+    "gemini_calls": 1,
+    "photo": "og_image: jagran.com",
     "media": [
       {
         "type": "photo",
-        "source": "aajtak.in",
-        "url": "https://www.aajtak.in/entertainment/bollywood-news/story/naseeruddin-shah-dhurandhar-comment-sparks-controversy-fwice-iftda-demands-apology-rakesh-bedi-reaction-aditya-dhar-tmovj-dskc-2728391-2026-12-22",
-        "credit": "फोटो: aajtak.in",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/entertainment/bollywood-dhurandhar-2-actor-rakesh-bedi-reacts-to-naseeruddin-shah-controversial-statement-on-ranveer-singh-film-says-who-offered-him-40477739.html",
+        "credit": "फोटो: jagran.com",
         "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "role": "extra shot"
       }
     ],
     "warnings": [
-      "👤 इनकी फ़ोटो नहीं मिली: Rakesh Bedi, Naseeruddin Shah"
+      "👤 इनकी फ़ोटो नहीं मिली: Naseeruddin Shah"
     ],
     "first_comment": "📌 22 दिसंबर 2026 को राकेश बेदी ने नसीरुद्दीन शाह के बयान पर सवाल उठाया था। क्या आपको लगता है कि कलाकारों के बीच ऐसी बहस से फिल्मों पर असर पड़ता है?",
     "format": "reel",
-    "video": "output/2026-12-23_1933/84bbd39cea53.mp4",
-    "reel_style": "clean_glass",
+    "video": "output/2026-12-23_1941/84bbd39cea53.mp4",
+    "reel_style": "clean_full",
     "opening": "B",
     "end_cta": "comment",
     "reel_format": "plain",
@@ -16340,12 +16345,10 @@
     "voiced": true,
     "voice_name": "Kore",
     "voice_text": "नसीरुद्दीन शाह ने | धुरंधर फिल्म की | तीखी आलोचना की। | इस पर पलटवार कर | राकेश बेदी ने पूछा | कि उन्हें यह फिल्म | ऑफर किसने की थी। | अब बॉलीवुड में | यह विवाद | तेज हो गया है।",
-    "auto": true,
-    "cost_usd": 0.096051,
-    "auto_wait": true,
-    "auto_deadline": "2026-12-23T19:53:56.805754+05:30",
-    "tg_file": "BAACAgUAAxkDAAIGIWsr1UHOpeKa4dZVWZU-Mw4sLUTfAAKRIgACD21hVSqURAG-8AUdPQQ",
-    "tg_msg": 1569
+    "cost_usd": 0.011187,
+    "flags": [],
+    "tg_file": "BAACAgUAAxkDAAIGKWsr1umiuyO3OZom8BbRoW1yuSyqAAKUIgACD21hVQiHBXIERg9aPQQ",
+    "tg_msg": 1577
   },
   {
     "id": "0fa7d3d7dbf2",
