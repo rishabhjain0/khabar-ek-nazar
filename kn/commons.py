@@ -38,6 +38,9 @@ Rules:
   story about that person they are the best choice — but ONLY if the preview clearly shows THAT person (an account
   also posts other people, brand events and posters: never pick those). Reject any Instagram post whose preview has
   big on-screen text, a title card, a poster/logo design or a promo graphic (our reel puts its own text on top).
+- NEVER pick a diagram, infographic, chart, map, illustration with labels, or ANY picture with visible words/letters
+  on it — even from Wikimedia Commons; and never a picture of a different place/planet/thing than the story names.
+  For space stories prefer real NASA photos. best_photo must be the single most striking real picture.
 {official_rule}If none fit in a category, return -1 for that category.
 good_photos / good_videos: ALL indexes that clearly fit this story (the reel cuts between several shots), best first;
 never include anything that shows a different person, a TV logo, a watermark, text graphics or something off-topic.

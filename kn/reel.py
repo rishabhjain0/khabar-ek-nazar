@@ -1459,7 +1459,10 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
     val = post.get("value") if isinstance(post.get("value"), dict) else {}
     kws = " ".join([str(post.get("highlight") or ""), str(val.get("who") or ""), str(val.get("when_where") or ""),
                     str(post.get("location") or ""), " ".join(str(x) for x in (post.get("fact_tags") or []))])
+    stop = {"में", "से", "पर", "का", "की", "के", "को", "है", "हैं", "था", "थी", "और", "भी", "लिए", "साथ", "बाद", "पहले",
+            "तक", "वाले", "वाली", "एक", "यह", "वह", "ये", "वो", "इस", "उस", "कहा", "हुआ", "हुई", "गया", "गई"}
     v["keywords"] = sorted({w.strip("!?,।.'\"“”‘’:()") for w in kws.split() if len(w.strip("!?,।.'\"“”‘’:()")) >= 3
+                            and w.strip("!?,।.'\"“”‘’:()") not in stop
                             and not any(ch in w for ch in "📅💰📍🏏📚🗣️🌊☄️")})[:30]
     v["video"], v["representative"] = bool(video), bool(video and representative) or representative == "photo"
     v["hook_photo"] = bool(hook_photo and photo and video and not credit)   # person's photo over a stock clip
