@@ -15145,6 +15145,63 @@
     "own_comments": [
       "1174813128624962_1864383464609949",
       "18132824504514882"
-    ]
+    ],
+    "story_at": "2026-12-23T08:30:53.807610+05:30",
+    "story_fb": "1129412363478209",
+    "story_ig": "18348844732275830"
+  },
+  {
+    "id": "f26a3f38e5ac",
+    "status": "pending",
+    "created": "2026-12-23T08:31:37.460258+05:30",
+    "image": "output/2026-12-23_0831/f26a3f38e5ac.jpg",
+    "caption": "🏏 भारत ने श्रीलंका को 5 विकेट से हराया, अक्षर-अभिषेक चमके\n📍 राजकोट, गुजरात\n\nभारतीय क्रिकेट टीम ने पहले टी20 मैच में श्रीलंका को 5 विकेट से हरा दिया है।\nIndian cricket team defeated Sri Lanka by 5 wickets in the first T20 match.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: Dee03 / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #INDvSL #AxarPatel #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE91Uy1DQnRvWG9kVFZTMVA0bGl3LVRHU1E4TkJHQWlfak5STTFBazhoQ1AyUjQ3RHJYdkxXTjhPdzdXSlJxWm5rUXVJd1RlTGdlZmtlSUhxQQ?oc=5",
+    "category": "sports",
+    "headline": "भारत ने श्रीलंका को 5 विकेट से हराया, अक्षर-अभिषेक चमके",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "भारतीय क्रिकेट टीम की जीत पर हर खेल प्रेमी की नजर रहती है।",
+    "gemini_calls": 5,
+    "photo": "commons: Axar Patel 2.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Axar_Patel_2.jpg",
+        "credit": "Dee03 / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: मैच कहाँ हुआ (राजकोट) इसका ज़िक्र नहीं है"
+    ],
+    "first_comment": "📌 सीरीज का अगला मुकाबला चौबीस दिसंबर को कटक में खेला जाएगा। क्या भारत अगले मैच में सीरीज जीत पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-23_0831/f26a3f38e5ac.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "भारत की शानदार जीत? | पहले टी-२० मैच में | भारत ने श्रीलंका को | पाँच विकेट से हरा दिया। | अक्षर पटेल के चार विकेट | और अभिषेक शर्मा के अड़तालीस रन से | भारत ने सीरीज में | बढ़त बना ली है।",
+    "cost_usd": 0.040298,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIF82srOgABozdxGrGaxniBxVh5pHIfxwACrCIAAg9tWVUxgduV-WUm3D0E",
+    "tg_msg": 1523
   }
 ]
