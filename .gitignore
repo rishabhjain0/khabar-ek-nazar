@@ -12,3 +12,8 @@ output/
 # Google OAuth client for YouTube uploads (secret)
 client_secret*.json
 .venv/
+
+# never commit keys (owner 2026-12-23: an Oracle key was saved in this folder by mistake)
+*.key
+*.pem
+.oci/
