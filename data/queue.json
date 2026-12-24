@@ -16555,7 +16555,9 @@
     ],
     "story_at": "2026-12-24T06:35:04.228648+05:30",
     "story_fb": "1580848697212848",
-    "story_ig": "18045018749894191"
+    "story_ig": "18045018749894191",
+    "yt_id": "NOxI66K0wS4",
+    "yt_at": "2026-12-24T17:03:05.387290+05:30"
   },
   {
     "id": "e6ee8595e47c",
@@ -17605,7 +17607,7 @@
   },
   {
     "id": "25f1027f1524",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-24T16:31:33.248970+05:30",
     "image": "output/2026-12-24_1631/25f1027f1524.jpg",
     "caption": "🗞️ आसनसोल में राहुल के रास्ते पर गंगाजल छिड़काव\n📍 आसनसोल, पश्चिम बंगाल\n\nआसनसोल में राहुल गांधी के गुजरने के बाद बीजेपी द्वारा रास्ता धोने पर कांग्रेस ने तीखी प्रतिक्रिया दी।\nCongress reacted sharply after BJP purified the path taken by Rahul Gandhi in Asansol.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: satyahindi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Asansol #WestBengalNews #TrendingIndia",
@@ -17666,11 +17668,20 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIGXGss_GajT5moY6VWVQ7jXwABbJ8ByAACfEQAAkhhaVW8tVkPsnrqbj0E",
-    "tg_msg": 1628
+    "tg_msg": 1628,
+    "fb_post_id": "2133459983996235",
+    "posted": "2026-12-24T18:31:20.402463+05:30",
+    "ig_id": "18065929010801406",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2133459983996235_1204142985467830",
+      "18111720566202959"
+    ]
   },
   {
     "id": "304f310d78e8",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-24T17:01:07.983803+05:30",
     "image": "output/2026-12-24_1701/304f310d78e8.jpg",
     "caption": "🗞️ भारत-बांग्लादेश मालगाड़ी सेवा पर 31 दिसंबर तक रोक!\n📍 बांग्लादेश, भारत\n\nसुरक्षा कारणों से बांग्लादेश ने भारत के साथ मालगाड़ी सेवाएं 31 दिसंबर तक रोकीं।\nBangladesh suspends freight train services with India till December 31 due to security reasons.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianRailways #Bangladesh #SheikhHasina #BreakingNews",
@@ -17725,9 +17736,158 @@
     "reel_secs": 16.5,
     "auto": true,
     "cost_usd": 0.05844,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-24T17:21:07.983803+05:30",
     "tg_file": "BAACAgUAAxkDAAIGXmstAu8wrR_lfzdkOnLN-w0iH8FAAAKURAACSGFpVYK0LQxnvaTpPQQ",
-    "tg_msg": 1630
+    "tg_msg": 1630,
+    "fb_post_id": "2409175863175979",
+    "posted": "2026-12-24T17:31:07.177463+05:30",
+    "ig_id": "18093002558307637",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2409175863175979_1829694898264657",
+      "18003575399829302"
+    ],
+    "story_at": "2026-12-24T18:34:42.829227+05:30",
+    "story_fb": "1169946362559312",
+    "story_ig": "18143481616729685"
+  },
+  {
+    "id": "6957582044a8",
+    "status": "pending",
+    "created": "2026-12-24T18:36:00.321799+05:30",
+    "image": "output/2026-12-24_1836/6957582044a8.jpg",
+    "caption": "🎬 शाहरुख की 'किंग' ने मचाया धमाल, 5 बजे तक कमाए 28 करोड़\n\nशाहरुख खान की फिल्म किंग ने पहले दिन शाम 5 बजे तक 28 करोड़ से ज्यादा कमाए। Shah Rukh Khan film King box office collection day 1.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: फोटो: Navbharat Live\n🎥 वीडियो सौजन्य: 📷 @iamsrk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #BoxOffice #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNl9hZVF4TkR4WVBrV01ZcGxMc1NaVFdrLVNNUDlSbUl0Tmk3cW1JU2thWndiUU13ZkNpSUNXN2FueU9yLXRRN1VZb0FYM2Y2dFhKV3pCeDdzTkFMdmg1b19YNE1BT08zc2o5aFJfUlVQMFJOSVVPZUZVa1A2Z1A4SUlpTkhGUGppY191dG9yRmVvdEVmMFd3?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख की 'किंग' ने मचाया धमाल, 5 बजे तक कमाए 28 करोड़",
+    "score": 24,
+    "rank": 7,
+    "rank_why": "शाहरुख खान की फिल्म और बड़ी बॉक्स ऑफिस कमाई का मामला",
+    "gemini_calls": 5,
+    "photo": "Instagram @iamsrk video + og_image: Navbharat Live",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Navbharat Live",
+        "url": "https://navbharatlive.com/entertainment/shah-rukh-khan-king-movie-release-live-updates-aan25",
+        "credit": "फोटो: Navbharat Live",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhPaEXsI-_p/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/44124348109@N01/33874088843",
+        "credit": "📷 jurvetson / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/44124348109@N01/33874088843",
+        "credit": "📷 jurvetson / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/56087830@N00/390454000",
+        "credit": "📷 markhillary / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या होगा (नाइट शोज़/अंतिम आंकड़े) का कोई ज़िक्र नहीं है",
+      "👤 इनकी फ़ोटो नहीं मिली: Suhana Khan"
+    ],
+    "first_comment": "📌 फिल्म 'किंग' का निर्देशन सिद्धार्थ आनंद ने किया है और इसमें सुहाना खान भी प्रमुख भूमिका में हैं। क्या आप ये फिल्म देखने जा रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-24_1836/6957582044a8.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अट्ठाइस करोड़ रुपये! | शाहरुख खान की नई एक्शन फिल्म किंग ने | रिलीज के पहले दिन | सिनेमाघरों में धमाकेदार शुरुआत की। | शाम पाँच बजे तक | फिल्म ने अट्ठाइस करोड़ रुपये से ज़्यादा का | नेट कलेक्शन दर्ज किया।",
+    "reel_secs": 15.8,
+    "cost_usd": 0.051392,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGX2stGVTHRAXGhPF4QFiO3M8FONHsAAItKgACSGFxVSZZmAJDd2TpPQQ",
+    "tg_msg": 1631
+  },
+  {
+    "id": "8f0753fddd61",
+    "status": "pending",
+    "created": "2026-12-24T18:36:00.321799+05:30",
+    "image": "output/2026-12-24_1836/8f0753fddd61.jpg",
+    "caption": "🏛️ मोहम्मद शमी की राजनीति में एंट्री, पीएम मोदी के साथ आए नज़र\n📍 हापुड़, उत्तर प्रदेश\n\nमोहम्मद शमी के प्रधानमंत्री नरेंद्र मोदी के साथ मंच पर आने से राजनीति में आने की अटकलें तेज हुई हैं।\nMohammed Shami's appearance with PM Narendra Modi has sparked speculation about his entry into politics.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: theweek.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MohammedShami #NarendraModi #UttarPradesh #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SX2hBanNNdXhva0VOLW1IejlLWFdSMlktRGtXM3k3WDVOU0xGZWhvRE5VNjlmNW5oNDhBdWFWMVJGN3EwQkEtMnRMVExZWk5RSUlRd2tiVHZSbGZQ0gFiQVVfeXFMTVJ1VUt1TkRvQ3BhZHMyZmIzNHRTTmd6eGRzdjdILWFPY2dVRnhsS2ktLUxBVk5MLVlGQXBPU0VLczR0VlZMb0gzN3BHRzRqV0NaSk9pNTNFSkxnUmJWdTNmckE?oc=5",
+    "category": "politics",
+    "headline": "मोहम्मद शमी की राजनीति में एंट्री, पीएम मोदी के साथ आए नज़र",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "प्रसिद्ध खिलाड़ी का राजनीति से जुड़ाव चर्चा का विषय है।",
+    "gemini_calls": 5,
+    "photo": "og_image: theweek.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "theweek.in",
+        "url": "https://www.theweek.in/news/india/2026/12/24/the-real-reason-mohammed-shami-is-delaying-his-political-debut-as-rld-candidate-in-uttar-pradesh.html",
+        "credit": "फोटो: theweek.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "m.rediff.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Jayant Chaudhary"
+    ],
+    "first_comment": "📌 मोहम्मद शमी ने कहा है कि राजनीति में शामिल होने या चुनाव लड़ने पर फैसला लेने पर वे प्रेस कॉन्फ्रेंस करेंगे। क्या आपको लगता है कि उन्हें राजनीति में आना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-24_1836/8f0753fddd61.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मोहम्मद शमी की राजनीति में एंट्री? | हापुड़ में पीएम मोदी के साथ | मंच साझा करने के बाद अटकलें तेज हैं। | हालांकि शमी ने कहा कि | राजनीति में शामिल होने पर | वे खुद प्रेस कॉन्फ्रेंस करेंगे।",
+    "reel_secs": 17.3,
+    "cost_usd": 0.038995,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGYGstGfD2--2AuYjq100rr1HJw6ZlAAIvKgACSGFxVQTpVzvJWZcVPQQ",
+    "tg_msg": 1632
   }
 ]
