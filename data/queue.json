@@ -17667,5 +17667,67 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGXGss_GajT5moY6VWVQ7jXwABbJ8ByAACfEQAAkhhaVW8tVkPsnrqbj0E",
     "tg_msg": 1628
+  },
+  {
+    "id": "304f310d78e8",
+    "status": "pending",
+    "created": "2026-12-24T17:01:07.983803+05:30",
+    "image": "output/2026-12-24_1701/304f310d78e8.jpg",
+    "caption": "🗞️ भारत-बांग्लादेश मालगाड़ी सेवा पर 31 दिसंबर तक रोक!\n📍 बांग्लादेश, भारत\n\nसुरक्षा कारणों से बांग्लादेश ने भारत के साथ मालगाड़ी सेवाएं 31 दिसंबर तक रोकीं।\nBangladesh suspends freight train services with India till December 31 due to security reasons.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndianRailways #Bangladesh #SheikhHasina #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQaURnVjJ5NFdpQmhkYVFSZF9wQ0MwZWFGaEtuVzJuSzBubkJZdTVTd3BsbFBfNElCZDU5di1RY050YkhMeFJRTWc2Q2JOcVFHbEE4ZFkyLXNZWWcxeTFJamFEZ2pSTWZpMm9ZMUc3YTlMV2ZJRXpsRm9tcEdvT2NiN0huZmJ3dXkycmtHU293cWhOTjI4Z3pLQW5CSHFJZU1zbmdUZVVQbzJKWjkzVDNDc0lvOWNaRHdCb19oczJ5UGM3SlE1dDFseEtmWm9GdU82U25GVUtfbXI1ZkNXVUhlTDVuODh5azlBZVlWUtIB8gFBVV95cUxNN3pVLWtmUG5oM1o1TVg4U0xCSk5PUmNfU2NJZVBBQ0VTQUxfaFlaNlQtOFo3UFI0OFBYbVBKTzFuUC1NWkRoRkxGYk5PcWRkQkNpbnJvVTB3RWZHdXZOREQxWVFiM3Nwa1RYTXpyeXZ1ZkNsUHBaNk9RTFppWnQxQTkwU1pJdEhrTlhYQTlvUjVldENTZFR0UGtVem5OdkVrcDgwalV3b0JtUXlhdXJXYlA2Tk0yNzA1WTU5TmdJamxTcUlxUDJGMkpMYVNXVWJyanoxUHNZMGViOTl6NlB2U1lkQ3BmRk82eW84c2l0Rnc4QQ?oc=5",
+    "category": "india",
+    "headline": "भारत-बांग्लादेश मालगाड़ी सेवा पर 31 दिसंबर तक रोक!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "अंतरराष्ट्रीय सीमा और द्विपक्षीय व्यापार से जुड़ी बड़ी खबर",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + train_railway",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-132503/",
+        "credit": "Gerritsmovieproductions",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-132508/",
+        "credit": "Gerritsmovieproductions",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-132503/",
+        "credit": "Gerritsmovieproductions",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 बांग्लादेश रेलवे ने भारतीय रेलवे बोर्ड को पत्र भेजकर माल ढुलाई रोकने का अनुरोध किया है। क्या इस फैसले से दोनों देशों के व्यापार पर असर पड़ेगा?",
+    "format": "reel",
+    "video": "output/2026-12-24_1701/304f310d78e8.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सुरक्षा कारणों से | बांग्लादेश ने भारत के साथ | मालगाड़ी सेवाएं रोक दी हैं। | दर्शना-गेडे कॉरिडोर से | इकतीस दिसंबर तक | माल ढुलाई और खाली डिब्बों पर | पूरी तरह प्रतिबंध लगाया गया है। | इससे दोनों देशों का | व्यापार प्रभावित होगा।",
+    "reel_secs": 16.5,
+    "auto": true,
+    "cost_usd": 0.05844,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-24T17:21:07.983803+05:30",
+    "tg_file": "BAACAgUAAxkDAAIGXmstAu8wrR_lfzdkOnLN-w0iH8FAAAKURAACSGFpVYK0LQxnvaTpPQQ",
+    "tg_msg": 1630
   }
 ]
