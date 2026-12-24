@@ -17050,7 +17050,10 @@
     "commented": true,
     "own_comments": [
       "1036971169485767_1185537061021830"
-    ]
+    ],
+    "story_at": "2026-12-24T23:31:16.693513+05:30",
+    "story_fb": "1012644301528696",
+    "story_ig": "17958183360302140"
   },
   {
     "id": "c02bf66dd806",
@@ -18022,5 +18025,70 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGdWstNIEXSytd-UN328G0IyVyI32aAAJjKgACSGFxVWTPvV3Uq6xyPQQ",
     "tg_msg": 1653
+  },
+  {
+    "id": "51f4cbecbba4",
+    "status": "pending",
+    "created": "2026-12-24T23:32:02.959013+05:30",
+    "image": "output/2026-12-24_2332/51f4cbecbba4.jpg",
+    "caption": "🏏 ईशान किशन के 82 रन से जीता भारत, श्रीलंका पर 30 रन से जीत\n📍 कटक, ओडिशा\n\nभारतीय क्रिकेट टीम ने श्रीलंका को 30 रनों से हराकर सीरीज में 2-0 की अजेय बढ़त बनाई।\nTeam India defeated Sri Lanka by 30 runs to take an unassailable 2-0 series lead.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 @ishankishan23\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #INDvSL #IshanKishan #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMTZUa2xFREp5dzFBQ1BQY2NDbFhublR3NlI0bVlaMDdaTkZiblFwUXU4VnFtN3NHQ3M2akwtNFdhanBNZWZRWXhpcktxX0J0N0JBSkpiTmhEeFZPQ29ta25SXzlRWTZKUmJld1VCamdDbWhVd3BaUkFtRmhPOW9KeHpCd0dpSkFyUko3eE1GZXd5WWtSWngzUkttN2ZKYnlNSTJ5Zmo4YnBOODJvLUs5NlZWRkV4Q1ZNbGFsTWFxZDNlM01xdVloLXJ2YXUtdXZhNzMzYTRhSnNIWjQybnZCcFN3?oc=5",
+    "category": "sports",
+    "headline": "ईशान किशन के 82 रन से जीता भारत, श्रीलंका पर 30 रन से जीत",
+    "score": 21,
+    "rank": 9,
+    "rank_why": "भारतीय टीम की शानदार जीत और सीरीज बढ़त का मामला",
+    "gemini_calls": 5,
+    "photo": "Instagram @ishankishan23",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @ishankishan23",
+        "url": "https://www.instagram.com/p/DhQoI3ZmMzL/",
+        "credit": "📷 @ishankishan23",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/78091088@N02/54615222983",
+        "credit": "📷 ForwardDefensive / flickr (PDM)",
+        "license": "pdm 1.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/78091088@N02/54615222983",
+        "credit": "📷 ForwardDefensive / flickr (PDM)",
+        "license": "pdm 1.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: 82 रन को 'बानसी' लिखा गया है, शुद्ध उच्चारण 'बयासी' होना चाहिए; आगे क्या (तीसरा मैच 27 दिसंबर को पुणे में) का स्पष्ट उल्लेख नहीं है",
+      "👤 इनकी फ़ोटो नहीं मिली: Ishan Kishan, Arshdeep Singh, Shivam Dube"
+    ],
+    "first_comment": "📌 भारत ने इस जीत के साथ अपने ऐतिहासिक दो हज़ारवें अंतरराष्ट्रीय मैच को भी यादगार बना दिया। सीरीज का तीसरा मुकाबला सत्ताईस दिसंबर दो हज़ार छब्बीस को पुणे में खेला जाएगा। क्या भारत तीसरा मैच भी जीतेगा?",
+    "format": "reel",
+    "video": "output/2026-12-24_2332/51f4cbecbba4.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "श्रीलंका पर शानदार जीत? | भारत ने दूसरे टी बीस मैच में | श्रीलंका को तीस रन से हराया। | कटक में ईशान किशन ने | बानसी रन बनाए। | भारत ने सीरीज में | दो शून्य की अजेय बढ़त बनाई।",
+    "reel_secs": 16.2,
+    "cost_usd": 0.047554,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGh2stXpOFmoatXXN72E5MbvAI70F9AAK4KgACSGFxVa69fChiffvePQQ",
+    "tg_msg": 1671
   }
 ]
