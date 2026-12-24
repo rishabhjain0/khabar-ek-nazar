@@ -16634,7 +16634,9 @@
     "own_comments": [
       "1176743091408918_1490104965909897",
       "17986430178141365"
-    ]
+    ],
+    "yt_id": "lD_P8ri5VLk",
+    "yt_at": "2026-12-24T12:03:34.358740+05:30"
   },
   {
     "id": "fb9a29002eac",
@@ -16986,7 +16988,7 @@
   },
   {
     "id": "103dc0040259",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-24T12:01:12.422567+05:30",
     "image": "output/2026-12-24_1201/103dc0040259.jpg",
     "caption": "🎓 सेबी में 184 असिस्टेंट मैनेजर पदों पर भर्ती, 29 जनवरी से आवेदन\n📍 भारत\n\nभारतीय प्रतिभूति और विनिमय बोर्ड ने वर्ष 2026 के लिए ऑफिसर ग्रेड-A पदों पर भर्ती निकाली है। \nSEBI has announced officer grade-A recruitment for 2026 with 184 total vacancies.\n\nस्रोत: Navbharat Times\n📷 फ़ाइल फोटो: फोटो: timesofindia.indiatimes.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SEBI #GovernmentJobs #JobOpening #TrendingIndia",
@@ -17036,9 +17038,150 @@
     "reel_secs": 17.7,
     "auto": true,
     "cost_usd": 0.061942,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-24T12:21:12.422567+05:30",
     "tg_file": "BAACAgUAAxkDAAIGT2ssvLw0Ox11i28N57vvot53tmJPAAKGQwACSGFpVQABfjP1SSMEyj0E",
-    "tg_msg": 1615
+    "tg_msg": 1615,
+    "fb_post_id": "1036971169485767",
+    "posted": "2026-12-24T12:31:08.581143+05:30",
+    "ig_id": "18193873870502979",
+    "commented": true,
+    "own_comments": [
+      "1036971169485767_1185537061021830"
+    ]
+  },
+  {
+    "id": "c02bf66dd806",
+    "status": "pending",
+    "created": "2026-12-24T12:34:38.219076+05:30",
+    "image": "output/2026-12-24_1234/c02bf66dd806.jpg",
+    "caption": "🎬 शाहरुख-सुहाना की 'किंग' रिलीज़, मिली-जुली प्रतिक्रिया\n\nशाहरुख और सुहाना खान की फिल्म 'किंग' सिनेमाघरों में रिलीज हुई है। \nShah Rukh Khan and Suhana Khan's film 'King' has been released in cinemas.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KingMovie #ShahRukhKhan #SuhanaKhan #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNNXlqNmRKZ0dKTVB3ek5nQkZJc204d1BiTUlBdUZ0LUVRWmRtb3hxekxNOUJCLW83alBjUlh3cGpFSXNOQ2FJc0ZrODRIalpaSHBMNkNoWS1XRUVnNmVpQXBVTEpiS1B2M1NqVkhGWkMza1RvMFo3SzZ3S1hGbGhjMjFIcDVGeDRqRWVLLUtqbXZQa09GNFRwd3d5U3dQQUtfcTRZRG5CcjNYTGp5VnFlYTVHOU5KNFRKY25sZ19idFJmOXVZdTBUZVlrMnd5dXlnY0ZuUHJnZHRya3VBMTJpeHhpRFhycEZLbFZtb2txcTR5RjRYeGhpREV1dUhQcFZUUEM00gGIAkFVX3lxTE51a0o0amphVDZLRUE1YU5valRfUzJxMDhfSVFUMVhaeVc2Z3ZnOVcyTXY0bzJTYjA0WVFVN05YblBKNlZYNkhuaW1RNm00bjYtWG1oeWYzMms2MEw4cFVpOTV4aUFleGVKa2dETnkwSFB6YVhKVkx5UjhGdWZYb25vem1UbmUwczQ1bFdTS1NtS0VsMDB6VkpRTzkzd0VjUWJNMkxUck9ndlZGenVvSHJpdlJkNjhPR3Zac0Z1RE9jbmdMQ1ota1ZoOWNkdVNfS0FVTkJSVF9MZG9heW5mbHNLbk9Mb1ozYThIX09qVXJfd0hUU19Icnc1OWdsMTVrc1FoS0tnZURpVw?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख-सुहाना की 'किंग' रिलीज़, मिली-जुली प्रतिक्रिया",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "शाहरुख खान की फिल्म से जुड़ी खबर होने के कारण चर्चा में है।",
+    "gemini_calls": 5,
+    "photo": "og_image: aajtak.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "aajtak.in",
+        "url": "https://www.aajtak.in/entertainment/bollywood-news/story/shah-rukh-khan-king-movie-release-live-updates-box-office-public-celebs-reaction-suhana-abhishek-anil-kapoor-tmovh-dskc-2729286-2026-12-24",
+        "credit": "फोटो: aajtak.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "aajtak.in",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या (जैसे बॉक्स ऑफिस पर नज़र) नहीं बताया गया; voice की शुरुआत सीधे हुक के सवाल के जवाब से नहीं होती",
+      "👤 इनकी फ़ोटो नहीं मिली: Shah Rukh Khan, Suhana Khan, Anil Kapoor"
+    ],
+    "first_comment": "📌 इस फिल्म का निर्देशन सिद्धार्थ आनंद ने किया है और इसका प्रोडक्शन रेड चिलीज एंटरटेनमेंट ने किया है। क्या आपने यह फिल्म देखी?",
+    "format": "reel",
+    "video": "output/2026-12-24_1234/c02bf66dd806.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "शाहरुख और सुहाना खान की | फिल्म किंग रिलीज हो गई है। | दर्शकों से इसे | मिली-जुली प्रतिक्रिया मिल रही है। | शाहरुख के एक्शन की तारीफ है, | लेकिन कमजोर वीएफएक्स और | स्क्रीनप्ले पर सवाल उठे हैं।",
+    "reel_secs": 15.4,
+    "cost_usd": 0.041997,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGUGssxQUoKCu-4SoGIHAjmrkOFWgtAAKjQwACSGFpVWm6iYdzqbEhPQQ",
+    "tg_msg": 1616
+  },
+  {
+    "id": "9e1e71538eb2",
+    "status": "pending",
+    "created": "2026-12-24T12:34:38.219076+05:30",
+    "image": "output/2026-12-24_1234/9e1e71538eb2.jpg",
+    "caption": "🗞️ सनी लियोनी को लॉरेंस बिश्नोई गैंग के नाम पर 10 करोड़ की धमकी!\n📍 मुंबई, महाराष्ट्र\n\nबॉलीवुड एक्ट्रेस सनी लियोनी को लॉरेंस बिश्नोई गैंग के नाम से 10 करोड़ की फिरौती की धमकी मिली है। \nBollywood actress Sunny Leone has received a threat demanding 10 crore rupees in the name of Lawrence Bishnoi gang.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @sunnyleone\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SunnyLeone #LawrenceBishnoi #MumbaiPolice #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMmVod2JtWG5Leld0V3NnSmJ3QjJRR3BRVmJ3Sno3cEpzU0ZwbFNYdkhHaDJHcG9TZWs0MWkwYjlRclNOZkN0aE5qbXJrMFJBQVppWkU5dDNiTlVieXQtZmF0Q25UamhIR2JfMklPYl9vcHczS0c3RlhOZ1Vqd1pybUpRNEROZkRCN0xLenpzWHA4N2pOT09jckZJWkNWRDFFT1p2ZWZVaUktZThEWWptODBad1BOcDZjSDlWSlE2djhiNWpxczloRHNzeUdOUmhlbmEycTdzOUd0SHFKRmfSAeMBQVVfeXFMUG1vQXVVaHM1NlM2NTJfSEJyaHlBWGhGM0dvNXh1VTltdVRFNW14ekNWWjFadEpzQ0lkYm0xMHFhYzAzUk9VRXJxR0FRZWxXRVhVaEQ5alpQVU15RVl1dDJXSTRSaDAzbllmb3hYd3JUd2xrN2NpZnJGSjgtVkZXQ1JRcWk4S2xzczhDNlpueXBLT254RlNoMXJ2T0VzSzhHV0xzNGVvSVNEcERjYS00enRqMUh1dlpDWElZd2RZYnBmYUY5UXM3RDdpTy1ONUFOckZ2OTV3Si1wbEtKYThWRTI0QTg?oc=5",
+    "category": "india",
+    "headline": "सनी लियोनी को लॉरेंस बिश्नोई गैंग के नाम पर 10 करोड़ की धमकी!",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "बड़ा सेलिब्रिटी नाम और कुख्यात गैंग से जुड़ा मामला।",
+    "gemini_calls": 5,
+    "photo": "Instagram @sunnyleone",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @sunnyleone",
+        "url": "https://www.instagram.com/p/DhNkIChjq3I/",
+        "credit": "📷 @sunnyleone",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @sunnyleone",
+        "url": "https://www.instagram.com/p/DhNkIChjq3I/",
+        "credit": "📷 @sunnyleone",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @sunnyleone",
+        "url": "https://www.instagram.com/p/DhNkIChjq3I/",
+        "credit": "📷 @sunnyleone",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @sunnyleone",
+        "url": "https://www.instagram.com/p/DhF_N9aCLcc/",
+        "credit": "📷 @sunnyleone",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @sunnyleone",
+        "url": "https://www.instagram.com/p/DhF_N9aCLcc/",
+        "credit": "📷 @sunnyleone",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Lawrence Bishnoi, Hrithik Boxer"
+    ],
+    "first_comment": "📌 यह धमकी भरा फोन कॉल सीधे अभिनेत्री को नहीं बल्कि उनके पर्सनल असिस्टेंट को आया था। क्या फिल्मी हस्तियों की सुरक्षा बढ़ाई जानी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-24_1234/9e1e71538eb2.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सनी लियोनी को | दस करोड़ की धमकी? | एक्ट्रेस सनी लियोनी के | पीए को | लॉरेंस बिश्नोई गैंग के नाम पर | दस करोड़ की धमकी मिली है। | कॉलर ने खुद को | ऋतिक बॉक्सर बताया, | पुलिस जांच में जुटी है।",
+    "reel_secs": 15.4,
+    "cost_usd": 0.041923,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGUWssxY3qYMJy32TlBWyWeW1o4CqnAAKmQwACSGFpVYLRt5_cF1KbPQQ",
+    "tg_msg": 1617
   }
 ]
