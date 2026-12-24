@@ -16638,7 +16638,7 @@
   },
   {
     "id": "fb9a29002eac",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-24T07:33:49.401490+05:30",
     "image": "output/2026-12-24_0733/fb9a29002eac.jpg",
     "caption": "🗞️ दिल्ली-NCR से यूपी तक घना कोहरा, कई फ्लाइट्स रद\n📍 नई दिल्ली, भारत\n\nदिल्ली-NCR से यूपी तक घने कोहरे के कारण कई फ्लाइट्स रद और यातायात प्रभावित हुआ है।\nDense fog in Delhi-NCR and UP has caused flight cancellations and disrupted transport.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DenseFog #WeatherAlert #DelhiNCR #BreakingNews",
@@ -16714,6 +16714,73 @@
       "🚨 BREAKING — अपने-आप 10:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIGQ2ssffoxAzu8yzHFdHD9SiRHKPzfAALfQgACSGFpVWHvzAJ1Esg2PQQ",
-    "tg_msg": 1603
+    "tg_msg": 1603,
+    "ig_id": "18167716117500856",
+    "ig_only": true,
+    "posted": "2026-12-24T08:30:53.460105+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18136310750299975"
+    ]
+  },
+  {
+    "id": "bd9b9b1ca16d",
+    "status": "pending",
+    "created": "2026-12-24T08:32:06.120706+05:30",
+    "image": "output/2026-12-24_0832/bd9b9b1ca16d.jpg",
+    "caption": "💰 सैम ऑल्टमैन की चेतावनी, AI नियंत्रण से बाहर?\n📍 वाशिंगटन, संयुक्त राज्य अमेरिका\n\nसैम ऑल्टमैन ने चेतावनी दी कि AI इंसानों से आगे निकल गया है और संघीय नियामक एजेंसी की मांग की है। Sam Altman warned AI surpassed humans and called for a federal regulatory agency.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: newsfusion.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SamAltman #OpenAI #ArtificialIntelligence #TechNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNHI2dmtvM2JfUTAxaENYc2NZanVzNlk4S18wemtSZGVqUWxhd1Z6a2l4T0tXTFVseHk0YXYxUXZDTjdpMDI4ZWJHR1FZTUFXcUc5MjNIR3VLclNiTjNWVFVHUnR1Vk5OdUEzWWRDRU5SUnNsMTItSlNTRHhzRnYzRlNzRDM2bUJGMEhvM0x5dHlvZmJfTUxCbTNyOXU2YklWcmdVVGF1d1A4R25RNTdVaGliRktiS2Zsb3pPQWVJU1hyMXRfRjZRV0hjSHdoQ2FobnoxTUF1NWpveTjSAeABQVVfeXFMTWwzeE1MYnVBaTJpMnJQUWJnb0JPTG9ucnJmVHA5MUlJdVE3UE1kQkJXSVZSNEFPSFFoVlU5XzdGX2I4MFVUZ0pjS25sWDRaZlZGRkdkUDhWeDZBSFBUaFAxMVZvMnc5Y2dDWHM5MkdaR1c2SDdMQXE0WjgySVpaOXM4ZXE4RjlfTE5SYXFJaWJxNTJkNFM4N3lpeWpBajNBMENuNkhPUEtULXMwUXp5WmR5TG9YUFQ1STQyV0ZmdHBTYmZBcVBwOEsyWXZBWEw2Q1dIWUdyelZZSmpFdnhxcjI?oc=5",
+    "category": "business",
+    "headline": "सैम ऑल्टमैन की चेतावनी, AI नियंत्रण से बाहर?",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "वैश्विक तकनीक और AI से जुड़ी बड़ी चेतावनी है।",
+    "gemini_calls": 5,
+    "photo": "og_image: newsfusion.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "newsfusion.com",
+        "url": "https://www.newsfusion.com/news/86520375/sam-altman-issues-urgent-warning-about-ai-as-he-calls-for-new-government-agency",
+        "credit": "फोटो: newsfusion.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: स्थान (अमेरिका) का उल्लेख नहीं है; पहले वाक्य में जिज्ञासा या सवाल की कमी है"
+    ],
+    "first_comment": "📌 ओपनएआई के सीईओ सैम ऑल्टमैन ने अमेरिकी सरकार से उन्नत AI प्रणालियों की कड़ी निगरानी की मांग की है। इस तकनीक के नियंत्रण से बाहर होने की इस चेतावनी पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-24_0832/bd9b9b1ca16d.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ओपनएआई प्रमुख सैम ऑल्टमैन ने चेतावनी दी है कि | AI नियंत्रण से बाहर हो सकता है। | यह तकनीक इंसानों से आगे निकल चुकी है। | उन्होंने उन्नत AI की निगरानी के लिए | संघीय नियामक एजेंसी बनाने की मांग की।",
+    "reel_secs": 17.5,
+    "cost_usd": 0.044204,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGRWssi7bCq1C3t95ZDbmNHclEBBdiAANDAAJIYWlV2HeAx9e7vCk9BA",
+    "tg_msg": 1605
   }
 ]
