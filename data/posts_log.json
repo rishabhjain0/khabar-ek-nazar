@@ -3549,7 +3549,7 @@
     "fb_post_id": "1050750393998330",
     "posted": "2026-12-24T13:33:21.276274+05:30",
     "format": "reel",
-    "ig_error": "HTTPSConnectionPool(host='rupload.facebook.com', port=443): Max retries exceeded with url: /ig-api-upload/v27.0/18042063941697106 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2428)')))",
+    "ig_error": "",
     "commented": true,
     "own_comments": [
       "1050750393998330_1190374560200885"
@@ -3557,7 +3557,8 @@
     "story_at": "2026-12-24T13:34:01.358500+05:30",
     "story_fb": "2287852908445271",
     "story_ig": "",
-    "ig_retries": 1
+    "ig_retries": 2,
+    "ig_id": "18133492198881352"
   },
   "z648e2a11084": {
     "status": "posted",

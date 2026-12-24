@@ -17052,7 +17052,7 @@
   },
   {
     "id": "c02bf66dd806",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-24T12:34:38.219076+05:30",
     "image": "output/2026-12-24_1234/c02bf66dd806.jpg",
     "caption": "🎬 शाहरुख-सुहाना की 'किंग' रिलीज़, मिली-जुली प्रतिक्रिया\n\nशाहरुख और सुहाना खान की फिल्म 'किंग' सिनेमाघरों में रिलीज हुई है। \nShah Rukh Khan and Suhana Khan's film 'King' has been released in cinemas.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KingMovie #ShahRukhKhan #SuhanaKhan #TrendingIndia",
@@ -17099,7 +17099,8 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIGUGssxQUoKCu-4SoGIHAjmrkOFWgtAAKjQwACSGFpVWm6iYdzqbEhPQQ",
-    "tg_msg": 1616
+    "tg_msg": 1616,
+    "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
   },
   {
     "id": "9e1e71538eb2",
@@ -17185,14 +17186,16 @@
     "tg_msg": 1617,
     "fb_post_id": "1050750393998330",
     "posted": "2026-12-24T13:33:21.276274+05:30",
-    "ig_error": "HTTPSConnectionPool(host='rupload.facebook.com', port=443): Max retries exceeded with url: /ig-api-upload/v27.0/18042059765697106 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2428)')))",
+    "ig_error": "",
     "commented": true,
     "own_comments": [
       "1050750393998330_1190374560200885"
     ],
     "story_at": "2026-12-24T13:34:01.358500+05:30",
     "story_fb": "2287852908445271",
-    "story_ig": ""
+    "story_ig": "",
+    "ig_retries": 2,
+    "ig_id": "18133492198881352"
   },
   {
     "id": "d4b81da48135",
@@ -17371,7 +17374,7 @@
   },
   {
     "id": "z648e2a11084",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-24T13:34:12.987454+05:30",
     "image": "output/2026-12-24_1334/z648e2a11084.jpg",
     "caption": "🗞️ शैम्पू शब्द का अनोखा भारतीय इतिहास\n\nशैम्पू शब्द की उत्पत्ति हिंदी के चाँपो से हुई है। अठारहवीं सदी में सिर मालिश की भारतीय परंपरा यूरोप में फैली। The word shampoo originated from the Hindi word champo.\n\nस्रोत: Encyclopaedia Britannica\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#FactCheck #Shampoo #HindiFacts #Knowledge",
@@ -17418,6 +17421,87 @@
     "reel_secs": 18.6,
     "fact": true,
     "cost_usd": 0.037663,
-    "tg_file": "BAACAgUAAxkDAAIGV2ss0xn-CqTpjDymZnPXyDr4yjCgAALWQwACSGFpVSIzB8WHfKb8PQQ"
+    "tg_file": "BAACAgUAAxkDAAIGV2ss0xn-CqTpjDymZnPXyDr4yjCgAALWQwACSGFpVSIzB8WHfKb8PQQ",
+    "fb_post_id": "29573750028900981",
+    "posted": "2026-12-24T13:34:12.987454+05:30",
+    "ig_error": "",
+    "commented": true,
+    "own_comments": [
+      "29573750028900981_1727817628916388"
+    ],
+    "ig_retries": 1,
+    "ig_id": "18093623288288053"
+  },
+  {
+    "id": "f26ed2d4ee5a",
+    "status": "pending",
+    "created": "2026-12-24T14:34:59.885866+05:30",
+    "image": "output/2026-12-24_1434/f26ed2d4ee5a.jpg",
+    "caption": "💰 Oracle में छंटनी, दुनियाभर से जाएंगी 41,000 नौकरियां!\n📍 Austin, Texas, United States\n\nओरेकल एआई निवेश के लिए दुनिया भर में 41,000 नौकरियां खत्म करेगी।\nOracle will cut over 41,000 jobs globally to invest in AI.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: businessworld.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Oracle #TechLayoffs #ArtificialIntelligence #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYzlHV1o1cS1SSTBRakIwWGxnY3hoYk5rdERZbXlvZndSZ0JnQjRQaE9fOVJqZVNMQmpGN1JPUHo5R0VCT1g3N3p1a3QzSEh4YUpZTE8yaE5LcVdXWGlRSVJJQ0ZaSHROTUo2TXV4ZUlZbXR4UDZjZVpreGpHMTllLXRoYUFDMzdKU0tGQS1ZbGJmX19ueTU1MG41Z29mLW9FMTVJdDVXMUdHSHBSaFZ3ZXhXSjJrOVFRQUU0WDdYU0bSAcYBQVVfeXFMUFFhanl2R29teG95aWFGWmljZlJFLXpsX3NOdk9OYUFpYjYtSE1oaHdMUENvSzNfQjN3NmxESkJGUW9TSVo0T2lTcnRoaGtYcTFNUTk5ZE1PTy1QLWV4X0Rtc21hVXJSeER2VDJnV0tleklWWlpEQ3lCSW5kN21CbXdoUHBtTDIwZ2Jpb1hBd1huVl9PYTIwRWJrM2ZhQ043UVRabXNjRlJBOVg0dURjZk1IamU4djJtVW02akZ5cjlzdnBVUEh3?oc=5",
+    "category": "business",
+    "headline": "Oracle में छंटनी, दुनियाभर से जाएंगी 41,000 नौकरियां!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "बड़ी टेक कंपनी में छंटनी से प्रोफेशनल्स में चिंता।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: businessworld.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "businessworld.in",
+        "url": "https://www.businessworld.in/article/oracle-may-shrink-workforce-by-41-000-as-ai-spending-soars-reports-639823",
+        "credit": "फोटो: businessworld.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1058/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-1058/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-36503/",
+        "credit": "Ambient_Nature_Atmosphere",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "voice में 41 शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो",
+      "👤 इनकी फ़ोटो नहीं मिली: Larry Ellison, Clay Magouyrk"
+    ],
+    "first_comment": "📌 ओरेकल की इस बड़ी छंटनी से आपकी नौकरी को लेकर क्या राय है? कमेंट में बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-24_1434/f26ed2d4ee5a.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "इकतालीस हज़ार नौकरियां ख़तरे में! | अमेरिकी टेक दिग्गज ओरेकल, | दुनिया भर में करने जा रही है भारी छंटनी। | एआई और क्लाउड विस्तार पर निवेश के लिए, | कंपनी इकतालीस हज़ार कर्मचारियों को निकालेगी। | इससे भारतीय आईटी प्रोफेशनल्स की चिंता बढ़ गई है।",
+    "reel_secs": 20.1,
+    "cost_usd": 0.038051,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGWGss4NWIM2R90n-BKRxdJ3Z1yFkMAAL5QwACSGFpVYtl4lNdr8yHPQQ",
+    "tg_msg": 1624
   }
 ]
