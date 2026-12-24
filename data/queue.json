@@ -17444,7 +17444,10 @@
       "29573750028900981_1727817628916388"
     ],
     "ig_retries": 1,
-    "ig_id": "18093623288288053"
+    "ig_id": "18093623288288053",
+    "story_at": "2026-12-24T16:30:47.620870+05:30",
+    "story_fb": "1485138446499437",
+    "story_ig": ""
   },
   {
     "id": "f26ed2d4ee5a",
@@ -17517,5 +17520,152 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGWGss4NWIM2R90n-BKRxdJ3Z1yFkMAAL5QwACSGFpVYtl4lNdr8yHPQQ",
     "tg_msg": 1624
+  },
+  {
+    "id": "0a1cbc08a216",
+    "status": "pending",
+    "created": "2026-12-24T16:31:33.248970+05:30",
+    "image": "output/2026-12-24_1631/0a1cbc08a216.jpg",
+    "caption": "🎬 शाहरुख की 'किंग' पर बंटे फैंस, फिल्म को मिक्स्ड रिव्यू\n\nशाहरुख खान और सुहाना खान की फिल्म 'किंग' को एक्स पर मिले नेगेटिव और मिक्स्ड रिव्यू।\nShah Rukh Khan and Suhana Khan starrer film 'King' receives mixed reviews on X.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: 📷 jurvetson / flickr (BY)\n🎥 वीडियो सौजन्य: 📷 @iamsrk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KingMovie #ShahRukhKhan #SuhanaKhan #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNl9hZVF4TkR4WVBrV01ZcGxMc1NaVFdrLVNNUDlSbUl0Tmk3cW1JU2thWndiUU13ZkNpSUNXN2FueU9yLXRRN1VZb0FYM2Y2dFhKV3pCeDdzTkFMdmg1b19YNE1BT08zc2o5aFJfUlVQMFJOSVVPZUZVa1A2Z1A4SUlpTkhGUGppY191dG9yRmVvdEVmMFd3?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख की 'किंग' पर बंटे फैंस, फिल्म को मिक्स्ड रिव्यू",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "शाहरुख खान की फिल्म से जुड़ा बड़ा अपडेट है।",
+    "gemini_calls": 5,
+    "photo": "Instagram @iamsrk video + Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/44124348109@N01/33874088843",
+        "credit": "📷 jurvetson / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhPuVn8o7My/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/44124348109@N01/33874088843",
+        "credit": "📷 jurvetson / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhSaVJROhAC/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhPaEXsI-_p/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या (बॉक्स ऑफिस कलेक्शन पर नजर) नहीं बताया; फैंस बंटे क्यों (तारीफ और आलोचना दोनों) इसका साफ़ जवाब नहीं दिया",
+      "👤 इनकी फ़ोटो नहीं मिली: Suhana Khan, Siddharth Anand"
+    ],
+    "first_comment": "📌 फिल्म 'किंग' को पहले दिन रिलीज से पहले करीब अस्सी करोड़ रुपये की एडवांस बुकिंग मिली थी। क्या आप सिनेमाघर जाकर यह फिल्म देखेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-24_1631/0a1cbc08a216.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "शाहरुख की किंग पर बंटे फैंस? | सोशल मीडिया पर कमजोर स्क्रीनप्ले को लेकर आलोचना हो रही है। | चौबीस दिसंबर को रिलीज फिल्म से सुहाना खान ने डेब्यू किया। | क्रिटिक्स ने इसे दो बटा पाँच स्टार दिए हैं। |",
+    "reel_secs": 15.8,
+    "cost_usd": 0.05104,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGW2ss_A3ilfrx_1XPmTIp1C3r-NleAAJ0RAACSGFpVRpsRcRXPfTqPQQ",
+    "tg_msg": 1627
+  },
+  {
+    "id": "25f1027f1524",
+    "status": "pending",
+    "created": "2026-12-24T16:31:33.248970+05:30",
+    "image": "output/2026-12-24_1631/25f1027f1524.jpg",
+    "caption": "🗞️ आसनसोल में राहुल के रास्ते पर गंगाजल छिड़काव\n📍 आसनसोल, पश्चिम बंगाल\n\nआसनसोल में राहुल गांधी के गुजरने के बाद बीजेपी द्वारा रास्ता धोने पर कांग्रेस ने तीखी प्रतिक्रिया दी।\nCongress reacted sharply after BJP purified the path taken by Rahul Gandhi in Asansol.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: satyahindi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Asansol #WestBengalNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBodlFJRGtFbEV3ZTQ2SE1JY2l4MGt3Zzl4bXJpRTR2ZncxbXJyOVQ1TFNuTUF4emgydGNaQ3FpdGF6ZUVqWGtoeC14c2ViRnNXMnJ6YUJzUFBYclVm0gFiQVVfeXFMTjhodmJ4Q3U3V0tqNkl4NVNDdDRSYml0NWNiZnVsZXhXTTFsTzdpeXExRGhlaUJ2Umpaazgyb1FzNnc0aDctM0RQUWhLN2IzcTFOZURYZm5TS2d5MXBTaFoyRXc?oc=5",
+    "category": "india",
+    "headline": "आसनसोल में राहुल के रास्ते पर गंगाजल छिड़काव",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "बड़ा राजनीतिक विवाद और संसद में हंगामा।",
+    "gemini_calls": 5,
+    "photo": "og_image: satyahindi.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "satyahindi.com",
+        "url": "https://www.satyahindi.com/india/rahul-gandhi-asansol-purification-row-lok-sabha-congress-protest-158642.html",
+        "credit": "फोटो: satyahindi.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/13904226857",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/13904226857",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में हुक जैसी जिज्ञासा नहीं है; राहुल के वहां जाने की मुख्य वजह (कोयला खदान हादसा) नहीं बताई गई",
+      "👤 इनकी फ़ोटो नहीं मिली: Priyanka Gandhi, Mallikarjun Kharge"
+    ],
+    "first_comment": "📌 पश्चिम बंगाल के आसनसोल में 23 दिसंबर 2026 की इस घटना पर संसद में भी जमकर हंगामा हुआ। क्या इस तरह की राजनीति से मुद्दों से ध्यान भटकता है?",
+    "format": "reel",
+    "video": "output/2026-12-24_1631/25f1027f1524.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पश्चिम बंगाल के | आसनसोल में | राहुल गांधी के गुजरने के बाद | बीजेपी ने सड़क पर | गंगाजल छिड़का। | कांग्रेस ने इसे | बेहद शर्मनाक और | जातिवादी मानसिकता बताया। | इस मुद्दे पर | संसद में भी | भारी हंगामा हुआ।",
+    "reel_secs": 18.6,
+    "cost_usd": 0.037737,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGXGss_GajT5moY6VWVQ7jXwABbJ8ByAACfEQAAkhhaVW8tVkPsnrqbj0E",
+    "tg_msg": 1628
   }
 ]
