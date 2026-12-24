@@ -3742,5 +3742,68 @@
       "source": "BBC",
       "score": 19
     }
+  },
+  "zceffc14d81c": {
+    "at": "2026-12-24T19:32:24.909567+05:30",
+    "post": {
+      "headline": "उल्कापिंड के टकराने से बनी अनोखी झील?",
+      "highlight": "अनोखी झील",
+      "points": [
+        "पचास हज़ार साल पुराना क्रेटर",
+        "बेसाल्ट चट्टान से हुआ टकराव",
+        "पानी खारा और क्षारीय दोनों"
+      ],
+      "description": "महाराष्ट्र की लोनार झील पचास हज़ार साल पहले उल्कापिंड के टकराने से बनी थी। यह बेसाल्ट चट्टान पर बना दुनिया का दुर्लभ क्रेटर है। Lonar Lake formed from a meteorite impact 50,000 years ago.",
+      "photo_topic": "nature_wildlife",
+      "photo_search": "Lonar crater lake Maharashtra",
+      "broll": "crater lake aerial view",
+      "visual_queries": [
+        "Lonar lake crater Maharashtra",
+        "Lonar crater basalt rock"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसे ही अनोखे रहस्यों के लिए फ़ॉलो करें।"
+      },
+      "hashtags": [
+        "#LonarLake",
+        "#Maharashtra",
+        "#ScienceFacts",
+        "#Geology"
+      ],
+      "first_comment": "📌 लोनार झील का पानी खारा और क्षारीय दोनों है। क्या आप कभी इस अनोखी झील को देखने गए हैं?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "उल्कापिंड से बनी भारतीय झील?",
+      "value": {
+        "what": "उल्कापिंड से बनी झील",
+        "who": "",
+        "when_where": "महाराष्ट्र, पचास हज़ार साल पहले",
+        "number": "50,000 साल",
+        "why": "बेसाल्ट चट्टान पर बना दुर्लभ क्रेटर"
+      },
+      "fact_tags": [
+        "🌊 लोनार झील",
+        "☄️ उल्कापिंड क्रेटर",
+        "📚 NASA Science"
+      ],
+      "voice": "क्या आप जानते हैं महाराष्ट्र की लोनार झील कैसे बनी? | लगभग पचास हज़ार साल पहले | एक विशाल उल्कापिंड बेसाल्ट चट्टान से टकराया था। | यह दुनिया का बेहद दुर्लभ क्रेटर है | जिसका पानी खारा और क्षारीय दोनों है।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "भूगोलीय रहस्य और अंतरिक्ष जुड़ाव से भरपूर रोचक फ़ैक्ट",
+      "sensitive": false,
+      "_facts": {}
+    },
+    "item": {
+      "id": "zceffc14d81c",
+      "category": "india",
+      "title": "क्या आप जानते हैं महाराष्ट्र की मशहूर लोनार झील किसी उल्कापिंड के टकराने से बनी थी?",
+      "link": "https://science.nasa.gov/image-detail/lonar-crater-india/",
+      "source": "NASA Science",
+      "score": 20,
+      "fact": true
+    }
   }
 }

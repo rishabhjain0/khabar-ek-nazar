@@ -17453,7 +17453,7 @@
   },
   {
     "id": "f26ed2d4ee5a",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-24T14:34:59.885866+05:30",
     "image": "output/2026-12-24_1434/f26ed2d4ee5a.jpg",
     "caption": "💰 Oracle में छंटनी, दुनियाभर से जाएंगी 41,000 नौकरियां!\n📍 Austin, Texas, United States\n\nओरेकल एआई निवेश के लिए दुनिया भर में 41,000 नौकरियां खत्म करेगी।\nOracle will cut over 41,000 jobs globally to invest in AI.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: businessworld.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Oracle #TechLayoffs #ArtificialIntelligence #TrendingIndia",
@@ -17521,7 +17521,16 @@
       "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
     ],
     "tg_file": "BAACAgUAAxkDAAIGWGss4NWIM2R90n-BKRxdJ3Z1yFkMAAL5QwACSGFpVYtl4lNdr8yHPQQ",
-    "tg_msg": 1624
+    "tg_msg": 1624,
+    "fb_post_id": "1434276568783393",
+    "posted": "2026-12-24T19:30:52.345641+05:30",
+    "ig_id": "17874016017662525",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1434276568783393_1079098538549691",
+      "18165541459506886"
+    ]
   },
   {
     "id": "0a1cbc08a216",
@@ -17751,7 +17760,9 @@
     ],
     "story_at": "2026-12-24T18:34:42.829227+05:30",
     "story_fb": "1169946362559312",
-    "story_ig": "18143481616729685"
+    "story_ig": "18143481616729685",
+    "yt_id": "sEwcWok6yUY",
+    "yt_at": "2026-12-24T19:32:19.721845+05:30"
   },
   {
     "id": "6957582044a8",
@@ -17889,5 +17900,64 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGYGstGfD2--2AuYjq100rr1HJw6ZlAAIvKgACSGFxVQTpVzvJWZcVPQQ",
     "tg_msg": 1632
+  },
+  {
+    "id": "zceffc14d81c",
+    "status": "approved",
+    "created": "2026-12-24T19:32:24.909567+05:30",
+    "image": "output/2026-12-24_1932/zceffc14d81c.jpg",
+    "caption": "🗞️ उल्कापिंड के टकराने से बनी अनोखी झील?\n\nमहाराष्ट्र की लोनार झील पचास हज़ार साल पहले उल्कापिंड के टकराने से बनी थी। यह बेसाल्ट चट्टान पर बना दुनिया का दुर्लभ क्रेटर है। Lonar Lake formed from a meteorite impact 50,000 years ago.\n\nस्रोत: NASA Science\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#LonarLake #Maharashtra #ScienceFacts #Geology",
+    "source_link": "https://science.nasa.gov/image-detail/lonar-crater-india/",
+    "category": "india",
+    "headline": "उल्कापिंड के टकराने से बनी अनोखी झील?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भूगोलीय रहस्य और अंतरिक्ष जुड़ाव से भरपूर रोचक फ़ैक्ट",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + nature_wildlife",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-151218/",
+        "credit": "lithepictures",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-151267/",
+        "credit": "lithepictures",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-151218/",
+        "credit": "lithepictures",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 लोनार झील का पानी खारा और क्षारीय दोनों है। क्या आप कभी इस अनोखी झील को देखने गए हैं?",
+    "format": "reel",
+    "video": "output/2026-12-24_1932/zceffc14d81c.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं महाराष्ट्र की लोनार झील कैसे बनी? | लगभग पचास हज़ार साल पहले | एक विशाल उल्कापिंड बेसाल्ट चट्टान से टकराया था। | यह दुनिया का बेहद दुर्लभ क्रेटर है | जिसका पानी खारा और क्षारीय दोनों है।",
+    "reel_secs": 19.6,
+    "fact": true,
+    "cost_usd": 0.020238,
+    "tg_file": "BAACAgUAAxkDAAIGY2stJmp0oBDDqktIsqf0t9vsPkEPAAJAKgACSGFxVQ_TGJrqKuOQPQQ"
   }
 ]
