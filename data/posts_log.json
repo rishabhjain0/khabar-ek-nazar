@@ -3576,5 +3576,23 @@
   "c02bf66dd806": {
     "status": "failed",
     "error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}"
+  },
+  "d4b81da48135": {
+    "status": "posted",
+    "fb_post_id": "1722025895948410",
+    "posted": "2026-12-24T15:01:03.909197+05:30",
+    "format": "reel",
+    "ig_id": "18055099097821530",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1722025895948410_1192548260062983",
+      "18163225654513233"
+    ],
+    "yt_id": "yRnyD1qyPh4",
+    "yt_at": "2026-12-24T15:07:13.484948+05:30",
+    "story_at": "2026-12-24T15:07:20.495028+05:30",
+    "story_fb": "1539672824687888",
+    "story_ig": "17883140139566474"
   }
 }
