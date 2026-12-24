@@ -3536,10 +3536,37 @@
     "fb_post_id": "1172233072055805",
     "posted": "2026-12-24T12:54:50.201385+05:30",
     "format": "reel",
-    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "ig_error": "",
     "commented": true,
     "own_comments": [
       "1172233072055805_1026317387215529"
+    ],
+    "ig_retries": 1,
+    "ig_id": "18118029113224383"
+  },
+  "9e1e71538eb2": {
+    "status": "posted",
+    "fb_post_id": "1050750393998330",
+    "posted": "2026-12-24T13:33:21.276274+05:30",
+    "format": "reel",
+    "ig_error": "HTTPSConnectionPool(host='rupload.facebook.com', port=443): Max retries exceeded with url: /ig-api-upload/v27.0/18042059765697106 (Caused by SSLError(SSLEOFError(8, 'EOF occurred in violation of protocol (_ssl.c:2428)')))",
+    "commented": true,
+    "own_comments": [
+      "1050750393998330_1190374560200885"
+    ],
+    "story_at": "2026-12-24T13:34:01.358500+05:30",
+    "story_fb": "2287852908445271",
+    "story_ig": ""
+  },
+  "z648e2a11084": {
+    "status": "posted",
+    "fb_post_id": "29573750028900981",
+    "posted": "2026-12-24T13:34:12.987454+05:30",
+    "format": "reel",
+    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "commented": true,
+    "own_comments": [
+      "29573750028900981_1727817628916388"
     ]
   }
 }
