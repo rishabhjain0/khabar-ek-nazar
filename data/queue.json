@@ -19446,7 +19446,10 @@
     "own_comments": [
       "1678078780726248_1726638489051679",
       "18142427392632134"
-    ]
+    ],
+    "story_at": "2026-12-25T18:37:05.660634+05:30",
+    "story_fb": "1535122681804961",
+    "story_ig": "18200156572395746"
   },
   {
     "id": "b6a5f6e2e8e1",
@@ -19544,7 +19547,7 @@
   },
   {
     "id": "b96d737c68af",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T16:46:44.543551+05:30",
     "image": "output/2026-12-25_1646/b96d737c68af.jpg",
     "caption": "🏏 15 साल के वैभव सूर्यवंशी की बढ़ सकती मुश्किल?\n📍 भारत\n\nयुवा बल्लेबाज वैभव सूर्यवंशी का श्रीलंका के खिलाफ टी20 सीरीज में प्रदर्शन। \nVaibhav Suryavanshi struggled in T20 matches against Sri Lanka.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #T20Series #CricketNews #TrendingIndia",
@@ -19592,7 +19595,16 @@
     "reel_secs": 16.1,
     "cost_usd": 0.04527,
     "tg_file": "BAACAgUAAxkDAAIGwWsuUSXW47m6YyyGlTpN0knTkigkAAJ5JAACuS5wVRO3Fw8qJw9YPQQ",
-    "tg_msg": 1729
+    "tg_msg": 1729,
+    "fb_post_id": "1716950486751430",
+    "posted": "2026-12-25T18:30:57.167983+05:30",
+    "ig_id": "18133002562810249",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1716950486751430_1523763303275220",
+      "18135918295867477"
+    ]
   },
   {
     "id": "a46d6f54a6d8",
@@ -19669,5 +19681,50 @@
       "1241322191793618_29789284327373464",
       "18123469085468292"
     ]
+  },
+  {
+    "id": "0fb539d812b7",
+    "status": "pending",
+    "created": "2026-12-25T18:37:46.846088+05:30",
+    "image": "output/2026-12-25_1837/0fb539d812b7.jpg",
+    "caption": "🏏 श्रेयस अय्यर के समर्थन में उतरे सुनील गावस्कर\n📍 भारत\n\nसुनील गावस्कर ने खराब फॉर्म से जूझ रहे श्रेयस अय्यर का समर्थन किया। Sunil Gavaskar supported Shreyas Iyer amid poor form.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: bhaskarhindi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShreyasIyer #SunilGavaskar #ViratKohli #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRGpwNnE3MFRHbW8xRlZ6cW4yMHhxVC1nNHNvUGFLbjdBMjBiWVByRF9zWmR3Y1dqa1F5MWo2b0U3V19fdnJ2aTR6WkNPMFNXMUgxRDhvUkVWbFZIc3AtMkw0cFRTRHgtV2liblpUajhMXzVrM1hxXzNLY2pmTWtWNmRGcVFRc3I5ME9jNm0zelNiTW1WeDRBSUhvVjA1S2NJTE4xRFE2bnRzMFVVN1FMRlp0RjFmU2hqbW5oNnA2ZHJmejBRNWZGa2hONjVxa3ZSWE9oY1JwQjlNUGNrSFVSWXpDZUdJaGc4cHpkaFR3ZWRBQdIB9wFBVV95cUxNX0VET2h6b0ZkMVBDSGc4N3JNTktWOG5SV3RRY0RKTmdqVEg4eDVDd0xGQjZVWmhlbFQ5OTY3Mk00VTlGeUgxM2tpQmRiRnFBbzFKejRRT3l5bEloNU9DTTk3ZVVVRDdHVkFaUHBYYmVBRkJRclppd1VQdnFGeGo3WWlzblhweTBBVkFCX0Nlakd4aUJMTmNPUG1kbW1HZFUtNktLbWJBcjRLX3BvYmlEVTZwNkRGQzc3ZXUyUm9MWW1iVmd6S0ZWS2RId3lSZFhCNXFkSGxpemxfQ2RPXy1xWEYtdGN6RkE0cU9FR2EwY0tTMkRFelYw?oc=5",
+    "category": "sports",
+    "headline": "श्रेयस अय्यर के समर्थन में उतरे सुनील गावस्कर",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "दिग्गज खिलाड़ी का बयान और बड़े खिलाड़ियों से जुड़ा मुद्दा।",
+    "gemini_calls": 5,
+    "photo": "og_image: bhaskarhindi.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "bhaskarhindi.com",
+        "url": "https://www.bhaskarhindi.com/other/iyer-bahut-achhe-khiladi-career-mein-kabhi-kabhar-kharab-daur-aa-sakta-hai-sunil-gavaskar-1412052",
+        "credit": "फोटो: bhaskarhindi.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Shreyas Iyer, Virat Kohli"
+    ],
+    "first_comment": "📌 श्रीलंका के खिलाफ शुरुआती दो T20I मुकाबलों में श्रेयस अय्यर सिर्फ दो रन ही बना सके थे। क्या खराब फॉर्म के बाद खिलाड़ियों को बाहर करना सही है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1837/0fb539d812b7.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "सुनील गावस्कर उतरे | श्रेयस अय्यर के समर्थन में। | श्रीलंका के खिलाफ | दो मैचों में अय्यर ने | बनाए सिर्फ दो रन। | गावस्कर बोले | खिलाड़ी भी इंसान हैं। | विराट-रोहित जैसे दिग्गजों का भी | खराब दौर आया था।",
+    "reel_secs": 15.8,
+    "cost_usd": 0.042656,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGxGsuax1fKxDDi5zlRJyxq02ekgFIAALmJAACuS5wVWR4ChfCC336PQQ",
+    "tg_msg": 1732
   }
 ]
