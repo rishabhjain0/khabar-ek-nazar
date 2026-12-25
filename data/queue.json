@@ -18859,7 +18859,7 @@
   },
   {
     "id": "fd09f0c8f0a5",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T13:30:50.442085+05:30",
     "image": "output/2026-12-25_1330/fd09f0c8f0a5.jpg",
     "caption": "📋 बिहार के गन्ना किसानों के लिए किसान आईडी अनिवार्य\n📍 बगहा, बिहार\n\nबिहार के गन्ना किसानों के लिए गन्ना किसान आईडी बनवाना अनिवार्य कर दिया गया है।\nSugarcane farmer ID is now mandatory for sugarcane farmers in Bihar.\n\nस्रोत: Prabhat Khabar\n📷 फ़ाइल फोटो: 📷 Makarand Mane / wordpress (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GannaKisanID #BiharFarmers #SugarcaneFarmers #HindiNews",
@@ -18924,10 +18924,19 @@
     "reel_secs": 16.3,
     "auto": true,
     "cost_usd": 0.078065,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-25T13:50:50.442085+05:30",
     "tg_file": "BAACAgUAAxkDAAIGqmsuIz1LLsIoftT1BodnNuD0aoqGAAKxIwACuS5wVVvkJPeQbWbePQQ",
-    "tg_msg": 1706
+    "tg_msg": 1706,
+    "fb_post_id": "1131588453215746",
+    "posted": "2026-12-25T14:30:51.270428+05:30",
+    "ig_id": "17907980184377985",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1131588453215746_2369320027186708",
+      "18118654364231007"
+    ]
   },
   {
     "id": "e5e65af72ade",
@@ -18983,7 +18992,7 @@
   },
   {
     "id": "e2af35bffa57",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T14:08:37.817586+05:30",
     "image": "output/2026-12-25_1408/e2af35bffa57.jpg",
     "caption": "💰 बिना बिजली-बैटरी जलने वाली सॉल्ट वॉटर लैंटर्न!\n📍 भारत\n\nअमेज़न पर उपलब्ध सॉल्ट वॉटर लैंटर्न बिना बिजली और बैटरी के नमक-पानी से जलती है।\nSalt water lantern available on Amazon works with salt and water without electricity.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SaltWaterLantern #AmazonFinds #EmergencyLight #TrendingIndia",
@@ -19044,7 +19053,16 @@
     ],
     "cost_usd": 0.048952,
     "tg_file": "BAACAgUAAxkDAAIGrWsuLBGn2a47PPWbgaiYveFZXlPHAALVIwACuS5wVaLSE0XnWf8DPQQ",
-    "tg_msg": 1709
+    "tg_msg": 1709,
+    "fb_post_id": "1800584077710264",
+    "posted": "2026-12-25T14:31:43.462208+05:30",
+    "ig_id": "18128343752084283",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1800584077710264_1777026447319064",
+      "18095949212267325"
+    ]
   },
   {
     "id": "f9d02fe3e4df",
@@ -19274,5 +19292,116 @@
     "cost_usd": 0.032478,
     "tg_file": "BAACAgUAAxkDAAIGtGsuLWE4ZtBYiDs9mJ8JSxMqtPeVAALZIwACuS5wVbd0sQtXVXmCPQQ",
     "tg_msg": 1716
+  },
+  {
+    "id": "eecceaab67c7",
+    "status": "approved",
+    "created": "2026-12-25T14:32:23.557225+05:30",
+    "image": "output/2026-12-25_1432/eecceaab67c7.jpg",
+    "caption": "🗞️ पूर्वी दिल्ली में 17 साल के छात्र की गोली मारकर हत्या\n📍 दिल्ली\n\nपूर्वी दिल्ली के मधु विहार में 17 वर्षीय छात्र सक्षम की गोली मारकर हत्या।\n17-year-old student shot dead in Madhu Vihar East Delhi.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiCrime #MadhuVihar #DelhiNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQNjkteXMzaXFMelZmMmhmQjlhdFpRWmM1eVdFNjhPUkdWRWZhUjViNklaWUh0RXpKTHRwS3JPdmNqNkpPNXkwalZMa3htX210dDVCM244Ti1CMXZXRE4ydHpxTVNqRjRZazNFWjBXMzdhTjRTb0lKWXdZY0ZkdUxuWlU4bmJHVFF3TzlpNTQ2SEpJMVdidG0zSFBzZnZ4TktsdHE0Vk5MdVE1MGZzMUVQWTIzU0p5NXRvdHgwZVpvWjMyMlY1Sms3cEd3QXAxeWZJU2pnemh4NWzSAd4BQVVfeXFMTkEtQ3lfVTRZTXQxT1B0eUV4bU1YT2RtY1dpMXp1VTRtazNBQ3IwVzhKb244c3VJT0EtbzBYcnlhQlZFSUYzdEdscXlieHBDbnpUTnFhblBZSU1lbzBwdkdYYkVEQlVtTWxpcnVtWEJ3U0IwV1dhTFllWDhFNGM5bnAxa2ZSVWU0V3B6QTJRejZFeS01bDBaNWxPRXN2TFlfd2tUcTVvT3d4dUhKd2hLbmxjOE5IWWxUVGhWSnY2OGUtZDRINTNVYU5LNk5TRnR3OE1hTjVGOENFcjF4MTFn?oc=5",
+    "category": "india",
+    "headline": "पूर्वी दिल्ली में 17 साल के छात्र की गोली मारकर हत्या",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "राजधानी में सनसनीखेज छात्र हत्याकांड से जुड़ा मामला",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/india/delhi/story/delhi-class-11-student-saksham-shot-dead-thar-car-recovered-dehradun-ntc-aktw-rptc-2730535-2026-12-25",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "chetnamanch.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-90877/",
+        "credit": "6696758",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 पुलिस इस मामले में हिरासत में लिए गए दो दोस्तों से पूछताछ कर रही है और पोस्टमॉर्टम रिपोर्ट का इंतज़ार है। इस घटना पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1432/eecceaab67c7.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "पूर्वी दिल्ली के मधु विहार में | सत्रह साल के छात्र सक्षम की | गोली मारकर हत्या कर दी गई। | किराए की थार लेकर निकले छात्र का शव | उत्सव ग्राउंड में मिला। | पुलिस ने दो दोस्तों को | हिरासत में लिया।",
+    "reel_secs": 17.0,
+    "cost_usd": 0.04289,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 15:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGuGsuMaexMTnLlXMk0xvJ8GeZYwZEAALqIwACuS5wVSFAkyjTr2kUPQQ",
+    "tg_msg": 1720
+  },
+  {
+    "id": "zac937cf9e4e",
+    "status": "approved",
+    "created": "2026-12-25T14:32:23.557225+05:30",
+    "image": "output/2026-12-25_1432/zac937cf9e4e.jpg",
+    "caption": "🚀 क्लियोपेट्रा का पिरामिडों से जुड़ा अनोखा सच\n\nरानी क्लियोपेट्रा पिरामिडों के निर्माण से ज्यादा मून लैंडिंग के करीब थीं। गीज़ा के पिरामिड उनसे लगभग पच्चीस सौ साल पहले बने थे। Cleopatra lived closer to the Moon landing than the Pyramids.\n\nस्रोत: WorldAtlas\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Cleopatra #HistoryFacts #MoonLanding #Pyramids",
+    "source_link": "https://www.worldatlas.com/articles/did-cleopatra-really-live-closer-in-time-to-the-first-lunar-landing-than-the-great-pyramids.html",
+    "category": "science",
+    "headline": "क्लियोपेट्रा का पिरामिडों से जुड़ा अनोखा सच",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "इतिहास की समय-सीमा को लेकर चौंकाने वाला रोचक तथ्य।",
+    "gemini_calls": 4,
+    "photo": "tourism_monument",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-11721/",
+        "credit": "Iconikmg",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-276047/",
+        "credit": "Gylfi",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 समय का यह फ़र्क सचमुच चौंकाने वाला है! क्या आपको इतिहास की यह बात पहले से पता थी?",
+    "format": "reel",
+    "video": "output/2026-12-25_1432/zac937cf9e4e.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं क्लियोपेट्रा किसके करीब थीं? | वे पिरामिडों से ज्यादा मून लैंडिंग के करीब थीं! | पिरामिड उनसे ढाई हज़ार साल पहले बने, जबकि अपोलो ग्यारह दो हज़ार साल बाद। | यह ऐतिहासिक अंतर बेहद अनोखा है।",
+    "reel_secs": 18.5,
+    "fact": true,
+    "cost_usd": 0.035467,
+    "tg_file": "BAACAgUAAxkDAAIGumsuMiIIeiAWdrTrhmv9C-XYuqmwAALsIwACuS5wVbDcLoiXdIGnPQQ"
   }
 ]

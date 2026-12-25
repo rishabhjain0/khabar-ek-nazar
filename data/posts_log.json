@@ -3765,5 +3765,45 @@
       "18107641868379945"
     ],
     "auto_wait": false
+  },
+  "fd09f0c8f0a5": {
+    "status": "posted",
+    "fb_post_id": "1131588453215746",
+    "posted": "2026-12-25T14:30:51.270428+05:30",
+    "format": "reel",
+    "ig_id": "17907980184377985",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1131588453215746_2369320027186708",
+      "18118654364231007"
+    ],
+    "auto_wait": false
+  },
+  "e2af35bffa57": {
+    "status": "posted",
+    "fb_post_id": "1800584077710264",
+    "posted": "2026-12-25T14:31:43.462208+05:30",
+    "format": "reel",
+    "ig_id": "18128343752084283",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1800584077710264_1777026447319064",
+      "18095949212267325"
+    ]
+  },
+  "zac937cf9e4e": {
+    "status": "posted",
+    "fb_post_id": "1678078780726248",
+    "posted": "2026-12-25T14:32:23.557225+05:30",
+    "format": "reel",
+    "ig_id": "18127534243980745",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1678078780726248_1726638489051679",
+      "18142427392632134"
+    ]
   }
 }
