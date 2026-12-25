@@ -19066,7 +19066,7 @@
   },
   {
     "id": "f9d02fe3e4df",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T14:08:37.817586+05:30",
     "image": "output/2026-12-25_1416/f9d02fe3e4df.jpg",
     "caption": "🎬 शाहरुख की 'किंग' ने पहले दिन कमाए 99 करोड़\n📍 भारत\n\nशाहरुख खान की फिल्म 'किंग' ने पहले दिन दुनिया भर में 99.05 करोड़ कमाए।\nShah Rukh Khan's film King crossed 99.05 crore worldwide on opening day.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: YRF Fan Club / Wikimedia Commons (CC BY-SA 4.0)\n🎥 वीडियो सौजन्य: 📷 @iamsrk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #BoxOffice #TrendingIndia",
@@ -19136,7 +19136,14 @@
     "cost_usd": 0.016928,
     "flags": [],
     "tg_file": "BAACAgUAAxkDAAIGtWsuLbJQUOAaiRLFf_GYNlvVXUr6AALcIwACuS5wVQbeMYWuypWPPQQ",
-    "tg_msg": 1717
+    "tg_msg": 1717,
+    "ig_id": "18004270266018858",
+    "ig_only": true,
+    "posted": "2026-12-25T16:01:30.273913+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18112583573065024"
+    ]
   },
   {
     "id": "1bdb2bcebb93",
@@ -19473,5 +19480,52 @@
     "cost_usd": 0.039436,
     "tg_file": "BAACAgUAAxkDAAIGvWsuOOMGoN6m5tZ2iFdn3K5BqlFEAAL4IwACuS5wVXDf9r80e4RnPQQ",
     "tg_msg": 1725
+  },
+  {
+    "id": "56835bf8f57c",
+    "status": "pending",
+    "created": "2026-12-25T16:31:18.931694+05:30",
+    "image": "output/2026-12-25_1631/56835bf8f57c.jpg",
+    "caption": "🗞️ अनुप्रिया पटेल की गैर-मौजूदगी से एनडीए में सियासी अटकलें!\n📍 वाराणसी, उत्तर प्रदेश\n\nवाराणसी में जनआशीर्वाद यात्रा के दौरान अनुप्रिया पटेल के नहीं पहुंचने से एनडीए में सीटों के बंटवारे को लेकर अटकलें तेज हो गई हैं। Anupriya Patel remained absent from BJP Jan Aashirwad Yatra in Varanasi raising speculations over seat sharing in NDA.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AnupriyaPatel #DevendraFadnavis #Varanasi #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR01hZmhrTndMWUlOQTduUkQ4UHZWUkZTSE5IdmxuQkFZUEJsZzRzMm1QU011RHJnRnRjOGRoM3Nfa1FVeEdaSGo4dl9BbVNtcmdGWFpMQnZrbXBPMjRrZ0xqMzU0MS0tMkx0X2JiRkRlbjY2SV81TkNFNTZrSEZyZ0lQOHVfN3NXdGF6ZWJmVjNBaC1wamN1VVlDLTBLUk1vbXQ2RmVyWmg4cGlmUnIwUG1wc3pPUVV4c0gxcEpjTDhNQkFwRldjbTk5SjBudjBZSkNIemIySTR5MXRCYTJFMElMUFc2VGs0OGk40gHwAUFVX3lxTFBxWHFSQ0FyQ182WHJTODZxanZZdWJ1cmxYOXA2ZkFybklRRi1majVJZGVkVzRmdUhETlVDZDk5U0xxbTdVLWZPWjJqVXZQVDZlM3JyRGdBc1FMNGJtUDRtYWtQajdDWG5ZYkowY2tJcXJzYWtOdkJHVmFuR0tyZi1ZT3VoTnQwbXVOcGg0SzVadzd3T0s1WC10bWxWQWlCNUh0V2dPRl9LQUJWYXpKWVEtelJUT05GX0RiMjFYeVczeDVGU01GdER2WVdjaTNDRmxqczByTUl3N1hHN3lmRjJSX05hYjdtR0QxVFdGNjNsNA?oc=5",
+    "category": "india",
+    "headline": "अनुप्रिया पटेल की गैर-मौजूदगी से एनडीए में सियासी अटकलें!",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "सहयोगी दल की नेता की गैरमौजूदगी पर सियासी चर्चा",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/elections/assembly-chunav/story/anupriya-patel-skips-bjp-jan-ashirwad-yatra-event-kashi-bjp-apna-dal-ntc-ksrj-dskc-2730618-2026-12-25",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: 'गायब क्यों' सवाल का साफ़ जवाब दूसरे वाक्य में नहीं मिला; तारीख़ (25 दिसंबर) का ज़िक्र नहीं है",
+      "👤 इनकी फ़ोटो नहीं मिली: Devendra Fadnavis, Keshav Prasad Maurya"
+    ],
+    "first_comment": "📌 25 दिसंबर 2026 को वाराणसी से शुरू हुई थी जनआशीर्वाद यात्रा। क्या अनुप्रिया पटेल की गैर-मौजूदगी से एनडीए गठबंधन पर असर पड़ेगा?",
+    "format": "reel",
+    "video": "output/2026-12-25_1631/56835bf8f57c.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "अनुप्रिया पटेल यात्रा से गायब क्यों? | वाराणसी में भाजपा की जनआशीर्वाद यात्रा शुरू हुई। | देवेंद्र फडणवीस और केशव मौर्य इंतजार करते रहे, | लेकिन सहयोगी अनुप्रिया पटेल नहीं पहुंचीं। | इससे एनडीए में सीटों के बंटवारे पर अटकलें तेज हैं।",
+    "reel_secs": 19.0,
+    "cost_usd": 0.055845,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGv2suTaOvH9X2ERiCOsho8lQTVgtdAAJXJAACuS5wVdsGlGrVDPvpPQQ",
+    "tg_msg": 1727
   }
 ]
