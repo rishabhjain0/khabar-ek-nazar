@@ -6729,5 +6729,109 @@
       "source": "AajTak",
       "score": 19
     }
+  },
+  "ed1aafaaed4a": {
+    "at": "2026-12-25T20:31:38.509609+05:30",
+    "post": {
+      "headline": "मेघालय की अवैध कोयला खदान में विस्फोट, 8 की मौत",
+      "highlight": "8 की मौत",
+      "points": [
+        "ईस्ट जैंतिया हिल्स में हुआ बड़ा हादसा",
+        "अवैध रैट-होल खनन के दौरान हुआ विस्फोट",
+        "खदान के अंदर कई मजदूरों के फंसे होने की आशंका"
+      ],
+      "subline": "",
+      "description": "मेघालय के ईस्ट जैंतिया हिल्स में अवैध रैट-होल कोयला खदान में विस्फोट से 8 लोगों की मौत।\nExplosion in an illegal rat-hole coal mine in East Jaintia Hills, Meghalaya kills 8.",
+      "photo_topic": "climate_pollution",
+      "hashtags": [
+        "#Meghalaya",
+        "#CoalMine",
+        "#EastJaintiaHills",
+        "#BreakingNews"
+      ],
+      "location": "ईस्ट जैंतिया हिल्स, मेघालय",
+      "photo_search": "Meghalaya coal mine",
+      "photo_person": "",
+      "visual_queries": [
+        "Meghalaya coal mine",
+        "East Jaintia Hills",
+        "coal mining accident"
+      ],
+      "instagram": [],
+      "cta": {
+        "type": "share",
+        "say": "खतरनाक अवैध खनन पर यह जानकारी ज़रूर शेयर करें।"
+      },
+      "first_comment": "📌 24 दिसंबर 2026 को हुई इस घटना की पुष्टि उपायुक्त मनीष कुमार ने की है। इस तरह के अवैध खनन में सुरक्षा न होने से अक्सर मजदूरों की जान जाती है।",
+      "reel_format": "plain",
+      "reel_format_2": "question",
+      "three_title": "",
+      "three": [],
+      "reel_hook": "मेघालय खदान में बड़ा विस्फोट",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "breaking",
+      "hook_number": "",
+      "compare": {},
+      "reel_lines": [
+        "मेघालय के ईस्ट जैंतिया हिल्स में अवैध रैट-होल खदान में विस्फोट हुआ।",
+        "इस भीषण हादसे में कम से कम आठ लोगों की मौत हो गई है।",
+        "कई अन्य मजदूरों के अंदर फंसे होने की आशंका जताई जा रही है।"
+      ],
+      "broll": "coal mine disaster rescue site",
+      "rank": 6,
+      "rank_why": "बड़ी दुर्घटना और आठ लोगों की मौत की खबर।",
+      "value": {
+        "what": "कोयला खदान में विस्फोट",
+        "who": "आठ मजदूर",
+        "when_where": "ईस्ट जैंतिया हिल्स, मेघालय",
+        "number": "आठ",
+        "why": "खदान के अंदर कई मजदूरों के फंसे होने की आशंका"
+      },
+      "fact_tags": [
+        "📍 मेघालय",
+        "⚠️ अवैध खदान",
+        "🚨 आठ मौतें"
+      ],
+      "voice": "मेघालय के ईस्ट जैंतिया हिल्स में | अवैध रैट-होल कोयला खदान में | भीषण विस्फोट हुआ है। | इस दर्दनाक हादसे में | कम से कम आठ मजदूरों की | मौत हो गई है। | कई अन्य लोग | अंदर फंसे हुए हैं।",
+      "voice_tone": "serious, concerned and calm",
+      "sensitive": false,
+      "_photo_credit": "फोटो: jagran.com",
+      "_facts": {
+        "what_happened": "मेघालय के ईस्ट जैंतिया हिल्स जिले में थांगस्को गांव के पास एक अवैध 'रैट-होल' कोयला खदान में विस्फोट हो गया। इस दुर्घटना में कम से कम 8 लोगों की मौत हो गई है और कई अन्य मजदूरों के खदान के अंदर फंसे होने की आशंका है। प्रशासन और पुलिस मामले की जांच कर रही है तथा एफआईआर दर्ज करने की प्रक्रिया शुरू कर दी गई है।",
+        "key_facts": [
+          "24 दिसंबर 2026 को घटना हुई",
+          "ईस्ट जैंतिया हिल्स, मेघालय में स्थित खदान",
+          "कम से कम 8 लोगों की मौत",
+          "उपायुक्त मनीष कुमार ने घटना की पुष्टि की",
+          "अवैध रैट-होल खनन के दौरान हुआ विस्फोट"
+        ],
+        "why_it_matters": "इस तरह की अवैध खदानों में सुरक्षा के इंतजाम न होने के कारण अक्सर गरीब मजदूरों की जान चली जाती है, जिससे उनके परिवारों पर बड़ा संकट आ जाता है।",
+        "what_next": "",
+        "location": "ईस्ट जैंतिया हिल्स, मेघालय",
+        "main_source": "Jagran",
+        "instagram": [],
+        "people": [
+          "Manish Kumar"
+        ],
+        "sensitive": false,
+        "politics": false,
+        "crime": true,
+        "breaking": true,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqtyXUsELJ1sVElVxW83aFprMAI8-8vNWvJ5FMnGzNAtEmfxENMo1HbC2J9bsCHLEuNUW1iNYQlxk7kQrV0XZySVYZdaUipJv5UdBCN41Grn9WZumP5-FZvCTq0Khl1f332ULb1Kw6oBmpgmWzcTB4GvtDbW9dmpSnbXFyAQhl8jJrFIkiw-QMdNgsNUR93N1MMPoBpNgpYmcXxGCSl60azCE5Vce4AJgPs4nqzpvL2TEFpg=="
+        ]
+      }
+    },
+    "item": {
+      "id": "ed1aafaaed4a",
+      "category": "india",
+      "title": "मेघालय की अवैध 'रैट-होल' कोयला खदान में विस्फोट, 8 की मौत; कई लोगों के फंसे होने की आशंका",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEpjMjl2bDNFbmFmOFIwTEVTX0NVMjRVaVczeFFiYks0RGJMNEpoUlh2MTdwdVoySkdqekVqaDl3LWRRTFhFNjRieXRQcDBGOUtydnRkUjhOMzY5NDVCa3pzUjNVMDFzT09Tb3BvRlQ4Y25Bd0pFMjFsTnR5dG1sVVpDeEZZYmpPWFhRQVlfYVhabS1VR0MyclZDcnMzd2VYSlRxY3NnN0pDN2psU1luSW96YWZ3aEMwcTVXTFEwa0pYMUQ4?oc=5",
+      "source": "Jagran",
+      "score": 21
+    }
   }
 }
