@@ -19805,7 +19805,7 @@
   },
   {
     "id": "ed1aafaaed4a",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-25T20:31:38.509609+05:30",
     "image": "output/2026-12-25_2031/ed1aafaaed4a.jpg",
     "caption": "🗞️ मेघालय की अवैध कोयला खदान में विस्फोट, 8 की मौत\n📍 ईस्ट जैंतिया हिल्स, मेघालय\n\nमेघालय के ईस्ट जैंतिया हिल्स में अवैध रैट-होल कोयला खदान में विस्फोट से 8 लोगों की मौत।\nExplosion in an illegal rat-hole coal mine in East Jaintia Hills, Meghalaya kills 8.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Meghalaya #CoalMine #EastJaintiaHills #BreakingNews",
@@ -19865,6 +19865,66 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIGyGsuhdewGeqKtdgfxjVGWb1-UDA5AAI3JQACuS5wVT6Nr9Xl9t-8PQQ",
-    "tg_msg": 1736
+    "tg_msg": 1736,
+    "ig_id": "17922934527552597",
+    "ig_only": true,
+    "posted": "2026-12-25T21:30:48.698765+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18087261863345851"
+    ],
+    "story_at": "2026-12-25T21:31:55.830341+05:30",
+    "story_fb": "",
+    "story_ig": "18127403360036792"
+  },
+  {
+    "id": "b8ece512c4f6",
+    "status": "pending",
+    "created": "2026-12-25T21:32:20.715070+05:30",
+    "image": "output/2026-12-25_2132/b8ece512c4f6.jpg",
+    "caption": "🎬 1998 में अरबाज को मिला था पिता का घर छोड़ने का फरमान\n📍 भारत\n\nअभिनेता अरबाज खान ने मलाइका अरोड़ा से 1998 में शादी के बाद पिता सलीम खान द्वारा घर छोड़ने के निर्देश का खुलासा किया।\nActor Arbaaz Khan revealed that Salim Khan asked him to leave the family home after his 1998 marriage to Malaika Arora.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: zeenews.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ArbaazKhan #MalaikaArora #SalimKhan #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlZ4OU15N0ZTQWo5RGRKaFROc2NPV2pBLXlRQ3pyM3FlT3lkSC1KN0pudDI5cGZ6MDVVSTVORkpaM0ozQTVDaGdkTExfZmp6S0hKNGhZYktIWlI1RWo2c1NyR3Z5QUU0NWZ1eGw3dUhDb01qSUs4RW5sWUpfamc5OTZRc0EtWk5nbzVvVGwwRC11eWloOGpLLVVBcFd6UW53NXB5MWhMN0hNVXlGa0g1dFhrSXlhN0NlUDh3UzhqazNZUVdvdlhmcmtKX2p3OFFsZmlkVldpVmVDWkFIUUHSAeMBQVVfeXFMUERHcGltNGRmajBTSnhlcGE3dHNvcjdaWllOTGFlclFaMlNfX1lZbklFWVNrRVMwRTdhTGRoakRqVDROQjB3NWQ5QVE0YjdkOTBFbTRyZ0FncmItRzlBblNSVV9DdFctanNNOWNuV0ZsQTYtS0UtMXp5SzdzVE9rQlczS2VjOWVMVXlmdm9uRXV2Q3cyV1ZqUzFsZUdzWW5CcWIzcGJSRXp3dERRQ1JuaGtNaDdSMGdZZ1BZazhhRzJJaXhDMzJnemlBUnpsc2JoQkxoSkNTVDJKdTc2Z3lZZzJqZ1E?oc=5",
+    "category": "entertainment",
+    "headline": "1998 में अरबाज को मिला था पिता का घर छोड़ने का फरमान",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "सेलिब्रिटी से जुड़ा पुराना किस्सा और दिलचस्प पारिवारिक फैसला।",
+    "gemini_calls": 5,
+    "photo": "og_image: zeenews.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "zeenews.com",
+        "url": "https://www.zeenews.com/entertainment/article-why-salim-khan-asked-arbaaz-khan-to-move-out-after-marrying-malaika-arora-in-1998-3431000",
+        "credit": "फोटो: zeenews.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "zeenews.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Salim Khan"
+    ],
+    "first_comment": "📌 सलीम खान का मानना था कि अलग घर में रहने से पारिवारिक विवादों से बचा जा सकता है। क्या आप इस सोच से सहमत हैं?",
+    "format": "reel",
+    "video": "output/2026-12-25_2132/b8ece512c4f6.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उन्नीस सौ अटठानवे में | मलाइका अरोड़ा से शादी के बाद | सलीम खान ने अरबाज को | अलग घर लेने को कहा था। | उनका मानना था कि | अलग रहने से निजता मिलती है | और पारिवारिक विवाद टलते हैं।",
+    "reel_secs": 15.1,
+    "cost_usd": 0.053034,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGymsulA6oo20F7T816bpPJI0uAbL3AAJmJQACuS5wVa6PQCSURfMoPQQ",
+    "tg_msg": 1738
   }
 ]
