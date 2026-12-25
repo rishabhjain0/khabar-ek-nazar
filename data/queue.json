@@ -18517,7 +18517,10 @@
     "own_comments": [
       "1165218266378989_2265346464380033",
       "17924362005538129"
-    ]
+    ],
+    "story_at": "2026-12-25T13:33:12.224783+05:30",
+    "story_fb": "1710941504027933",
+    "story_ig": "17919008304285775"
   },
   {
     "id": "fc9e7c227f41",
@@ -18853,5 +18856,129 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGqGsuFafypbx9z0lB6wYSEfpcdI3bAAJXIwACuS5wVShnA3sJLwPZPQQ",
     "tg_msg": 1704
+  },
+  {
+    "id": "fd09f0c8f0a5",
+    "status": "pending",
+    "created": "2026-12-25T13:30:50.442085+05:30",
+    "image": "output/2026-12-25_1330/fd09f0c8f0a5.jpg",
+    "caption": "📋 बिहार के गन्ना किसानों के लिए किसान आईडी अनिवार्य\n📍 बगहा, बिहार\n\nबिहार के गन्ना किसानों के लिए गन्ना किसान आईडी बनवाना अनिवार्य कर दिया गया है।\nSugarcane farmer ID is now mandatory for sugarcane farmers in Bihar.\n\nस्रोत: Prabhat Khabar\n📷 फ़ाइल फोटो: 📷 Makarand Mane / wordpress (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GannaKisanID #BiharFarmers #SugarcaneFarmers #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaEwtTmpJblByVWFzdWVLX0NmOUxZQjNOYzNYN2RHWTM2LWZqMDg1RVM2N1NyMlAtNXotRkZ1VVZyRno4WjlxUmpZTkV3bEQ2SzNnR1IxSnJxYjRNZU5FU2lFNlBZSkpYOVJiUDJVSk1YY1JMTVdWb3Yya0FqcGxpc0QyMzExV1RmUmfSAY8BQVVfeXFMTm9maS0zUUZNaWc5M01lOElNbWRaSnI3b18zTHRGSVh1dGEyc1ByRlZ6UnpKRVlNOTBYemZPUktld3h4NDJJQzMxNW1oTm9ZZHN2cGNRZFREVElURnZHa2ZqT0djc0RKNktjVmdoc3o0T0NPU19vbS1ReEhRVWFpb3FnVDBCY2hfRF95WVBvNlk?oc=5",
+    "category": "yojana",
+    "headline": "बिहार के गन्ना किसानों के लिए किसान आईडी अनिवार्य",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "बिहार के किसानों के लिए सीधा जुड़ा हुआ बड़ा अपडेट है।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + Openverse/wordpress",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/wordpress",
+        "url": "https://wordpress.org/photos/photo/973661ecf6/",
+        "credit": "📷 Makarand Mane / wordpress (CC0)",
+        "license": "cc0 1.0",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-186195/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/141939503@N08/36133400363",
+        "credit": "📷 jijake1977 / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-66810/",
+        "credit": "JustYøu",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में जिज्ञासा/सवाल उठाने की कमी है; कोई ठोस नाम या स्थान (जैसे गन्ना उद्योग विभाग या बगहा/तिरुपति शुगर मिल) साफ़ नहीं बोला गया"
+    ],
+    "first_comment": "📌 भविष्य में सरकारी योजनाओं, अनुदान और सब्सिडी का भुगतान इसी आईडी से होगा। क्या आपने पंजीकरण कराया?",
+    "format": "reel",
+    "video": "output/2026-12-25_1330/fd09f0c8f0a5.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "बिहार में गन्ना किसानों के लिए | गन्ना किसान आईडी अनिवार्य कर दी गई है। | किसान पोर्टल से | अपना पहचान पत्र ऑनलाइन डाउनलोड कर सकेंगे। | सरकारी योजनाओं, अनुदान और सब्सिडी का भुगतान | अब इसी आईडी से मिलेगा।",
+    "reel_secs": 16.3,
+    "auto": true,
+    "cost_usd": 0.078065,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-25T13:50:50.442085+05:30",
+    "tg_file": "BAACAgUAAxkDAAIGqmsuIz1LLsIoftT1BodnNuD0aoqGAAKxIwACuS5wVVvkJPeQbWbePQQ",
+    "tg_msg": 1706
+  },
+  {
+    "id": "e5e65af72ade",
+    "status": "pending",
+    "created": "2026-12-25T13:33:49.826065+05:30",
+    "image": "output/2026-12-25_1333/e5e65af72ade.jpg",
+    "caption": "🗞️ अखिलेश यादव बोले: मित्र वही जो कमी बता दे\n📍 जूनागढ़, गुजरात\n\nराहुल गांधी के बयान पर अखिलेश यादव ने जूनागढ़ में कहा कि असली मित्र वही है जो कमियां बताए।\nAkhilesh Yadav responded to Rahul Gandhi's statement in Junagadh saying a true friend is one who points out flaws.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AkhileshYadav #RahulGandhi #Junagadh #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQSzVheDZtZVBNWWctSWR6djdEMmNGU3JZRXFURVFDcndSMWx4RUxScU5IbUpzamFmU3lEVnV0Y2k1TTZmaWdmTjdOUUlQdmZWdjNWb0pnWG1PbjNpTDJpU2F6TERhcWx6WEFfdDNyY1M5dFAxSHc1dVRXZll4RWtOV0I3UjhkUUlhbmk4NUN4dUxOTVZucjZuTWZ0ZDQ4UzZHaXpQTnVjbFlXa1JxTkQ5R0dKdEV0eThzdjlvYy01RjJxNk5aT29LbzU3S3RZQTQ1VjduLUg4TzhpbFdfMzh6RnZxaVltckkzenItUWZEc9IB9AFBVV95cUxPMjJSakNwRzVqQUNmbXc4WkxVanpKcElMTHFKYXVEaGhsdmtIODdVZ0UyanVPUzlKcmtiUkM2cXNTaGotalRBQi02OTFrbTY0NC1qUnQxbXVmOUtVc1ZhRWFtSXFHNTJYYTQ0Rm5oWmw3WWVwbFVBMDdFdng3Y0VjdXpGajVuQ1JkeHRkaWoteFRHZW9nLThVTUg2WVQzT3h3bklYMXNHLTdhR2RtME9yTHhkaDZ0X05ja1p5MUZWTlA4TU9oUFM5ODZPLXdqU3FIQXBSeGUzVGw3b0VFNTdFaUNqZVM4OHJwSU1OSEZsSURNU2Fr?oc=5",
+    "category": "india",
+    "headline": "अखिलेश यादव बोले: मित्र वही जो कमी बता दे",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "प्रमुख विपक्षी नेताओं के बीच बयानों की चर्चा",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/elections/assembly-chunav/story/akhilesh-yadav-rahul-gandhi-i-dont-care-gaddar-samajwadi-party-congress-ntc-amkr-dskc-2730560-2026-12-25",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "timesnowhindi.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: Voice पहले वाक्य में reel_hook से शुरू नहीं हुई; राहुल गांधी का कौन सा बयान ('आई डोंट केयर'/'गद्दार') था, यह स्पष्ट नहीं बताया (अधूरी जानकारी); सियासी असर या गठबंधन पर क्या प्रभाव पड़ेगा, यह नहीं बताया",
+      "👤 इनकी फ़ोटो नहीं मिली: Akhilesh Yadav, Rahul Gandhi, Priyanka Gandhi"
+    ],
+    "first_comment": "📌 विपक्षी दलों के बीच चल रही बयानबाजी के बीच अखिलेश यादव ने यह बात कही। क्या आपको लगता है कि ऐसे बयानों से गठबंधन पर असर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1333/e5e65af72ade.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अखिलेश यादव ने जूनागढ़ में | राहुल गांधी के बयान पर कहा | कि असली मित्र वही है | जो कमियां बता दे। | उन्होंने यह भी कहा कि | सबको जोड़कर चलने वाला ही | हमेशा आगे बढ़ता है।",
+    "reel_secs": 15.7,
+    "cost_usd": 0.034562,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGq2suI8q-kRoIoTFz4NC44sG_bQSmAAK0IwACuS5wVUAVnwz66wFUPQQ",
+    "tg_msg": 1707
   }
 ]
