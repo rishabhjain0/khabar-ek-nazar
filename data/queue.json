@@ -18311,7 +18311,7 @@
   },
   {
     "id": "55bd94f10a67",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-25T08:31:34.959226+05:30",
     "image": "output/2026-12-25_0831/55bd94f10a67.jpg",
     "caption": "🗞️ बांग्लादेश में 48 घंटे के बंद का ऐलान\n📍 बांग्लादेश\n\nबांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी से पहले 26 और 27 दिसंबर को 48 घंटे के बंद का ऐलान किया गया है।\nAwami League announced a 48-hour nationwide lockdown in Bangladesh on December 26 and 27 ahead of Sheikh Hasina's potential return.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Bangladesh #SheikhHasina #AwamiLeague #BreakingNews",
@@ -18379,6 +18379,133 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIGnGst3QxSXK_cEGGTEI6weL2ntD7BAAIzKwACSGFxVXGYXjKXRme_PQQ",
-    "tg_msg": 1692
+    "tg_msg": 1692,
+    "ig_id": "18121713779126397",
+    "ig_only": true,
+    "posted": "2026-12-25T09:30:50.685672+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17874581262662463"
+    ],
+    "story_at": "2026-12-25T09:31:41.491133+05:30",
+    "story_fb": "",
+    "story_ig": "17882773977677747"
+  },
+  {
+    "id": "50d8bf081daa",
+    "status": "pending",
+    "created": "2026-12-25T09:32:12.181993+05:30",
+    "image": "output/2026-12-25_0932/50d8bf081daa.jpg",
+    "caption": "🏏 भारत ने श्रीलंका को 30 रन से हराया, 2-0 की अजेय बढ़त\n📍 कटक, ओडिशा\n\nभारत ने दूसरे टी-20 में श्रीलंका को 30 रनों से हराया।\nIndia defeated Sri Lanka by 30 runs in the second T20.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #IshanKishan #INDvSL #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpcFkwUTFsb0otdTdXMlNRRGpSd0s2ZUhxNUdaZ2s0bXhOd2pRZjBRMG1xZkZJOHY4bWNNVDl5aUM3dHNCMm5BUkZIamQ4MTB2RnBJcmRSUQ?oc=5",
+    "category": "sports",
+    "headline": "भारत ने श्रीलंका को 30 रन से हराया, 2-0 की अजेय बढ़त",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "भारतीय क्रिकेट टीम की जीत और सीरीज बढ़त का रोमांच।",
+    "gemini_calls": 5,
+    "photo": "og_image: prabhatkhabar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/sports/india-beat-sri-lanka-2nd-t20-by-30-runs-ind-vs-sl-2000th-match-cuttack-ishan-arshdeep",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में हुक से सीधा जुड़ाव नहीं है; मैच कहाँ हुआ (कटक/स्थान) नहीं बताया गया; 82 के लिए 'बानसी' अशुद्ध शब्द है (बयासी होना चाहिए)",
+      "👤 इनकी फ़ोटो नहीं मिली: Kusal Mendis"
+    ],
+    "first_comment": "📌 ईशान किशन ने 54 गेंदों में 82 रनों की शानदार पारी खेली। क्या तीसरे टी-20 में भी भारत क्लीन स्वीप कर पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-25_0932/50d8bf081daa.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "भारत ने दूसरे टी-20 में | श्रीलंका को तीस रनों से हराया। | ईशान किशन ने चौवन गेंदों पर | बानसी रनों की पारी खेली। | इस जीत के साथ भारत ने | सीरीज में दो-शून्य की अजेय बढ़त बना ली।",
+    "reel_secs": 14.7,
+    "cost_usd": 0.041584,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGn2st6ySWHfu_8wlpQthu0O8fU-oIAAJgKwACSGFxVcv4Mqfr2IUWPQQ",
+    "tg_msg": 1695
+  },
+  {
+    "id": "z6e3720a45f8",
+    "status": "approved",
+    "created": "2026-12-25T09:32:12.181993+05:30",
+    "image": "output/2026-12-25_0932/z6e3720a45f8.jpg",
+    "caption": "🚀 सौरमंडल का अनोखा ग्रह जहाँ दिन साल से बड़ा है\n\nशुक्र ग्रह पर एक दिन उसके पूरे साल से भी लंबा होता है। अपनी उल्टी चाल के कारण यहाँ सूरज पश्चिम से उगता है। Venus takes longer to rotate on its axis than to orbit the Sun.\n\nस्रोत: NASA Space Place\n📷 फ़ाइल फोटो: NASA/JPL-Caltech / Wikimedia Commons (Public domain)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Venus #Astronomy #SpaceFacts #KhabarEkNazar",
+    "source_link": "https://spaceplace.nasa.gov/all-about-venus/en/",
+    "category": "science",
+    "headline": "सौरमंडल का अनोखा ग्रह जहाँ दिन साल से बड़ा है",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "सौरमंडल का बेहद हैरान करने वाला अनोखा वैज्ञानिक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + commons: PIA23791-Venus-RealAndEnhancedContrastViews-20200608 (c",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:PIA23791-Venus-RealAndEnhancedContrastViews-20200608_(cropped).jpg",
+        "credit": "NASA/JPL-Caltech / Wikimedia Commons (Public domain)",
+        "license": "Public domain"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-55990/",
+        "credit": "Sachingh",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/nasa",
+        "url": "https://www.flickr.com/photos/24662369@N07/7302571680",
+        "credit": "📷 NASA Goddard Photo and Video / nasa (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-24072/",
+        "credit": "vkhima",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 शुक्र ग्रह अपनी उल्टी चाल की वजह से बेहद अनोखा है। क्या आपको सौरमंडल का यह फ़ैक्ट पहले से पता था?",
+    "format": "reel",
+    "video": "output/2026-12-25_0932/z6e3720a45f8.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप जानते हैं किसका दिन साल से लंबा है? | यह है शुक्र ग्रह। | इसे धुरी पर दो सौ तैंतालीस दिन और सूरज के चक्कर में दो सौ पच्चीस दिन लगते हैं। | यहाँ सूरज पश्चिम से उगता है।",
+    "reel_secs": 18.6,
+    "fact": true,
+    "cost_usd": 0.046811,
+    "tg_file": "BAACAgUAAxkDAAIGoWst65sli-1CX0kggWqhM--6IWcoAAJhKwACSGFxVRAp8f5AHVYlPQQ"
   }
 ]
