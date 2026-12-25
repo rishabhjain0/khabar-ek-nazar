@@ -18584,7 +18584,9 @@
     ],
     "story_at": "2026-12-25T11:30:53.136413+05:30",
     "story_fb": "2268952134002893",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "K9ge_L4gIwY",
+    "yt_at": "2026-12-25T12:02:54.122425+05:30"
   },
   {
     "id": "a57cfe9ddacb",
@@ -18645,7 +18647,7 @@
   },
   {
     "id": "ccd0f51fe7c8",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T12:00:53.720700+05:30",
     "image": "output/2026-12-25_1200/ccd0f51fe7c8.jpg",
     "caption": "🗞️ संजय निषाद की जिद, सीएम योगी को खुला पत्र\n📍 लखनऊ, उत्तर प्रदेश\n\nउत्तर प्रदेश के मंत्री संजय निषाद ने सीएम योगी को पत्र लिखकर आरक्षण की मांग उठाई है।\nUP Minister Sanjay Nishad wrote an open letter to CM Yogi demanding reservation for the Nishad community.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: livehindustan.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SanjayNishad #YogiAdityanath #UttarPradesh #TrendingIndia",
@@ -18693,9 +18695,163 @@
     "reel_secs": 17.2,
     "auto": true,
     "cost_usd": 0.054038,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-25T12:20:53.720700+05:30",
     "tg_file": "BAACAgUAAxkDAAIGpmsuDhRepboubTKFk6oTiqDsJdqBAAI2IwACuS5wVb8mXcZH4uRlPQQ",
-    "tg_msg": 1702
+    "tg_msg": 1702,
+    "fb_post_id": "1295092149804099",
+    "posted": "2026-12-25T12:30:47.481071+05:30",
+    "ig_id": "18136042039924632",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1295092149804099_1014372381369543",
+      "18107641868379945"
+    ]
+  },
+  {
+    "id": "7967bf8d8966",
+    "status": "pending",
+    "created": "2026-12-25T12:31:46.853132+05:30",
+    "image": "output/2026-12-25_1231/7967bf8d8966.jpg",
+    "caption": "📋 RBI के नए नियम, रिफंड न मिला तो रोज़ मुआवजा!\n📍 भारत\n\nRBI ने डिजिटल पेमेंट और FASTag के नए नियम जारी किए। RBI issued new rules for digital payments and FASTag.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: thehansindia.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RBI #DigitalPayments #FASTag #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQeFBNN05hdGl0d05DdmZWVmktWW5vamZTMk1GazdtZTU2X3paOWNsRXVCTnVQOHdtU3dfdHdNWHFEVmRfMHd2T1Fua0pnNkgyNmlFTjN6YUtrck0xZEs4Z2FjYmZPLTVjREFGSmp6RC1zbUhWTURvdzBlRkhXQldfOHMyY1dOQVJ1b3JTdm10WFhyN3dQcHJqSm5CMTR5SEZyc3QtQlJ6MldZRTVVS1lSSTRFMGx6enkzM21KWUJ4aTRybmFsb1gwM1JhcmRxM3Zidk13aUh4X0ZYTWJEMWd2LW5LalFlRTA0OEh2WGVtRFdENElmSVNIb2doV3g5UdIBgwJBVV95cUxNQjlaTzdzRmdNX1Q5Q20yM21GLWdIZ2QzbmpNbTdTa3FmQmhTd0FjY0tMT2x0Z0dnRjk2NTYwbnMzcnlxT2dhMnAzT0cyS0J4ZUhRSWZLVnRBZ19uSnlaZmp0RDRrT0hVdUNWbkg0ckVoelAzOXQtVG41eE1VOW5ncFV5SHN3NjRheTUyU1BSRHNjSjRuczhWWUpkeHRMUFViRjhxNmZjVXdVRzJsalBUbWZUUGFmQjZXQlFtU19uX1lCOGVjX3RkUnQxRGh2ZThmbl9TM1B0VXdGajhKTDNsd2JmNXV6TW5yX1pwNFRsNS1sSUYyWERRcGd0T0VDZ2o3c0Z3?oc=5",
+    "category": "yojana",
+    "headline": "RBI के नए नियम, रिफंड न मिला तो रोज़ मुआवजा!",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "आम जनता के डिजिटल पेमेंट और बैंक नियमों से जुड़ी बड़ी ख़बर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: thehansindia.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "thehansindia.com",
+        "url": "https://www.thehansindia.com/business/rbi-bans-exclusive-cross-border-payment-deals-allows-upi-cards-to-be-linked-with-fastags-1155346",
+        "credit": "फोटो: thehansindia.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-214736/",
+        "credit": "u_l60ths3fo3",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहला वाक्य जिज्ञासा या कौतूहल पैदा नहीं करता, सीधा सपाट बयान है; नियम कब जारी हुए (तारीख़/समय) नहीं बताया गया"
+    ],
+    "first_comment": "📌 RBI के नए नियमों के तहत UPI पेमेंट फेल होने और तय समय पर रिफंड न मिलने पर बैंकों को 100 रुपये प्रतिदिन का मुआवजा देना होगा। क्या आपके साथ कभी पेमेंट फंसने की समस्या हुई है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1231/7967bf8d8966.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "आरबीआई ने पेमेंट के | नए नियम जारी किए। | यूपीआई पेमेंट फेल होने और | तय समय पर | रिफंड न मिलने पर | बैंकों को हर रोज़ | सौ रुपये मुआवजा | देना होगा। | इसके अलावा फास्टैग को | यूपीआई से जोड़ सकेंगे।",
+    "reel_secs": 17.3,
+    "cost_usd": 0.043933,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGp2suFUMkF1yS0YIygrIo4upLk1yTAAJWIwACuS5wVRjgqIEwp4OmPQQ",
+    "tg_msg": 1703
+  },
+  {
+    "id": "eb5331f6b912",
+    "status": "pending",
+    "created": "2026-12-25T12:31:46.853132+05:30",
+    "image": "output/2026-12-25_1231/eb5331f6b912.jpg",
+    "caption": "🏏 MCG टेस्ट के लिए ऑस्ट्रेलिया के 3 बड़े फैसले\n📍 मेलबर्न, ऑस्ट्रेलिया\n\nन्यूजीलैंड के खिलाफ मेलबर्न टेस्ट के लिए ऑस्ट्रेलिया के 3 बड़े बदलाव:\n1) कप्तान पैट कमिंस की प्लेइंग 11 में वापसी हुई है।\n2) चोट से उबरकर तेज गेंदबाज जोश हेजलवुड लौटे हैं।\n3) स्पिन विभाग में टॉड मर्फी को मौका दिया गया है।\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @patcummins30\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PatCummins #AustraliaCricket #BoxingDayTest #MCGTest",
+    "source_link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPTE4wUzFKZGIzU1MwbVVLczNnMWduUGtHZnpyNllhS3JPaS11WGp2Rm9reHk4dUljNmFCU01HRTByYUZoZ0NBV1FZTFo3R1VEcUZ6UGtXdHBCOGRVZHg2TktCdnZJbnZGcjZsMi1ERmFvdWI2elpuLUR4dmRpMlN0blZ3OV93UXIzTHB2aEtvZFFWdzNXbjhhRGRibnhuRmhVZGVsR3lvYmtqT3BINU9OMW10QVdQSEUtVktZT1Noa0NUaDhUbl96Ni1IMkVFb2c4blhSblRmM3ZWNGxTTjF4MS1LS0piOUNOLWdHT0NocFhMZ2UtQWVtTWxpS3N2RFpWMDBqcU1VNy1mUmFWYTAycG9ERkxwS0twVnfSAZ8CQVVfeXFMUFdJRFdXREtzMEJ2T19iNGxZa1ZvbVd1QTk0bE5jVmJOYXplV1F0MlJJVnRyang1MTdXNWNOQTI3UHhZdU9GQVA2bWtGc0JjSGJIM1FBZm1hNURjYUtfNzVTN3QzaGxRQlRCdmZoekV2c3BoU3ROWDRJeDdmUlRjZk8wTUM4RmxmanhhZ05BXzZTcFJJT3otdDBYNEtIYzB0dWtoUEQzRmJFRmpMVEtIU01OM0RBSmtKOGx6YzlQX1N2RkVDcGV0VUVxamstUzhodUk5S3ZpWnVsOFFFczN6Y0k3SERRaGh3eGxFOEV0bjdPMlZ0WF9NVlkzbm91ajI5WWFwTndVMmkwY2htTTViSC15MnRVVUpLVDVtS2ZnT1U?oc=5",
+    "category": "sports",
+    "headline": "MCG टेस्ट के लिए ऑस्ट्रेलिया के 3 बड़े फैसले",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "बॉक्सिंग डे टेस्ट में कमिंस और हेजलवुड की वापसी बड़ा क्रिकेट अपडेट है।",
+    "gemini_calls": 5,
+    "photo": "Instagram @patcummins30",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @patcummins30",
+        "url": "https://www.instagram.com/p/Dg6A_IJhPfS/",
+        "credit": "📷 @patcummins30",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @patcummins30",
+        "url": "https://www.instagram.com/p/DgoitCTgb9c/",
+        "credit": "📷 @patcummins30",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @patcummins30",
+        "url": "https://www.instagram.com/p/Dgma5ERExLq/",
+        "credit": "📷 @patcummins30",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @patcummins30",
+        "url": "https://www.instagram.com/p/Dgma5ERExLq/",
+        "credit": "📷 @patcummins30",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं",
+      "description में पहले 2 छोटे वाक्य हिंदी में (। से ख़त्म) और फिर 1-2 छोटे वाक्य English में (. से ख़त्म) होने चाहिए",
+      "headline में '3 बड़े फैसले' का वादा है, पर reel में वो बातें नहीं हैं: reel_format \"three\" चुनो, three में सबसे बड़ी 3 बातें नाम से, voice में 'पहला, … दूसरा, … तीसरा, …' (ये शब्द ज़रूर), और description में सभी बातें गिनकर '1) … 2) … 3) …' — या headline से गिनती हटा दो",
+      "📰 voice में पूरी ख़बर नहीं: विरोधी टीम (न्यूजीलैंड) का नाम नहीं बताया",
+      "👤 इनकी फ़ोटो नहीं मिली: Josh Hazlewood, Todd Murphy"
+    ],
+    "first_comment": "📌 सीरीज में 0-1 से पिछड़ रही ऑस्ट्रेलिया के लिए यह मुकाबला करो या मरो जैसा है। क्या कमिंस टीम को जीत दिला पाएंगे?",
+    "format": "reel",
+    "video": "output/2026-12-25_1231/eb5331f6b912.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "three",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मेलबर्न टेस्ट के | तीन बड़े फैसले। | पहला, कप्तान पैट कमिंस | चोट के बाद लौटे। | दूसरा, तेज गेंदबाज | जोश हेजलवुड की | प्लेइंग इलेवन में वापसी। | तीसरा, स्पिनर टॉड मर्फी को | मिला मौका। | सीरीज बचाने मैदान पर | उतरेगी ऑस्ट्रेलिया।",
+    "reel_secs": 18.6,
+    "cost_usd": 0.037232,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGqGsuFafypbx9z0lB6wYSEfpcdI3bAAJXIwACuS5wVShnA3sJLwPZPQQ",
+    "tg_msg": 1704
   }
 ]
