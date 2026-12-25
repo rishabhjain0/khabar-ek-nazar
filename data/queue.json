@@ -18642,5 +18642,60 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGo2st-Ti8FTT4ESQP1TzK4jOlBrcoAAL5IgACuS5wVTuy-t9FE0_8PQQ",
     "tg_msg": 1699
+  },
+  {
+    "id": "ccd0f51fe7c8",
+    "status": "pending",
+    "created": "2026-12-25T12:00:53.720700+05:30",
+    "image": "output/2026-12-25_1200/ccd0f51fe7c8.jpg",
+    "caption": "🗞️ संजय निषाद की जिद, सीएम योगी को खुला पत्र\n📍 लखनऊ, उत्तर प्रदेश\n\nउत्तर प्रदेश के मंत्री संजय निषाद ने सीएम योगी को पत्र लिखकर आरक्षण की मांग उठाई है।\nUP Minister Sanjay Nishad wrote an open letter to CM Yogi demanding reservation for the Nishad community.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: livehindustan.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SanjayNishad #YogiAdityanath #UttarPradesh #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVUcwUnhMZkhTZ29kUHRyLVBFekFQZThrSWxxUlF2MFAtcVVmZjRicVlOYjZUVDJKdFoyT3E5YWxXczlaUDRoLXUxa0JSWlphU2dkTlZEMFNJRTRfaHhSZG9IRHpPVGc3OHBJVVNGSlhTdEhUblFqVWgxNHl1OGtIeG1VWnZPck1fZ0JwdkpsQmphY3cyWHp6NkR4TVVIMjZ4ZWl3Sm5zQUpWVUJZRWtuLVJiWnRrYVhtdEduWlMtVmF2Yko0ZFNjYkpOVWFHTzlaZlJ2bjJHcER4Zw?oc=5",
+    "category": "india",
+    "headline": "संजय निषाद की जिद, सीएम योगी को खुला पत्र",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "मंत्री और मुख्यमंत्री से जुड़ा राजनीतिक मामला है।",
+    "gemini_calls": 5,
+    "photo": "og_image: livehindustan.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "livehindustan.com",
+        "url": "https://www.livehindustan.com/uttar-pradesh/sanjay-nishad-is-unwilling-to-back-down-on-reservation-threatened-to-contest-all-403-seats-today-kranti-yatras-201798157214280.html",
+        "credit": "फोटो: livehindustan.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "zeenews.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "zeenews.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Yogi Adityanath"
+    ],
+    "first_comment": "📌 संजय निषाद ने निषाद समाज के लिए आरक्षण की मांग को लेकर यूपी के जिलों में रैलियों का ऐलान किया है। क्या इस मांग से राजनीतिक समीकरण बदलेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-25_1200/ccd0f51fe7c8.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "यूपी में आरक्षण पर अड़े संजय निषाद? | लखनऊ में मंत्री संजय निषाद ने | सीएम योगी को खुला पत्र लिखा। | निषाद समाज के लिए | आरक्षण की मांग उठाई है। | पार्टी ने यूपी के जिलों में | रैलियों का ऐलान किया।",
+    "reel_secs": 17.2,
+    "auto": true,
+    "cost_usd": 0.054038,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-25T12:20:53.720700+05:30",
+    "tg_file": "BAACAgUAAxkDAAIGpmsuDhRepboubTKFk6oTiqDsJdqBAAI2IwACuS5wVb8mXcZH4uRlPQQ",
+    "tg_msg": 1702
   }
 ]
