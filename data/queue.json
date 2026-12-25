@@ -19978,5 +19978,57 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGzGsuo0YkuY8xq0ONST8Z2kh2gcd7AAJ8JQACuS5wVYGgznoapS_MPQQ",
     "tg_msg": 1740
+  },
+  {
+    "id": "ec0d57f4aea6",
+    "status": "pending",
+    "created": "2026-12-25T23:32:17.043024+05:30",
+    "image": "output/2026-12-25_2332/ec0d57f4aea6.jpg",
+    "caption": "🗞️ पंजाब चुनाव के लिए कांग्रेस के 51 उम्मीदवार घोषित\n📍 चंडीगढ़, पंजाब\n\nकांग्रेस पार्टी ने पंजाब विधानसभा चुनाव 2027 के लिए 51 उम्मीदवारों की अपनी पहली सूची जारी कर दी है।\nCongress releases first list of 51 candidates for Punjab assembly elections.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: ap7am.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PunjabElections #Congress #MalvikaSood #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPNEVGUDVoZjliZWktcW45dGUyV011VGZQb3BwQ2F1blpFMUpwSUpxY1ZkcHJSd1YwcmdQRkhTaFR4WUp6QmlmU1JycnYzN3h2R1hyajRsQ1dFdXY1bklzZDFsQUt3MnFXZENFb1UzNmlTR3l2Vjk0cDFmdmotbFRJUEI3UTNpMGR1NVdqeTJ0Ml9WZWJJLWhVV2M4UVFCSXpmN2U3cm1mUDRZaEpSODZ3d3dqZGtpOXMtVWhqTFB1Tl91N0RZZHo2X3B3aGJ4WkdKcE0xN3hjUm9oUHpIcmsybtIB5gFBVV95cUxOSWpQMmJ5US1sVVBEZVVzNFA1TEVfZDJoRjN5QmNvQTY4T3JoNVZZYkVnNkZXY05MdGdSejd4VzZTUDR0c2kzMFQtQ3lRMkhHT1lfanZmYVBDdXJFaU9IZzVSQkQ0bXZ2RGJlRjRrM0NBYjhhQVgtZ3B4Vl90S3B0TU93U3NPb0lRcFh4YWN2NlpXaTh0ckFJYXRmaTZWV0c4TFBGMlMwTWl0RWxCeTF2Z1NkYUpuaGJaOEhNZEZKLThDYmo2U0YxcTRZQnpHQThrejhSQTNDdGtvTW01MkhxYUphV2xsdw?oc=5",
+    "category": "india",
+    "headline": "पंजाब चुनाव के लिए कांग्रेस के 51 उम्मीदवार घोषित",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "पंजाब चुनाव और सोनू सूद की बहन को टिकट मिलने से चर्चा है।",
+    "gemini_calls": 5,
+    "photo": "og_image: ap7am.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "ap7am.com",
+        "url": "https://www.ap7am.com/en/142230/congress-releases-first-list-of-51-candidates-for-punjab-polls",
+        "credit": "फोटो: ap7am.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "thehindu.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या होगा (अगली लिस्ट या चुनावी हलचल) नहीं बताया",
+      "👤 इनकी फ़ोटो नहीं मिली: Malvika Sood, Vijay Inder Singla"
+    ],
+    "first_comment": "📌 इस पहली सूची में 5 महिला उम्मीदवार शामिल हैं। क्या इस बार कांग्रेस पार्टी फिर से सरकार बना पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-25_2332/ec0d57f4aea6.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "कांग्रेस की पहली लिस्ट में किसे टिकट मिला? | पंजाब चुनाव के लिए इक्यावन उम्मीदवारों के नाम घोषित हुए। | सुखपाल खैरा और मालविका सूद को टिकट मिला है। | इसमें पाँच महिला उम्मीदवार भी शामिल हैं।",
+    "reel_secs": 15.2,
+    "cost_usd": 0.036048,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGzmsusFWidI-0ASS1duZF0n5UeKWwAAKUJQACuS5wVVZMPQ65kLSlPQQ",
+    "tg_msg": 1742
   }
 ]

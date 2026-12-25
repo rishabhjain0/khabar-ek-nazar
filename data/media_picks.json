@@ -1,20 +1,4 @@
 {
-  "f7c79d25d106": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b409470e-1f08-4eec-9777-279c954dceff/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-22T23:31:38.274434+05:30"
-  },
-  "662010f63c19": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2a9847a50da-shafali-verma-223326599-16x9.png",
-      "https://i.headtopics.com/images/2026/12/22/aajtak/23502306234323699116-23502306234323699116-81E8B01CA6E52400C78B27D83E0F61AC-16x9.webp",
-      "https://cdn.zeenews.com/sites/default/files/2026/12/22/37017-smriti-mandhana-6.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-22T23:33:36.824396+05:30"
-  },
   "c7bfe6a8146d": {
     "photos": [
       "https://api.openverse.org/v1/images/60feb62a-73f7-4ba0-8878-7390d8311153/thumb/",
@@ -666,5 +650,13 @@
     ],
     "videos": [],
     "at": "2026-12-25T22:37:06.437937+05:30"
+  },
+  "ec0d57f4aea6": {
+    "photos": [
+      "https://imgc.ap7am.com/bimg/cr-20261225en02bed9e691a28470.jpg?format=webp",
+      "https://th-i.thgim.com/public/incoming/y7opd5/article71857277.ece/alternates/LANDSCAPE_1200/20261217254L.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-25T23:33:57.586136+05:30"
   }
 }
