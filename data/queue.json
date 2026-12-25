@@ -19926,5 +19926,57 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGymsulA6oo20F7T816bpPJI0uAbL3AAJmJQACuS5wVa6PQCSURfMoPQQ",
     "tg_msg": 1738
+  },
+  {
+    "id": "a97c29328af3",
+    "status": "pending",
+    "created": "2026-12-25T22:35:26.374750+05:30",
+    "image": "output/2026-12-25_2235/a97c29328af3.jpg",
+    "caption": "🗞️ उदयभान करवरिया के बयान पर कांग्रेस ने केंद्र से पूछे सवाल\n📍 लखनऊ, उत्तर प्रदेश\n\nभाजपा के पूर्व विधायक उदयभान करवरिया के आरक्षण मुक्त भारत बयान पर कांग्रेस ने प्रधानमंत्री नरेंद्र मोदी और गृह मंत्री अमित शाह से सवाल पूछे हैं।\nCongress leaders Rahul and Priyanka Gandhi questioned PM Modi and Amit Shah over former BJP MLA Udaybhan Karwariya's reservation-free India statement.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: english.zeenews.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UdaybhanKarwariya #RahulGandhi #PriyankaGandhi #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQ1F4dDF5Znlnc05fZlVGZjUwLWRqdEhRSjN5TjlqNFc2bDI2a3dMRG4tSkpYOHNneUlyaWtCU0h5Q2ZHSG9vZk8zVGI3dERFUTlRbV9sWF9BUkZMbWV5UXB0VmQ4YkpPUWVWM21aSk1TWTYtT1NWWVpqZUpLMW5EM3owc3JGOG1NQXVTdWtsNGNqNzBIdkxVbHhDVHdXWWZZX3dBdGtLQnJWZnpWTFNz?oc=5",
+    "category": "india",
+    "headline": "उदयभान करवरिया के बयान पर कांग्रेस ने केंद्र से पूछे सवाल",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "आरक्षण और बड़े नेताओं से जुड़ा राजनीतिक विवाद।",
+    "gemini_calls": 5,
+    "photo": "og_image: english.zeenews.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "english.zeenews.com",
+        "url": "https://english.zeenews.com/india/article-rahul-gandhi-bjp-reservation-free-india-uday-bhan-karwariya-pm-modi-controversy-3165842",
+        "credit": "फोटो: english.zeenews.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "livehindustan.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: घटना कहाँ/कब की है (स्थान/समय) नहीं बताया; 'तीखे सवाल पूछे' गोल बात है, क्या पूछा साफ़ नहीं है; आगे क्या या इसका क्या असर होगा नहीं बताया",
+      "👤 इनकी फ़ोटो नहीं मिली: Udaybhan Karwariya"
+    ],
+    "first_comment": "📌 उदयभान करवरिया के इस बयान के बाद देश में राजनीतिक सरगर्मी बढ़ गई है। क्या आपको लगता है कि इस मुद्दे पर संसद में बहस होनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-25_2235/a97c29328af3.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "भाजपा के पूर्व विधायक | उदयभान करवरिया के | आरक्षण मुक्त भारत बयान पर | घमासान छिड़ गया है। | राहुल गांधी और प्रियंका गांधी ने | केंद्र सरकार से तीखे सवाल पूछे हैं, | वहीं आरक्षण समाप्त करने का | गंभीर आरोप भी लगाया।",
+    "reel_secs": 19.4,
+    "cost_usd": 0.039101,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGzGsuo0YkuY8xq0ONST8Z2kh2gcd7AAJ8JQACuS5wVYGgznoapS_MPQQ",
+    "tg_msg": 1740
   }
 ]
