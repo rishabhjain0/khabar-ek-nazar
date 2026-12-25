@@ -18439,7 +18439,7 @@
   },
   {
     "id": "z6e3720a45f8",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-25T09:32:12.181993+05:30",
     "image": "output/2026-12-25_0932/z6e3720a45f8.jpg",
     "caption": "🚀 सौरमंडल का अनोखा ग्रह जहाँ दिन साल से बड़ा है\n\nशुक्र ग्रह पर एक दिन उसके पूरे साल से भी लंबा होता है। अपनी उल्टी चाल के कारण यहाँ सूरज पश्चिम से उगता है। Venus takes longer to rotate on its axis than to orbit the Sun.\n\nस्रोत: NASA Space Place\n📷 फ़ाइल फोटो: NASA/JPL-Caltech / Wikimedia Commons (Public domain)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Venus #Astronomy #SpaceFacts #KhabarEkNazar",
@@ -18506,6 +18506,70 @@
     "reel_secs": 18.6,
     "fact": true,
     "cost_usd": 0.046811,
-    "tg_file": "BAACAgUAAxkDAAIGoWst65sli-1CX0kggWqhM--6IWcoAAJhKwACSGFxVRAp8f5AHVYlPQQ"
+    "tg_file": "BAACAgUAAxkDAAIGoWst65sli-1CX0kggWqhM--6IWcoAAJhKwACSGFxVRAp8f5AHVYlPQQ",
+    "fb_post_id": "1165218266378989",
+    "posted": "2026-12-25T09:32:12.181993+05:30",
+    "ig_id": "18123202417813680",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1165218266378989_2265346464380033",
+      "17924362005538129"
+    ]
+  },
+  {
+    "id": "fc9e7c227f41",
+    "status": "pending",
+    "created": "2026-12-25T10:00:50.810684+05:30",
+    "image": "output/2026-12-25_1000/fc9e7c227f41.jpg",
+    "caption": "🏏 विश्व कप जीतने के बाद सूर्यकुमार यादव बाहर क्यों हुए?\n📍 कटक, ओडिशा\n\nआईसीसी टी20 विश्व कप जीतने के बाद कप्तान सूर्यकुमार यादव को कप्तानी से हटाने पर अजीत अगरकर ने खुलासा किया है।\nFormer chief selector Ajit Agarkar revealed the reason behind removing Suryakumar Yadav from T20 captaincy after the World Cup win.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: abplive.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SuryakumarYadav #AjitAgarkar #T20WorldCup #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUVFMYzBXQUx3WmgzZmdNWk56amdKMFd3cnZBM2Nsa2NyWE9mb2VET2pHV0xRVE5fRjBxd1B6TkM1amRsZ2d1WWliN2xvMkgyampxMWdnVU1ZYkoxX2pHRUpXNmYyUmJkMThFMUsyOUJuM0dzelR5UVpkdUhVY0FFRm05aHRjS3VxZngwc3dZLXdNaGdiLWNkM0VDbDhpUWY3bi02TVpYM2dPX1hGMkdrcE1icjRpeldzYXZRekpVVFFvc044bXpHc2xvcmZXVjRBbFNncFVrLUxheGdtbTJfWlNMT3hDYjl5UXc?oc=5",
+    "category": "sports",
+    "headline": "विश्व कप जीतने के बाद सूर्यकुमार यादव बाहर क्यों हुए?",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "विश्व कप विजेता कप्तान को हटाए जाने का बड़ा मामला",
+    "gemini_calls": 5,
+    "photo": "og_image: abplive.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "abplive.com",
+        "url": "https://www.abplive.com/sports/ajit-agarkar-reveals-why-removing-suryakumar-yadav-from-t20-captaincy-was-his-toughest-decision-3231505",
+        "credit": "फोटो: abplive.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "navbharatlive.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या होगा (जैसे नया कप्तान कौन या सूर्या की वापसी) नहीं बताया; बयान कब और कहाँ दिया (मैच कमेंट्री के दौरान) का ज़िक्र नहीं है"
+    ],
+    "first_comment": "📌 अजीत अगरकर ने 24 दिसंबर 2026 को कटक में खेले गए मैच के दौरान यह बड़ा खुलासा किया था। क्या आपको लगता है कि श्रेयस अय्यर को कप्तान बनाना सही कदम है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1000/fc9e7c227f41.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "विश्व कप जीतने के बाद | सूर्यकुमार यादव को कप्तानी से क्यों हटाया गया? | पूर्व चयनकर्ता अजीत अगरकर ने खुलासा किया है | कि दो हज़ार अट्ठाइस विश्व कप की तैयारी के लिए | यह कड़ा फैसला लिया गया था।",
+    "reel_secs": 18.6,
+    "auto": true,
+    "cost_usd": 0.109824,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-25T10:20:50.810684+05:30",
+    "tg_file": "BAACAgUAAxkDAAIGomst8hpwU5q5q7n6ixeoSI3ulyGoAAJsKwACSGFxVZzOUwrh4cy-PQQ",
+    "tg_msg": 1698
   }
 ]
