@@ -19726,5 +19726,70 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGxGsuax1fKxDDi5zlRJyxq02ekgFIAALmJAACuS5wVWR4ChfCC336PQQ",
     "tg_msg": 1732
+  },
+  {
+    "id": "7757198e77b0",
+    "status": "pending",
+    "created": "2026-12-25T19:17:06.632373+05:30",
+    "image": "output/2026-12-25_1917/7757198e77b0.jpg",
+    "caption": "💰 किआ सोनेट की 6 लाख बिक्री, 24KM माइलेज वाली SUV\n📍 भारत\n\nकिआ सोनेट ने भारत में 6 लाख यूनिट बिक्री का आंकड़ा पार किया है।\nKia Sonet crosses 6 lakh sales milestone in India.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: cardekho.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KiaSonet #CompactSUV #CarSales #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQmpYcDJyTHdDWXl5LWloTllxVmhRWnBNd3RjTEpDWDJZdXFCQVRFTlFPa2ZTTHNTOWVhd1RSTW9EQnJNYi0wUVhET25zOExrYmtOdUQ4clFCWjZKS2FsSVdMczBETGhEaGlBQkVYQTJxSy16c0hPOEhrbnNCNWo2eW11R19GWXFzOFdscUtlVlJYRmQxUWJmcndaZ2VnMXJmcUJCRklIcEFqbWFWeTB3VXBYX2ZaZFpqS2tCbW9iaXLSAcYBQVVfeXFMT1BQalh4NFAyTG9SU25ZOXlaaXB0em9YSTFjYmd1X0VEd2Zxd3F4YTVCN1VoaEgySUhvQmJnc3FmNmVYLXZTOVRIUXliN3VOY3MwcTlnOENubTBoWEpWQ1VfVUVyYy1mV2Q3UUJQWGljUEVmMnQxbEJEMkMxcXRPWEsxLTgzdGhkR2l5am9WQ0ZwUEpwOHJFZmItQ1JFTWtmUzkyb0VUZGsxQ3YyQ2xnTHMzaXlyaG1XVHVHTkxDVzJoX0RGbEVR?oc=5",
+    "category": "business",
+    "headline": "किआ सोनेट की 6 लाख बिक्री, 24KM माइलेज वाली SUV",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "लोकप्रिय कार की बड़ी बिक्री का मील का पत्थर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: cardekho.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "cardekho.com",
+        "url": "https://www.cardekho.com/kia/sonet/mileage",
+        "credit": "फोटो: cardekho.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-218543/",
+        "credit": "LadislavBur",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या (जैसे नेक्स्ट-जेनरेशन मॉडल की तैयारी) नहीं बताया गया है"
+    ],
+    "first_comment": "📌 किआ सोनेट के डीजल वेरिएंट में लगभग 24.1 किमी प्रति लीटर तक का माइलेज मिलता है। क्या आप यह कार चलाना पसंद करेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-25_1917/7757198e77b0.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "छह लाख यूनिट्स पार! | किआ सोनेट ने भारत में | बिक्री का नया रिकॉर्ड बनाया। | सात लाख पैंतालीस हज़ार रुपये | शुरुआती कीमत वाली इस एसयूवी के | डीजल मॉडल में मिलता है | चौबीस दशमलव एक का माइलेज।",
+    "reel_secs": 16.3,
+    "cost_usd": 0.05368,
+    "tg_file": "BAACAgUAAxkDAAIGxmsudGWdZoquoXCsXtpfP4QXi5riAAIMJQACuS5wVcdxxtFpuWEQPQQ",
+    "tg_msg": 1734
   }
 ]

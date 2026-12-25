@@ -921,47 +921,47 @@
   },
   "2026-12-25": {
     "research": {
-      "calls": 55,
-      "in": 50897,
-      "out": 32241,
-      "searches": 69,
-      "usd": 0.162956
+      "calls": 58,
+      "in": 53731,
+      "out": 34664,
+      "searches": 73,
+      "usd": 0.176599
     },
     "write": {
-      "calls": 53,
-      "in": 272011,
-      "out": 68459,
+      "calls": 55,
+      "in": 283217,
+      "out": 70723,
       "searches": 0,
-      "usd": 0.47087
+      "usd": 0.487348
     },
     "check": {
-      "calls": 27,
-      "in": 36883,
-      "out": 23024,
+      "calls": 28,
+      "in": 38559,
+      "out": 23959,
       "searches": 0,
-      "usd": 0.175027
+      "usd": 0.182313
     },
     "_skipped": {
       "n": 6,
       "usd": 0.025774
     },
     "photo_check": {
-      "calls": 26,
-      "in": 337515,
-      "out": 4288,
+      "calls": 27,
+      "in": 356271,
+      "out": 4454,
       "searches": 0,
-      "usd": 0.111973
+      "usd": 0.118015
     },
     "voice": {
-      "calls": 50,
-      "in": 18974,
-      "out": 18791,
+      "calls": 52,
+      "in": 19718,
+      "out": 20245,
       "searches": 0,
-      "usd": 0.216619
+      "usd": 0.22685
     },
     "_previews": {
-      "n": 22,
-      "usd": 1.103724
+      "n": 23,
+      "usd": 1.157404
     },
     "facts": {
       "calls": 2,
