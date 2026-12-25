@@ -4785,5 +4785,110 @@
       "source": "India TV Hindi",
       "score": 21
     }
+  },
+  "a57cfe9ddacb": {
+    "at": "2026-12-25T10:32:07.133108+05:30",
+    "post": {
+      "headline": "नदिया हादसे का आरोपी एनकाउंटर में ढेर",
+      "highlight": "नदिया हादसे",
+      "points": [
+        "रुमेल शेख अस्पताल ले जाते वक्त भागा",
+        "सब-इंस्पेक्टर की पिस्टल छीनकर की फायरिंग",
+        "जवाबी कार्रवाई में आरोपी की मौत"
+      ],
+      "subline": "",
+      "description": "पश्चिम बंगाल के नदिया में स्कूली वाहन को टक्कर मारने वाले मुख्य आरोपी की एनकाउंटर में मौत। Rumel Sheikh encounter death in Nadia West Bengal.",
+      "photo_topic": "road_traffic",
+      "hashtags": [
+        "#WestBengalNews",
+        "#NadiaNews",
+        "#PoliceEncounter",
+        "#BreakingNews"
+      ],
+      "location": "नदिया, पश्चिम बंगाल",
+      "photo_search": "West Bengal Police",
+      "photo_person": "",
+      "visual_queries": [
+        "West Bengal Police",
+        "Nadia district hospital",
+        "police encounter"
+      ],
+      "instagram": [],
+      "cta": {
+        "type": "comment",
+        "say": "इस एनकाउंटर पर आपकी क्या राय है? कमेंट करें।"
+      },
+      "first_comment": "📌 यह घटना 25 दिसंबर 2026 को पश्चिम बंगाल के नदिया जिले में हुई। इस मामले पर आपकी क्या राय है?",
+      "reel_format": "plain",
+      "reel_format_2": "question",
+      "three_title": "",
+      "three": [],
+      "reel_hook": "नदिया हादसे का मुख्य आरोपी ढेर",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "breaking",
+      "hook_number": "",
+      "compare": {},
+      "reel_lines": [
+        "पश्चिम बंगाल के नदिया जिले में एक सड़क हादसे का आरोपी मारा गया।",
+        "पुलिस के मुताबिक आरोपी रुमेल शेख अस्पताल ले जाते समय भाग रहा था।",
+        "सब-इंस्पेक्टर की पिस्टल छीनकर गोली चलाने पर जवाबी कार्रवाई हुई।"
+      ],
+      "broll": "police emergency lights night",
+      "rank": 6,
+      "rank_why": "पुलिस एनकाउंटर की बड़ी और संवेदनशील खबर",
+      "value": {
+        "what": "आरोपी की एनकाउंटर में मौत",
+        "who": "रुमेल शेख",
+        "when_where": "नदिया, पश्चिम बंगाल",
+        "number": "25 दिसंबर 2026",
+        "why": "सड़क सुरक्षा और कानून-व्यवस्था पर चर्चा"
+      },
+      "fact_tags": [
+        "📍 नदिया, पश्चिम बंगाल",
+        "📅 25 दिसंबर 2026",
+        "⚠️ पुलिस एनकाउंटर"
+      ],
+      "voice": "नदिया हादसे का मुख्य आरोपी एनकाउंटर में ढेर! पश्चिम बंगाल के नदिया में स्कूली वाहन को टक्कर मारने वाला रुमेल शेख मारा गया।",
+      "voice_tone": "serious, concerned and calm",
+      "sensitive": false,
+      "_facts": {
+        "what_happened": "पश्चिम बंगाल के नदिया जिले में स्कूली वाहन को टक्कर मारने के मुख्य आरोपी ट्रक ड्राइवर रुमेल शेख की पुलिस एनकाउंटर में मौत हो गई है। पुलिस के अनुसार, अस्पताल ले जाते समय आरोपी ने कथित तौर पर एक सब-इंस्पेक्टर की सर्विस पिस्टल छीन ली और भागने की कोशिश करते हुए गोली चलाई, जिसके बाद जवाबी कार्रवाई में वह मारा गया।",
+        "key_facts": [
+          "रुमेल शेख",
+          "नदिया जिला, पश्चिम बंगाल",
+          "25 दिसंबर 2026",
+          "AajTak",
+          "1 सब-इंस्पेक्टर की सर्विस पिस्टल",
+          "पेट दर्द की शिकायत के बाद अस्पताल ले जाने के दौरान घटना"
+        ],
+        "why_it_matters": "यह घटना सड़क सुरक्षा, पुलिस हिरासत और कानून-व्यवस्था के गंभीर मुद्दों को उजागर करती है, जिससे आम जनता में सुरक्षा और न्याय को लेकर चर्चा होती है।",
+        "what_next": "",
+        "location": "नदिया, पश्चिम बंगाल",
+        "main_source": "AajTak",
+        "instagram": [],
+        "people": [
+          "Rumel Sheikh"
+        ],
+        "sensitive": false,
+        "politics": false,
+        "crime": true,
+        "breaking": true,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHwqi4v0gLJm8B7EWJffdTB8MTo5w_xxys021-fy-9-6Eh8-gHQDR7v8mXEUazP4TgsIfjlmXQo_kqxnnE_L_8CRLVgBZ7Y5b29COvA5FghEi5Pj90EGEvVsnrGHt5FTUwVGAnOPW5TTZaTjSEwrFpWohyRv7aCbbsJfyconnX-8nNJjH_GxCybxd6jY6xYBcfESrl928NGgAQHjLKevCmc-k0lQz-e596j_LxdXwty0f1U6mPaGHBeI6DdsbWZEsOebnkKqA==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTmqlqDwbFknUt7JgfIiSd1bT8J9_1w3muSaNZMyce4SSsJTXiZnyz4ZUvVesclAvDdIjC1Mh8-bcPS8bW_UCO6iYvFe7Gb0jxTV4tUnMX-V_bgeMsqQuftRd5d8rfVOnlKysCxfU7cry3fluAQwedkmzWPgoQaXqWrXoFmMoSm6pvRwTnGN4AzQBcdv54zHkEULB9Aczj8-kmo06M8a_Gz4MTtkc_aFQYKOaMVEHPAKIzuWz0PZtDIrk6YkMgR7qBsfaeHCWOCs952y_Ub-90Dd6R"
+        ]
+      }
+    },
+    "item": {
+      "id": "a57cfe9ddacb",
+      "category": "india",
+      "title": "नदिया पुल कार हादसे का आरोपी एनकाउंटर में ढेर, पुलिस का दावा- पिस्टल छीनकर भाग रहा था",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFF5ZEN3eFlkYUlzUEtFSVZ3ZXlPcUlrQWJnejdITUhQOU5xYWhSRFl3OEx4XzhxYlFid0M0RTBndUtyN3JNS3BwWXpUYUctcUdNY3JhVFdzT1hrYTJDVG1rTTJ2YjJRdlNSaF9xczRnMkp3ZWR3Qm9zQXppVnlodFB6OHhEY2Z3NGVDa1l4N2I3OThvcGNjMEZpRmxRYXdqMVhlOTFFX2xGOWx6Y3FTZ0xzbjZjd1JISmVXSHdDOGg4SzdXU2lHbmFnZHBib25CMFhJRHVkYy1aQdIB3wFBVV95cUxPV0NPQnRORHhkdFdEMlpfTmYwTjlvRFJKdHZUSjkxcUVZUzk1VnRuc0FaQURaMzMyVV90cWNmVmxRZHNhbndUTkc4ZkM0V3cwbnRTLTV0MzE2SXN0SmRmRWkyNDFHWjhmNFJQdVpLamRrS3ZzQVRTZE51c3VCX2U5cXBtc3o1aEI4X2d1N1N2ajI1MGdaUHNOWDBRc21mdGJUWEs3WGhnbHRSMlBGcEpGenJHMVJKanNDT0t1TG5LUWIxdW5GOWJhSkZzaUdDR2MwLUo4cHREcGNEbkVQMk1r?oc=5",
+      "source": "AajTak",
+      "score": 23
+    }
   }
 }

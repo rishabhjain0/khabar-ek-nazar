@@ -18242,7 +18242,9 @@
     ],
     "story_at": "2026-12-25T08:30:50.271939+05:30",
     "story_fb": "1906911510500723",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "rbgemt2X0d4",
+    "yt_at": "2026-12-25T10:03:31.829903+05:30"
   },
   {
     "id": "398fc2a29766",
@@ -18519,7 +18521,7 @@
   },
   {
     "id": "fc9e7c227f41",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-25T10:00:50.810684+05:30",
     "image": "output/2026-12-25_1000/fc9e7c227f41.jpg",
     "caption": "🏏 विश्व कप जीतने के बाद सूर्यकुमार यादव बाहर क्यों हुए?\n📍 कटक, ओडिशा\n\nआईसीसी टी20 विश्व कप जीतने के बाद कप्तान सूर्यकुमार यादव को कप्तानी से हटाने पर अजीत अगरकर ने खुलासा किया है।\nFormer chief selector Ajit Agarkar revealed the reason behind removing Suryakumar Yadav from T20 captaincy after the World Cup win.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: abplive.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SuryakumarYadav #AjitAgarkar #T20WorldCup #TrendingIndia",
@@ -18567,9 +18569,75 @@
     "reel_secs": 18.6,
     "auto": true,
     "cost_usd": 0.109824,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-25T10:20:50.810684+05:30",
     "tg_file": "BAACAgUAAxkDAAIGomst8hpwU5q5q7n6ixeoSI3ulyGoAAJsKwACSGFxVZzOUwrh4cy-PQQ",
-    "tg_msg": 1698
+    "tg_msg": 1698,
+    "fb_post_id": "1886005846080047",
+    "posted": "2026-12-25T10:31:10.958020+05:30",
+    "ig_id": "18136499140690462",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1886005846080047_1220628973868543",
+      "18400269286226827"
+    ]
+  },
+  {
+    "id": "a57cfe9ddacb",
+    "status": "pending",
+    "created": "2026-12-25T10:32:07.133108+05:30",
+    "image": "output/2026-12-25_1032/a57cfe9ddacb.jpg",
+    "caption": "🗞️ नदिया हादसे का आरोपी एनकाउंटर में ढेर\n📍 नदिया, पश्चिम बंगाल\n\nपश्चिम बंगाल के नदिया में स्कूली वाहन को टक्कर मारने वाले मुख्य आरोपी की एनकाउंटर में मौत। Rumel Sheikh encounter death in Nadia West Bengal.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WestBengalNews #NadiaNews #PoliceEncounter #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQVFF5ZEN3eFlkYUlzUEtFSVZ3ZXlPcUlrQWJnejdITUhQOU5xYWhSRFl3OEx4XzhxYlFid0M0RTBndUtyN3JNS3BwWXpUYUctcUdNY3JhVFdzT1hrYTJDVG1rTTJ2YjJRdlNSaF9xczRnMkp3ZWR3Qm9zQXppVnlodFB6OHhEY2Z3NGVDa1l4N2I3OThvcGNjMEZpRmxRYXdqMVhlOTFFX2xGOWx6Y3FTZ0xzbjZjd1JISmVXSHdDOGg4SzdXU2lHbmFnZHBib25CMFhJRHVkYy1aQdIB3wFBVV95cUxPV0NPQnRORHhkdFdEMlpfTmYwTjlvRFJKdHZUSjkxcUVZUzk1VnRuc0FaQURaMzMyVV90cWNmVmxRZHNhbndUTkc4ZkM0V3cwbnRTLTV0MzE2SXN0SmRmRWkyNDFHWjhmNFJQdVpLamRrS3ZzQVRTZE51c3VCX2U5cXBtc3o1aEI4X2d1N1N2ajI1MGdaUHNOWDBRc21mdGJUWEs3WGhnbHRSMlBGcEpGenJHMVJKanNDT0t1TG5LUWIxdW5GOWJhSkZzaUdDR2MwLUo4cHREcGNEbkVQMk1r?oc=5",
+    "category": "india",
+    "headline": "नदिया हादसे का आरोपी एनकाउंटर में ढेर",
+    "score": 23,
+    "rank": 6,
+    "rank_why": "पुलिस एनकाउंटर की बड़ी और संवेदनशील खबर",
+    "gemini_calls": 5,
+    "photo": "road_traffic",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-21985/",
+        "credit": "SAHN_VIT",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-98176/",
+        "credit": "MagicTV",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "voice में 44 शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो"
+    ],
+    "first_comment": "📌 यह घटना 25 दिसंबर 2026 को पश्चिम बंगाल के नदिया जिले में हुई। इस मामले पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-25_1032/a57cfe9ddacb.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "नदिया हादसे का मुख्य आरोपी एनकाउंटर में ढेर! पश्चिम बंगाल के नदिया में स्कूली वाहन को टक्कर मारने वाला रुमेल शेख मारा गया।",
+    "reel_secs": 12.9,
+    "cost_usd": 0.032328,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGo2st-Ti8FTT4ESQP1TzK4jOlBrcoAAL5IgACuS5wVTuy-t9FE0_8PQQ",
+    "tg_msg": 1699
   }
 ]
