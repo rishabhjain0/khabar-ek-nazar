@@ -18239,7 +18239,10 @@
     "own_comments": [
       "1888362635701350_1338417488573706",
       "18122784665521643"
-    ]
+    ],
+    "story_at": "2026-12-25T08:30:50.271939+05:30",
+    "story_fb": "1906911510500723",
+    "story_ig": ""
   },
   {
     "id": "398fc2a29766",
@@ -18305,5 +18308,77 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGmmstz-2VKTwegMMlZX1a0dcbc0hCAAIkKwACSGFxVS5gX2HOf90iPQQ",
     "tg_msg": 1690
+  },
+  {
+    "id": "55bd94f10a67",
+    "status": "approved",
+    "created": "2026-12-25T08:31:34.959226+05:30",
+    "image": "output/2026-12-25_0831/55bd94f10a67.jpg",
+    "caption": "🗞️ बांग्लादेश में 48 घंटे के बंद का ऐलान\n📍 बांग्लादेश\n\nबांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की संभावित वापसी से पहले 26 और 27 दिसंबर को 48 घंटे के बंद का ऐलान किया गया है।\nAwami League announced a 48-hour nationwide lockdown in Bangladesh on December 26 and 27 ahead of Sheikh Hasina's potential return.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Bangladesh #SheikhHasina #AwamiLeague #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZWxnZ2cyb1UzejIzU3FmQm1pUFZSRzFGbkJxT0U3aFp4cUxycjJyTU9OV0RFXzN4bkxtdUFfSU9wMVR0Ry1Lb0s2RkhWWFJzQk12X3RpT3VhY0RSNWE5UjBoaEl2MUtoRHFGVFlsYTNDQXRxRzNBTEloTkVvdDlHbDNmU1FtZ0pNR2lmLWZVd1ZpTnlYZVI2aG5mTzVJN1FYb3Z2MUctMkI5ZC14dEt1N3FrM194Q0c4N2o0RTY1S3pmVjlrZkNz0gHMAUFVX3lxTE1NZFhkZGhmblVFNmV1dFBrVU9oMGN3eUVUNGJ1bEhZdkNUZ2ZlUkY3cFl6bEZ6R3VaaWo4cXdVR1hvcklWYTJqRm42NnYxN0VuMHhtdzhNQ1BMWEE0UFpoTjNnX0ZZeVRUWlhQT0JyeWF6WUFZVjB6RXBxZjl6VkNxcTFzSjhfa2x4LUVUSlF4Ujdjck1jeGhBTUdHdnpRTnk4dFZDWjVMUmZjdGxQNjFfVlQ4QlJVaTA4S2xPQkU0V3ozWFJjM2JsWXEwMw?oc=5",
+    "category": "india",
+    "headline": "बांग्लादेश में 48 घंटे के बंद का ऐलान",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "पड़ोसी देश की बड़ी राजनीतिक घटना और सुरक्षा से जुड़ा मामला।",
+    "gemini_calls": 5,
+    "photo": "Wikimedia Commons video + og_image: aajtak.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "aajtak.in",
+        "url": "https://www.aajtak.in/world/story/sheikh-hasina-return-bangladesh-awami-league-48-hour-lockdown-ntc-aktw-rptc-2730279-2026-12-25",
+        "credit": "फोटो: aajtak.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Student_protester_demanding_step-down_of_Sheikh_Hasina_in_Rangpur_Sadar.webm",
+        "credit": "Utsab / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/26320652@N02/51650035961",
+        "credit": "📷 Scottish Government / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Mrs._Sheikh_Hasina-_Prime_Minister_of_Bangladesh_called_on_President_Mukherjee.webm",
+        "credit": "President of India / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 अवामी लीग ने अपनी विभिन्न मांगों को लेकर 26 और 27 दिसंबर को 48 घंटे के देशव्यापी लॉकडाउन का ऐलान किया है। क्या पड़ोसी देश की इस राजनीतिक हलचल का असर भारत पर पड़ेगा? कमेंट कर बताएं।",
+    "format": "reel",
+    "video": "output/2026-12-25_0831/55bd94f10a67.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बांग्लादेश में | 48 घंटे का बंद! | पूर्व प्रधानमंत्री | शेख हसीना की वापसी | से पहले | अवामी लीग ने | 26 और 27 दिसंबर को | देशव्यापी लॉकडाउन का ऐलान किया है, | जिससे क्षेत्रीय सुरक्षा पर असर | पड़ सकता है।",
+    "reel_secs": 17.1,
+    "cost_usd": 0.025693,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 10:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIGnGst3QxSXK_cEGGTEI6weL2ntD7BAAIzKwACSGFxVXGYXjKXRme_PQQ",
+    "tg_msg": 1692
   }
 ]

@@ -442,5 +442,16 @@
     ],
     "videos": [],
     "at": "2026-12-25T07:35:57.990589+05:30"
+  },
+  "55bd94f10a67": {
+    "photos": [
+      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2dcb076c9db-sheikh-hasina-23254934-16x9.jpg",
+      "https://api.openverse.org/v1/images/b8d89cf7-5c87-455d-8954-b9e08fbb84c4/thumb/"
+    ],
+    "videos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Student_protester_demanding_step-down_of_Sheikh_Hasina_in_Rangpur_Sadar.webm/500px-Student_protester_demanding_step-down_of_Sheikh_Hasina_in_Rangpur_Sadar.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Mrs._Sheikh_Hasina-_Prime_Minister_of_Bangladesh_called_on_President_Mukherjee.webm/960px-Mrs._Sheikh_Hasina-_Prime_Minister_of_Bangladesh_called_on_President_Mukherjee.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+    ],
+    "at": "2026-12-25T08:32:02.527278+05:30"
   }
 }
