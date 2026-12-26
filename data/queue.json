@@ -20388,5 +20388,69 @@
     "cost_usd": 0.036606,
     "tg_file": "BAACAgUAAxkDAAIG3msvStzv10IXEZ43agj7CpMusPIaAAIaIgACuS54VX-PFCDFbW9fPQQ",
     "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AzylKIaIqXx9dcyyT7Gv7Ya\"}}"
+  },
+  {
+    "id": "16b1bbfe25ce",
+    "status": "pending",
+    "created": "2026-12-26T12:01:18.927027+05:30",
+    "image": "output/2026-12-26_1201/16b1bbfe25ce.jpg",
+    "caption": "🏛️ पीएम मोदी ने याद किए साहिबजादे, कहा- सिद्धांतों पर अडिग रहे\n📍 भारत\n\nप्रधानमंत्री नरेंद्र मोदी ने वीर बाल दिवस पर साहिबजादों को श्रद्धांजलि दी। PM Modi paid tribute on Veer Baal Diwas.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VeerBaalDiwas #NarendraModi #GuruGobindSingh #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPaU5PM3NLeTlwSzV6b2tJM05telZPWUwyOE1NWkZXdnV0VFdpTnk3aTB5Q0MzVXFGUEJseHBvclotLVVtbllBdW9Jblc4VGxYRkhWWEJqWkV0Y0xybTFUcTY4X0pwRGkxWUpRWVhIcjJkTlgwN3hmRmlWNU9FTEZ4bTNSUE1ZMjVtNDNFWWRjc0ROWDhoLTYxZENJbmpqZTB1STVoQU41WnNweXBzaER2QmRRUTV0SG5KZV9HTDBVSnZxMVAtNGdtdHctZDdiTTFvZ3N2ejdR0gHbAUFVX3lxTE9YbUM2NHpfNmE2ZjNSLW1GSTlVN2Vsc2FNbnViMHNPX3BTd3JJOEZJdVhObzhFOV8yOHpDS2JjOW5XdG1rM2VWVTgwZE1DUkY1UGxGNmptX1UzRnlaYlJTWFg3TjlIdFBYdHp6ak5BWExsMFpKd0V4RHQ0QWlrS0ZZblF5Unl0NWo1ZjZINlBFbXpyT05Gc2xxUTZ1dTF0NHZubnNiUldrNUZ1MUJTNzVxTC1FZmRKOUZSVmttbVZrQ2pNM2ZHNlF5eUhoMlhSVlFORHI5Q294VEV4Zw?oc=5",
+    "category": "politics",
+    "headline": "पीएम मोदी ने याद किए साहिबजादे, कहा- सिद्धांतों पर अडिग रहे",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री के संदेश और वीर बाल दिवस से जुड़ी महत्वपूर्ण राष्ट्रीय ख़बर।",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/14020901609",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/153742361@N05/45378999324",
+        "credit": "📷 G20 Argentina / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/153742361@N05/45378999484",
+        "credit": "📷 G20 Argentina / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: हुक में पूछे गए सवाल का दूसरे वाक्य में सीधा जवाब नहीं है; आगे क्या या असर (देशभर में कार्यक्रम) नहीं बताया गया; तारीख़ (26 दिसंबर) का उल्लेख नहीं है"
+    ],
+    "first_comment": "📌 प्रधानमंत्री नरेंद्र मोदी ने सोशल मीडिया प्लेटफॉर्म 'एक्स' के जरिए साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की। क्या आप जानते हैं कि वीर बाल दिवस क्यों मनाया जाता है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1201/16b1bbfe25ce.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "साहिबजादों का | अद्वितीय साहस क्या है? | वीर बाल दिवस पर | प्रधानमंत्री नरेंद्र मोदी ने | साहिबजादों और | माता गुजरी को | नमन किया। | पीएम ने कहा, | उनका सर्वोच्च बलिदान | सिद्धांतों पर अडिग | रहना सिखाता है, | जो सदैव प्रेरित करेगा।",
+    "reel_secs": 19.7,
+    "auto": true,
+    "cost_usd": 0.096761,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-26T12:21:18.927027+05:30",
+    "tg_file": "BAACAgUAAxkDAAIG4WsvX9AgoLovNro9_nd_h16vGXiJAAJmIgACuS54VaJd2bnk0CS9PQQ",
+    "tg_msg": 1761
   }
 ]
