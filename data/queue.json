@@ -20266,5 +20266,67 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIG12svLmvsMTwizB45JiRXcO14JVWvAALaIQACuS54VZ7ZeUhbyqTEPQQ",
     "tg_msg": 1751
+  },
+  {
+    "id": "c89ff1927e4d",
+    "status": "pending",
+    "created": "2026-12-26T10:00:51.025355+05:30",
+    "image": "output/2026-12-26_1000/c89ff1927e4d.jpg",
+    "caption": "🗞️ शेख़ हसीना की वापसी पर क्या बोले सलाहकार?\n📍 बांग्लादेश\n\nबांग्लादेश की पूर्व प्रधानमंत्री शेख़ हसीना की संभावित वापसी और भारत-बांग्लादेश संबंधों पर बीबीसी की रिपोर्ट।\nBBC reports on former Bangladesh PM Sheikh Hasina's potential return and India-Bangladesh ties.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: 📷 Foreign and Commonwealth Offic / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #BBCNews #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5QSTVCaWoycHpIYVZSMXNYR21zYmxPc2hQaXZfYTRyYy1pMWRCQUF2N2dqWmswX0Q3YVpBTVd0ZUJCRnBROE5EVVhKNFI1M21OWlpoMGtnNjQ0bTVm0gFiQVVfeXFMTnMxcXhCNlV6TFhNRVctakpPekZyWXItSHFjUy1XSDlCUlh3bGhNbU41MEd2cjlpN05kWnFmUmh5ZlI4aTdrUW4xWEdXMXkyNVI4N3hkTFRuMEJNMkpCek1HUnc?oc=5",
+    "category": "india",
+    "headline": "शेख़ हसीना की वापसी पर क्या बोले सलाहकार?",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "अंतरराष्ट्रीय राजनीति और कूटनीति से जुड़ी बड़ी ख़बर।",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/10246637@N04/5389470431",
+        "credit": "📷 Foreign and Commonwealth Offic / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: सलाहकार का नाम (डॉ. ज़ाहेद उर रहमान) या कोई ठोस तारीख़/सज़ा (मृत्युदंड) नहीं बताई गई; पहले वाक्य में हुक जैसी जिज्ञासा और रहस्य नहीं बनता, सपाट शुरुआत है",
+      "👤 इनकी फ़ोटो नहीं मिली: Zahed Ur Rehman, Tarique Rahman"
+    ],
+    "first_comment": "📌 अवामी लीग ने 28 दिसंबर 2026 तक वापसी की संभावना जताई थी, लेकिन पीएमओ सलाहकार ने प्रत्यर्पण को जरूरी बताया है। इस मामले पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1000/c89ff1927e4d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "शेख़ हसीना की वापसी पर | बांग्लादेश पीएमओ सलाहकार ने कहा, | भारत के प्रत्यर्पण के बिना | लौटना संभव नहीं है। | अदालत से सज़ा होने पर | स्वदेश वापसी में गिरफ़्तारी तय है, | जिससे द्विपक्षीय रिश्तों पर | सीधा असर पड़ेगा।",
+    "reel_secs": 18.8,
+    "auto": true,
+    "cost_usd": 0.101463,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-26T10:20:51.025355+05:30",
+    "tg_file": "BAACAgUAAxkDAAIG22svQ5tVsccN4C4kqjzzbCFMtJX4AAIPIgACuS54VRT58kI26GUIPQQ",
+    "tg_msg": 1755
   }
 ]

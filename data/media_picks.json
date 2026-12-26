@@ -1,31 +1,4 @@
 {
-  "f26a3f38e5ac": {
-    "photos": [
-      "https://upload.wikimedia.org/wikipedia/commons/d/d9/Axar_Patel_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://upload.wikimedia.org/wikipedia/commons/4/49/Axar_Patel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/PM_Shri_Narendra_Modi_with_Axar_Patel.jpg/1280px-PM_Shri_Narendra_Modi_with_Axar_Patel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [],
-    "at": "2026-12-23T08:32:22.532283+05:30"
-  },
-  "230f2d96e858": {
-    "photos": [],
-    "videos": [
-      "https://cdn.pixabay.com/video/2021/01/07/61413-498529688_medium.jpg"
-    ],
-    "at": "2026-12-23T09:31:43.749747+05:30"
-  },
-  "579e14cb0e4d": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2b0047b1599-dhanbad-bccl-mine-225710666-16x9.png",
-      "https://cdn-file.peoplesupdate.com/img/94/1797993543929/BENGAL-JHARKHAND%20INCIDENT%20.webp"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2017/07/03/10447-224712880_medium.jpg",
-      "https://cdn.pixabay.com/video/2021/09/11/88239-602915779_medium.jpg"
-    ],
-    "at": "2026-12-23T10:01:32.684813+05:30"
-  },
   "e3ab7e9044d3": {
     "photos": [
       "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2b417a91ec3-clint-eastwood-dies-233114888-16x9.jpg",
@@ -676,5 +649,15 @@
     ],
     "videos": [],
     "at": "2026-12-26T08:31:34.896482+05:30"
+  },
+  "c89ff1927e4d": {
+    "photos": [
+      "https://api.openverse.org/v1/images/b2c14d8c-6a27-4312-97cb-df0687e10bc1/thumb/",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sheikh_Hasina_in_2023.jpg/1280px-Sheikh_Hasina_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sheikh_Hasina_2023.jpg/1280px-Sheikh_Hasina_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sheikh_Hasina_Gopalganj_in_2023.jpg/1280px-Sheikh_Hasina_Gopalganj_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "videos": [],
+    "at": "2026-12-26T10:01:58.682846+05:30"
   }
 }
