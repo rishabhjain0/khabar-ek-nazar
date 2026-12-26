@@ -21036,5 +21036,68 @@
     "own_comments": [
       "18118074749596710"
     ]
+  },
+  {
+    "id": "afb1819f279d",
+    "status": "pending",
+    "created": "2026-12-26T17:02:53.530783+05:30",
+    "image": "output/2026-12-26_1702/afb1819f279d.jpg",
+    "caption": "🎓 चंडीगढ़ नगर निगम चुनाव में बीजेपी को बहुमत, जीतीं 17 सीटें!\n📍 चंडीगढ़, भारत\n\nचंडीगढ़ नगर निगम चुनाव के परिणामों में बीजेपी ने बहुमत हासिल किया। Chandigarh Nagar Nigam election results declared with BJP winning majority.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Harvinder Chandigarh / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandigarh #MunicipalElection #BJP #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQVzZnZHc2UnllTktRN3FoWU0yVDQ0TEY0MFBVQlByQ0hNQ0NJbHd4cWE0b3BQenZobEVOMFR2YUl6UklZYXduRHlpTDVUeDgtcUpmWGQtVWJSN2JZYkliSU5GcUpfLW54UlZ6Y1JjUzBHQWFpRFhaTFI0Z2NFNGVGbm1KT1dMUmZkUDBCVkZhbmNsSGptX1ZCZTdlQjJoSkwtemdtYjdMb1p0c25PZVN3VVhTOFptVWJxemJIXzRETW5YUkV0LW9KZUpXdXVVSmt6a1lGSm5MSFdycmNz0gHiAUFVX3lxTE00Yk9MZUN1MjF1cnF2MU4xa1psWWN3b2k2ZWxyUHNEbm9pUVJrYzk0ejFyYklob1gtRFd2TGZvVjBpcER3SHhDVlY0MVdBbWMtTHdGOVhfc2ZUWU14VVlXYXd5TGdLSjMwUTF2dDI3UTB2LVlzSG1ydUZqSnlUQmFrQzl1N3VEZ3FBaG12OC13bTB3S3kzSGQ3ZzZzZExuSTFGaS1BSmlEUG0tSmlRQS1HZlM3V01nenBMZ29lajAya3Z1VXdiLTNQX1hxNEs0RWV6OHNhQlpGXzFhSjdmQXNoQXc?oc=5",
+    "category": "jobs",
+    "headline": "चंडीगढ़ नगर निगम चुनाव में बीजेपी को बहुमत, जीतीं 17 सीटें!",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "चंडीगढ़ नगर निगम चुनाव परिणाम और राजनीतिक उलटफेर।",
+    "gemini_calls": 6,
+    "photo": "commons: Bombay Corporation Building.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Bombay_Corporation_Building.jpg",
+        "credit": "Harvinder Chandigarh / Wikimedia Commons (CC BY-SA 4.0)",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-50628/",
+        "credit": "Hassas_Arts",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-3191/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या होगा (जैसे मेयर किसका बनेगा या विकास पर असर) नहीं बताया"
+    ],
+    "first_comment": "📌 चंडीगढ़ नगर निगम चुनाव के 35 वार्डों में शिरोमणि अकाली दल को 1 और निर्दलीयों को 2 सीटें मिली हैं। इस जीत पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1702/afb1819f279d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "चंडीगढ़ चुनाव में किसकी जीत? | नगर निगम चुनाव में | बीजेपी ने बहुमत हासिल किया। | बीजेपी ने सत्रह | और कांग्रेस ने बारह सीटें जीतीं। | वहीं आप को दो | और अकाली दल को एक सीट मिली।",
+    "reel_secs": 16.4,
+    "auto": true,
+    "cost_usd": 0.068429,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-26T17:22:53.530783+05:30",
+    "tg_file": "BAACAgUAAxkDAAIG8GsvpocjsYop5T7ReVhIZZkyU9-uAAJLIwACuS54Vf_oCmq5MNtXPQQ",
+    "tg_msg": 1776
   }
 ]
