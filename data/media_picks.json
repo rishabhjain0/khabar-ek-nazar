@@ -1,19 +1,4 @@
 {
-  "z84cbaf8b7e8": {
-    "photos": [],
-    "videos": [
-      "https://cdn.pixabay.com/video/2022/08/11/127494-738829475_medium.jpg",
-      "https://cdn.pixabay.com/video/2023/07/09/170717-843752839_medium.jpg"
-    ],
-    "at": "2026-12-23T12:32:38.369076+05:30"
-  },
-  "095ecf41059c": {
-    "photos": [
-      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798007369959/sizes/featured-image-edited-cc44cf-hero.webp"
-    ],
-    "videos": [],
-    "at": "2026-12-23T12:34:58.080458+05:30"
-  },
   "t71d1b90b2f1": {
     "photos": [
       "https://api.openverse.org/v1/images/64889529-6ec7-4afe-b028-b69f4c56abf0/thumb/",
@@ -644,5 +629,25 @@
     ],
     "videos": [],
     "at": "2026-12-26T12:02:45.323091+05:30"
+  },
+  "6013b5635f00": {
+    "photos": [
+      "https://img.naidunia.com/naidunia/ndnimg/26122026/26_12_2026-gold_silver_2026_(16).jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/HK_KT_Kwun_Tong_APM_mall_shop_Emperor_Jewellery_December_2025_N13P_01.jpg/1280px-HK_KT_Kwun_Tong_APM_mall_shop_Emperor_Jewellery_December_2025_N13P_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/HK_KT_Kwun_Tong_APM_mall_shop_Chow_Sang_Sang_Jewellery_December_2025_N13P_02.jpg/1280px-HK_KT_Kwun_Tong_APM_mall_shop_Chow_Sang_Sang_Jewellery_December_2025_N13P_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E8%90%AC%E8%B1%90%E5%A4%A7%E4%BB%9F%E9%87%8C_MaxLand_Mall_shop_Chow_Tai_Fook_gold_n_jewellery_February_2025_R12S.jpg/1280px-SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E8%90%AC%E8%B1%90%E5%A4%A7%E4%BB%9F%E9%87%8C_MaxLand_Mall_shop_Chow_Tai_Fook_gold_n_jewellery_February_2025_R12S.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "videos": [],
+    "at": "2026-12-26T12:33:16.519230+05:30"
+  },
+  "301bec0bbe4b": {
+    "photos": [
+      "https://api.openverse.org/v1/images/b3240db2-c9c8-4248-ac91-f8ecc2f925ba/thumb/"
+    ],
+    "videos": [
+      "https://cdn.pixabay.com/video/2022/10/14/134901-760691023_medium.jpg",
+      "https://cdn.pixabay.com/video/2026/08/15/370702_medium.jpg"
+    ],
+    "at": "2026-12-26T12:35:14.602666+05:30"
   }
 }

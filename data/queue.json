@@ -20033,7 +20033,7 @@
   },
   {
     "id": "5bec90b966b4",
-    "status": "failed",
+    "status": "posted",
     "created": "2026-12-26T06:30:50.391654+05:30",
     "image": "output/2026-12-26_0630/5bec90b966b4.jpg",
     "caption": "🗞️ 140 करोड़ देशवासियों को परिवार मानते हैं PM मोदी!\n📍 नई दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी ने 25 दिसंबर 2026 को भाजपा के सेवा दूत अभियान के समापन पर संबोधित किया।\nPM Modi addressed the conclusion of BJP's Seva Doot campaign on 25 December 2026.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #BJP #SevaDoot #HindiNews",
@@ -20089,11 +20089,20 @@
     "auto": true,
     "cost_usd": 0.090937,
     "tg_file": "BAACAgUAAxkDAAIG0WsvEmL_yjEehLe58ARF3QSp75uWAAKoIQACuS54VW_58UNfWpXlPQQ",
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXZiWYQPB4P79xMxUtFNrh0\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXZiWYQPB4P79xMxUtFNrh0\"}}",
+    "fb_post_id": "1908674966833866",
+    "posted": "2026-12-26T12:08:25.465926+05:30",
+    "ig_id": "18474860719136586",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1908674966833866_2114813572553273",
+      "17915829798306229"
+    ]
   },
   {
     "id": "ab8ae6564a9b",
-    "status": "failed",
+    "status": "posted",
     "created": "2026-12-26T07:30:53.456662+05:30",
     "image": "output/2026-12-26_0730/ab8ae6564a9b.jpg",
     "caption": "🗞️ रामबन में हाईवे पर इनोवा पर गिरी चट्टान, 4 पर्यटकों की मौत\n📍 रामबन, जम्मू और कश्मीर\n\nरामबन में जम्मू-श्रीनगर हाईवे पर भारी बारिश के बीच इनोवा पर चट्टान गिरने से चार पर्यटकों की मौत।\nFour tourists died after a rock fell on an Innova due to heavy rain on the Jammu-Srinagar highway in Ramban.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JammuKashmir #Ramban #RoadAccident #BreakingNews",
@@ -20152,7 +20161,16 @@
     "auto": true,
     "cost_usd": 0.056173,
     "tg_file": "BAACAgUAAxkDAAIG1GsvIK1KrgjTEF1S4yod8NA5nlOEAALCIQACuS54VQ4XHbXxNGQYPQQ",
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC6vnL07voq7wWqo_LUhww5\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC6vnL07voq7wWqo_LUhww5\"}}",
+    "fb_post_id": "1522882303059088",
+    "posted": "2026-12-26T12:08:25.465926+05:30",
+    "ig_id": "17924124972552783",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1522882303059088_1601429175127547",
+      "18136282756837748"
+    ]
   },
   {
     "id": "65bc2096d2f1",
@@ -20269,7 +20287,7 @@
   },
   {
     "id": "c89ff1927e4d",
-    "status": "failed",
+    "status": "posted",
     "created": "2026-12-26T10:00:51.025355+05:30",
     "image": "output/2026-12-26_1000/c89ff1927e4d.jpg",
     "caption": "🗞️ शेख़ हसीना की वापसी पर क्या बोले सलाहकार?\n📍 बांग्लादेश\n\nबांग्लादेश की पूर्व प्रधानमंत्री शेख़ हसीना की संभावित वापसी और भारत-बांग्लादेश संबंधों पर बीबीसी की रिपोर्ट।\nBBC reports on former Bangladesh PM Sheikh Hasina's potential return and India-Bangladesh ties.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: 📷 Foreign and Commonwealth Offic / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #BBCNews #HindiNews",
@@ -20328,11 +20346,20 @@
     "auto_deadline": "2026-12-26T10:20:51.025355+05:30",
     "tg_file": "BAACAgUAAxkDAAIG22svQ5tVsccN4C4kqjzzbCFMtJX4AAIPIgACuS54VRT58kI26GUIPQQ",
     "tg_msg": 1755,
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AZabtF8P1XqGaUR2KxMaHGG\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AZabtF8P1XqGaUR2KxMaHGG\"}}",
+    "fb_post_id": "2395506227652603",
+    "posted": "2026-12-26T12:08:25.465926+05:30",
+    "ig_id": "18141320941881438",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "2395506227652603_1313935954264380",
+      "18000939096061214"
+    ]
   },
   {
     "id": "zaa6b54270d7",
-    "status": "failed",
+    "status": "posted",
     "created": "2026-12-26T10:32:15.333852+05:30",
     "image": "output/2026-12-26_1032/zaa6b54270d7.jpg",
     "caption": "🗞️ दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?\n\nजम्मू-कश्मीर में बना चिनाब ब्रिज दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज है। यह नदी तल से 359 मीटर की ऊंचाई पर स्थित है। Chenab Rail Bridge is the world's highest railway arch bridge.\n\nस्रोत: Press Information Bureau (PIB)\n📷 फ़ाइल फोटो: Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChenabBridge #IndianRailways #IncredibleIndia #GKFacts",
@@ -20387,11 +20414,20 @@
     "fact": true,
     "cost_usd": 0.036606,
     "tg_file": "BAACAgUAAxkDAAIG3msvStzv10IXEZ43agj7CpMusPIaAAIaIgACuS54VX-PFCDFbW9fPQQ",
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AzylKIaIqXx9dcyyT7Gv7Ya\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AzylKIaIqXx9dcyyT7Gv7Ya\"}}",
+    "fb_post_id": "1513252834097670",
+    "posted": "2026-12-26T12:08:25.465926+05:30",
+    "ig_id": "17910570909356392",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1513252834097670_1928337924842842",
+      "18049340279840698"
+    ]
   },
   {
     "id": "16b1bbfe25ce",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-26T12:01:18.927027+05:30",
     "image": "output/2026-12-26_1201/16b1bbfe25ce.jpg",
     "caption": "🏛️ पीएम मोदी ने याद किए साहिबजादे, कहा- सिद्धांतों पर अडिग रहे\n📍 भारत\n\nप्रधानमंत्री नरेंद्र मोदी ने वीर बाल दिवस पर साहिबजादों को श्रद्धांजलि दी। PM Modi paid tribute on Veer Baal Diwas.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VeerBaalDiwas #NarendraModi #GuruGobindSingh #TrendingIndia",
@@ -20448,9 +20484,142 @@
     "reel_secs": 19.7,
     "auto": true,
     "cost_usd": 0.096761,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-26T12:21:18.927027+05:30",
     "tg_file": "BAACAgUAAxkDAAIG4WsvX9AgoLovNro9_nd_h16vGXiJAAJmIgACuS54VaJd2bnk0CS9PQQ",
-    "tg_msg": 1761
+    "tg_msg": 1761,
+    "fb_post_id": "1179846064781467",
+    "posted": "2026-12-26T12:31:12.067516+05:30",
+    "ig_id": "18055283585821512",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1179846064781467_2140952693198065",
+      "18197783695418558"
+    ]
+  },
+  {
+    "id": "6013b5635f00",
+    "status": "approved",
+    "created": "2026-12-26T12:32:09.279066+05:30",
+    "image": "output/2026-12-26_1232/6013b5635f00.jpg",
+    "caption": "💰 सोना 1.25 लाख के पार, ख़रीदना महंगा!\n📍 भारत\n\nभारतीय सराफा बाजार में सोना 1.25 लाख के पार और चांदी हुई महंगी। Gold and silver prices crossed 1.25 lakh in India.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: naidunia.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverPrice #SarafaBazar #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNcmNQUHFjOHBpWDliSS1UaW5leWZjMG1sNER0TUFHdjMwQml0c1JOSkx1NENFMkY0RmlMcnBiYks4OC1hS3NiYm5VcElMa2ZBc0VxLTVMS2ZxdG96aHFTUmxnWFJxNDFveE85Z2M5TFpDREZfOExYN2dWSlRmZVZmZEFLeF91SFFYM2o0VTNXYnFvM0YwQTMxbDRDSXdNcS1YeV9ZS2F2aUF4S3JZbHRmdGM3Z1FrUWZBdjhrR0tDcnE0MzBsVVdnc2lTZ2pjVGZZUFQ0R2ZyTmhsSlnSAeABQVVfeXFMTmlKbzdxWWpsUi1HcWs5ZjI0enFYMjMxN1RNdHpWOFZfVGNxT0cxcnZpWjZtVEYxVFFlMksxVVFDZ2c5SzBuZlRITTdkMExGOC1JYVNpMEdWYVA3dFc0c1M0SW5UUzhHaEUtZTYtNUVURXgzZXZkS0NPZy0zWHlONXBMOGlRUmYzeEVpUEpSNGJVaUNHc0ozN3dNdXpYUTZDUlM0RC1SYnhRVGFJTkRrWU9JTkpGR1V3ekpKME1tUFF5V2FTZEl4NkRWSjBPRGVPVHVBZ25rUG1xZ1pHVnl0SS0?oc=5",
+    "category": "business",
+    "headline": "सोना 1.25 लाख के पार, ख़रीदना महंगा!",
+    "score": 20,
+    "rank": 8,
+    "rank_why": "सोने-चांदी के दाम आम परिवारों को सीधे प्रभावित करते हैं",
+    "gemini_calls": 5,
+    "photo": "og_image: naidunia.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "naidunia.com",
+        "url": "https://www.naidunia.com/business/news-gold-silver-price-today-on-26-december-2026-check-latest-24k-22k-and-18k-rates-across-10-cities-8486278",
+        "credit": "फोटो: naidunia.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 26 दिसंबर को 24 कैरेट सोना 1,25,700 रुपये प्रति 10 ग्राम और चांदी 1,50,230 रुपये प्रति किलोग्राम रही। क्या इस कीमत पर सोना खरीदना सही है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1232/6013b5635f00.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सोना ख़रीदने वाले हैं? | सराफा बाजार में | चौबीस कैरेट सोना | एक लाख पच्चीस हजार सात सौ रुपये | प्रति दस ग्राम पहुंचा। | वहीं चांदी | एक लाख पचास हजार दो सौ तीस रुपये | प्रति किलो हुई। | शादी का बजट बढ़ेगा।",
+    "reel_secs": 18.8,
+    "cost_usd": 0.042099,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 13:30 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG4msvZvNfzGxtUxz2M9PocHBe3mK3AAKBIgACuS54VbT3dMkSB8KQPQQ",
+    "tg_msg": 1762
+  },
+  {
+    "id": "301bec0bbe4b",
+    "status": "pending",
+    "created": "2026-12-26T12:32:09.279066+05:30",
+    "image": "output/2026-12-26_1232/301bec0bbe4b.jpg",
+    "caption": "🗞️ दिल्ली-NCR में घना कोहरा, 116 फ्लाइट लेट और 46 रद्द\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली में कोहरे से उड़ानें प्रभावित, राजस्थान के दौसा में सड़क हादसे में चार लोगों की मौत।\nDense fog disrupts flights in Delhi, four killed in a road accident in Dausa, Rajasthan.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 Ashesh Bharadwaj / flickr (BY-ND)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiFog #DausaAccident #FlightDelays #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdnNEUXcyUUl0clB3emE5WFNHV3ZqMmJXN1FvSG04aHVDZWYweU9oZHd6VVYzSURTT0p5bkc3ZS1pSmZFUEYxUzFoS0xvOTRTMjhpWVE0TktFbmo1SGFYekV1ZVpzaFFHbnd1Z091TWdMWUFqZ1BhUkVkcWNjRTNReGlLUm5WOVBNN3lrRTdlT25GeHV5ZEVTdzR5cnk0MVdxY1BrVXZTYjJHYjkzQzZMMnlsSGRhQzVRQ2lwWdIBwgFBVV95cUxQc3FzTnFHODB3VzU2cFdyTXNqd2ttOGc0WnhNYWNYYndJUjl4eGpjQ2FMWlRJcDR5cS16dnFzUnljOHlndVBMeld5NkV3c0lhdmYzS0VGUUNwNGlUOG45SURsZk5ETDRQejFBa2ZhN1VzWnQ3VVR1VW9QZFV2VWNnTFdINFZMMVpfdTQ4NU0yY3FGR1Q1dUY0X05BZmpvTzBuU09KdEg5WXNqdU4wcThVbHkzQVpRWlJDX2xESE9oNkUzQQ?oc=5",
+    "category": "india",
+    "headline": "दिल्ली-NCR में घना कोहरा, 116 फ्लाइट लेट और 46 रद्द",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "कोहरे का असर और बड़ा सड़क हादसा दोनों बड़ी खबरें हैं।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/36036495@N03/6729597435",
+        "credit": "📷 Ashesh Bharadwaj / flickr (BY-ND)",
+        "license": "by-nd 2.0",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-134901/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-134901/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "voice में 75 शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो"
+    ],
+    "first_comment": "📌 दिल्ली-मुंबई एक्सप्रेसवे पर राहुवास थाना क्षेत्र में हुआ यह हादसा। क्या सफर के दौरान कोहरे से बचने के लिए और पुख्ता इंतजाम होने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-26_1232/301bec0bbe4b.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "उत्तर भारत में घने कोहरे का कहर, क्या आज आपका भी कहीं सफर का प्लान है? दिल्ली में विजिबिलिटी घटने से एक सौ सोलह उड़ानें लेट और छियालीस रद्द करनी पड़ी हैं।",
+    "reel_secs": 14.7,
+    "cost_usd": 0.033444,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG42svZ2_krUwoSiKAwOumpq15L6JwAAKCIgACuS54VUu8L54x1p50PQQ",
+    "tg_msg": 1763
   }
 ]
