@@ -20428,7 +20428,9 @@
     "own_comments": [
       "1513252834097670_1928337924842842",
       "18049340279840698"
-    ]
+    ],
+    "yt_id": "PRduwAd5FGE",
+    "yt_at": "2026-12-26T17:33:12.464015+05:30"
   },
   {
     "id": "16b1bbfe25ce",
@@ -21039,7 +21041,7 @@
   },
   {
     "id": "afb1819f279d",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-26T17:02:53.530783+05:30",
     "image": "output/2026-12-26_1702/afb1819f279d.jpg",
     "caption": "🎓 चंडीगढ़ नगर निगम चुनाव में बीजेपी को बहुमत, जीतीं 17 सीटें!\n📍 चंडीगढ़, भारत\n\nचंडीगढ़ नगर निगम चुनाव के परिणामों में बीजेपी ने बहुमत हासिल किया। Chandigarh Nagar Nigam election results declared with BJP winning majority.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Harvinder Chandigarh / Wikimedia Commons (CC BY-SA 4.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandigarh #MunicipalElection #BJP #BreakingNews",
@@ -21095,9 +21097,18 @@
     "reel_secs": 16.4,
     "auto": true,
     "cost_usd": 0.068429,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-26T17:22:53.530783+05:30",
     "tg_file": "BAACAgUAAxkDAAIG8GsvpocjsYop5T7ReVhIZZkyU9-uAAJLIwACuS54Vf_oCmq5MNtXPQQ",
-    "tg_msg": 1776
+    "tg_msg": 1776,
+    "fb_post_id": "1727093742099635",
+    "posted": "2026-12-26T17:31:26.341405+05:30",
+    "ig_id": "18165400267517348",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1727093742099635_1200428245944393",
+      "18138170879501065"
+    ]
   }
 ]
