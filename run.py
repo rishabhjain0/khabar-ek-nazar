@@ -706,6 +706,10 @@ def cmd_digest(a):
     """Every hour: the best new stories go to Telegram as a list with 🎬 Reel / 🖼️ Post / ❌ buttons.
     No Gemini here — Gemini only works on the stories you pick. Also makes the day's 'आज का सवाल'."""
     now = store.now_ist()
+    try:   # owner 2026-12-26: a YouTube slot that found nothing is made up here (see _youtube_turn)
+        _youtube_turn(now, getattr(a, "dry_run", False))
+    except Exception as e:
+        print(f"YouTube catch-up failed: {e}")
     items = news.fetch_all()
     breaking = _breaking(now, items, a.dry_run)       # 🚨 made and posted without waiting for a tap
     carried = _carry_over(now)                        # ⭐ untapped 🔥 stories stay a few hours
@@ -984,12 +988,19 @@ def _youtube_turn(now, dry_run=False):
     if not youtube.enabled():
         return
     cur = now.hour * 60 + now.minute
-    if not any(-15 <= cur - (int(s[:2]) * 60 + int(s[3:])) <= 50 for s in YT_SLOTS_IST):
-        return
+    at_slot = any(-15 <= cur - (int(s[:2]) * 60 + int(s[3:])) <= 50 for s in YT_SLOTS_IST)
     log = store.load("posts_log", {})
     today = now.strftime("%Y-%m-%d")
     ups = [v.get("yt_at") or v.get("posted", "") for v in log.values() if v.get("yt_id")]
-    if sum(1 for u in ups if u.startswith(today)) >= YT_DAILY_LIMIT:
+    done_today = sum(1 for u in ups if u.startswith(today))
+    if not at_slot:
+        # owner 2026-12-26: catch-up — a slot that found nothing (e.g. Facebook was down, so nothing was posted) is
+        # made up at the next hourly run, until 21:30. Only when behind: Shorts owed = slots already passed today.
+        owed = sum(1 for s in YT_SLOTS_IST if cur >= int(s[:2]) * 60 + int(s[3:]) - 15)
+        if done_today >= owed or cur > 21 * 60 + 30:
+            return
+        print(f"YouTube catch-up: {done_today} of {owed} Shorts due by now")
+    if done_today >= YT_DAILY_LIMIT:
         print(f"YouTube: {YT_DAILY_LIMIT} Shorts already today")
         return
     last = max(ups, default="")
