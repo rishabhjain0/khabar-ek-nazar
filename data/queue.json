@@ -21240,7 +21240,7 @@
   },
   {
     "id": "c4290ef05d61",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-26T19:32:05.550130+05:30",
     "image": "output/2026-12-26_1932/c4290ef05d61.jpg",
     "caption": "🏛️ चंडीगढ़ निकाय चुनाव में NDA की जीत पर पीएम मोदी का रिएक्शन\n📍 चंडीगढ़, भारत\n\nचंडीगढ़ निकाय चुनाव में एनडीए की जीत पर प्रधानमंत्री नरेंद्र मोदी ने प्रतिक्रिया दी है।\nPM Modi reacted to the NDA victory in Chandigarh civic elections.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: timesnownews.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandigarh #NDAVictory #NarendraModi #BreakingNews",
@@ -21278,10 +21278,21 @@
     "reel_secs": 14.5,
     "auto": true,
     "cost_usd": 0.054622,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-26T19:52:05.550130+05:30",
     "tg_file": "BAACAgUAAxkDAAIG9WsvyUUucDXkLeElfN4pXHJvYEzJAAJPIgACuS6AVZ04Ky4V6_uYPQQ",
-    "tg_msg": 1781
+    "tg_msg": 1781,
+    "fb_post_id": "1214092464637203",
+    "posted": "2026-12-26T20:31:13.949663+05:30",
+    "ig_id": "17936359077425385",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1214092464637203_1512582146887528",
+      "18583857184075754"
+    ],
+    "yt_id": "iSZsN9pf6RQ",
+    "yt_at": "2026-12-26T20:32:14.507796+05:30"
   },
   {
     "id": "c82b2bb886fc",
@@ -21328,5 +21339,61 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIG9msvydbnPBEqOppN8C3evAOpTWUcAAJTIgACuS6AVQGuLyaNAaJCPQQ",
     "tg_msg": 1782
+  },
+  {
+    "id": "f2900de00d84",
+    "status": "pending",
+    "created": "2026-12-26T20:32:20.925972+05:30",
+    "image": "output/2026-12-26_2032/f2900de00d84.jpg",
+    "caption": "🏏 सेंचुरियन में दक्षिण अफ्रीका बनाम इंग्लैंड का दूसरा टेस्ट शुरू\n📍 सेंचुरियन, दक्षिण अफ्रीका\n\nसेंचुरियन में दक्षिण अफ्रीका और इंग्लैंड के बीच बेसिल डी'ओलिविरा ट्रॉफी का दूसरा टेस्ट मैच शुरू हुआ।\nSouth Africa vs England second Test match begins in Centurion for Basil D'Oliveira Trophy.\n\nस्रोत: Jansatta\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SAvENG #TestCricket #Centurion #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOSW5Fc0FOUEQxSmxxQV9nckoxRDNqZ2hqMUhEcnI3TVhFQUZ5Ym1vemwxSG5kNmNuakJ3b09OOUVSeUl4VHpEdHBxRWlLYUdFejNCM1dGek9wSnhtOHZqV3JtUWtDOEpiQ3V0WE1fc2tBWHdYMjZyd2d5WHpic1dFTG50NGpNcXA4S2h2WWQwdThObDZwLV9ZWWxYV0hsa0F1bHhWUjZaWVd0LTdFc2gwcVJRTHltdVRRbmswMHl0YmlMNDdYZXdnYVJwY0RKUmdSVUh2NGF3OXpBSlphME1vMldlUXQtdWQ0Xy1yc1VqcVp4dnBzYVZjTHZSejBiaFZWbzhUZXp3?oc=5",
+    "category": "sports",
+    "headline": "सेंचुरियन में दक्षिण अफ्रीका बनाम इंग्लैंड का दूसरा टेस्ट शुरू",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "अंतरराष्ट्रीय क्रिकेट मैच से जुड़ी अहम खेल ख़बर है।",
+    "gemini_calls": 5,
+    "photo": "cricket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-143419/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-132767/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Temba Bavuma, Ollie Robinson, Marco Jansen"
+    ],
+    "first_comment": "📌 दक्षिण अफ्रीका और इंग्लैंड के बीच बेसिल डी'ओलिविरा ट्रॉफी का दूसरा टेस्ट सेंचुरियन में खेला जा रहा है। क्या इंग्लैंड इस मैच में वापसी कर पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-26_2032/f2900de00d84.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "सेंचुरियन में | दक्षिण अफ्रीका और | इंग्लैंड के बीच | दूसरा टेस्ट शुरू हुआ है। | सुपरस्पोर्ट पार्क में | दक्षिण अफ्रीका ने | टॉस जीतकर | पहले बल्लेबाजी चुनी, | और अब मैच का | दूसरा दिन | 27 दिसंबर को | खेला जाएगा।",
+    "reel_secs": 15.5,
+    "cost_usd": 0.0297,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG-Gsv12UmkFQ06ZAxz4y3q7SaVHc1AAKRIgACuS6AVZNcn1U2RbkZPQQ",
+    "tg_msg": 1784
   }
 ]
