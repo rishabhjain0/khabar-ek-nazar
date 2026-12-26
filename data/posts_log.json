@@ -4109,10 +4109,15 @@
     "fb_post_id": "1171975098708807",
     "posted": "2026-12-26T21:32:55.360324+05:30",
     "format": "reel",
-    "ig_error": "Instagram reel upload failed: {\"debug_info\":{\"retriable\":false,\"type\":\"ProcessingFailedError\",\"message\":\"Request processing failed\"}}",
+    "ig_error": "",
     "commented": true,
     "own_comments": [
       "1171975098708807_2240488843521037"
-    ]
+    ],
+    "ig_retries": 1,
+    "ig_id": "18361386988269097",
+    "story_at": "2026-12-26T22:33:25.417208+05:30",
+    "story_fb": "3369164169950692",
+    "story_ig": "18000683154075097"
   }
 }
