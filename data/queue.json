@@ -20090,5 +20090,129 @@
     "cost_usd": 0.090937,
     "tg_file": "BAACAgUAAxkDAAIG0WsvEmL_yjEehLe58ARF3QSp75uWAAKoIQACuS54VW_58UNfWpXlPQQ",
     "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXZiWYQPB4P79xMxUtFNrh0\"}}"
+  },
+  {
+    "id": "ab8ae6564a9b",
+    "status": "failed",
+    "created": "2026-12-26T07:30:53.456662+05:30",
+    "image": "output/2026-12-26_0730/ab8ae6564a9b.jpg",
+    "caption": "🗞️ रामबन में हाईवे पर इनोवा पर गिरी चट्टान, 4 पर्यटकों की मौत\n📍 रामबन, जम्मू और कश्मीर\n\nरामबन में जम्मू-श्रीनगर हाईवे पर भारी बारिश के बीच इनोवा पर चट्टान गिरने से चार पर्यटकों की मौत।\nFour tourists died after a rock fell on an Innova due to heavy rain on the Jammu-Srinagar highway in Ramban.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JammuKashmir #Ramban #RoadAccident #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNLWMwSDNCSnZqT1ljZFhKVWRpVGhRN0FmQmRRYnRzS0hBOHlhZm9wY1kyWjRrclpvOEQ0SXcxTHdXMTd5YTdoUzZFaXpmcm9USDUxZ3E1NkZEQjFJSVg5UEwyVm45MFNsazNFUnpYdnROYl9mQ1VUdkpRaGVWSEhpTmxuWmlXYy1nY1lhWUItQ3Q1eEtkMEtKNHo3eEt1bnFzYjJqUmdqdndTcVFTVHJhTnQtM2YtX1ZJTU90djZ2X2VCeFFabHlVd3o4QjBkSTIyYUlybHMxWVhLaklUZ3ByeW1n0gHnAUFVX3lxTE9GdHRDWkctN24waW44T1ozd0xQRktYU1hURlRxeEVvWmhmMDQ1QWZJaHVyMExNeTBtTDFqbDVueUpPU1hmcXd6R1BkMnZyVk8zWHNuMGtpRzVHVW5fNVNJVXBhck9Sc19ocW5iSU83TTM2cXQ4a1hLU0pQX0V5WnVmMDdteXdWWi1kMGVfekY2Yno0UENYNS1OdVRQWTNRS0ZaaFZ1U3hmam85QVRyYzByZmdOSFI5ZnU1bk5rSWFHTWUtd1RURkpUbXZ3R01Ea000VWwyVHB4akFTaFgtOEo3SjByYkZVVQ?oc=5",
+    "category": "india",
+    "headline": "रामबन में हाईवे पर इनोवा पर गिरी चट्टान, 4 पर्यटकों की मौत",
+    "score": 22,
+    "rank": 7,
+    "rank_why": "पहाड़ी हाईवे पर पर्यटकों की मौत की बड़ी दुर्घटना",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: jagran.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/jammu-and-kashmir/srinagar-jk-banihal-rockslide-accident-four-tourists-dead-many-injured-40481436.html",
+        "credit": "फोटो: jagran.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8359/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "thestatesman.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8359/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह हादसा 26 दिसंबर 2026 को रामबन जिले के बनिहाल के पास हुआ। खराब मौसम में पहाड़ी रास्तों पर सफर करते समय आप क्या सावधानी बरतते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-26_0730/ab8ae6564a9b.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "जम्मू-श्रीनगर हाईवे पर | रामबन के पास बड़ा हादसा हुआ है। | भारी बारिश के बीच | चलती इनोवा पर पहाड़ से चट्टान गिर गई। | हादसे में चार पर्यटकों की मौत हो गई, | जबकि चार घायल अस्पताल में भर्ती हैं।",
+    "reel_secs": 16.4,
+    "auto": true,
+    "cost_usd": 0.056173,
+    "tg_file": "BAACAgUAAxkDAAIG1GsvIK1KrgjTEF1S4yod8NA5nlOEAALCIQACuS54VQ4XHbXxNGQYPQQ",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC6vnL07voq7wWqo_LUhww5\"}}"
+  },
+  {
+    "id": "65bc2096d2f1",
+    "status": "pending",
+    "created": "2026-12-26T07:34:32.693806+05:30",
+    "image": "output/2026-12-26_0734/65bc2096d2f1.jpg",
+    "caption": "🏛️ राहुल गांधी के अहंकार से आईएनडीआईए ब्लॉक खत्म?\n📍 भारत\n\nभाजपा ने राहुल गांधी के अहंकार को आईएनडीआईए ब्लॉक के खत्म होने की वजह बताया।\nBJP blamed Rahul Gandhi's ego for the end of the INDIA block.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #INDIAalliance #BJP #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNR21mX25YdkVKNDdLQ1dPRlpLRy1hUEE4Qnp5dUdqWTZDZHBfUjhlZi0tZElWaHJxLXhXME9FVVVDMmpuYTBuUV82MFMwR3l5RHI2UnlTRXIyXy1OR1JkTm9xUGk1NHVzS1lxdGxKNlRfM1JYZDlZX1Z3VXd3RXFtQXVHenZfT1c5N29ZeF91azlYa3BabHR2ZjVmMnB1ang2NUgxV3V6VjVEaVZhMjlrX2NPRWhFTlNvOHVJWnotUQ?oc=5",
+    "category": "politics",
+    "headline": "राहुल गांधी के अहंकार से आईएनडीआईए ब्लॉक खत्म?",
+    "score": 19,
+    "rank": 6,
+    "rank_why": "विपक्ष और सत्ता पक्ष के बीच बड़ा राजनीतिक बयान।",
+    "gemini_calls": 5,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/politics/national-the-india-bloc-is-collapsing-due-to-rahul-gandhi-arrogance-says-bjp-40481419.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: हुक से सीधी शुरुआत नहीं (पहले वाक्य में भूमिका बाँधी गई है); कब या कहाँ का उल्लेख नहीं है"
+    ],
+    "first_comment": "📌 भाजपा ने राहुल गांधी पर गठबंधन सहयोगियों को लगातार दुखी करने का भी आरोप लगाया है। क्या विपक्षी एकजुटता अब पूरी तरह समाप्त हो जाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-26_0734/65bc2096d2f1.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "विपक्षी गठबंधन आईएनडीआईए को लेकर | भाजपा ने राहुल गांधी पर | तीखा हमला बोला। | भाजपा का आरोप है कि | राहुल गांधी के अहंकार से | गठबंधन खत्म हो रहा है, | जो आगे चलकर | कांग्रेस को भी समाप्त कर देगा।",
+    "reel_secs": 16.9,
+    "cost_usd": 0.038564,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG1WsvIRKy2uY4T0aDBVz7oAKLiM8NAALFIQACuS54Vd9gDzOrv5fmPQQ",
+    "tg_msg": 1749
   }
 ]
