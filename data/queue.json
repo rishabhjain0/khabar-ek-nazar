@@ -20332,7 +20332,7 @@
   },
   {
     "id": "zaa6b54270d7",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-26T10:32:15.333852+05:30",
     "image": "output/2026-12-26_1032/zaa6b54270d7.jpg",
     "caption": "🗞️ दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?\n\nजम्मू-कश्मीर में बना चिनाब ब्रिज दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज है। यह नदी तल से 359 मीटर की ऊंचाई पर स्थित है। Chenab Rail Bridge is the world's highest railway arch bridge.\n\nस्रोत: Press Information Bureau (PIB)\n📷 फ़ाइल फोटो: Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChenabBridge #IndianRailways #IncredibleIndia #GKFacts",
@@ -20386,6 +20386,7 @@
     "reel_secs": 17.4,
     "fact": true,
     "cost_usd": 0.036606,
-    "tg_file": "BAACAgUAAxkDAAIG3msvStzv10IXEZ43agj7CpMusPIaAAIaIgACuS54VX-PFCDFbW9fPQQ"
+    "tg_file": "BAACAgUAAxkDAAIG3msvStzv10IXEZ43agj7CpMusPIaAAIaIgACuS54VX-PFCDFbW9fPQQ",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AzylKIaIqXx9dcyyT7Gv7Ya\"}}"
   }
 ]
