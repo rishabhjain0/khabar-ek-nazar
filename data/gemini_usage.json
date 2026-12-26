@@ -987,32 +987,32 @@
       "usd": 0.039785
     },
     "write": {
-      "calls": 13,
-      "in": 68344,
-      "out": 18794,
+      "calls": 14,
+      "in": 69978,
+      "out": 21816,
       "searches": 0,
-      "usd": 0.126194
+      "usd": 0.14596
     },
     "check": {
-      "calls": 7,
-      "in": 9089,
-      "out": 6553,
+      "calls": 8,
+      "in": 9587,
+      "out": 7182,
       "searches": 0,
-      "usd": 0.048407
+      "usd": 0.052679
     },
     "photo_check": {
-      "calls": 5,
-      "in": 46411,
-      "out": 779,
+      "calls": 6,
+      "in": 52796,
+      "out": 888,
       "searches": 0,
-      "usd": 0.015871
+      "usd": 0.018059
     },
     "voice": {
-      "calls": 10,
-      "in": 3869,
-      "out": 4615,
+      "calls": 12,
+      "in": 4646,
+      "out": 5962,
       "searches": 0,
-      "usd": 0.046435
+      "usd": 0.056815
     },
     "_previews": {
       "n": 5,

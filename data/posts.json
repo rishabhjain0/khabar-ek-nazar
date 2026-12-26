@@ -7727,5 +7727,69 @@
       "source": "BBC",
       "score": 18
     }
+  },
+  "zaa6b54270d7": {
+    "at": "2026-12-26T10:32:15.333852+05:30",
+    "post": {
+      "headline": "दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?",
+      "highlight": "रेलवे आर्च ब्रिज",
+      "points": [
+        "जम्मू-कश्मीर में चिनाब नदी पर निर्मित",
+        "नदी तल से 359 मीटर ऊंचा",
+        "260 किमी प्रति घंटा आंधी रोधी"
+      ],
+      "description": "जम्मू-कश्मीर में बना चिनाब ब्रिज दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज है। यह नदी तल से 359 मीटर की ऊंचाई पर स्थित है। Chenab Rail Bridge is the world's highest railway arch bridge.",
+      "photo_topic": "train_railway",
+      "photo_search": "Chenab Rail Bridge",
+      "broll": "railway arch bridge mountains",
+      "visual_queries": [
+        "Chenab rail bridge",
+        "Chenab arch bridge Kashmir"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसे अनोखे तथ्यों के लिए फॉलो करें।"
+      },
+      "hashtags": [
+        "#ChenabBridge",
+        "#IndianRailways",
+        "#IncredibleIndia",
+        "#GKFacts"
+      ],
+      "first_comment": "📌 यह ब्रिज एफिल टॉवर से भी ऊंचा है! क्या आप कभी इस ट्रैक पर सफर करना चाहेंगे?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "दुनिया का सबसे ऊंचा रेलवे ब्रिज?",
+      "value": {
+        "what": "दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज",
+        "who": "भारतीय रेलवे",
+        "when_where": "जम्मू-कश्मीर, चिनाब नदी",
+        "number": "359 मीटर ऊंचाई, 260 किमी/घंटा हवा",
+        "why": "भारी भूकंप और तेज आंधी सहने में सक्षम"
+      },
+      "fact_tags": [
+        "🌉 चिनाब रेल ब्रिज",
+        "📏 359 मीटर ऊंचा",
+        "📚 Press Information Bureau (PIB)"
+      ],
+      "voice": "क्या आप जानते हैं सबसे ऊंचा रेलवे ब्रिज कहां है? | यह जम्मू-कश्मीर का चिनाब रेल ब्रिज है। | नदी से तीन सौ उनसठ मीटर ऊंचा यह ढांचा, | दो सौ साठ किलोमीटर प्रति घंटे की आंधी सह सकता है।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "भारत की अद्वितीय इंजीनियरिंग उपलब्धि का रोचक तथ्य",
+      "sensitive": false,
+      "_photo_credit": "Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)",
+      "_facts": {}
+    },
+    "item": {
+      "id": "zaa6b54270d7",
+      "category": "india",
+      "title": "क्या आप जानते हैं दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?",
+      "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
+      "source": "Press Information Bureau (PIB)",
+      "score": 20,
+      "fact": true
+    }
   }
 }

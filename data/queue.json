@@ -20269,7 +20269,7 @@
   },
   {
     "id": "c89ff1927e4d",
-    "status": "pending",
+    "status": "failed",
     "created": "2026-12-26T10:00:51.025355+05:30",
     "image": "output/2026-12-26_1000/c89ff1927e4d.jpg",
     "caption": "🗞️ शेख़ हसीना की वापसी पर क्या बोले सलाहकार?\n📍 बांग्लादेश\n\nबांग्लादेश की पूर्व प्रधानमंत्री शेख़ हसीना की संभावित वापसी और भारत-बांग्लादेश संबंधों पर बीबीसी की रिपोर्ट।\nBBC reports on former Bangladesh PM Sheikh Hasina's potential return and India-Bangladesh ties.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: 📷 Foreign and Commonwealth Offic / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #BBCNews #HindiNews",
@@ -20324,9 +20324,68 @@
     "reel_secs": 18.8,
     "auto": true,
     "cost_usd": 0.101463,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-26T10:20:51.025355+05:30",
     "tg_file": "BAACAgUAAxkDAAIG22svQ5tVsccN4C4kqjzzbCFMtJX4AAIPIgACuS54VRT58kI26GUIPQQ",
-    "tg_msg": 1755
+    "tg_msg": 1755,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AZabtF8P1XqGaUR2KxMaHGG\"}}"
+  },
+  {
+    "id": "zaa6b54270d7",
+    "status": "approved",
+    "created": "2026-12-26T10:32:15.333852+05:30",
+    "image": "output/2026-12-26_1032/zaa6b54270d7.jpg",
+    "caption": "🗞️ दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?\n\nजम्मू-कश्मीर में बना चिनाब ब्रिज दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज है। यह नदी तल से 359 मीटर की ऊंचाई पर स्थित है। Chenab Rail Bridge is the world's highest railway arch bridge.\n\nस्रोत: Press Information Bureau (PIB)\n📷 फ़ाइल फोटो: Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ChenabBridge #IndianRailways #IncredibleIndia #GKFacts",
+    "source_link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
+    "category": "india",
+    "headline": "दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भारत की अद्वितीय इंजीनियरिंग उपलब्धि का रोचक तथ्य",
+    "gemini_calls": 4,
+    "photo": "commons: Chenab Rail Bridge, Reasi district, Jammu and Kashmir, ",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Chenab_Rail_Bridge,_Reasi_district,_Jammu_and_Kashmir,_India.jpg",
+        "credit": "Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)",
+        "license": "GODL-India"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-175888/",
+        "credit": "D-GM",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-175888/",
+        "credit": "D-GM",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह ब्रिज एफिल टॉवर से भी ऊंचा है! क्या आप कभी इस ट्रैक पर सफर करना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-26_1032/zaa6b54270d7.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप जानते हैं सबसे ऊंचा रेलवे ब्रिज कहां है? | यह जम्मू-कश्मीर का चिनाब रेल ब्रिज है। | नदी से तीन सौ उनसठ मीटर ऊंचा यह ढांचा, | दो सौ साठ किलोमीटर प्रति घंटे की आंधी सह सकता है।",
+    "reel_secs": 17.4,
+    "fact": true,
+    "cost_usd": 0.036606,
+    "tg_file": "BAACAgUAAxkDAAIG3msvStzv10IXEZ43agj7CpMusPIaAAIaIgACuS54VX-PFCDFbW9fPQQ"
   }
 ]

@@ -3918,5 +3918,14 @@
   "ab8ae6564a9b": {
     "status": "failed",
     "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AC6vnL07voq7wWqo_LUhww5\"}}"
+  },
+  "c89ff1927e4d": {
+    "status": "failed",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AZabtF8P1XqGaUR2KxMaHGG\"}}",
+    "auto_wait": false
+  },
+  "zaa6b54270d7": {
+    "status": "failed",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AzylKIaIqXx9dcyyT7Gv7Ya\"}}"
   }
 }
