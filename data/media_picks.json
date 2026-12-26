@@ -1,29 +1,4 @@
 {
-  "0fa7d3d7dbf2": {
-    "photos": [
-      "https://staticimg.amarujala.com/assets/images/2026/12/23/karanae-jahara_51a90f409522e4fcea61a0c374409709.jpeg?w=1200&dpr=1.0#half0",
-      "https://staticimg.amarujala.com/assets/images/2026/12/23/karanae-jahara_51a90f409522e4fcea61a0c374409709.jpeg?w=1200&dpr=1.0#half1",
-      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798024017203/sizes/naseeruddin-shah-social-media-photo-932dd4-hero.webp",
-      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/23/0dc255b80b4bdb4e603a87ddd270872817980196087681064_original.jpg?impolicy=abp_cdn&imwidth=1200"
-    ],
-    "videos": [],
-    "at": "2026-12-23T19:38:03.321454+05:30"
-  },
-  "3082d177613d": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2ba98e6e8d2-the-overhaul-comes-as-sme-ipo-fundraising-moderated-to-9-4006-crore-across-208-issues-through-dece-234524548-16x9.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-23T19:39:40.390585+05:30"
-  },
-  "84bbd39cea53": {
-    "photos": [
-      "https://www.jagranimages.com/images/2026/12/22/template/image/Untitled-Design---2026-12-22T201242.639-1797950568904_v.webp#half0",
-      "https://www.jagranimages.com/images/2026/12/22/template/image/Untitled-Design---2026-12-22T201242.639-1797950568904_v.webp#half1"
-    ],
-    "videos": [],
-    "at": "2026-12-23T19:42:01.865443+05:30"
-  },
   "b68211a613c1": {
     "photos": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Samay_raina.jpg/1280px-Samay_raina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -667,5 +642,20 @@
     ],
     "videos": [],
     "at": "2026-12-26T19:35:28.555075+05:30"
+  },
+  "9b59bcfc2c15": {
+    "photos": [
+      "https://media.assettype.com/navbharatlive%2Fimport%2Fwp-content%2Fuploads%2F2026%2F03%2Fmallikarjun-kharge-and-rahul-gandhi.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+    ],
+    "videos": [],
+    "at": "2026-12-26T21:33:52.583057+05:30"
+  },
+  "z16cc0fa3d88": {
+    "photos": [],
+    "videos": [
+      "https://cdn.pixabay.com/video/2025/09/14/304019_medium.jpg",
+      "https://cdn.pixabay.com/video/2021/01/29/63427-506377691_medium.jpg"
+    ],
+    "at": "2026-12-26T21:36:22.099044+05:30"
   }
 }
