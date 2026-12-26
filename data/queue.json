@@ -21116,7 +21116,7 @@
   },
   {
     "id": "c5f9fd986ab0",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-26T18:31:14.333529+05:30",
     "image": "output/2026-12-26_1831/c5f9fd986ab0.jpg",
     "caption": "🏛️ राहुल गांधी ने मेघालय खदान हादसे को बताया हत्या\n📍 ईस्ट जयंतिया हिल्स, मेघालय\n\nराहुल गांधी ने मेघालय खदान हादसे को हत्या बताया है। Rahul Gandhi calls Meghalaya mine accident murder.\n\nस्रोत: Prabhat Khabar\n📷 फ़ाइल फोटो: फोटो: Prabhat Khabar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulGandhi #Meghalaya #MiningAccident #BreakingNews",
@@ -21157,10 +21157,24 @@
     "reel_secs": 17.8,
     "auto": true,
     "cost_usd": 0.041556,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-26T18:51:14.333529+05:30",
     "tg_file": "BAACAgUAAxkDAAIG8msvuwABKIP4UWjEZZYrp9gO-fARuAACNCIAArkugFXHTJj0VH7o-z0E",
-    "tg_msg": 1778
+    "tg_msg": 1778,
+    "fb_post_id": "1598444208781692",
+    "posted": "2026-12-26T19:31:05.144756+05:30",
+    "ig_id": "18103159328657271",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1598444208781692_2480199879177530",
+      "18123024797035153"
+    ],
+    "yt_id": "ltwNVOWhINg",
+    "yt_at": "2026-12-26T19:33:53.354113+05:30",
+    "story_at": "2026-12-26T19:34:00.701713+05:30",
+    "story_fb": "2177371900323060",
+    "story_ig": "18137865961764807"
   },
   {
     "id": "c1c6866e9c7a",
@@ -21223,5 +21237,96 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIG82svu8g-6zO2wEE2vG_cXOpGn69eAAI1IgACuS6AVTrSwbL-QTwrPQQ",
     "tg_msg": 1779
+  },
+  {
+    "id": "c4290ef05d61",
+    "status": "pending",
+    "created": "2026-12-26T19:32:05.550130+05:30",
+    "image": "output/2026-12-26_1932/c4290ef05d61.jpg",
+    "caption": "🏛️ चंडीगढ़ निकाय चुनाव में NDA की जीत पर पीएम मोदी का रिएक्शन\n📍 चंडीगढ़, भारत\n\nचंडीगढ़ निकाय चुनाव में एनडीए की जीत पर प्रधानमंत्री नरेंद्र मोदी ने प्रतिक्रिया दी है।\nPM Modi reacted to the NDA victory in Chandigarh civic elections.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: timesnownews.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandigarh #NDAVictory #NarendraModi #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNOUo0Tlh2S2hETEhQU09YYXhob0VEMjNSZDlQaGNSSG54dGJDQ0s1RFZUN3F2OUlwOENoZTQyVFVDa290WGtzcVdFOG53RjVJMWN4RDlWNzRFRGE2WDFGbmRsRENhMk9YZkl0cHA0NkRmOTBVSXRCWUJnUEtoVEYybm9PeEl1YzhVWFVRNFROUHNSWXhmMFgzb3VYcndlSDAzQUtVZFMyZ0pJcXdJLTFGc3FTT2M4ckgxS1FDR2ZyY0E2ckJ6WnRHYTJLNV82dUdYR2RMQi1wRdIB3AFBVV95cUxOdEhsUFpFMlBPNjFKSVlKNGN5S1ZWOWdyR0ZXMnMwMlFiY2VKMlJXclh5eW5HRTFWUTUtUE5lYnM0V2FBNDIzaE9DWjRQTkZPN2FEc3ZEU2MzNVozQnZMa0NOTUc4Y3FRYXBrUHNSMENtajVWVXg4c1lod2ZJMEdxUjBkTVk5U2oxNXNGaWJPdEtINmg4VWJyS0prRnJ0d21FRDhCNEQ0ejNHUlM1cUNhTWxvMFNfNk91UEJzREJLem1KNHkyOVhnNWtlQ1ZCbk1uS19NR2s5TlhteGhG?oc=5",
+    "category": "politics",
+    "headline": "चंडीगढ़ निकाय चुनाव में NDA की जीत पर पीएम मोदी का रिएक्शन",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री की प्रतिक्रिया और चुनाव परिणाम से जुड़ी महत्वपूर्ण राजनीतिक खबर।",
+    "gemini_calls": 5,
+    "photo": "og_image: timesnownews.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "timesnownews.com",
+        "url": "https://www.timesnownews.com/india/impact-travels-far-and-wide-pm-modi-thanks-chandigarh-voters-after-bjp-sad-emerge-victorious-in-mc-polls-article-156727781",
+        "credit": "फोटो: timesnownews.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: शुरुआत में कोई जिज्ञासा या सवाल खड़ा नहीं किया गया; खबर का असर या आगे क्या होगा, इसका कोई जिक्र नहीं है"
+    ],
+    "first_comment": "📌 प्रधानमंत्री नरेंद्र मोदी ने छब्बीस दिसंबर दो हज़ार छब्बीस को सोशल मीडिया पर चंडीगढ़ की जनता का धन्यवाद किया। क्या आपको लगता है कि स्थानीय चुनावों का असर लोकसभा चुनावों पर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1932/c4290ef05d61.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "चंडीगढ़ निकाय चुनाव में | एनडीए की जीत पर | पीएम नरेंद्र मोदी ने | चंडीगढ़ की जनता का | आभार जताया है। | एक्स पर पोस्ट कर | उन्होंने इस शानदार जीत को | पार्टी के विकास एजेंडे की | जीत बताया।",
+    "reel_secs": 14.5,
+    "auto": true,
+    "cost_usd": 0.054622,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-26T19:52:05.550130+05:30",
+    "tg_file": "BAACAgUAAxkDAAIG9WsvyUUucDXkLeElfN4pXHJvYEzJAAJPIgACuS6AVZ04Ky4V6_uYPQQ",
+    "tg_msg": 1781
+  },
+  {
+    "id": "c82b2bb886fc",
+    "status": "pending",
+    "created": "2026-12-26T19:34:37.149992+05:30",
+    "image": "output/2026-12-26_1934/c82b2bb886fc.jpg",
+    "caption": "🏏 बिग बैश लीग: मैदान पर भीषण टक्कर, जाफर चौहान घायल\n📍 सिडनी, ऑस्ट्रेलिया\n\nबिग बैश लीग मैच के दौरान खिलाड़ियों की टक्कर से जाफर चौहान घायल हुए।\nJafer Chohan injured after collision during Big Bash League match.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: ibc24.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BigBashLeague #CricketNews #SydneySixers #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdGZWWVRiMGpVUDNGb0N0cU9YZHR6Wldka0R6T2NLSGFRTV9kSzVmQzMwRHIwdGZQNVRwSjFKZnFoLXVON2dvVm5NQVg5RFVnUEdTQ0VZV2dqYVl0WXNzeDM4bkdQX1FjZ3gxZ3VMQmNoY1NreHdjdExVMVl4TmFiVUNfUG1Bd084T2gxNXg3aHRzVjdyQWNIQ2ptYTVfX0UweHVhVVRvcTQ1cmdmYmVYVHNoQ1RXT3lHTlVyOUlwOExYdU5kMG5SM0lIZzlRZUdxbUYtbmZ5bmU1M1luWXY4RjNqa19mX1RPSGdfc9IB8gFBVV95cUxObXlzQ29fbk9lUWowb2dtbVdSbW82SDRSMEJFUFF4MW9mdWJWaHdVOXVRanBOdEoxMjgxS01QWWdDTXRORDRXMFNmRXk0MDlubEVveWtTZTJVTUN4Zkc1TmR4bTdtajNQYzQyLVhNYkV5eWZqVVNCc2w5OXY4VkRQbDVpZnBYNS16X2FlR0EtenVyTFVRR3FiT0VmWFZOaGNqbWxmUEN3LXM3ZUoweHZUdGEyaDhlRTFkdGhNZDNIWUk5MHh3cGFhVjl0WDVhTEV2Mjk5WlV5bkxQb0JNOW5zQTFHbW9zS0xWMllkMmx5SFBrQQ?oc=5",
+    "category": "sports",
+    "headline": "बिग बैश लीग: मैदान पर भीषण टक्कर, जाफर चौहान घायल",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "मैदान पर खिलाड़ी की गंभीर चोट और एंबुलेंस आने की बड़ी घटना।",
+    "gemini_calls": 5,
+    "photo": "og_image: ibc24.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "ibc24.in",
+        "url": "https://www.ibc24.in/sport/australia-big-bash-league-sydney-sixers-and-brisbane-heat-leg-spinner-jaffer-chauhan-caught-injured-3871696.html",
+        "credit": "फोटो: ibc24.in",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: वॉइस पहले वाक्य में reel_hook (मैदान पर एंबुलेंस) से शुरू नहीं होती; घटना कहाँ घटी (सिडनी/ऑस्ट्रेलिया) इसका स्पष्ट उल्लेख नहीं है",
+      "👤 इनकी फ़ोटो नहीं मिली: Lachlan Shaw, Max Bryant"
+    ],
+    "first_comment": "📌 यह घटना 26 दिसंबर 2026 को सिडनी क्रिकेट ग्राउंड पर हुई। खिलाड़ी के स्वास्थ्य को लेकर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1934/c82b2bb886fc.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "बिग बैश लीग में कैच लपकने के प्रयास में दो खिलाड़ी आपस में भीषण रूप से टकरा गए। | सिडनी सिक्सर्स के जाफर चौहान गंभीर रूप से घायल हुए, | जिसके बाद मैदान पर एम्बुलेंस बुलाकर उन्हें अस्पताल भेजा गया।",
+    "reel_secs": 16.4,
+    "cost_usd": 0.036074,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG9msvydbnPBEqOppN8C3evAOpTWUcAAJTIgACuS6AVQGuLyaNAaJCPQQ",
+    "tg_msg": 1782
   }
 ]
