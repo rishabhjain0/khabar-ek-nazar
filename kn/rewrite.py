@@ -457,6 +457,7 @@ def _fallback(item):
 
 
 VALUE_MODEL = "gemini-flash-latest"   # owner 2026-12-21: best reel on every platform; one extra call is fine
+CHECK_MODEL = GEMINI_MODEL   # owner 2026-12-27: the editor check runs on the cheap model (was 3.8 Flash, ~₹15 a day)
 VALUE_TAG = "📰 "
 VALUE_PROMPT = """तुम एक सख़्त हिंदी न्यूज़ एडिटर हो। नीचे एक 20-25 सेकंड की news reel की आवाज़ (voice) और ख़बर के तथ्य हैं।
 जाँचो — क्या दर्शक सिर्फ़ ये voice सुनकर पूरी ख़बर समझ जाएगा?
@@ -479,7 +480,7 @@ def value_check(post: dict, facts) -> list[str]:
         return []
     try:
         r = _json_call(VALUE_PROMPT.format(facts=json.dumps(facts, ensure_ascii=False)[:3000],
-                                           hook=post.get("reel_hook", ""), voice=voice), model=VALUE_MODEL, kind="check")
+                                           hook=post.get("reel_hook", ""), voice=voice), model=CHECK_MODEL, kind="check")
     except Exception as e:
         print(f"    value check skipped ({str(e)[:80]})")
         return []
@@ -490,7 +491,7 @@ def value_check(post: dict, facts) -> list[str]:
     return [VALUE_TAG + "voice में पूरी ख़बर नहीं: " + "; ".join(miss)]
 
 
-def rewrite(item, tip=False, picked=False) -> dict:
+def rewrite(item, tip=False, picked=False, facts=None) -> dict:
     """tip=True: news you sent to the bot. Never skipped — instead flagged with a verification
     verdict (shown only to you in Telegram) and written cautiously if not confirmed.
     picked=True: you chose it from the list — an "old news" verdict becomes a warning on the preview, not a
@@ -499,7 +500,7 @@ def rewrite(item, tip=False, picked=False) -> dict:
     if not GEMINI_API_KEY:
         return _fallback(item)
 
-    facts = research(item)                                   # call 1
+    facts = facts or research(item)                          # call 1 (already done by the breaking test: reused)
     verdict = facts.get("verdict") or ("confirmed" if facts.get("found") else "plausible")
     if verdict not in VERDICT_LABEL:
         verdict = "plausible"

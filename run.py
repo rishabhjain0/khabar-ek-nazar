@@ -867,9 +867,25 @@ def _breaking(now, items, dry_run=False):
         if len(made) >= room:
             break
         usage.start_item()
+        checked = store.load("breaking_checked", {})
+        if item["id"] in checked:
+            continue
+        # owner 2026-12-27: first only the Google check (~₹0.5). Trending-but-not-breaking stories (gossip, reactions)
+        # are NOT made into reels any more (30 made on 23-26 Dec, 5 posted): they stay in the hourly list for 🎬.
+        try:
+            facts = rewrite.research(item)
+        except Exception as e:
+            print(f"  breaking: research failed ({e})")
+            continue
+        checked[item["id"]] = now.isoformat()
+        store.save("breaking_checked", {k: v for k, v in checked.items() if v >= (now - timedelta(days=2)).isoformat()})
+        if not facts.get("breaking"):
+            usage.count("skipped", usd=usage.item_cost())
+            print(f"  trending, not breaking — left in the news list for 🎬: {item['title'][:60]}")
+            continue
         news.mark_seen([item["id"]])
         try:
-            post = rewrite.rewrite(item)
+            post = rewrite.rewrite(item, facts=facts)
         except Exception as e:
             print(f"  breaking: rewrite failed ({e})")
             continue
