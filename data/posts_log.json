@@ -3910,5 +3910,9 @@
     "story_at": "2026-12-25T21:31:55.830341+05:30",
     "story_fb": "",
     "story_ig": "18127403360036792"
+  },
+  "5bec90b966b4": {
+    "status": "failed",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXZiWYQPB4P79xMxUtFNrh0\"}}"
   }
 }

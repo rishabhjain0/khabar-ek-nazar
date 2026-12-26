@@ -20030,5 +20030,65 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIGzmsusFWidI-0ASS1duZF0n5UeKWwAAKUJQACuS5wVVZMPQ65kLSlPQQ",
     "tg_msg": 1742
+  },
+  {
+    "id": "5bec90b966b4",
+    "status": "failed",
+    "created": "2026-12-26T06:30:50.391654+05:30",
+    "image": "output/2026-12-26_0630/5bec90b966b4.jpg",
+    "caption": "🗞️ 140 करोड़ देशवासियों को परिवार मानते हैं PM मोदी!\n📍 नई दिल्ली\n\nप्रधानमंत्री नरेंद्र मोदी ने 25 दिसंबर 2026 को भाजपा के सेवा दूत अभियान के समापन पर संबोधित किया।\nPM Modi addressed the conclusion of BJP's Seva Doot campaign on 25 December 2026.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #BJP #SevaDoot #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNSWdlRUVhanNUYlQ5TzFQbW9sbEw2T1EwYi1OQUliMmRhdlhkUG14eW1SX21HYjZkU1ZoTjlmQUh6ZTh1SGlPTThXVjVCbXNVVG9MVkZQUE0xMFRWdHBJVWI4S2RHVlZMc1dhUmFlVUNBZlY3TWRvVFpheW1RU3d5WlRoTDNxRmd5NE9lWTQ4WlRYN0hXWGpLR3ZjLXFBUTlwNnVLYW1sSkVadnlFVjNXN094cW5DLWwxaUl1a0RpV0JUcG1ZbEE3VXRaalBXTkZuM0RhTC1EeThCcXBrVVpj0gHkAUFVX3lxTE8wNnBmb296dGloc0h6QmgtZHNHRVZ1aEFPVDRodnJKTUlzbUJnY2NxQTVoVFh4c3MzZi1DZjFKTW5aNHVVVy01bFIxN2R0UlZVYnB0OHpmeGFHbXdiMkRDM09TMjFFQzBCc0FLZnYzSjVkSWNld0tZNHBsanFtUHlzZFM2VzFxRDhtb0FIVzh2LTUxZ0dUc1U2TXVCd0p3ZHJPajRUejI4RzhSNi03ZGxfQlBNRzFTcFNERU5yWUdKZDVXelFxamdMWFpYOU1mV05LME1GWC0wUm53eHQ1bndQakFjSg?oc=5",
+    "category": "india",
+    "headline": "140 करोड़ देशवासियों को परिवार मानते हैं PM मोदी!",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "प्रधानमंत्री का बड़ा बयान और राजनीतिक चर्चा",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/14020901609",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/153742361@N05/45378999324",
+        "credit": "📷 G20 Argentina / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/153742361@N05/45378999484",
+        "credit": "📷 G20 Argentina / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह अभियान 1 दिसंबर से 25 दिसंबर 2026 तक चलाया गया था, जिसका समापन पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी और मदन मोहन मालवीय की जयंती पर हुआ। क्या आपकी तक सरकारी योजनाएं पहुंची हैं?",
+    "format": "reel",
+    "video": "output/2026-12-26_0630/5bec90b966b4.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "पीएम नरेंद्र मोदी ने कहा कि | अन्य दल सिर्फ परिवार के लिए लड़ते हैं, | जबकि भाजपा एक सौ चालीस करोड़ देशवासियों को परिवार मानती है। | कार्यकर्ताओं को एक जनवरी से बूथ स्तर पर जनसंपर्क का निर्देश मिला।",
+    "reel_secs": 15.9,
+    "auto": true,
+    "cost_usd": 0.090937,
+    "tg_file": "BAACAgUAAxkDAAIG0WsvEmL_yjEehLe58ARF3QSp75uWAAKoIQACuS54VW_58UNfWpXlPQQ",
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"AXZiWYQPB4P79xMxUtFNrh0\"}}"
   }
 ]
