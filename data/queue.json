@@ -20565,11 +20565,14 @@
     "own_comments": [
       "2248647126058729_1051474670592545",
       "18122724917105978"
-    ]
+    ],
+    "story_at": "2026-12-26T13:32:20.893205+05:30",
+    "story_fb": "29839010322378282",
+    "story_ig": "18083518202738183"
   },
   {
     "id": "301bec0bbe4b",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-26T12:32:09.279066+05:30",
     "image": "output/2026-12-26_1232/301bec0bbe4b.jpg",
     "caption": "🗞️ दिल्ली-NCR में घना कोहरा, 116 फ्लाइट लेट और 46 रद्द\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली में कोहरे से उड़ानें प्रभावित, राजस्थान के दौसा में सड़क हादसे में चार लोगों की मौत।\nDense fog disrupts flights in Delhi, four killed in a road accident in Dausa, Rajasthan.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 Ashesh Bharadwaj / flickr (BY-ND)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DelhiFog #DausaAccident #FlightDelays #BreakingNews",
@@ -20629,7 +20632,16 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIG42svZ2_krUwoSiKAwOumpq15L6JwAAKCIgACuS54VUu8L54x1p50PQQ",
-    "tg_msg": 1763
+    "tg_msg": 1763,
+    "fb_post_id": "3029237390765942",
+    "posted": "2026-12-26T13:31:17.929356+05:30",
+    "ig_id": "18032129264868509",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "3029237390765942_1900023961035556",
+      "18102900557679630"
+    ]
   },
   {
     "id": "c5bcf58a7ef1",
@@ -20762,5 +20774,133 @@
     "cost_usd": 0.041195,
     "tg_file": "BAACAgUAAxkDAAIG5msvcixWwAaC78xiCJ7VbimrsdtaAAKnIgACuS54VSns7efPrdSGPQQ",
     "tg_msg": 1766
+  },
+  {
+    "id": "12eafdedc066",
+    "status": "pending",
+    "created": "2026-12-26T13:33:13.357104+05:30",
+    "image": "output/2026-12-26_1333/12eafdedc066.jpg",
+    "caption": "🗞️ कफन के पैसे नहीं, शव के साथ वायरल वीडियो\n📍 नवादा, बिहार\n\nबिहार के नवादा में गरीब परिवार की बेबसी का वीडियो वायरल, कफन के पैसे नहीं थे। Viral video of poor family's helplessness in Nawada, Bihar.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Nawada #BiharNews #VijayManjhi #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOek5wN0RDNjA0Mmw5X0Nwd2RJMW92dTV5UVJaSkxZcW90TXQ2UnU1V3daeXN3TW5oeHBhYUJMbVdpYVN3cGpmaEZpMzBOWURfdjhuWW5nSHdoVlFVaTB4dXJKa2pwT0ZHTTNsalhtQ1h4UGVqaDBiMGhnelVIbTB3N0RlZEJhSXhfV1lQdGp0eDQ2Z1Bxb0RrOG52aWd2MnY3OXI2MzNybEZrVUVfeUdzVVE4akRsQW9KUnBMTHV4QWxjZmxXU2FxakRRV2U2NG1vXzVlX1AtOF9QcTTSAeABQVVfeXFMT09NWDVYMTdzNWFmWm5XTkRtR2UyTTg3dFQwTGZXejk3Q0xzbEFvcmZQV2p4TmlyS24wRFZ5SHA4SnRrOTQ5TjQ1QnkycXRfOE5tV0F4MUNBa0h2Tjc0NkNlWkZueHBNSk9FYlRCekk0Z3o5NVkwbllkdENPaldsRE95UnpTSXk0ZkhkUkdycHpmX1VXTGYydjZSWGxEVFNZeGdBRnBRQm4yTkJEV2h4WnJQb0xwa1ZqT29IT1dHWlQ2OW1PX1liczJZamhLQ08zc3pwRTUxWjRvdUJUbFpFd2s?oc=5",
+    "category": "india",
+    "headline": "कफन के पैसे नहीं, शव के साथ वायरल वीडियो",
+    "score": 23,
+    "rank": 6,
+    "rank_why": "गरीब परिवार की बेबसी का वीडियो और बड़ा सामाजिक सवाल",
+    "gemini_calls": 5,
+    "photo": "og_image: prabhatkhabar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/national/nawada-mahadalit-family-son-unable-to-afford-mother-funeral-video-viral",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-200025/",
+        "credit": "aerialglimpses",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-327388/",
+        "credit": "Kanenori",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहले वाक्य में सीधी बात के बजाय भूमिका ('वीडियो सामने आया है') बांधी गई है, हुक से शुरुआत नहीं हुई"
+    ],
+    "first_comment": "📌 छब्बीस दिसंबर दो हज़ार छब्बीस को यह वीडियो सामने आया था। क्या सरकारी योजनाओं का लाभ गरीबों तक नहीं पहुँच रहा?",
+    "format": "reel",
+    "video": "output/2026-12-26_1333/12eafdedc066.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "बिहार के नवादा में | गरीबी की बेबसी का | वीडियो सामने आया है। | विजय मांझी के पास | मां के कफन तक के | पैसे नहीं थे। | जिसके बाद ग्रामीणों ने | पेड़ काटकर लकड़ी जुटाई | और उनका अंतिम संस्कार कराया।",
+    "reel_secs": 16.3,
+    "cost_usd": 0.038109,
+    "flags": [
+      "🔥 तेज़ी से ट्रेंड कर रही ख़बर (ब्रेकिंग नहीं) — ✅ दबाने पर जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG52svdSrJKpDixJisMjuvv955n4XgAAK4IgACuS54Vb-HVnI7N4xCPQQ",
+    "tg_msg": 1767
+  },
+  {
+    "id": "b191010d400e",
+    "status": "pending",
+    "created": "2026-12-26T13:33:13.357104+05:30",
+    "image": "output/2026-12-26_1333/b191010d400e.jpg",
+    "caption": "🎓 चंडीगढ़ निकाय चुनाव में भाजपा-कांग्रेस की कड़ी टक्कर\n📍 चंडीगढ़, भारत\n\nचंडीगढ़ नगर निगम चुनाव के वोटों की गिनती जारी है जिसमें भाजपा और कांग्रेस के बीच कड़ी टक्कर है।\nChandigarh municipal corporation election vote counting is underway with tight competition between BJP and Congress.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Chandigarh #MunicipalElection #BJP #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNellqc3VnY204dWptREJraGNETi05SWdtQXIyRzFSTzVCVGhkaGExN3c1Tko0X19zLUNkTGtsNTN1YjU0NEdFcUtvWmFkZzNrVl9hWDIwd2RqWkhFTFVhUldPaC0wa1FiSW5yWEZCaFd1SDY4RXUyUGdYT20xRDlFaldNY3UtOWtXTmF1N3ZuZE9fdExLSnJUSkwyRXNVUnV5cHByS2ZQQjVaWUxXNHlSNHNZdm9GUFEzS1EzOU1QZ3V2X0ItRy1hVWpzZFg4QS0zUmdBQjFVakhITU83bWfSAeMBQVVfeXFMTlJGRktpTVBjLVFJbWkybmI4TEdpeTA3Z0c3NFdZeWI1MUFPbkRjaE9sb25heC1SZ21oVHlXZS05bXlnOGpDYjIybmQwU1Jnb0d4T3ZBeUg5bU1ZbDQtMU9PdEJYUlNJQ3J0YThidmdmLUcwd292c2Z0VnlMRkFWcFJYVFZtNGNXc0pNcUZzTDRmNjdITW1HU3FQX3ZGNEk0c3VuSjJoM1pjeXNwYlhxaFlsOGM0UTBFbHVRWHRTbDBmSXV3UTVtM2hiUklpbHBzLW55YjMzY2JLZXBEVXFvamcxUkU?oc=5",
+    "category": "jobs",
+    "headline": "चंडीगढ़ निकाय चुनाव में भाजपा-कांग्रेस की कड़ी टक्कर",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "चंडीगढ़ निकाय चुनाव के नतीजों से जुड़ा अपडेट।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + politics_govt",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-153460/",
+        "credit": "34168960",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-174006/",
+        "credit": "Amorn_mimi",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-174006/",
+        "credit": "Amorn_mimi",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: आगे क्या होगा या नतीजों का असर स्पष्ट नहीं किया गया"
+    ],
+    "first_comment": "📌 चंडीगढ़ नगर निगम चुनाव के लिए वोटों की गिनती 26 दिसंबर 2026 को सुबह 9 बजे शुरू हुई थी।\n\nआपके वार्ड में इस बार क्या स्थिति है?",
+    "format": "reel",
+    "video": "output/2026-12-26_1333/b191010d400e.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "चंडीगढ़ निकाय चुनाव में कौन आगे? | शुरुआती रुझानों में भाजपा और कांग्रेस के बीच कड़ी टक्कर जारी है। | छब्बीस दिसंबर को वोटों की गिनती सुबह नौ बजे शुरू हुई, | जबकि आम आदमी पार्टी पिछड़ती दिख रही है।",
+    "reel_secs": 17.4,
+    "cost_usd": 0.029476,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIG6GsvdZMdYOP1YEaFlbW7_5yLTO6nAAK5IgACuS54VYMBymYF9gTdPQQ",
+    "tg_msg": 1768
   }
 ]

@@ -1,11 +1,4 @@
 {
-  "2b73b5d4aeaf": {
-    "photos": [
-      "https://img.mathrubhumi.com/view/acePublic/alias/contentid/1vye4m1cyyrdykeddmk/0/rahul-gandhi.jpeg?$p=f162f31&amp;f=16%3A9&amp;w=1200&amp;q=1"
-    ],
-    "videos": [],
-    "at": "2026-12-23T13:32:52.949497+05:30"
-  },
   "bb8069a5f505": {
     "photos": [
       "https://deshajtimes.com/wp-content/uploads/2026/12/image_editor_output_image1959631748-1798007496259.jpg",
@@ -661,5 +654,20 @@
       "https://cdn.pixabay.com/video/2023/08/05/174773-852018365_medium.jpg"
     ],
     "at": "2026-12-26T13:21:16.779436+05:30"
+  },
+  "12eafdedc066": {
+    "photos": [
+      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/26/1798269339876/sizes/bihar-nawada-vijay-manjhi-mother-funeral-viral-video-770044-hero.webp"
+    ],
+    "videos": [],
+    "at": "2026-12-26T13:34:03.302671+05:30"
+  },
+  "b191010d400e": {
+    "photos": [],
+    "videos": [
+      "https://cdn.pixabay.com/video/2023/03/06/153460-805688493_medium.jpg",
+      "https://cdn.pixabay.com/video/2023/07/31/174006-850361311_medium.jpg"
+    ],
+    "at": "2026-12-26T13:35:39.911397+05:30"
   }
 }
