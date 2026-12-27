@@ -21929,7 +21929,7 @@
   },
   {
     "id": "0f946bce6d1f",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T14:19:40.793590+05:30",
     "image": "output/2026-12-27_1419/0f946bce6d1f.jpg",
     "caption": "🎬 सलमान खान की नई फिल्म 'मॉन्स्टर' का टीजर जारी\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान की आगामी एक्शन फिल्म मॉन्स्टर का टीजर और फर्स्ट लुक जारी, नयनतारा आएंगी नजर।\nSalman Khan's upcoming action film Monster teaser released, starring Nayanthara.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: फोटो: timesnownews.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #MonsterMovie #Nayanthara #BollywoodNews",
@@ -21972,7 +21972,17 @@
     "reel_secs": 17.0,
     "cost_usd": 0.034942,
     "tg_file": "BAACAgUAAxkDAAIHD2sw0ZhguIHBDi-_jkEbEMKIDoX2AAKvIAACVhmIVY2v0Hc3-SVYPQQ",
-    "tg_msg": 1807
+    "tg_msg": 1807,
+    "ig_id": "17950968345384036",
+    "ig_only": true,
+    "posted": "2026-12-27T16:06:08.778049+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18176188999461470"
+    ],
+    "story_at": "2026-12-27T16:07:45.748156+05:30",
+    "story_fb": "",
+    "story_ig": "18123911252073723"
   },
   {
     "id": "dd663f9e9f40",
@@ -22218,5 +22228,64 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHFGsw4xWa3l39yTptg5_jVY_jfaBrAALyIAACVhmIVeomAfnElgSXPQQ",
     "tg_msg": 1812
+  },
+  {
+    "id": "z94c01b06377",
+    "status": "approved",
+    "created": "2026-12-27T16:34:51.412438+05:30",
+    "image": "output/2026-12-27_1634/z94c01b06377.jpg",
+    "caption": "🚀 चौकोर मल त्यागने वाला अनोखा जीव\n\nऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट चौकोर मल त्यागता है। यह मल ढलानों से लुढ़कता नहीं और इलाक़ा चिह्नित करता है। Wombats are known for producing cube-shaped feces.\n\nस्रोत: Encyclopaedia Britannica\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Wombat #WildlifeFacts #NatureFacts #KhabarEkNazar",
+    "source_link": "https://www.britannica.com/one-good-fact/what-is-unique-about-wombat-poop",
+    "category": "science",
+    "headline": "चौकोर मल त्यागने वाला अनोखा जीव",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "अनोखा और हैरान करने वाला जैविक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + nature_wildlife",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-317566/",
+        "credit": "pen_ash",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-317566/",
+        "credit": "pen_ash",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-120739/",
+        "credit": "Matthias_Groeneveld",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 वॉम्बैट ही दुनिया का इकलौता ऐसा जीव है। क्या आपने कभी वॉम्बैट देखा है?",
+    "format": "reel",
+    "video": "output/2026-12-27_1634/z94c01b06377.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "ऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट दुनिया का इकलौता प्राणी है, जिसका मल चौकोर आकार का निकलता है। | यह मल ढलानों से लुढ़के बिना इलाक़े की सीमा चिह्नित करने में मदद करता है।",
+    "reel_secs": 15.8,
+    "fact": true,
+    "cost_usd": 0.044651,
+    "tg_file": "BAACAgUAAxkDAAIHF2sw8dUGT9a7pW-v8XWqQkg-PH0MAAMhAAJWGYhVUKrwZvllS3o9BA"
   }
 ]

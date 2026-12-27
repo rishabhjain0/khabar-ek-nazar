@@ -10164,5 +10164,68 @@
       "source": "Navbharat Times",
       "score": 19
     }
+  },
+  "z94c01b06377": {
+    "at": "2026-12-27T16:34:51.412438+05:30",
+    "post": {
+      "headline": "चौकोर मल त्यागने वाला अनोखा जीव",
+      "highlight": "चौकोर मल",
+      "points": [
+        "वॉम्बैट का मल चौकोर निकलता है",
+        "ऑस्ट्रेलिया का अनोखा मार्सुपियल प्राणी",
+        "ढलानों से लुढ़के बिना सीमा चिह्नित"
+      ],
+      "description": "ऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट चौकोर मल त्यागता है। यह मल ढलानों से लुढ़कता नहीं और इलाक़ा चिह्नित करता है। Wombats are known for producing cube-shaped feces.",
+      "photo_topic": "nature_wildlife",
+      "photo_search": "Wombat Australia",
+      "broll": "wombat wildlife animal",
+      "visual_queries": [
+        "Australian wombat",
+        "Wombat cube feces"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसे अनोखे फ़ैक्ट्स के लिए फ़ॉलो करें।"
+      },
+      "hashtags": [
+        "#Wombat",
+        "#WildlifeFacts",
+        "#NatureFacts",
+        "#KhabarEkNazar"
+      ],
+      "first_comment": "📌 वॉम्बैट ही दुनिया का इकलौता ऐसा जीव है। क्या आपने कभी वॉम्बैट देखा है?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "किस जानवर का मल चौकोर?",
+      "value": {
+        "what": "घन (Cube) आकार का मल",
+        "who": "वॉम्बैट (मार्सुपियल जीव)",
+        "when_where": "ऑस्ट्रेलिया",
+        "number": "इकलौता ज्ञात प्राणी",
+        "why": "ढलानों से लुढ़के बिना इलाक़े की सीमा चिह्नित करना"
+      },
+      "fact_tags": [
+        "🐾 वॉम्बैट",
+        "🇦🇺 ऑस्ट्रेलिया",
+        "📚 Encyclopaedia Britannica"
+      ],
+      "voice": "ऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट दुनिया का इकलौता प्राणी है, जिसका मल चौकोर आकार का निकलता है। | यह मल ढलानों से लुढ़के बिना इलाक़े की सीमा चिह्नित करने में मदद करता है।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "अनोखा और हैरान करने वाला जैविक तथ्य",
+      "sensitive": false,
+      "_facts": {}
+    },
+    "item": {
+      "id": "z94c01b06377",
+      "category": "science",
+      "title": "क्या आप जानते हैं किस जानवर का मल चौकोर आकार का होता है?",
+      "link": "https://www.britannica.com/one-good-fact/what-is-unique-about-wombat-poop",
+      "source": "Encyclopaedia Britannica",
+      "score": 20,
+      "fact": true
+    }
   }
 }
