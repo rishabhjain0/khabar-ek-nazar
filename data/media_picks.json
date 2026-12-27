@@ -1,13 +1,4 @@
 {
-  "f26ed2d4ee5a": {
-    "photos": [
-      "https://static.businessworld.in/1687887753_OgFq98_oracle.jpg"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_medium.jpg"
-    ],
-    "at": "2026-12-24T14:36:07.594753+05:30"
-  },
   "0a1cbc08a216": {
     "photos": [
       "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/",
@@ -597,5 +588,14 @@
       "https://cdn.pixabay.com/video/2022/12/11/142541-780232245_medium.jpg"
     ],
     "at": "2026-12-27T14:22:48.665793+05:30"
+  },
+  "fc0e04cbfebd": {
+    "photos": [
+      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b30b5eb83fcc-virat-kohli--anushka-sharma-275330810-16x9.jpeg",
+      "https://cf-img-a-in.tosshub.com/lingo/nwtak/images/story/202612/6b30bc4f4409c-virat-kohli-272046448-16x9.png#half0",
+      "https://img.naidunia.com/naidunia/ndnimg/27122026/27_12_2026-virat_kohli_slams_fans_car_stopped.jpg#half0"
+    ],
+    "videos": [],
+    "at": "2026-12-27T14:36:25.224420+05:30"
   }
 }

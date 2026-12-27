@@ -21818,7 +21818,7 @@
   },
   {
     "id": "8cbb82d00334",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T13:31:06.372324+05:30",
     "image": "output/2026-12-27_1331/8cbb82d00334.jpg",
     "caption": "🏛️ पीएम मोदी: 50 करोड़ लोग गरीबी से बाहर आए\n📍 नई दिल्ली, भारत\n\nप्रधानमंत्री नरेंद्र मोदी ने मन की बात में देश की आर्थिक प्रगति और गरीबी घटने की जानकारी दी। PM Narendra Modi highlights economic growth and poverty reduction in Mann Ki Baat.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MannKiBaat #NarendraModi #IndianEconomy #BreakingNews",
@@ -21848,10 +21848,22 @@
     "reel_secs": 15.6,
     "auto": true,
     "cost_usd": 0.045494,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T13:51:06.372324+05:30",
     "tg_file": "BAACAgUAAxkDAAIHDGswxgtPJ8eweX2aWITShFQWwM4lAAKhIAACVhmIVe91Cbze6nLdPQQ",
-    "tg_msg": 1804
+    "tg_msg": 1804,
+    "fb_post_id": "1702161978263332",
+    "posted": "2026-12-27T14:30:50.367838+05:30",
+    "ig_id": "18121709576124707",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1702161978263332_1478922937737934",
+      "17978233596172002"
+    ],
+    "story_at": "2026-12-27T14:34:53.554303+05:30",
+    "story_fb": "1637980578370711",
+    "story_ig": "18161209561533905"
   },
   {
     "id": "z039755bc771",
@@ -22027,5 +22039,60 @@
     "cost_usd": 0.036591,
     "tg_file": "BAACAgUAAxkDAAIHEGsw0iS9ehP_fafST19jc3GtE6-2AAK0IAACVhmIVQ2gAm9dqSwyPQQ",
     "tg_msg": 1808
+  },
+  {
+    "id": "fc0e04cbfebd",
+    "status": "pending",
+    "created": "2026-12-27T14:35:36.365632+05:30",
+    "image": "output/2026-12-27_1435/fc0e04cbfebd.jpg",
+    "caption": "🏏 काबिनी में विराट की कार पर फैंस\n📍 काबिनी, कर्नाटक\n\nकर्नाटक के काबिनी से लौट रहे क्रिकेटर विराट कोहली की कार को फैंस ने घेरा। | Virat Kohli family car surrounded by fans in Karnataka.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #AnushkaSharma #Karnataka #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNVW5pMGZSNjFRTTkxYXlIaklqNEtFajM4UDVDSzdWOFM0WW9vSHZlQVNERVR3eHdLckR1bTMwVzF3OEdrZFJ5amx5QUItTlFNVFE0aHM3aHd1eFJqTmNfaV9wamQ2SlpfZ3otSlg4TnozZlBSNkM1aTBmSDg4X1MydFB3aUowUFF3YTVRVjVsWTNYcWM2c0VoQ1RWdjFXaUdaUEhEZWowTkFyeWRJYTcxVGJ0TVdJNWh2NndLTlMtUEQ1SWtWV3gtU29KQ2NjeG1STXRpT1N4d1BoZU5uR2xIQkFiYVBEN2RKVTdaZlNtb1RZUzNWUlJtdDNrV2U5M1FKRjQ40gGIAkFVX3lxTE1uMklNZnZ5NjlZeGZNX0tOdUNkYVhnb0N2UWhOY0dTQUJNT05ScTdGRkdhYjZweUx5bjBXZVZaNzZFLUh0YXJOcWlZMU95cFZab01aNy1aaTlTMDRJeG5VS2pybC1TTUhyQnJ3RU1nNUVtWm9OOEdBWnIwTzdQVEhZaEZieUc1d2VEMlRnbVFtcm9GSDcyRXhpallXZUJ0aHQxTWNzOEFwUkQxdlNaMkpTd3RtcmlaNTdmN0FTQmFNb1VsbGJvZVlBeEV4elc5QmdkZG1IVUY0QUFYbVpOS0NSZTQ3SEkyRG54TUJvNHVkSjZIb2tjNG40bDZicXZvQnZCTVVoRkd3Zg?oc=5",
+    "category": "sports",
+    "headline": "काबिनी में विराट की कार पर फैंस",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "विराट कोहली से जुड़ी बड़ी सेलिब्रिटी घटना है।",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/sports/cricket/story/virat-kohli-angry-at-fans-for-stopping-car-in-kabini-scaring-children-vamika-akaay-social-media-post-tspoa-dskc-2732195-2026-12-27",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "newstak.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "naidunia.com",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Virat Kohli, Anushka Sharma"
+    ],
+    "first_comment": "📌 कर्नाटक के काबिनी से लौटते वक्त विराट कोहली के परिवार के साथ यह घटना हुई। क्या फैंस का ऐसा व्यवहार सही है?",
+    "format": "reel",
+    "video": "output/2026-12-27_1435/fc0e04cbfebd.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कर्नाटक के काबिनी से लौटते वक्त | विराट कोहली की कार को | हाईवे पर फैंस ने घेर लिया। | खिड़कियां पीटने से | बच्चे वामिका और अकाय डर गए। | विराट ने पोस्ट साझा कर | इस व्यवहार पर कड़ी आपत्ति जताई।",
+    "reel_secs": 15.4,
+    "cost_usd": 0.039129,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHEWsw1Vx3y7AZ7LxRImX7dq-GepxBAAK8IAACVhmIVQxfkrz2CwYXPQQ",
+    "tg_msg": 1809
   }
 ]
