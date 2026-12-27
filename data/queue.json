@@ -22125,7 +22125,12 @@
     "own_comments": [
       "1832346308033420_1452517469971038",
       "18189383218427037"
-    ]
+    ],
+    "yt_id": "1Pxm4caYCOQ",
+    "yt_at": "2026-12-27T19:34:52.612722+05:30",
+    "story_at": "2026-12-27T19:35:12.306073+05:30",
+    "story_fb": "1174004212062809",
+    "story_ig": "18662988682004240"
   },
   {
     "id": "09ea26f0dc01",
@@ -22313,7 +22318,7 @@
   },
   {
     "id": "0b12e527f635",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T18:30:53.772742+05:30",
     "image": "output/2026-12-27_1830/0b12e527f635.jpg",
     "caption": "🎬 राहुल और दिशा बने 'पति पत्नी और पंगा 2' के विनर\n\nसिंगर राहुल वैद्य और एक्ट्रेस दिशा परमार ने रियलिटी शो पति पत्नी और पंगा 2 जीत लिया है। Singer Rahul Vaidya and actress Disha Parmar have won the reality show Pati Patni Aur Panga 2.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: hindi.filmibeat.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RahulVaidya #DishaParmar #PatiPatniAurPanga2 #TrendingIndia",
@@ -22356,10 +22361,19 @@
     "reel_secs": 15.9,
     "auto": true,
     "cost_usd": 0.052582,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T18:50:53.772742+05:30",
     "tg_file": "BAACAgUAAxkDAAIHGWsxDIJW0aWvmu0STp5H4757XsBFAAJlIQACVhmIVS-wEWEqgfPQPQQ",
-    "tg_msg": 1817
+    "tg_msg": 1817,
+    "fb_post_id": "1203725845641575",
+    "posted": "2026-12-27T19:31:19.490958+05:30",
+    "ig_id": "18123621503014730",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1203725845641575_2259323091664661",
+      "18036304784919540"
+    ]
   },
   {
     "id": "b1a4122e82cf",
@@ -22420,5 +22434,58 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHGmsxDSuISMFNSdemNotR6dH52pX_AAJnIQACVhmIVYhNwxr99Kx7PQQ",
     "tg_msg": 1818
+  },
+  {
+    "id": "1f9f5bd6506c",
+    "status": "pending",
+    "created": "2026-12-27T19:32:17.817352+05:30",
+    "image": "output/2026-12-27_1932/1f9f5bd6506c.jpg",
+    "caption": "🗞️ दिल्ली: 5 KM पीछा कर कार को मारी टक्कर, एक की मौत\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली के फतेहपुर बेरी इलाके में रोड रेज की घटना में एक युवक की मौत हो गई।\nOne person died in a road rage incident in Fatehpur Beri, Delhi.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 ex_magician / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RoadRage #DelhiPolice #FatehpurBeri #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNU1o2eURDYmJMODE0VDdIZWs1VUI1b19FbkRzSERIY21UMWFYclRDcHdPeEZpblEyTEtwUEtrWnhmb2htazdWMlRJSnB1Q1ZQcTRvY2xnZGtXMGZwV2lSaER1WV9vdU4zREdXQk9HSTVINGJ4RUZiMENDUHhVbHRlenNYbWZPTWFVWGlSZjJqMFVFNFBFYm0zekQyODd0MU0yOU1HZkV6M3ZvS3NCdjFDM1hTQm5DSnBOVDRaZG51SWtWTE51V0Z1NUZ0WTlHTnhTdmk40gHYAUFVX3lxTE5nUUZJQi1wSVN1Y1I3SnN6clhjRTFVbXVlOHpsZTBGV3VIdkdRblNhdmZlWlRSNkVPM3RJM3lldTdQZFpTcGU3WHFNd21MZzV0QXBvV3h5c2dack91UGN1OHN0Sl9IUkhETmJVNFNZMUNvR0lKWnpDX1piMmlSUmhfZnV0OHNQRmtRQ2liQ0Y3ZVFISzFMRkc1VUJFYlFwbktFRTBXRTJFMHhfMFNRRXlvWDJCRl8yNlJEQ0JPc0k1bjRDSHJjSGtfQUM3T2ZlbV80ZVFFWk9hbw?oc=5",
+    "category": "india",
+    "headline": "दिल्ली: 5 KM पीछा कर कार को मारी टक्कर, एक की मौत",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "सड़क सुरक्षा और गंभीर रोड रेज से जुड़ी बड़ी घटना।",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/37882873@N00/4549101535",
+        "credit": "📷 ex_magician / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/10957255@N08/2928791398",
+        "credit": "📷 Chris Yarzab / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह घटना 25 दिसंबर 2026 की देर रात फतेहपुर बेरी के डेरा गांव मोड़ के पास हुई थी। पुलिस ने दो आरोपियों विकास और मोहित को गिरफ्तार कर लिया है।",
+    "format": "reel",
+    "video": "output/2026-12-27_1932/1f9f5bd6506c.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "दक्षिण दिल्ली में | गाड़ी साइड करने के विवाद में | स्कॉर्पियो सवारों ने | किआ कार का पाँच किलोमीटर तक | पीछा कर टक्कर मारी। | हादसे में अड़तीस वर्षीय | राहुल की मौत हो गई। | पुलिस ने दो आरोपी गिरफ्तार किए।",
+    "reel_secs": 15.5,
+    "auto": true,
+    "cost_usd": 0.07560700000000001,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-27T19:52:17.817352+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHHGsxGwLWAle9g3GoOoIVrOtSrIlaAAJ7IQACVhmIVbKZO7dVxWyrPQQ",
+    "tg_msg": 1820
   }
 ]
