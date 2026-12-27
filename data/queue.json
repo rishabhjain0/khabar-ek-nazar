@@ -21814,7 +21814,9 @@
     ],
     "story_at": "2026-12-27T13:32:21.697885+05:30",
     "story_fb": "1861970995036717",
-    "story_ig": "18020804075754977"
+    "story_ig": "18020804075754977",
+    "yt_id": "L66TI_SA5fg",
+    "yt_at": "2026-12-27T20:34:40.012298+05:30"
   },
   {
     "id": "8cbb82d00334",
@@ -22437,7 +22439,7 @@
   },
   {
     "id": "1f9f5bd6506c",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T19:32:17.817352+05:30",
     "image": "output/2026-12-27_1932/1f9f5bd6506c.jpg",
     "caption": "🗞️ दिल्ली: 5 KM पीछा कर कार को मारी टक्कर, एक की मौत\n📍 नई दिल्ली, दिल्ली\n\nदिल्ली के फतेहपुर बेरी इलाके में रोड रेज की घटना में एक युवक की मौत हो गई।\nOne person died in a road rage incident in Fatehpur Beri, Delhi.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 ex_magician / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RoadRage #DelhiPolice #FatehpurBeri #BreakingNews",
@@ -22483,9 +22485,66 @@
     "reel_secs": 15.5,
     "auto": true,
     "cost_usd": 0.07560700000000001,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T19:52:17.817352+05:30",
     "tg_file": "BAACAgUAAxkDAAIHHGsxGwLWAle9g3GoOoIVrOtSrIlaAAJ7IQACVhmIVbKZO7dVxWyrPQQ",
-    "tg_msg": 1820
+    "tg_msg": 1820,
+    "fb_post_id": "1233349625707302",
+    "posted": "2026-12-27T20:31:06.740501+05:30",
+    "ig_id": "18036505457858285",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1233349625707302_1476110618929868",
+      "17942159499414204"
+    ]
+  },
+  {
+    "id": "b288b9d826bb",
+    "status": "pending",
+    "created": "2026-12-27T20:32:58.405339+05:30",
+    "image": "output/2026-12-27_2032/b288b9d826bb.jpg",
+    "caption": "🎬 37 साल लिव-इन के बाद सुजाता मेहता ने रचाई शादी!\n📍 मुंबई, महाराष्ट्र\n\n67 वर्ष की अभिनेत्री सुजाता मेहता ने 37 साल लिव-इन के बाद निर्देशक लतेश शाह से शादी की।\nActress Sujata Mehta married director Latesh Shah after 37 years of live-in relationship at 67.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: nari.punjabkesari.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SujataMehta #LateshShah #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQRUthUVFCY2RLNVQ4bGhnVW5SNnFSeWs4WGlqTkYyUU5tUXVmRnN4N3VqeENNRkJEZmFvRzVQd3VIY09tMldwRGlqX0MxZmpiVnIwWE1LVTA1bmNXRlYtcmtTTFFiY051UktUU1BVUlRVTzVKZ0ZsV3ZmS3A0cXRMX01YZ0J4TGlSa0s1bmdLQllDT2c0cVJuZnQxdzY0TmJyT1FaY2pSRjlZZ2JlSFhvbF9CWW1CUlAxYnlDTVF4Mk1sck5Yc2UwRzY4WXEyUHJNVlM0anZaSWtNVjZReDd3eTB6MnVIcVkzS2Vzb3NxczFBeWRnZEpQcWl0ckg0MGQ0a3BVQjdLMEgxNHFnSGRr0gGUAkFVX3lxTE1KOVVPR3V1TmRRd0VRWDlDT0V0WENCRWJWaDJWV015eVZ5TU93MjhWUnBBSF9ycUluWjlkZnBvVE1GN2p3VmQtWlBfeVcyZzNzSWtfSWZtOVRwUzY4VE1tOWtiZVAxT2ZBbnpzNHZxYVAzRUZXcWdmNUpXWHJzTnBFTUIyWE1ZV1lOS2JoUnJCTkNrR1NWdHZDQ29xMWpfYkh3SEY2ZjJxM0Z0T3NWSzJ4RE15cmJPbmFZSEJSR2dHdzhhWi1MR0VwczNiVV9PRVk0MTlOQWxmZ2FJWEdXeGE0MWdsV1FYdzQyWGlGNWM3cmhjbjdnQ3R3X041Zk1qbjl4R3dvQ21Cb3NIZ0JnVjhTbFcwTw?oc=5",
+    "category": "entertainment",
+    "headline": "37 साल लिव-इन के बाद सुजाता मेहता ने रचाई शादी!",
+    "score": 26,
+    "rank": 6,
+    "rank_why": "लंबे लिव-इन और उम्र को लेकर अनोखी फिल्मी खबर।",
+    "gemini_calls": 5,
+    "photo": "og_image: nari.punjabkesari.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "nari.punjabkesari.in",
+        "url": "https://nari.punjabkesari.in/nari/news/actress-sujata-mehta-gets-married-at-67-after-37-years-of-live-in-relationship-2413015",
+        "credit": "फोटो: nari.punjabkesari.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "nari.punjabkesari.in",
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 सुजाता मेहता फिल्म 'प्रतिघात' और 'यतीम' से प्रसिद्ध हुईं थीं। आपका इस अनोखी शादी पर क्या कहना है?",
+    "format": "reel",
+    "video": "output/2026-12-27_2032/b288b9d826bb.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "सैंतीस साल बाद शादी? | अभिनेत्री सुजाता मेहता ने | सड़सठ की उम्र में | निर्देशक लतेश शाह से | मुंबई में ब्याह रचाया। | प्रेम की कोई | तय उम्र नहीं होती।",
+    "reel_secs": 15.2,
+    "auto": true,
+    "cost_usd": 0.038195,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-27T20:52:58.405339+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHHmsxKQV8NKPKrBIDLjuyP9w5QEN0AAKRIQACVhmIVZWUEgABePJIgj0E",
+    "tg_msg": 1822
   }
 ]
