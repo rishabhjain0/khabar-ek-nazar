@@ -21728,11 +21728,13 @@
     ],
     "story_at": "2026-12-27T11:31:03.387072+05:30",
     "story_fb": "1470226891483137",
-    "story_ig": "18140043664776671"
+    "story_ig": "18140043664776671",
+    "yt_id": "-Y8vBX9fOOQ",
+    "yt_at": "2026-12-27T12:03:13.880302+05:30"
   },
   {
     "id": "5f2ce9a35243",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T12:00:48.902676+05:30",
     "image": "output/2026-12-27_1200/5f2ce9a35243.jpg",
     "caption": "🏏 भारत-श्रीलंका तीसरा टी20 आज, क्लीन स्वीप पर नज़र!\n📍 पुणे, महाराष्ट्र\n\nभारत और श्रीलंका के बीच तीसरा टी20 मुकाबला पुणे में खेला जाएगा।\nIndia and Sri Lanka will play their third T20 match in Pune.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: 📷 @shreyasiyer96\n🎥 वीडियो सौजन्य: 📷 @shreyasiyer96\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IndiaVsSriLanka #TeamIndia #PuneCricket #TrendingIndia",
@@ -21797,9 +21799,18 @@
     "reel_secs": 15.5,
     "auto": true,
     "cost_usd": 0.085167,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T12:20:48.902676+05:30",
     "tg_file": "BAACAgUAAxkDAAIHCmswsSfLyAuabuKfB9DyrzD9tB_iAAJRIAACVhmIVYYroEv1LlLsPQQ",
-    "tg_msg": 1802
+    "tg_msg": 1802,
+    "fb_post_id": "1843180330278989",
+    "posted": "2026-12-27T12:30:50.125244+05:30",
+    "ig_id": "18177055123482438",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1843180330278989_1201970672364292",
+      "18594258820079223"
+    ]
   }
 ]
