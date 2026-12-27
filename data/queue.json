@@ -21661,5 +21661,59 @@
     "story_at": "2026-12-27T07:34:02.641809+05:30",
     "story_fb": "1874445846920478",
     "story_ig": "18108846533051448"
+  },
+  {
+    "id": "2410bdc732a1",
+    "status": "pending",
+    "created": "2026-12-27T10:00:50.501867+05:30",
+    "image": "output/2026-12-27_1000/2410bdc732a1.jpg",
+    "caption": "🗞️ बेंगलुरु-मैसूर एक्सप्रेसवे पर हादसा, 9 की मौत\n📍 रामनगर, कर्नाटक\n\nबेंगलुरु-मैसूर एक्सप्रेसवे पर इनोवा कार डिवाइडर से टकराई, 9 लोगों की मौत और 2 बच्चे घायल।\nInova car accident on Bengaluru-Mysore expressway results in 9 deaths and 2 injured children.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: lokmatnews.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BengaluruMysoreExpressway #RoadAccident #KarnatakaNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaTdwUHZNbGxQY0NGLVZNV2pzLTcybS0taHRUZG5WeDhNdnFGc2RvYVVGUV9MVjk4Y3B2TExIWmNCNEJ0UU15c1pycFUtb3liQ3JKLWlkZUc3Q3lPdmktMm5YVHUydEhqT3lJWDJjNzFhMVU1ZGJHRzZpRG52ZXNVcXZwOVluNXhFU1o0LXRRSUR0eks4TW51dEVJRURURTkzZlRiVVI2OXJPZ1lTVWFvdmxXV3FKODdyeElsNDZFWDBud25teGdCcA?oc=5",
+    "category": "india",
+    "headline": "बेंगलुरु-मैसूर एक्सप्रेसवे पर हादसा, 9 की मौत",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "बड़ी सड़क दुर्घटना और कई लोगों की मौत की खबर।",
+    "gemini_calls": 5,
+    "photo": "og_image: lokmatnews.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "lokmatnews.in",
+        "url": "https://www.lokmatnews.in/india/karnataka-accident-on-bengaluru-mysuru-expressway-9-dead-following-an-suv-collision-2-young-children-in-critical-condition-a668/",
+        "credit": "फोटो: lokmatnews.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-215305/",
+        "credit": "JamesBarley1985",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: असर या आगे क्या (पुलिस जांच और घायलों के इलाज की बात) नहीं बताई गई है।"
+    ],
+    "first_comment": "📌 यह दर्दनाक हादसा 27 दिसंबर 2026 की तड़के हुआ, जब तीन परिवारों के 11 लोग तिरुपति मंदिर के दर्शन कर मैसूर लौट रहे थे। लंबी दूरी की यात्रा के दौरान नींद आने या तेज रफ्तार से बचने के लिए आप क्या सावधानी रखते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-27_1000/2410bdc732a1.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "बेंगलुरु-मैसूर एक्सप्रेसवे पर | बिदादी के पास भीषण सड़क हादसा हुआ। | तेज रफ्तार इनोवा डिवाइडर से टकरा गई। | हादसे में नौ लोगों की मौके पर मौत हो गई, | जबकि दो बच्चे गंभीर रूप से घायल हैं।",
+    "reel_secs": 16.0,
+    "auto": true,
+    "cost_usd": 0.059557,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-27T10:20:50.501867+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHB2swlPkBcBB3aOkI-l5PkEp91LiLAAIIJQACVhmAVUCrn4No3iwOPQQ",
+    "tg_msg": 1799
   }
 ]
