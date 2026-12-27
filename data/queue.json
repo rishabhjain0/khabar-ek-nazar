@@ -22497,11 +22497,14 @@
     "own_comments": [
       "1233349625707302_1476110618929868",
       "17942159499414204"
-    ]
+    ],
+    "story_at": "2026-12-27T21:32:14.443053+05:30",
+    "story_fb": "1516203753969672",
+    "story_ig": "18410771437300090"
   },
   {
     "id": "b288b9d826bb",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T20:32:58.405339+05:30",
     "image": "output/2026-12-27_2032/b288b9d826bb.jpg",
     "caption": "🎬 37 साल लिव-इन के बाद सुजाता मेहता ने रचाई शादी!\n📍 मुंबई, महाराष्ट्र\n\n67 वर्ष की अभिनेत्री सुजाता मेहता ने 37 साल लिव-इन के बाद निर्देशक लतेश शाह से शादी की।\nActress Sujata Mehta married director Latesh Shah after 37 years of live-in relationship at 67.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: nari.punjabkesari.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SujataMehta #LateshShah #BollywoodNews #TrendingIndia",
@@ -22542,9 +22545,64 @@
     "reel_secs": 15.2,
     "auto": true,
     "cost_usd": 0.038195,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T20:52:58.405339+05:30",
     "tg_file": "BAACAgUAAxkDAAIHHmsxKQV8NKPKrBIDLjuyP9w5QEN0AAKRIQACVhmIVZWUEgABePJIgj0E",
-    "tg_msg": 1822
+    "tg_msg": 1822,
+    "fb_post_id": "1929735784955865",
+    "posted": "2026-12-27T21:31:13.570162+05:30",
+    "ig_id": "18131939977935329",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1929735784955865_1011776708312427",
+      "18130600826318308"
+    ]
+  },
+  {
+    "id": "48a59a2d6616",
+    "status": "pending",
+    "created": "2026-12-27T21:32:57.160304+05:30",
+    "image": "output/2026-12-27_2132/48a59a2d6616.jpg",
+    "caption": "🏏 वैभव सूर्यवंशी का तूफ़ान, भारत ने बनाए 259 रन\n📍 पुणे, महाराष्ट्र\n\nभारत और श्रीलंका के बीच तीसरे टी20 मुकाबले में वैभव सूर्यवंशी की आतिशी पारी।\nVaibhav Suryavanshi shines as India sets 260-run target against Sri Lanka.\n\nस्रोत: Navbharat Live\n📷 फ़ाइल फोटो: फोटो: indianexpress.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #INDvSL #TeamIndia #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPejlNYmdPYTR2N2hpRDVSa0c5YUR6dkpaSk01S0NwNkhUQzBZR3cxMmpmYUQ3RnpnOTVMVTJHREliZm9UaTlvRFhTMGdmdGN5ZUxENzBHMFp0c2xOb29uNEdUS0pTMlA0RWdtQVVnNUQ1NU5FWmt5VGJQT2xpTHRTaC1GSURiVXJqYmYxZ2hMa1JLTWFFLVdDMzkxQzRYMkXSAawBQVVfeXFMTzRFSzZCMlNYeXRkOTFzTmU4bWxjRk1ZRXRKWlREbjRYdWNhZlhlejVBZDZqN3BEZ2FKa0ZtMHFjWlBfSHV1c3JTd3ZvQ0lYX2RkSlJKcEU3QzJ0bENjY3d3emtWeDdObkxWbU5PZG1zVmZXWm9lTXVISEFjWEl1N0xia1p3R1BxOV9vQWg2cUdqUXFZS3JiUmhxd01fSjY5Y0pEamFXRjhCMTNpRA?oc=5",
+    "category": "sports",
+    "headline": "वैभव सूर्यवंशी का तूफ़ान, भारत ने बनाए 259 रन",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "युवा खिलाड़ी का शानदार प्रदर्शन और बड़ा स्कोर",
+    "gemini_calls": 5,
+    "photo": "og_image: indianexpress.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "indianexpress.com",
+        "url": "https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-3rd-t20i-live-score-ind-sl-pune-sooryavanshi-11020175/",
+        "credit": "फोटो: indianexpress.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: पहला वाक्य रीच-हूक और जिज्ञासा जगाने वाला नहीं है; असर या आगे क्या होने वाला है, यह नहीं बताया गया है",
+      "👤 इनकी फ़ोटो नहीं मिली: Vaibhav Sooryavanshi, Shreyas Iyer, Tilak Varma"
+    ],
+    "first_comment": "📌 वैभव सूर्यवंशी ने सिर्फ 25 गेंदों में 66 रनों की आतिशी पारी खेली। क्या श्रीलंका इस लक्ष्य को हासिल कर पाएगी?",
+    "format": "reel",
+    "video": "output/2026-12-27_2132/48a59a2d6616.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "पुणे में तीसरे टी20 मैच में | भारत ने श्रीलंका को | दो सौ साठ रनों का लक्ष्य दिया। | वैभव सूर्यवंशी ने | सिर्फ पच्चीस गेंदों पर | छियासठ रन कूटे। | वहीं श्रेयस और तिलक ने भी | शानदार अर्धशतक लगाए।",
+    "reel_secs": 16.3,
+    "cost_usd": 0.03563,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHIGsxNxfi75eVAo9-RNfDXGxc9FpDAALBIQACVhmIVZ-sWd8rrjCcPQQ",
+    "tg_msg": 1824
   }
 ]
