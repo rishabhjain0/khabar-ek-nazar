@@ -21593,5 +21593,73 @@
     "story_at": "2026-12-27T06:33:55.015365+05:30",
     "story_fb": "1616968084829081",
     "story_ig": "18165615232566388"
+  },
+  {
+    "id": "8ba26c00f848",
+    "status": "posted",
+    "created": "2026-12-27T07:30:53.124436+05:30",
+    "image": "output/2026-12-27_0730/8ba26c00f848.jpg",
+    "caption": "🪖 किसान का बेटा बना सेना का जवान, पंकज का स्वागत\n📍 मुजफ्फरपुर, बिहार\n\nमुजफ्फरपुर के किसान पुत्र पंकज कुमार सेना की ट्रेनिंग पूरी कर गांव लौटे।\nMuzaffarpur farmer's son Pankaj Kumar returns to village after army training.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Muzaffarpur #IndianArmy #BiharNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOLVFsd3dNRWFlOExlOEdJTTBOYnBXMmZTM2J3RHNPS0oyb1JXNEV1UnptdkxKa0xEUlVEUG41QjdVUHUtUzZBQTRhUXVMT2kwWENzSlpJMy1rLUM2dUR3QzY5WkVuVldWWDhCMkRNWW9rSVA2WjJRb24wMlo2VEFtaHpocTFLejFzY0Z6RDYtb3J6dmUzOTRQQ3otU09XblhaRUVxc0hHWXdKU2w3RG5KSkRIZTZ3X2NfbWduZC1vVFNzbWltanc?oc=5",
+    "category": "defence",
+    "headline": "किसान का बेटा बना सेना का जवान, पंकज का स्वागत",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "साधारण परिवार के युवा की सफलता से प्रेरणा मिलती है।",
+    "gemini_calls": 5,
+    "photo": "og_image: jagran.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/bihar/muzaffarpur-muzaffarpur-sahibganj-pankaj-kumar-indian-army-jawan-feature-30-december-40482344.html",
+        "credit": "फोटो: jagran.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "in.headtopics.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-293085/",
+        "credit": "RainMeditateHub",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Pankaj Kumar, Sohan Rai, Minta Devi"
+    ],
+    "first_comment": "📌 पंकज कुमार 30 दिसंबर 2026 को उत्तराखंड में भारतीय थल सेना में योगदान देंगे। क्या आपके परिवार में भी कोई सेना में है?",
+    "format": "reel",
+    "video": "output/2026-12-27_0730/8ba26c00f848.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "मुजफ्फरपुर के किसान पुत्र पंकज कुमार | सेना की ट्रेनिंग पूरी कर | गांव लौटे तो उनका भव्य स्वागत हुआ। | दूसरे प्रयास में सफलता पाने वाले पंकज | तीस दिसंबर को उत्तराखंड में | भारतीय थल सेना में योगदान देंगे।",
+    "reel_secs": 17.2,
+    "auto": true,
+    "cost_usd": 0.054288,
+    "tg_file": "BAACAgUAAxkDAAIHAmswcg-Tecc2uoZw25YeWr_sOooPAAKCJAACVhmAVTNEAs-6pR3fPQQ",
+    "fb_post_id": "1091300990647727",
+    "posted": "2026-12-27T07:30:53.124436+05:30",
+    "ig_id": "18459749602126423",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1091300990647727_1506312941603009",
+      "18427867417154912"
+    ],
+    "story_at": "2026-12-27T07:34:02.641809+05:30",
+    "story_fb": "1874445846920478",
+    "story_ig": "18108846533051448"
   }
 ]
