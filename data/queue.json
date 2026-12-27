@@ -21660,11 +21660,13 @@
     ],
     "story_at": "2026-12-27T07:34:02.641809+05:30",
     "story_fb": "1874445846920478",
-    "story_ig": "18108846533051448"
+    "story_ig": "18108846533051448",
+    "yt_id": "kKnq-XRHMs8",
+    "yt_at": "2026-12-27T10:02:59.042248+05:30"
   },
   {
     "id": "2410bdc732a1",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-27T10:00:50.501867+05:30",
     "image": "output/2026-12-27_1000/2410bdc732a1.jpg",
     "caption": "🗞️ बेंगलुरु-मैसूर एक्सप्रेसवे पर हादसा, 9 की मौत\n📍 रामनगर, कर्नाटक\n\nबेंगलुरु-मैसूर एक्सप्रेसवे पर इनोवा कार डिवाइडर से टकराई, 9 लोगों की मौत और 2 बच्चे घायल।\nInova car accident on Bengaluru-Mysore expressway results in 9 deaths and 2 injured children.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: lokmatnews.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BengaluruMysoreExpressway #RoadAccident #KarnatakaNews #BreakingNews",
@@ -21711,9 +21713,18 @@
     "reel_secs": 16.0,
     "auto": true,
     "cost_usd": 0.059557,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-27T10:20:50.501867+05:30",
     "tg_file": "BAACAgUAAxkDAAIHB2swlPkBcBB3aOkI-l5PkEp91LiLAAIIJQACVhmAVUCrn4No3iwOPQQ",
-    "tg_msg": 1799
+    "tg_msg": 1799,
+    "fb_post_id": "1130947583259757",
+    "posted": "2026-12-27T10:30:50.234884+05:30",
+    "ig_id": "18201749716396677",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1130947583259757_1041622962353269",
+      "18114913396942638"
+    ]
   }
 ]
