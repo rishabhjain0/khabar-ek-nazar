@@ -1,373 +1,4 @@
 {
-  "095ecf41059c": {
-    "at": "2026-12-23T12:34:40.849882+05:30",
-    "post": {
-      "headline": "ओडिशा में जनरेटर के धुएं से 9 मजदूरों की मौत",
-      "highlight": "9 मजदूरों की मौत",
-      "points": [
-        "ठंड से बचने के लिए चलाया था जनरेटर",
-        "कमरे में जहरीला धुआं फैलने से हुआ हादसा",
-        "मुख्यमंत्री ने 4-4 लाख रुपये सहायता की घोषणा की"
-      ],
-      "subline": "",
-      "description": "ओडिशा के कंधमाल जिले में जनरेटर के धुएं से नौ मजदूरों की दम घुटने से मौत।\nNine workers died due to suffocation from generator smoke in Kandhamal, Odisha.",
-      "photo_topic": "weather_cold",
-      "hashtags": [
-        "#Kandhamal",
-        "#OdishaNews",
-        "#AccidentNews",
-        "#BreakingNews"
-      ],
-      "location": "कंधमाल, ओडिशा",
-      "photo_search": "Kandhamal Odisha",
-      "photo_person": "",
-      "visual_queries": [
-        "Kandhamal Odisha",
-        "Odisha news"
-      ],
-      "instagram": [],
-      "first_comment": "📌 मुख्यमंत्री मोहन चरण माझी ने इस दुर्घटना की आरडीसी स्तर पर जांच के आदेश दिए हैं। क्या ठंड में हीटर या जनरेटर इस्तेमाल करते समय ऐसी सावधानियों को लेकर और सख्ती होनी चाहिए?",
-      "reel_format": "plain",
-      "reel_format_2": "you",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "ओडिशा में जनरेटर के धुएं से दर्दनाक हादसा",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "breaking",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "ओडिशा के कंधमाल में मकान के अंदर जनरेटर का धुआं भरा।",
-        "ठंड से बचने के दौरान दम घुटने से नौ मजदूरों की मौत।",
-        "मुख्यमंत्री ने चार-चार लाख रुपये मुआवजे और जांच के आदेश दिए।"
-      ],
-      "broll": "generator smoke house winter",
-      "rank": 7,
-      "rank_why": "नौ मजदूरों की दर्दनाक मौत और सरकारी मुआवजे की बड़ी खबर।",
-      "value": {
-        "what": "जनरेटर के धुएं से नौ मजदूरों की मौत",
-        "who": "नौ मजदूर",
-        "when_where": "कंधमाल, ओडिशा",
-        "number": "नौ मजदूर, चार लाख रुपये",
-        "why": "ठंड में बंद कमरों में जनरेटर के इस्तेमाल के खतरे"
-      },
-      "fact_tags": [
-        "📍 कंधमाल जिला",
-        "👥 नौ मजदूरों की मौत",
-        "💰 चार लाख मुआवजा"
-      ],
-      "voice": "ओडिशा के कंधमाल में | कमरे में जनरेटर का जहरीला धुआं भरने से | नौ मजदूरों की दम घुटने से मौत हो गई। | ठंड के चलते जनरेटर चलाया गया था। | मुख्यमंत्री ने चार-चार लाख मुआवजे | और जांच के आदेश दिए।",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "फोटो: prabhatkhabar.com",
-      "_facts": {
-        "what_happened": "ओडिशा के कंधमाल जिले में एक मकान के अंदर जनरेटर का धुआं भरने से 9 मजदूरों की दम घुटने से दर्दनाक मौत हो गई। ठंड से बचने और बिजली गुल होने के कारण मजदूरों ने कमरे में जनरेटर चला रखा था और सोते समय जहरीला धुआं फैलने से यह हादसा हुआ। मुख्यमंत्री मोहन चरण माझी ने इस दुर्घटना पर दुख जताते हुए राजस्व संभागीय आयुक्त (आरडीसी) स्तर पर जांच के आदेश दिए हैं और मृतकों के परिजनों के लिए 4-4 लाख रुपये की आर्थिक सहायता की घोषणा की है।",
-        "key_facts": [
-          "9 मजदूरों की मौत",
-          "कंधमाल जिला, ओडिशा",
-          "नयागढ़ जिले के रहने वाले थे मजदूर",
-          "मुख्यमंत्री मोहन चरण माझी ने 4-4 लाख रुपये मुआवजे की घोषणा की",
-          "आरडीसी स्तर पर जांच के आदेश दिए गए"
-        ],
-        "why_it_matters": "यह घटना ठंड के मौसम में बंद कमरों में जनरेटर या हीटर जैसे उपकरणों के इस्तेमाल से होने वाले जानलेवा खतरों के प्रति सचेत करती है।",
-        "what_next": "",
-        "location": "कंधमाल, ओडिशा",
-        "main_source": "Jagran",
-        "instagram": [],
-        "sensitive": false,
-        "politics": false,
-        "crime": true,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkgrhw_s986FcYJdls5q-xL9neWPofkGKP5buo37_vrVh3rt3tWr0apTXt9fQSQTedWgsMajGSfd1BzTp3xkk5O2KiT9lncIhRWsP4gt2DizgxH1MKvki1YtEXZyo4WrXN6iAQ9Q-oPOUsnJNhJnTCuk_yMPTLiNPz52AgZzO70jmgLC_07IN0tzt5QYoz4e7majQFsFW5YaVuptk98m3SM8h8O04wZXIeVBJRDluDdRetZymtiVna04gfwJ0xUkesJnM65zCjoWz5xJh3-Dq5Gm2rrhmqWUOsqbl107Glotkyfao=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBkCpxuLVD9Vxl9WhH1TuXzrR4JAuEH_cP0F52qydUldUJVoLYZnXvV-2WwxJuj9YHVGR07uWd2DGCz0-wf-toV5oBKAoxw1CTUGELPt1fIOUtommu2NKJ97XhQCat4BepMGL12GB9ihfAts3vVPncnAeSic4bNfgPB_TbH-ZBW4oqxKQhObltDQo-62wdTpfxNW0-yLkshJtYCECY1PVZ5ozD",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEq3tsswHKvwc_jOZJxUV-GTedxeX0LzNp3r3_xeQaWMukUaPsr_y0vWXvM4gHpOXL0dkeF_XBz-KKMt5DP4pIpsxQF-a49MuO9xxeyO8-I0lbo3N7apmZfPeny0kCscZMHuxbg_ddCG_rI0E7jNIWmCP3uLPJrtiqyOVMzwwRLcE1MxyHIkGrFxhb1vgoiRSwTuhEysei4jdqJVt0MONBfHKxrRiwrNa8znaBgCglrwyzz1JxM1HLCepVsy1E=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmtSNmgUO3UDe0i7rte_CDMMTu8jRtJvi_lRkzpGtf08wzVRDyniw0nqCZ05AvRJHO0J3rRHA2Om2tRiI9DyCKLZY8Z4eQ8tp6eEyBLN01qd54JzagZTI62fpZuGkJrDTp7znXlZQ0b5sMEtqeR2D_oxct_Pa368wwhKzx0Wh7fPdZ73hK_sP3iiCcNzhkuFmElx_QzYczOoyo7NXtQVVejx72TGjrDxDe",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_h1Hd6qgEPFgKI7a6O77rJIjkjAq5URqoqnDfSSaKtYd68n9Tawf0Zbnez96xCzrxkk8T7P-FmvePgQVQd6gQc_0pcLaXvI5vfsYpJ--YHWvXMsHJsq1QgwIFLokQIVukYjs4YPrDkMkal8WA0Wf33cK5Y1OD1u9ARPvxBcvNmdjm1HYMioSK-14Mnwuwormr3cQXyalkBKolLGyaiaFS",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO3Cx4SvSRGpkqGYJgI8cINnfX1ZAORAgNWgZgAo629QQP5YqC5LyPZXsxkYKxPoJzRgA6qthXA0EV-2V_YSwYz6TCCJIsgYNfg28tkgozo7Z7wXNXs3dQCMfnx6l8MD8hEaVVaXV9sJLi2SznuNT2EBVTTubT0dXYPKgq16LK8SdVG3UHV5tIjC023kdGhHGvWSUg67Kz7M-LmoHN4XiE-AuBa_RF"
-        ]
-      }
-    },
-    "item": {
-      "id": "095ecf41059c",
-      "category": "india",
-      "title": "ओडिशा के कंधमाल में बड़ा हादसा, जनरेटर के धुएं से दम घुटने पर 9 मजदूरों की मौत",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLW5ueUd6Q19Ya0JsQVN2bk56X1hta05NUnF3RDQ4SEFKMm54aF8zQW1YTkdtdTJCSjlueGZSZVRKY3lFT3Q1LUthR3FDVy1qTGQtdm56QVlvdXRUX1Vmd05BaVdZZVNwWHRic0lXSV9hQXg3cVRaVjFfNHpqLVVKRVFELVJnMzBXNlZReXpkb2t6VkRoMjlQV2VTRlgyaV85WHpRZzRoeGNkMnJiWmpGTnlB?oc=5",
-      "source": "Jagran",
-      "score": 19
-    }
-  },
-  "z84cbaf8b7e8": {
-    "at": "2026-12-23T12:30:45.431196+05:30",
-    "post": {
-      "headline": "दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म कहां?",
-      "highlight": "सबसे लंबा",
-      "points": [
-        "हुबली में सबसे लंबा प्लेटफॉर्म",
-        "लंबाई 1507 मीटर दर्ज",
-        "गिनीज बुक में दर्ज नाम"
-      ],
-      "description": "कर्नाटक के हुबली रेलवे स्टेशन पर दुनिया का सबसे लंबा प्लेटफॉर्म स्थित है। इसकी कुल लंबाई 1,507 मीटर है। Hubballi holds the world record for the longest platform.",
-      "photo_topic": "train_railway",
-      "photo_search": "Hubli railway station platform",
-      "broll": "railway platform train track",
-      "visual_queries": [
-        "Hubballi railway station platform",
-        "Hubli junction railway station"
-      ],
-      "hashtags": [
-        "#IndianRailways",
-        "#HubliStation",
-        "#WorldRecord",
-        "#GKFacts"
-      ],
-      "first_comment": "📌 यह रिकॉर्ड कर्नाटक के हुबली स्टेशन के नाम है। क्या आप कभी इस स्टेशन पर गए हैं?",
-      "reel_format": "question",
-      "reel_format_2": "plain",
-      "hook_type": "question",
-      "hook_number": "",
-      "reel_hook": "सबसे लंबा रेलवे प्लेटफॉर्म कहां?",
-      "value": {
-        "what": "विश्व का सबसे लंबा रेलवे प्लेटफॉर्म",
-        "who": "",
-        "when_where": "श्री सिद्धारूढ़ स्वामीजी हुबली स्टेशन, कर्नाटक",
-        "number": "1,507 मीटर",
-        "why": "गिनीज बुक ऑफ वर्ल्ड रिकॉर्ड्स में दर्ज"
-      },
-      "fact_tags": [
-        "🚉 हुबली कर्नाटक",
-        "📏 1,507 मीटर लंबा",
-        "📚 Press Information Bureau (PIB)"
-      ],
-      "voice": "क्या आप जानते हैं दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म कहां है? | यह कर्नाटक के हुबली रेलवे स्टेशन पर है। | इसकी लंबाई पंद्रह सौ सात मीटर है। | इसका नाम गिनीज बुक ऑफ वर्ल्ड रिकॉर्ड्स में दर्ज है।",
-      "voice_tone": "warm, curious and lively",
-      "rank": 7,
-      "rank_why": "अनोखा रेलवे रिकॉर्ड जो भारतीय गर्व से जुड़ा है",
-      "sensitive": false,
-      "_facts": {}
-    },
-    "item": {
-      "id": "z84cbaf8b7e8",
-      "category": "india",
-      "title": "क्या आप जानते हैं दुनिया का सबसे लंबा रेलवे प्लेटफॉर्म भारत के किस राज्य में है?",
-      "link": "https://pib.gov.in/PressReleaseIframePage.aspx?PRID=1906275",
-      "source": "Press Information Bureau (PIB)",
-      "score": 20,
-      "fact": true
-    }
-  },
-  "t71d1b90b2f1": {
-    "at": "2026-12-23T12:38:53.410873+05:30",
-    "post": {
-      "headline": "जिम्बाब्वे वनडे: रोहित-विराट शामिल, गिल-राहुल को आराम",
-      "highlight": "रोहित और विराट",
-      "points": [
-        "जिम्बाब्वे वनडे सीरीज के लिए 15 सदस्यीय टीम घोषित",
-        "श्रेयस अय्यर कप्तान और ईशान किशन उपकप्तान बने",
-        "मुकाबले 3 से 9 जनवरी 2027 के बीच खेले जाएंगे"
-      ],
-      "subline": "",
-      "description": "जिम्बाब्वे के खिलाफ तीन मैचों की वनडे सीरीज के लिए भारतीय टीम का ऐलान, रोहित-विराट हुए शामिल।\nBCCI announced 15-member Indian squad for Zimbabwe ODI series featuring Rohit and Virat.",
-      "photo_topic": "cricket",
-      "hashtags": [
-        "#TeamIndia",
-        "#RohitSharma",
-        "#ViratKohli",
-        "#TrendingIndia"
-      ],
-      "location": "भारत",
-      "photo_search": "Rohit Sharma Virat Kohli",
-      "photo_person": "Rohit Sharma",
-      "visual_queries": [
-        "Rohit Sharma",
-        "Virat Kohli",
-        "Indian Cricket Team"
-      ],
-      "instagram": [],
-      "first_comment": "📌 इस सीरीज के मुकाबले तीन जनवरी दो हज़ार सत्ताईस से नौ जनवरी दो हज़ार सत्ताईस के बीच खेले जाएंगे। क्या रोहित और विराट का खेलना टीम को जिता पाएगा?",
-      "reel_format": "question",
-      "reel_format_2": "three",
-      "three_title": "जिम्बाब्वे वनडे सीरीज",
-      "three": [
-        "रोहित और विराट शामिल",
-        "गिल-राहुल को आराम",
-        "अय्यर को कप्तानी"
-      ],
-      "reel_hook": "रोहित-विराट जिम्बाब्वे दौरे पर?",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "question",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "भारतीय क्रिकेट कंट्रोल बोर्ड ने जिम्बाब्वे के खिलाफ वनडे सीरीज के लिए टीम घोषित की।",
-        "रोहित शर्मा और विराट कोहली टीम में शामिल हैं जबकि शुभमन गिल और केएल राहुल को आराम मिला।",
-        "श्रेयस अय्यर को टीम की कप्तानी सौंपी गई है और ईशान किशन उपकप्तान बने हैं।"
-      ],
-      "broll": "cricket stadium practice match",
-      "rank": 7,
-      "rank_why": "रोहित और विराट के खेलने से क्रिकेट फैंस में चर्चा है",
-      "value": {
-        "what": "जिम्बाब्वे वनडे सीरीज के लिए टीम का ऐलान",
-        "who": "रोहित शर्मा, विराट कोहली, श्रेयस अय्यर",
-        "when_where": "तीन से नौ जनवरी दो हज़ार सत्ताईस, भारत",
-        "number": "तीन मैचों की वनडे सीरीज",
-        "why": "रोहित और विराट खेलेंगे जबकि मुख्य खिलाड़ी टेस्ट तैयारी में व्यस्त रहेंगे"
-      },
-      "fact_tags": [
-        "🏏 3 वनडे मैच",
-        "📍 जिम्बाब्वे सीरीज",
-        "📅 3 जनवरी से"
-      ],
-      "voice": "बीसीसीआई ने | जिम्बाब्वे के खिलाफ | वनडे सीरीज के लिए | टीम घोषित कर दी। | रोहित शर्मा और विराट कोहली | टीम में शामिल हैं, | जबकि श्रेयस अय्यर | कप्तान बने हैं। | गिल और राहुल को | आराम दिया गया है।",
-      "voice_tone": "excited and energetic",
-      "sensitive": false,
-      "_photo_credit": "📷 Mike Prince / flickr (BY)",
-      "_facts": {
-        "what_happened": "भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) ने जिम्बाब्वे के खिलाफ आगामी तीन मैचों की वनडे सीरीज के लिए 15 सदस्यीय भारतीय टीम का ऐलान कर दिया है। इस सीरीज में वरिष्ठ खिलाड़ी रोहित शर्मा और विराट कोहली को शामिल किया गया है। वहीं, नियमित कप्तान शुभमन गिल और केएल राहुल को बॉर्डर-गावस्कर ट्रॉफी की तैयारी के चलते इस सीरीज से आराम दिया गया है।",
-        "key_facts": [
-          "बीसीसीआई ने जिम्बाब्वे के खिलाफ वनडे सीरीज के लिए टीम घोषित की",
-          "रोहित शर्मा और विराट कोहली टीम में शामिल",
-          "शुभमन गिल और केएल राहुल को आराम दिया गया",
-          "श्रेयस अय्यर को टीम की कप्तानी सौंपी गई",
-          "ईशान किशन उपकप्तान बनाए गए"
-        ],
-        "why_it_matters": "क्रिकेट प्रेमियों के लिए यह महत्वपूर्ण खबर है क्योंकि देश के शीर्ष बल्लेबाज रोहित और विराट आगामी श्रृंखला में खेलेंगे, जबकि अन्य मुख्य खिलाड़ी टेस्ट तैयारी में व्यस्त रहेंगे।",
-        "what_next": "सीरीज के मुकाबले 3 जनवरी 2027 से 9 जनवरी 2027 के बीच खेले जाएंगे।",
-        "location": "भारत",
-        "main_source": "अमर उजाला",
-        "instagram": [],
-        "sensitive": false,
-        "politics": false,
-        "crime": false,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFST1KrVSCAZriPPtR28pwbUHv5JbTgb1-LaE5T5dIXUgF47MPHZymJNBeHEqRKM0V74OyUo5_m_Bi0COob51_EcgZ7x61pz2LEGxUaXhXdxfuX34XX1yqSvar214r1B7sA2VtfAykxvop5LXesUO8zDuXk5qfC29mxZczuw9jeJD4OCa9QEHKNotDXN7taGkGCbpp9yVPEkypA4z7yAoS7LqUxXf5COW-zsG9MGH_Wmt-40oQ61C-VWgLkdDFuY04nAAifYi3spBQWQ==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_TtSOeMs70dZlIO_dEGtuZKOjvv4b-1TOoktnaV4Hs4a3yK-MoyM7SZUktQ3MDlAI_k8TNcy6tGptL0Yzm1yUH-Q1eASktduc61eUZLBzLxpMev9M-Zn_8QPJbZSgMzHvm8MGHF1UMLNN5AS7Dzo2htVG5xL7no_e7w5Ix6lrapbdKP6VB0dX-XGvA00btNmGXmq7wzjvJWKjo2poIIreORKVWN4t_whKsa0BYiB2yQ_pQZ9FKZdU613rJn6RcQoN-uM=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3sjXoOKCJf_d4LbAPGlSz2FfAHTMlYld4Y1-1YeyJPK7bsK7yj1XVBtffBfYZbStV5ZYY9_ZfX9OMBFB4pNU5h6qlY2AKcEZmuI0hncLWVnPDG6viAIj_TsqbQC-bIKCy7Yw-NTnqW1vb2CUqm44xqlV68mtwOQOc-yGnYIIHRXqTDWhvKcOl1uQtO4psM3G7pptv6B00Ng3H6sYTbPXK7rO-eqejNcilPU6sS2V4xDB-4DW7TAzAmK09dDdM0SZfGyuSt9rWJMEczSEguTMJZAtUgF_p"
-        ]
-      }
-    },
-    "item": {
-      "id": "t71d1b90b2f1",
-      "category": "sports",
-      "title": "जिम्बाब्वे वनडे सीरीज में रोहित-विराट शामिल, गिल और राहुल को आराम",
-      "summary": "जिम्बाब्वे के खिलाफ आगामी वनडे सीरीज के लिए 15 सदस्यीय भारतीय दल का ऐलान किया गया है, जिसमें वरिष्ठ खिलाड़ी रोहित शर्मा और विराट कोहली को शामिल किया गया है। वहीं, बॉर्डर-गावस्कर ट्रॉफी की तैयारी शिविर के कारण नियमित कप्तान शुभमन गिल और केएल राहुल को इस सीरीज से आराम दिया गया है। इस संबंध में अमर उजाला द्वारा 23 दिसंबर 2026 को जानकारी दी गई है।",
-      "link": "",
-      "source": "अमर उजाला",
-      "tip": "u1552k1"
-    }
-  },
-  "2b73b5d4aeaf": {
-    "at": "2026-12-23T13:32:15.155020+05:30",
-    "post": {
-      "headline": "चिनाकुड़ी खदान हादसे के पीड़ितों से मिलने पहुंचे राहुल गांधी",
-      "highlight": "चिनाकुड़ी खदान हादसे",
-      "points": [
-        "चिनाकुड़ी कोयला खदान हादसे के पीड़ितों से मिलने बंगाल पहुंचे राहुल गांधी",
-        "अंडाल एयरपोर्ट से आसनसोल रवाना, पीड़ित परिवारों से करेंगे मुलाकात",
-        "हादसे के बाद खदानों में सुरक्षा मानकों और लापरवाही पर उठे सवाल"
-      ],
-      "subline": "",
-      "description": "चिनाकुड़ी कोयला खदान हादसे के पीड़ितों का दर्द बांटने राहुल गांधी पश्चिम बंगाल पहुंचे। अंडाल एयरपोर्ट से सीधे आसनसोल जाकर वह पीड़ित परिवारों से मिलेंगे। Rahul Gandhi reached West Bengal to meet the families affected by the Chinakuri coal mine accident.",
-      "photo_topic": "politics_govt",
-      "hashtags": [
-        "#RahulGandhi",
-        "#WestBengal",
-        "#Asansol",
-        "#CoalMine"
-      ],
-      "location": "आसनसोल, पश्चिम बंगाल",
-      "photo_search": "Rahul Gandhi airport",
-      "photo_person": "Rahul Gandhi",
-      "visual_queries": [
-        "Andal Airport West Bengal",
-        "Rahul Gandhi",
-        "Asansol mine"
-      ],
-      "instagram": [
-        "RahulGandhi"
-      ],
-      "first_comment": "📌 चिनाकुड़ी कोयला खदान हादसे के बाद राहुल गांधी पीड़ित परिवारों से मिलने पहुंचे हैं। इस पर आपकी क्या राय है?",
-      "reel_format": "plain",
-      "reel_format_2": "question",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "चिनाकुड़ी हादसे के पीड़ितों से मिलने पहुंचे राहुल",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "breaking",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "चिनाकुड़ी कोयला खदान हादसे के पीड़ितों से मिलने राहुल गांधी बंगाल पहुंचे।",
-        "अंडाल एयरपोर्ट से सीधे आसनसोल जाकर वह पीड़ित परिवारों से मुलाकात करेंगे।",
-        "हादसे के बाद खदानों में सुरक्षा मानकों और लापरवाही पर गंभीर सवाल उठ रहे हैं।"
-      ],
-      "broll": "airport arrival security police",
-      "rank": 6,
-      "rank_why": "विपक्ष के नेता का खदान हादसे के पीड़ितों से मिलना राष्ट्रीय स्तर का बड़ा राजनीति",
-      "value": {
-        "what": "खदान हादसे के पीड़ितों से मुलाकात",
-        "who": "राहुल गांधी",
-        "when_where": "अंडाल एयरपोर्ट, आसनसोल",
-        "number": "",
-        "why": "हादसे के बाद खदान सुरक्षा मानकों पर सवाल"
-      },
-      "fact_tags": [
-        "📍 आसनसोल, पश्चिम बंगाल",
-        "✈️ अंडाल एयरपोर्ट"
-      ],
-      "voice": "चिनाकुड़ी कोयला खदान हादसे के | पीड़ितों का दर्द बांटने | राहुल गांधी पश्चिम बंगाल पहुंचे। | अंडाल एयरपोर्ट से | सीधे आसनसोल जाकर | वह प्रभावित परिवारों से | मुलाकात करेंगे। | इस हादसे के बाद | खदान सुरक्षा मानकों और | लापरवाही को लेकर | तीखे सवाल उठ रहे हैं।",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "फोटो: english.mathrubhumi.com",
-      "_facts": {
-        "what_happened": "कांग्रेस सांसद और लोकसभा में नेता प्रतिपक्ष राहुल गांधी पश्चिम बंगाल के अंडाल एयरपोर्ट पहुंचे। वह वहां से आसनसोल के लिए रवाना हुए ताकि चिनाकुड़ी कोयला खदान हादसे के पीड़ित परिवारों और प्रभावित लोगों से मुलाकात कर सकें। इस दौरान प्रशासन और सुरक्षा व्यवस्था को लेकर राजनीतिक सरगर्मी भी तेज रही।",
-        "key_facts": [
-          "राहुल गांधी अंडाल एयरपोर्ट पहुंचे",
-          "चिनाकुड़ी खदान हादसे के पीड़ितों से मुलाकात का कार्यक्रम",
-          "आसनसोल, पश्चिम बंगाल में खदान हादसा हुआ था",
-          "बचाव अभियान और सुरक्षा के कड़े इंतज़ाम किए गए"
-        ],
-        "why_it_matters": "खदान हादसों और सुरक्षा मानकों जैसे मुद्दों पर राजनीतिक और सामाजिक स्तर पर चर्चा तेज हो जाती है, जो आम श्रमिकों के जीवन से जुड़े हैं।",
-        "what_next": "",
-        "location": "आसनसोल, पश्चिम बंगाल",
-        "main_source": "Jagran",
-        "instagram": [
-          "RahulGandhi"
-        ],
-        "sensitive": false,
-        "politics": true,
-        "crime": true,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxalNhNYzH7sSSI8LKgFYywkCdP0Z549wn2Vjs17dJjmhQfKwrln3-A6jZPMZKuf505frt9XXU1X1rHt8uDtaKs8E7zv9WToz_QX7lgpzZssDwUfU5oL5Qo1H8tTGnzjFF",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmvCK2HG8ZJ34E77eFl4P9fq87FKhWEmN8-UlrzMTX2PqmlHECHoZnk7xKMWkBpPKiVF1NCL2Aj_MWu_GzCwn8QzDKfJgjpEaIxftnx__KhvbuhpBgGsf3uZNYZDXOySvRw042CVfZKarviyRARbxP38BkYWiAI7VWqIZmqMwmjFsaaRWBl651tNbKpuS_bqGR7SZ-FUagkWOBzN3p0KQNcY8=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGD76pLHWhgIKLv1bZL_BoLt_V_pimrdJ8_GGiE8P1OdgWgRkBP9XmlVQwJ74sAcZKwR7VkgsPYOmVhobgk9UtxzkWKp9vT_hQFxjspYgdtZ74IuV706lM9WePgJMNpx-V",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPBluRqiZWfUE10CJticoBvyJoG81X2YxY9C_r3OQ_PiRcb5XETCi2PSjbHy9tDai4KcsO1smjLLyFkeH06dAi8pUEJ79BJ-9FgxC-GRGTIJYT5EV5ELE68cv2LsS2OR88QPSKKbuLvMDfe0eOFQ-cyA_JbqVelnNP63jEu9HN_0rpHhACGsBTjDkPiG0V-3MfMauWCEabTvOuiZq6t3VDOOCnTgJMTZ16VH87sbM1",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEviZNNVZ6YvdUxBnT3nhbsekyGYNpVTBwD5SPsmB2ZCIV9kRhcqSc9qIwbWVgmQVbOdW7D6xtEwoeGvY50Q7P_8qd17A0ea1MNHX9ePLrgeDeFhLrFCZksiIMkB41ZICcNR4Gv6E59dS02nnRXkVXbGGoH9SGezfCEx5Kc98jtQZDWIaqIQUBZmDpuqv-DEDaWH_ugi5cs8JCmF-YnixbFBeFkBa_A3g==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhRUdsUCKjxtxMDY3xr0mDJOG-3-d0zs9bdL9wN7Rf_-vsptPn4hCrl9VcIlUhQ8ESMcvpkXzTggpxULlQo1THLahkmaFSNVrlUJ9TITAeUZWzFk7V_ieNHD359l5UNCkBIOQLav22llyWgA95RWMGcwhQ4yTY9pGPA0EDsa4b8dGkMBGAn4r9T6vhdXh6SKo76uFu2E4hPZha4-y7y9rsH9yuG9MDdbIqe68LWtkagWZ6TpQ5BCQVk_us-8DRyZir7w==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFlC3hzK_AM4Z1mtwFWv9duQPk4yMnhb3GeTHSUAFgT73caVt8D3_rSoMG7Nbo4jh4w1H4D4fRj91Y_zst7EE3nUYSjs5zJYk-3ERuzk1CF0YJ-uf4E75-eumQhF2bjKEqBIhef1gSnEHGF8cLfjT9MFCGKOVe_3Em_gfyGVSbSjH4V9cvyrd0WnXe8BYVDx2SzDVGegNipdp8kHuf0b5dT_1zpMoE=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG60qYEKJ5Hse7fSD0etw6mTu_XYKkxFg7VqUSMAQmsARV0Sya-1gQCM4B0F61kzdck1HKEZ-CfGKTK_J8WEFlmHSZqvFWz_W6mzB-eqyRrVHmiBwjrI6mgMT7u-ApOzATdsS5Qn3PcaTZaeaqxkRKP8fJ18T6kwcZhvJnivZjavFGjMZodI67wS20="
-        ]
-      }
-    },
-    "item": {
-      "id": "2b73b5d4aeaf",
-      "category": "politics",
-      "title": "बंगाल के अंडाल एयरपोर्ट पहुंचे राहुल गांधी, चिनाकुड़ी हादसे के पीड़ित परिवारों से करेंगे मुलाकात",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTm1YN0twRVBNaXN4aDhNYXhzNU43dmNuUHFWak5XTi1yNEpzQWM2UGJrb2RnejFQZURjZUZrMlpqdERhMWFWZm8yQm5wY0pzOFdlN0Vtd2sta0FJRFU1ZHk3TWRYWnMyME9jZGpoa2ZnS21MWnpFMzNPbzdBZEpVRVh4WU9jNE1kODh6azdEY19aLXpMRmU0SEJSZzczM3NjNUM5U19KUnFhUE9OU0kwcg?oc=5",
-      "source": "Jagran",
-      "score": 21
-    }
-  },
   "bb8069a5f505": {
     "at": "2026-12-23T14:30:52.540337+05:30",
     "post": {
@@ -9997,6 +9628,178 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQekNLaGxZdEh6WERoQzdRQmZVMlZ2YzhkZHlncE93bml6VXVIOWdxaFZlNjNVSGlWbjZqcVJmcjlkalV0YkU4SzU1eUpSaWlpX29XWk9GdXJiUG1iSjB6Wk9EZVlNaGR5UUN1bzJzSU5Oa2RYMXJaNnhhTjMxbDBtUXRhNXVka0VSTnNmMm4ydmFReG1udks5cW5vQ3hHczJGcy1XYWlFVGM3c2vSAbgBQVVfeXFMT1Vmbk0yT3lfdTFLeVU2LS1vUXhQd0hYVlFOLUFfYnd5OUFkQ0ZuQnlnVV9hUXg0VWtrSUlpcFgxOEY3V2dBR0N3WFJsV1oyWGZhbDBFYnRmYm5SZHN1OG1hNlE1U2ZZWGxtdzVwRGFheW9aX2FEcTBnYmtFWkN4NmkzX3NUNWhhS05CSFVkR0ZKdFJQTGc2NkxwNHIydDFhLTNtTWtodzRJWE1sRndiZ1NlY1FULWlQRQ?oc=5",
       "source": "Navbharat Live",
       "score": 21
+    }
+  },
+  "8cbb82d00334": {
+    "at": "2026-12-27T13:31:06.372324+05:30",
+    "post": {
+      "headline": "पीएम मोदी: 50 करोड़ लोग गरीबी से बाहर आए",
+      "highlight": "50 करोड़ लोग",
+      "points": [
+        "मन की बात के 141वें एपिसोड में पीएम मोदी का संबोधन",
+        "वर्ष 2026 में अर्थव्यवस्था करीब 8% की दर से बढ़ी",
+        "कृषि क्षेत्र की विकास दर 4.5 प्रतिशत दर्ज की गई"
+      ],
+      "subline": "",
+      "description": "प्रधानमंत्री नरेंद्र मोदी ने मन की बात में देश की आर्थिक प्रगति और गरीबी घटने की जानकारी दी। PM Narendra Modi highlights economic growth and poverty reduction in Mann Ki Baat.",
+      "photo_topic": "politics_govt",
+      "hashtags": [
+        "#MannKiBaat",
+        "#NarendraModi",
+        "#IndianEconomy",
+        "#BreakingNews"
+      ],
+      "location": "नई दिल्ली, भारत",
+      "photo_search": "Narendra Modi Mann Ki Baat",
+      "photo_person": "Narendra Modi",
+      "visual_queries": [
+        "Narendra Modi",
+        "Mann Ki Baat radio broadcast"
+      ],
+      "instagram": [
+        "narendramodi"
+      ],
+      "cta": {
+        "type": "share",
+        "say": "देश की इस तरक्की को शेयर करें।"
+      },
+      "first_comment": "📌 विश्व बैंक की रिपोर्ट के अनुसार पिछले 10-12 वर्षों में देश में यह बड़ा बदलाव आया है। क्या आपको लगता है कि अर्थव्यवस्था और तेज़ी से आगे बढ़ेगी?",
+      "reel_format": "number",
+      "reel_format_2": "question",
+      "three_title": "",
+      "three": [],
+      "reel_hook": "पचास करोड़ लोग गरीबी से बाहर!",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "number",
+      "hook_number": "50 करोड़ लोग",
+      "compare": {},
+      "reel_lines": [
+        "प्रधानमंत्री नरेंद्र मोदी ने मन की बात के 141वें एपिसोड में देश को संबोधित किया।",
+        "विश्व बैंक के अनुसार पिछले दस-बारह वर्षों में पचास करोड़ लोग गरीबी से बाहर आए।",
+        "वैश्विक चुनौतियों के बावजूद वर्ष दो हज़ार छब्बीस में अर्थव्यवस्था आठ प्रतिशत बढ़ी।"
+      ],
+      "broll": "Narendra Modi speaking microphone radio broadcast",
+      "rank": 8,
+      "rank_why": "देश की अर्थव्यवस्था और गरीबी घटने से जुड़ी बड़ी खबर",
+      "value": {
+        "what": "50 करोड़ लोग गरीबी से बाहर आए",
+        "who": "प्रधानमंत्री नरेंद्र मोदी",
+        "when_where": "नई दिल्ली, 27 दिसंबर 2026",
+        "number": "50 करोड़ लोग",
+        "why": "मजबूत अर्थव्यवस्था से नए अवसर"
+      },
+      "fact_tags": [
+        "🎙️ मन की बात",
+        "📈 8% विकास दर",
+        "📉 50 करोड़ लोग"
+      ],
+      "voice": "प्रधानमंत्री नरेंद्र मोदी ने | मन की बात में कहा कि | पिछले बारह वर्षों में | पचास करोड़ लोग | गरीबी से बाहर आए हैं। | वर्ष दो हज़ार छब्बीस में | भारत की अर्थव्यवस्था | करीब आठ प्रतिशत बढ़ी है।",
+      "voice_tone": "confident and positive",
+      "sensitive": false,
+      "_facts": {
+        "what_happened": "प्रधानमंत्री नरेंद्र मोदी ने अपने मासिक रेडियो कार्यक्रम 'मन की बात' के 141वें एपिसोड में देश को संबोधित किया। उन्होंने कहा कि वैश्विक चुनौतियों के बावजूद वर्ष 2026 में भारत की अर्थव्यवस्था करीब 8 प्रतिशत की दर से आगे बढ़ी है। साथ ही, विश्व बैंक की रिपोर्ट का हवाला देते हुए उन्होंने बताया कि पिछले 10-12 वर्षों में देश के करीब 50 करोड़ लोग गरीबी से बाहर आए हैं।",
+        "key_facts": [
+          "141वां एपिसोड",
+          "50 करोड़ लोग गरीबी से बाहर",
+          "अर्थव्यवस्था विकास दर लगभग 8 प्रतिशत",
+          "कुल निर्यात 860 बिलियन डॉलर (लगभग 80 लाख करोड़ रुपये)",
+          "कृषि क्षेत्र की औसत विकास दर 4.5 प्रतिशत",
+          "27 दिसंबर 2026"
+        ],
+        "why_it_matters": "देश की मजबूत होती आर्थिक स्थिति और कृषि क्षेत्र में विकास से आम भारतीय परिवारों के लिए रोजगार और आय के नए अवसर बन रहे हैं।",
+        "what_next": "",
+        "location": "नई दिल्ली, भारत",
+        "main_source": "India TV Hindi",
+        "instagram": [
+          "narendramodi"
+        ],
+        "people": [
+          "Narendra Modi"
+        ],
+        "sensitive": false,
+        "politics": true,
+        "crime": false,
+        "breaking": false,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyn2CYAG0CPbilm_Oe_qqU9d_C5QVkincgJTFfxihQQU_VZAUl-xvuqnoSHBzqvXLLdRuAuzQnxdbWBjKkgvIMQ04fx-rUzCh9RvhiO47hAYG_73Nh7xEHX6ipzbhLNTdawHQhkEpbkhhnFNskpidRL8k8Xq67N4MIFSGeG0OQlRPmVFPc74Si2Hk3DJQW0kLnL5KWRpPpp3cBXY_HgZsmTJymew4gTWuCSqkjdXjCgIcm0wM1Ek8nhnuJTUhaOMVfoN7Cr8qK9yv4Dbf4fBt02OCQICfrgMl2",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGH_cMiGIH0oR54EmSzRKMr5ZjnnoHq8_xGtqIPS-bUhSlFWmM4Hb9qaP98fC_OBOqgeydQPvwZwyrzKLM6S-pqO68gBr6uGzAArtpQ39mJOFWGCvEu8-yX_TLVpUFZN1Ao2RpZigscgdyzY-9ZExVym3TL74mjsQsgMpVUwASUzfPQm_aDgVo_98MzqrGgB5RNwhCsYlUUBt9A6MEWcaOM4cCzaHXfmZ2WtFpgZnSWcjl4Pv2jHc4dYCMt",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd3jM8egThfMrSqJtvnjQNCTOOGthQ7APWaya0Q1LmotKHdOqtSvON8lbHsB-6HRygJBJqT0dR83Q5FbSFwSUeP42hVxtd9DsCh5ff8JqqDPBd-PvcZGJw9owDEMkDR4HN_mSCrCav5ohU20MJEjOYgqiM7_4DT1veVzAPluoKtk_WdQLT00rZwgFXwFUy2p9m2QBfSrtK7ssSrn-1msLS19zTeTJiioMOXtaAcvsx9A9u5TKy0PWebnnlEqM1W5kgO1a1"
+        ]
+      }
+    },
+    "item": {
+      "id": "8cbb82d00334",
+      "category": "politics",
+      "title": "LIVE: पीएम मोदी कर रहे \"मन की बात\", बोले- 50 करोड़ लोग गरीबी से बाहर आए, ट्रेड डील से बने नए अवसर",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQXo1RlNyZDdPT0c4UDh0QUFSc01kNzZMd3pEbHFUTnJueVhxRGEteDdzZE5aRVNDN1huTFVvbnR3MmJzdFhiektMeHRXamxfRUduOGMzaERRa0lJRnZBNGtrUmJ1QkxQd2tkamxOYXdTUzZyS0Z0UnFiVEdJZ1RGdjhwRjNweHIxWS1iLVRJUlJRdVJXTHhNeUlZZWhtVVQ2NVU1RThPOWswODJWM3ZDTWE1MjNOUDF1bU5wemdOWUJFUEowbml3RmVjc3puc2FPYmZMeE5uaUs1SEZzLUdjWWdod9IB6AFBVV95cUxOakFNSDBSMl95aHZnN0g4SzJUTlNPbktod001RGFDM2NXZE1xamRzdUMwa3JkNjhiaGV6bW5tR2tCQWtXLVVGVDBKd3NUMGJxeERhc1lUcWJ4SVdzb1k0MVVuYlU0Q3c5Q2MzdXhoR0ZSME80T2R6SzVDRURLbEI0SVBSUG5TSWtaejlkc05kbDhoaVZHTVFYdXZIVTQ2UzJNQmgweDF3bWV1YjlkUFZEVFFoNkduaVE5QWZjX0V6czBaQi16MWdLemUzWVRJakxvOUtiNllBZW9QYU5ETEZZa2JKNlNNUWZT?oc=5",
+      "source": "India TV Hindi",
+      "score": 21
+    }
+  },
+  "z039755bc771": {
+    "at": "2026-12-27T13:33:04.764469+05:30",
+    "post": {
+      "headline": "पहली मोतियाबिंद सर्जरी किसने की?",
+      "highlight": "मोतियाबिंद सर्जरी",
+      "points": [
+        "महर्षि सुश्रुत का प्राचीन योगदान",
+        "छठी शताब्दी ईसा पूर्व में पहली सर्जरी",
+        "काउचिंग तकनीक से आधुनिक नेत्र चिकित्सा की नींव"
+      ],
+      "description": "महर्षि सुश्रुत ने छठी शताब्दी ईसा पूर्व में मोतियाबिंद सर्जरी का पहला ज्ञात विवरण सुश्रुत संहिता में दिया था। उन्होंने आंख के लेंस को खिसकाने की काउचिंग तकनीक खोजी, जिससे आधुनिक नेत्र चिकित्सा की नींव पड़ी। Sushruta recorded the earliest cataract surgery in Sushruta Samhita.",
+      "photo_topic": "health_medical",
+      "photo_search": "Sushruta statue ancient medicine",
+      "broll": "ancient manuscript eye surgery",
+      "visual_queries": [
+        "Sushruta statue",
+        "Sushruta Samhita manuscript"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसी ऐतिहासिक जानकारियों के लिए फ़ॉलो करें।"
+      },
+      "hashtags": [
+        "#Sushruta",
+        "#Ayurveda",
+        "#MedicalHistory",
+        "#IndianHeritage"
+      ],
+      "first_comment": "📌 प्राचीन भारत में सर्जरी इतनी उन्नत थी! क्या आप सुश्रुत संहिता के बारे में पहले से जानते थे?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "पहली मोतियाबिंद सर्जरी किसने की?",
+      "value": {
+        "what": "मोतियाबिंद सर्जरी (काउचिंग) का पहला विवरण",
+        "who": "महर्षि सुश्रुत",
+        "when_where": "छठी शताब्दी ईसा पूर्व, प्राचीन भारत",
+        "number": "छठी शताब्दी ईसा पूर्व",
+        "why": "सुश्रुत संहिता में आंख की शल्य चिकित्सा का पहला लिखित प्रमाण मिलता है जिसने आधुनिक सर्जरी की नींव रखी"
+      },
+      "fact_tags": [
+        "👁️ मोतियाबिंद सर्जरी",
+        "📜 सुश्रुत संहिता",
+        "📚 National Institutes of Health (NIH / PubMed)"
+      ],
+      "voice": "पहली मोतियाबिंद सर्जरी किसने की थी? | महर्षि सुश्रुत ने छठी शताब्दी ईसा पूर्व में इसकी काउचिंग विधि खोजी थी। | इसी तकनीक ने दुनिया भर में आधुनिक नेत्र चिकित्सा की नींव रखी।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "प्राचीन भारतीय चिकित्सा विज्ञान का अनूठा ऐतिहासिक तथ्य।",
+      "sensitive": false,
+      "_facts": {}
+    },
+    "item": {
+      "id": "z039755bc771",
+      "category": "india",
+      "title": "क्या आप जानते हैं मोतियाबिंद की सर्जरी का पहला लिखित विवरण किसने दिया था?",
+      "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2916044/",
+      "source": "National Institutes of Health (NIH / PubMed)",
+      "score": 20,
+      "fact": true
     }
   }
 }
