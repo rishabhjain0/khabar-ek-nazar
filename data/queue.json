@@ -22673,7 +22673,9 @@
     ],
     "story_at": "2026-12-28T09:30:49.062867+05:30",
     "story_fb": "1498181469156231",
-    "story_ig": "18124372064097135"
+    "story_ig": "18124372064097135",
+    "yt_id": "xN0ce-2Ry3A",
+    "yt_at": "2026-12-28T11:33:40.417661+05:30"
   },
   {
     "id": "19dc8d98ff79",
@@ -22805,7 +22807,10 @@
     "own_comments": [
       "1723841076039221_1153101971058729",
       "18040144082671548"
-    ]
+    ],
+    "story_at": "2026-12-28T11:33:50.880752+05:30",
+    "story_fb": "1757574626087273",
+    "story_ig": "18113119990953861"
   },
   {
     "id": "1f2c0ea0cb1d",
@@ -22976,5 +22981,150 @@
     "cost_usd": 0.035408,
     "tg_file": "BAACAgUAAxkDAAIHMGsx7518rafWt5ineDVSZEmZeJwCAAKUJAACVhmQVX4lvg723kHjPQQ",
     "tg_msg": 1840
+  },
+  {
+    "id": "c67d7d5ac0fe",
+    "status": "pending",
+    "created": "2026-12-28T11:31:14.601161+05:30",
+    "image": "output/2026-12-28_1131/c67d7d5ac0fe.jpg",
+    "caption": "🏛️ मायावती की बसपा ने जारी की पांचवीं सूची, 101 उम्मीदवार घोषित\n📍 लखनऊ, उत्तर प्रदेश\n\nबहुजन समाज पार्टी ने उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए पंद्रह उम्मीदवारों की सूची जारी की।\nBahujan Samaj Party released the fifth list of fifteen candidates for Uttar Pradesh assembly elections 2027.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: etvbharat.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BSP #UPElections2027 #Mayawati #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdkUyc0gzZ0UzNVRwSTRKWGdFVUNwRW5pRWF1YVRLQ2ZOWmZxaEFBa3ZNNUtROWIzclhqRTB4MmNQMFcyUFY4NFNpNGwtMXpqZXZfSzAxNjFiMUNoZzFPQ2ViYm04OTdJLVRncHNIQkFKaGN5eVhIUVJIa3IzSGF4NDJZNnhqdklMREZXVTNlSGdKbU1PbV9Ta2FQQ1NQczRyNmo1ZVVkaGhCTmljbFRoOUN6eTV5Rk50TzRyZy01Szk0VkE1anVqanQ0THBhSy1lTWhIQTBLQmF6TkhKUEJ6b0Nn0gHnAUFVX3lxTE1hMlVOcWVmN1I3Y1c0WlQ4WEFuelZ2eWdjU19MeGptc3pFcEY2TG5NV0RqQTZnV3NuWjkyVGJSUkN2NEVGb2U4U0I4b0xuMnVtdS1SMF9ST2tRWEdQZGpacVNueVpnV2xpN21HQW5zRkxMX3NCR0psdVUtUFBJQ28yWWFqS0ppd1VPc1NVMHVBbF9YTWotUndMXzlXX0hETzhtU2pkRmFSYWZLbFFyLUVrbGlBQy00VGRRZzdzSWd5SWZxRGFLTzlhV21hYk9UU25ULU9wTUh1SG9KTTNwakpzTW9xVTh1Zw?oc=5",
+    "category": "politics",
+    "headline": "मायावती की बसपा ने जारी की पांचवीं सूची, 101 उम्मीदवार घोषित",
+    "score": 16,
+    "rank": 6,
+    "rank_why": "उत्तर प्रदेश चुनाव से जुड़ा राजनीतिक अपडेट है।",
+    "gemini_calls": 6,
+    "photo": "og_image: etvbharat.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "etvbharat.com",
+        "url": "https://www.etvbharat.com/en/state/bsp-releases-fifth-list-of-candidates-for-15-up-assembly-seats-enn26122801393",
+        "credit": "फोटो: etvbharat.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"101 उम्मीदवार!\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "👤 इनकी फ़ोटो नहीं मिली: Manish Tripathi, Ram Singh Pasi"
+    ],
+    "first_comment": "📌 बसपा ने अब तक उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए कुल 101 उम्मीदवारों के नाम घोषित कर दिए हैं।\n\nआगामी चुनावों को लेकर राजनीतिक सरगर्मी के बीच आपको क्या लगता है?",
+    "format": "reel",
+    "video": "output/2026-12-28_1131/c67d7d5ac0fe.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "मायावती ने किन एक सौ एक उम्मीदवारों पर दांव चला है? उत्तर प्रदेश विधानसभा चुनाव दो हज़ार सत्ताईस में बसपा ने पांचवीं सूची जारी की।",
+    "reel_secs": 12.2,
+    "hook_style": "number",
+    "auto": true,
+    "cost_usd": 0.14708100000000002,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-28T11:51:14.601161+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHPGsx-7pshIsfrCdbvJqGyJnLV8-MAAIPJgACeraQVZnvwWDZZbXcPQQ",
+    "tg_msg": 1852
+  },
+  {
+    "id": "fc7645cf01ff",
+    "status": "approved",
+    "created": "2026-12-28T11:34:34.098688+05:30",
+    "image": "output/2026-12-28_1134/fc7645cf01ff.jpg",
+    "caption": "🗞️ श्रीनगर में भारी बर्फबारी, वंदे भारत का वीडियो वायरल\n📍 श्रीनगर, जम्मू-कश्मीर\n\nश्रीनगर में भारी बर्फबारी के बीच वंदे भारत ट्रेन का वीडियो वायरल हुआ है। रिजर्व कोच में भारी भीड़ होने से कन्फर्म टिकट वाले यात्रियों को भारी परेशानी हुई। A viral video shows overcrowded reserved coaches in the Vande Bharat Express amid heavy snowfall. Confirmed passengers faced significant difficulties due to the unexpected rush.\n\nस्रोत: AajTak\n🎥 वीडियो सौजन्य: 📷 @paramonwheels_06\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VandeBharat #SrinagarSnowfall #IndianRailways #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNRWNEWTN5cVk1UzQwREd2ZHp4T1JDRHZtcXhXSUZKNzV6aEZBQ1V0a2lmc1Ztcl92bmhmZlctNWNqbGpsVVVUbTF4NEtfM2oyb2QyY3BhZkJEdTVvX2lHN2FFTGZjR0hGcU1pSm1qblNFbEE0LTdlMjR0VU44cDdvWEVSbGJsZU1pSGdQMTZGSHVCV1JkNkxzSm9zSWV4RXpZcFhtd1liQm5QVkJYalBVR3lQTkZXcmpacEg0RGJXSDMwVldVS2gzcnlXaDlwdDk3YzQ40gHYAUFVX3lxTE1rcGk5OVRkSEViamRCR3Z6Z2Q5aFVMa3pTdWEzaUt6eFd2WFRCU1FqaXdob3Znb2JvQ1VhSHVnT3g2TTYwWEUwTkljQm1KZXl4R2VyazZZODI0WTlVaTMxSE5CNF9MSlRrWjhIcnlRZjJwUXg0Y3dtTXkySGtFcmFET1VoNnV4OUp5N251Q29odU92ajBwQ2VnWXVnTnhOWDNrYVhJekw4MUZ1bFQ4amdFWmR6WExPU3RFcVlCQ1RLLTY1aDhQUzFUcXZOZnhieEQwLTQ3Wkt2ZQ?oc=5",
+    "category": "india",
+    "headline": "श्रीनगर में भारी बर्फबारी, वंदे भारत का वीडियो वायरल",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "बर्फबारी के बीच वंदे भारत में भीड़ का वायरल वीडियो",
+    "gemini_calls": 6,
+    "photo": "Instagram @paramonwheels_06 video + train_railway",
+    "media": [
+      {
+        "type": "video",
+        "source": "Instagram @paramonwheels_06",
+        "url": "https://www.instagram.com/reel/DhcSvV8g0wy/",
+        "credit": "📷 @paramonwheels_06",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 श्रीनगर में एक दिन में लगभग 30 सेंटीमीटर बर्फबारी दर्ज की गई है, जिससे यातायात काफी प्रभावित हुआ है।",
+    "format": "reel",
+    "video": "output/2026-12-28_1134/fc7645cf01ff.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "श्रीनगर में लगभग 30 सेंटीमीटर बर्फबारी के बीच | वंदे भारत ट्रेन का वीडियो वायरल हुआ है। | रिज़र्व कोच में भारी भीड़ होने से | कन्फर्म टिकट वाले यात्रियों को परेशानी का सामना करना पड़ा। | यात्री परमदीप सिंह ने यह वीडियो शेयर किया है।",
+    "reel_secs": 17.9,
+    "hook_style": "question",
+    "cost_usd": 0.046971,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHPWsx_Gic83daXPfIy6Mz0atO8e1rAAIQJgACeraQVdw1zgJPehw3PQQ",
+    "tg_msg": 1853
+  },
+  {
+    "id": "z375931b9e62",
+    "status": "approved",
+    "created": "2026-12-28T11:34:34.098688+05:30",
+    "image": "output/2026-12-28_1134/z375931b9e62.jpg",
+    "caption": "🗞️ दुनिया का इकलौता तैरता हुआ नेशनल पार्क\n\nकेबुल लामजाओ दुनिया का एकमात्र तैरता हुआ राष्ट्रीय उद्यान है। यह मणिपुर की लोकटक झील में फुमदी पर स्थित है। It is the world's only floating national park.\n\nस्रोत: UNESCO World Heritage Centre\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#LoktakLake #Manipur #KeibulLamjao #IncredibleIndia",
+    "source_link": "https://whc.unesco.org/en/tentativelists/6086/",
+    "category": "india",
+    "headline": "दुनिया का इकलौता तैरता हुआ नेशनल पार्क",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "अनोखा भौगोलिक तथ्य दर्शकों का ध्यान खींचता है।",
+    "gemini_calls": 4,
+    "photo": "nature_wildlife",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-128868/",
+        "credit": "Joschade",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-128868/",
+        "credit": "Joschade",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [],
+    "first_comment": "📌 यह पार्क तैरती हुई 'फुमदी' पर बसा है! क्या आप कभी मणिपुर गए हैं?",
+    "format": "reel",
+    "video": "output/2026-12-28_1134/z375931b9e62.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "तैरता हुआ राष्ट्रीय उद्यान कहां स्थित है, क्या आप जानते हैं? | यह है मणिपुर की लोकटक झील में मौजूद केबुल लामजाओ नेशनल पार्क। | यह पूरा पार्क पानी पर तैरती मिट्टी और वनस्पति की परतों, यानी फुमदी पर टिका है।",
+    "reel_secs": 17.4,
+    "fact": true,
+    "cost_usd": 0.031576,
+    "tg_file": "BAACAgUAAxkDAAIHP2sx_PLPS03OXNQ2d4lpSc0akWa0AAIUJgACeraQVT7Efya8HOruPQQ"
   }
 ]
