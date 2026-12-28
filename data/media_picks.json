@@ -1,24 +1,4 @@
 {
-  "0fb539d812b7": {
-    "photos": [
-      "https://d2lnbwhcsmj8tp.cloudfront.net/images/202612254060538.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-25T18:38:40.367400+05:30"
-  },
-  "7757198e77b0": {
-    "photos": [
-      "https://stimg.cardekho.com/images/carexteriorimages/630x420/Kia/Sonet/11411/1782132032079/front-left-side-47.jpg",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Kia_Sonet_IMG001.jpg/1280px-Kia_Sonet_IMG001.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://upload.wikimedia.org/wikipedia/commons/7/72/Kia_Sonet_IMG002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Kia_Sonet_front_view_%28India%29_01.png/1280px-Kia_Sonet_front_view_%28India%29_01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2024/06/28/218543_medium.jpg",
-      "https://cdn.pixabay.com/video/2024/06/28/218541_medium.jpg"
-    ],
-    "at": "2026-12-25T19:18:18.654252+05:30"
-  },
   "ed1aafaaed4a": {
     "photos": [
       "https://www.jagranimages.com/images/2026/12/25/template/image/meghalaya-illegal-coal-mine-blast-1798206842056_v.webp"
@@ -548,5 +528,18 @@
     "videos": [],
     "at": "2026-12-28T18:02:29.234271+05:30",
     "focus": "Actor Imran Khan speaking during an interview"
+  },
+  "5ab37bfe0bb7": {
+    "photos": [
+      "https://www.jagranimages.com/images/2026/12/28/template/image/à¥Sanjay-1798463456195_v.webp#half0",
+      "https://www.jagranimages.com/images/2026/12/28/template/image/à¥Sanjay-1798463456195_v.webp#half1",
+      "https://resize.indiatv.in/resize/newbucket/1200_-/2026/12/sanjay-mishra-1798463155.jpg",
+      "https://imagesvs.oneindia.com/hi/img/2026/12/sanjaymishrasuddhikaran1-96791798464439.jpg#half0",
+      "https://imagesvs.oneindia.com/hi/img/2026/12/sanjaymishrasuddhikaran1-96791798464439.jpg#half1",
+      "https://imagesvs.oneindia.com/hi/img/2026/12/sanjaymishrasuddhikaran1-96791798464439.jpg#half2"
+    ],
+    "videos": [],
+    "at": "2026-12-28T20:02:17.923314+05:30",
+    "focus": "Actor Sanjay Mishra during the purification ritual for the movie Tera Sai"
   }
 }
