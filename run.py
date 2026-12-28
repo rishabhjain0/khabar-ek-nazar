@@ -1019,9 +1019,9 @@ def _youtube_turn(now, dry_run=False):
     done_today = sum(1 for u in ups if u.startswith(today))
     if not at_slot:
         # owner 2026-12-26: catch-up — a slot that found nothing (e.g. Facebook was down, so nothing was posted) is
-        # made up at the next hourly run, until 21:30. Only when behind: Shorts owed = slots already passed today.
+        # made up at the next hourly run, until 22:30. Only when behind: Shorts owed = slots already passed today.
         owed = sum(1 for s in YT_SLOTS_IST if cur >= int(s[:2]) * 60 + int(s[3:]) - 15)
-        if done_today >= owed or cur > 21 * 60 + 30:
+        if done_today >= owed or cur > 22 * 60 + 30:   # catch-up until 22:30 (the last slot is 21:30)
             return
         print(f"YouTube catch-up: {done_today} of {owed} Shorts due by now")
     if done_today >= YT_DAILY_LIMIT:

@@ -165,8 +165,8 @@ MAX_REPLIES_PER_RUN = 25
 REPLY_GAP_SECONDS = 4
 # YouTube: only the best reels go up as Shorts — at most YT_DAILY_LIMIT a day, at these slots, YT_MIN_GAP_HOURS apart.
 # At each YouTube slot the highest-'rank' reel posted (on FB/IG) in the last 12 hours that isn't on YouTube yet is uploaded.
-YT_SLOTS_IST = ["11:00", "13:00", "15:00", "17:00", "19:00", "21:00"]   # owner 2026-12-28 (17:00/19:00 best; post or Instagram slots)
-YT_DAILY_LIMIT = 6   # owner 2026-12-23: 6 a day (was 5, and a timing bug let only 3 through)
+YT_SLOTS_IST = ["11:00", "13:00", "15:00", "17:00", "18:30", "20:00", "21:30"]   # owner 2026-12-28: 7 a day, 4 in the evening (18:30/21:30 = news runs, 20:00 = Instagram slot)
+YT_DAILY_LIMIT = 7   # owner 2026-12-28 (was 6)
 YT_MIN_GAP_HOURS = 1   # 19:30 and 20:30 are an hour apart; checked with 20 minutes' slack (uploads finish late)
 # owner 2026-12-23 (YouTube Analytics to 20 Dec): sports 40% / politics 37% of viewers stayed, jobs-schemes 11-16%,
 # business 21%, tech 17%; reels of 13 s or less got ~310 views vs ~1,000 for 14-20 s. So YouTube takes the first

@@ -224,7 +224,7 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes).
-Rules: YouTube max 6 Shorts a day (11:00, 13:00, 15:00, 17:00, 19:00, 21:00); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment and sports; Stories (FB+IG) at every slot,
+Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:30); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment and sports; Stories (FB+IG) at every slot,
 max 12 a day. At 9 Facebook slots (11:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook (and to Instagram only if it is Bollywood or sports). After 9 posts in a day, every ✅/🚀/⏫ tap
 asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
