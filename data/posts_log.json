@@ -4400,5 +4400,29 @@
     "own_comments": [
       "2301879967413167_1162426603343083"
     ]
+  },
+  "c67d7d5ac0fe": {
+    "status": "posted",
+    "fb_post_id": "3416175381900524",
+    "posted": "2026-12-28T12:01:19.810986+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "3416175381900524_1495451432714065"
+    ],
+    "auto_wait": false
+  },
+  "ab871fa41975": {
+    "status": "expired"
+  },
+  "fc7645cf01ff": {
+    "status": "posted",
+    "fb_post_id": "1629662719178328",
+    "posted": "2026-12-28T12:01:38.321513+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1629662719178328_3948243381997028"
+    ]
   }
 }
