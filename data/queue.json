@@ -23642,5 +23642,128 @@
     "own_comments": [
       "1038835582116453_1218999164153974"
     ]
+  },
+  {
+    "id": "fdba04c53169",
+    "status": "pending",
+    "created": "2026-12-28T16:01:15.963148+05:30",
+    "image": "output/2026-12-28_1601/fdba04c53169.jpg",
+    "caption": "📱 टीवीएस अपाचे 2.0 का इंतज़ार, 2027 में आएगी नई जनरेशन\n📍 नई दिल्ली, भारत\n\nटीवीएस मोटर अपनी लोकप्रिय अपाचे सीरीज की अगली पीढ़ी पर काम कर रही है। नई अपाचे 2027 के त्योहारी सीजन में आ सकती है।\nTVS Motor is working on the next generation of its popular Apache series. The new Apache may arrive around the 2027 festive season.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TVSApache #TVSMotor #BikeLaunch #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcUlIS0tpVnZQVHRkbnBhVFdFdmgwLXZrUW5NMmRHNWk1aHRxeV83T3RmdnpQMmlGOXBQaU00SjFVSjlMM2FMaGRvQUlPcWVfYWtpeTJhdlNSb1ZpTmtnSWNJaTBYdnVpQlpRcE9UUHNuZHN6a2w0MVd2Nm05LWt3SmtwRTVtY3BGS2RFMGZ4UDQ4RENITUg0aGFDaWgxU0Zqa3pxTm9GRzlWZzJhanBoVGJjYXJjM2xrUDN1cTQxdWV1SnFWYkHSAcsBQVVfeXFMT01PSldjQTVHMzZJRHZWREFYRnFLeTh4ZVJBSEx1ZmtybE00VUtlVzhBMlJVajNwTjlIemM5WndQVzJsNDhUTmIyMXZSWFNYZ3ZWVWlRS3hzQUNmdlE4VnM3cmlNWFJIbktEM1BCZ3ZrMEVmQWpRYjFjOUIzcDZSR1NfN2hPZEFEUF9JLVFhMVY5cWhuOS1QRHY3ZksyZUN2YldjZVpNWjNlS3prVmVuejY3QjA3bnZIUlRLRVRxVm10TmM2RjlkWkxhOGc?oc=5",
+    "category": "tech",
+    "headline": "टीवीएस अपाचे 2.0 का इंतज़ार, 2027 में आएगी नई जनरेशन",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "युवाओं और बाइक प्रेमियों के बीच लोकप्रिय अपाचे से जुड़ी बड़ी अपडेट।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/auto/news/photo/next-generation-tvs-apache-under-development-major-updates-launch-auam-2733095-2026-12-28",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-569/",
+        "credit": "Vimeo-Free-Videos",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-240900/",
+        "credit": "xat-ch",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 नई अपाचे सीरीज में सबसे पहले आरटीआर 160 4वी और 200 4वी मॉडल आने की संभावना है। क्या आप इस नई बाइक का इंतज़ार कर रहे हैं?",
+    "format": "reel",
+    "video": "output/2026-12-28_1601/fdba04c53169.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "टीवीएस मोटर अगली पीढ़ी की अपाचे सीरीज पर काम कर रही है। सबसे पहले आरटीआर एक सौ साठ और दो सौ चारवी मॉडल आएंगे। डिजाइन परिचित रखते हुए फीचर्स और मैकेनिकल बदलाव होंगे।",
+    "reel_secs": 14.4,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.064601,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-28T16:21:15.963148+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHUGsyOwfnPkO0qE1lmB7Ch0sSXjtnAAKlJAACeraYVeMChWjhDkkBPQQ",
+    "tg_msg": 1872
+  },
+  {
+    "id": "eb3dd289faa4",
+    "status": "approved",
+    "created": "2026-12-28T16:01:15.963148+05:30",
+    "image": "output/2026-12-28_1601/eb3dd289faa4.jpg",
+    "caption": "🏏 टीम इंडिया का वर्ल्ड रिकॉर्ड: 1 साल में 29 T20 जीत!\n📍 पुणे, महाराष्ट्र\n\nभारतीय क्रिकेट टीम ने 2026 में 29 टी20 मैच जीतकर नया वर्ल्ड रिकॉर्ड बनाया और मैच में 39 छक्के भी लगे।\nTeam India created world record with 29 T20I wins in 2026, breaking 2022 record.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #T20Cricket #WorldRecord #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPRUhCTUpwN1NIdlhSRUdVSGxwMi1aVS1uMkJwSk9ndGZzcDFVLThSajhmMS1laUdMNWhYNG5nQzQ5V2xBeHpobDZHX0tQR0JYLWFvb185Q1hwSmVIN184SGFyaTVpMnRyeXhINktGYUpSb2RhY1B0Nk1iS3dWalJUcGhSLXdGQ2F4dkhjMkU2ejRWWERJLXVtWURjV1VSdVV2djBDblJXVTVlcDRzem9INW1yLTJBeTV0emhBWjBWNllEWWdhYWxVaGlwRXE3SUg3Ni1jOW9EUFFRSm16NzJBTzFCYmwxV2I2QmVESDdYd3c1QXNDRUpmWEJ0eFdja25D?oc=5",
+    "category": "sports",
+    "headline": "टीम इंडिया का वर्ल्ड रिकॉर्ड: 1 साल में 29 T20 जीत!",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "टीम इंडिया का बड़ा वर्ल्ड रिकॉर्ड, खेल प्रेमियों में जबरदस्त उत्साह",
+    "gemini_calls": 6,
+    "photo": "og_image: prabhatkhabar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/sports/ind-vs-sl-india-beats-pakistan-record-most-t20i-wins-in-a-calender-year",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "cityblast.in",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 80,
+      "issues": [
+        "1 जगह असली तस्वीर नहीं (सादा बैकग्राउंड)"
+      ]
+    },
+    "warnings": [],
+    "first_comment": "📌 तीसरे टी20 में दोनों टीमों ने मिलकर कुल 39 छक्के लगाए, जो एक मैच में नया वर्ल्ड रिकॉर्ड है। क्या टीम इंडिया का यह रिकॉर्ड कोई तोड़ पाएगा?",
+    "format": "reel",
+    "video": "output/2026-12-28_1601/eb3dd289faa4.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "टीम इंडिया ने क्या इतिहास रचा? श्रीलंका को सत्रह रन से हराकर भारत ने दो हज़ार छब्बीस में उनतीसवीं टी20 जीत दर्ज की। टीम ने दो हज़ार बाईस का अट्ठाईस जीत का रिकॉर्ड तोड़ा।",
+    "reel_secs": 14.3,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.136095,
+    "tg_file": "BAACAgUAAxkDAAIHUWsyO6UYOW0TqZLAoV0vYIw3FnbXAAKnJAACeraYVVpTsaHWZXpGPQQ"
   }
 ]

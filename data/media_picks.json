@@ -1,12 +1,4 @@
 {
-  "b6a5f6e2e8e1": {
-    "photos": [
-      "https://media.assettype.com/navbharatlive%2F2026-12-25%2Fmq7q51t8%2FTTE-Santosh-Kumar-Gupta.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100#half0",
-      "https://media.assettype.com/navbharatlive%2F2026-12-25%2Fmq7q51t8%2FTTE-Santosh-Kumar-Gupta.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100#half1"
-    ],
-    "videos": [],
-    "at": "2026-12-25T15:04:08.124032+05:30"
-  },
   "56835bf8f57c": {
     "photos": [
       "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2e30f679a95-apna-dal-anupriya-patel-250141743-16x9.jpg"
@@ -553,5 +545,26 @@
     "videos": [],
     "at": "2026-12-28T15:03:06.951739+05:30",
     "focus": "Havana Cuba military location view"
+  },
+  "fdba04c53169": {
+    "photos": [
+      "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b321c388ef33-tvs-apache-282215240-16x9.png",
+      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/27/1798373818878/sizes/tvs-apache-tentative-image-c311ad-hero.webp"
+    ],
+    "videos": [
+      "https://cdn.pixabay.com/video/2015/08/25/569-137189528_medium.jpg",
+      "https://cdn.pixabay.com/video/2024/11/11/240900_medium.jpg"
+    ],
+    "at": "2026-12-28T16:02:17.716929+05:30",
+    "focus": "TVS Apache motorcycle"
+  },
+  "eb3dd289faa4": {
+    "photos": [
+      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798010271765/sizes/indian-team-c7f483-hero.webp",
+      "https://cityblast.in/wp-content/uploads/2026/10/cbs-fallback-khel-v3-1200x675.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-28T16:05:24.951509+05:30",
+    "focus": "Indian cricket team celebrating victory on ground"
   }
 }
