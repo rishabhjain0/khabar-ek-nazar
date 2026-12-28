@@ -23143,7 +23143,10 @@
     "commented": true,
     "own_comments": [
       "2301879967413167_1162426603343083"
-    ]
+    ],
+    "story_at": "2026-12-28T14:03:16.810596+05:30",
+    "story_fb": "1748929833428069",
+    "story_ig": ""
   },
   {
     "id": "ed5267601f39",
@@ -23493,7 +23496,7 @@
   },
   {
     "id": "9a046efe8388",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T14:01:19.517610+05:30",
     "image": "output/2026-12-28_1401/9a046efe8388.jpg",
     "caption": "🗞️ कुरनूल में भीषण सड़क हादसा, 6 क्रिकेटरों की मौत\n📍 कुरनूल, आंध्र प्रदेश\n\nआंध्र प्रदेश के कुरनूल में सड़क हादसे में 6 युवा क्रिकेटरों की मौत। \nSix young cricketers died in a road accident in Kurnool, Andhra Pradesh.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AndhraPradesh #Kurnool #RoadAccident #CricketNews",
@@ -23544,9 +23547,15 @@
     "hook_style": "breaking",
     "auto": true,
     "cost_usd": 0.060953,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-28T14:21:19.517610+05:30",
     "tg_file": "BAACAgUAAxkDAAIHTGsyHsmp0satnjySDB7LK29pcKSmAAJiJAACeraYVShPi6cN8lu2PQQ",
-    "tg_msg": 1868
+    "tg_msg": 1868,
+    "fb_post_id": "1487193086372511",
+    "posted": "2026-12-28T14:31:09.290452+05:30",
+    "commented": true,
+    "own_comments": [
+      "1487193086372511_1687015599585419"
+    ]
   }
 ]
