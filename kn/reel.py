@@ -61,7 +61,7 @@ def story_cta(post):
     c = post.get("cta") if isinstance(post.get("cta"), dict) else {}
     kind, say = str(c.get("type") or "").strip().lower(), " ".join(str(c.get("say") or "").split())
     base = {e["key"]: e for e in END_CTAS}.get(kind)
-    if not base or not (8 <= len(say) <= 60) or len(say.split()) > 9:
+    if not base or not (8 <= len(say) <= 80) or len(say.split()) > 12:   # ~1.5-3 s spoken (was 9 words: most lines fell back)
         return None
     if say[-1] not in "।?!.":
         say += "।"

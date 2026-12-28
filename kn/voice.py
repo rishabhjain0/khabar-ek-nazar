@@ -49,8 +49,9 @@ def _prompt(text, tone, male=False):
                 "channel) — clear, confident and credible like news, but warm and human, not a loud TV anchor and not "
                 "casual chit-chat. Steady medium energy; slightly lift the key names and numbers instead of hitting them "
                 f"hard. The first line sounds intriguing, not shouted. Feeling for this story (keep it subtle): {tone or 'informative'}.\n"
-                "Pace: natural news-reading pace, a short pause after the first line and a small breath between sentences; "
-                "clean Indian Hindi diction.\n\n"
+                "Pace: natural news-reading pace. After the first sentence (the teaser) hold a short pause of about half a "
+                "second, like an anchor just before the reveal, then say the reveal with a slight lift on the name or number. "
+                "Small breath between the other sentences; clean Indian Hindi diction.\n\n"
                 f"#### TRANSCRIPT\n{text}")
     return ("### DIRECTOR'S NOTES\n"
             f"Style: {'male' if male else 'female'} Hindi TV news anchor. Punchy, confident and authoritative; hits the key words and numbers "
@@ -151,6 +152,7 @@ def fit_words(text: str, limit: int = 24) -> str:
 
 
 MAX_VOICE = 24.0        # owner 2026-12-21: reels max 25 s, so the voice must end by then
+VOICE_SPEED = 1.10      # owner 2026-12-28: every voice is played 10% faster
 LAST_OUTRO_AT = 0.0     # second at which the last speak()'s outro (call to action) starts, roughly
 
 
@@ -187,13 +189,15 @@ def speak(text, tone, out: Path, name: str = "", outro: str = "") -> float:
                     "-ar", "44100", "-ac", "2", str(out)], check=True)
     raw.unlink(missing_ok=True)
     secs = _seconds(out)
-    if secs > MAX_VOICE:   # a little faster so the reel stays within ~17.5 s (at most 20 % faster)
-        speed = min(secs / MAX_VOICE, 1.25)
+    # owner 2026-12-28: every voice 1.1x (the calmer presenter style read at ~2.5 words/s, a little slow); a script
+    # still too long for the reel gets a bit more (at most 1.25x in all). atempo keeps the pitch.
+    speed = min(max(VOICE_SPEED, secs / MAX_VOICE), 1.25)
+    if speed > 1.001:
         fast = out.with_name(out.stem + "_fast.wav")
         subprocess.run([_ffmpeg(), "-y", "-loglevel", "error", "-i", str(out), "-af", f"atempo={speed:.3f}",
                         "-ar", "44100", "-ac", "2", str(fast)], check=True)
         fast.replace(out)
-        print(f"    voice {secs:.1f}s -> {_seconds(out):.1f}s (x{speed:.2f} faster)")
+        print(f"    voice {secs:.1f}s -> {_seconds(out):.1f}s (x{speed:.2f})")
         secs = _seconds(out)
         if secs > MAX_VOICE + 0.3:
             out.unlink(missing_ok=True)

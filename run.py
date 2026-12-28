@@ -149,6 +149,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     """Photo + image (+ a 10-second reel when asked and there is a photo) + queue entry for one written post."""
     from kn import reel as _reels
     item = dict(item)
+    if str(post.get("category") or "") in CATEGORIES and post["category"] != item.get("category"):
+        print(f"  category: {item.get('category')} -> {post['category']} (Gemini, from the story itself)")
+        item["category"] = post["category"]   # owner 2026-12-28: the feed's category is often wrong (stampede = "sports")
     cta = _reels.story_cta(post)   # owner 2026-12-23: Gemini's ending line for this story (else the fixed ones)
     if cta:
         item["_cta"] = cta
@@ -213,7 +216,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         video_cands = [c for c in video_cands if (c.get("thumb") or c.get("url") or "") not in ex]
     best_p, best_v = -1, -1
     picks = store.load("media_picks", {})
-    key = lambda c: c.get("thumb") or c.get("url") or ""
+    key = lambda c: (c.get("page") if c.get("vis") == "instagram" else "") or c.get("thumb") or c.get("url") or ""   # Instagram links change: use the post link
     old = picks.get(item["id"])
     if old and reel:   # the same story built again (retry / YouTube copy): the same pictures, no new check
         pk = {key(c): i for i, c in enumerate(photo_cands)}
@@ -223,7 +226,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         best_p = commons.LAST_GOOD_PHOTOS[0] if commons.LAST_GOOD_PHOTOS else -1
         best_v = commons.LAST_GOOD_VIDEOS[0] if commons.LAST_GOOD_VIDEOS else -1
         print(f"  pictures reused from the earlier build: {len(commons.LAST_GOOD_PHOTOS)} photos, {len(commons.LAST_GOOD_VIDEOS)} videos")
-    elif (photo_cands or video_cands) and GEMINI_API_KEY:
+        if best_p < 0 and best_v < 0:   # 2026-12-28: none of the old pictures found any more -> choose again
+            old = None
+            print("  (none of them found again — checking the pictures afresh)")
+    if not (old and reel and (best_p >= 0 or best_v >= 0)) and (photo_cands or video_cands) and GEMINI_API_KEY:
         try:
             best_p, best_v = commons.pick_media(post["headline"], photo_query=photo_query, photo_cands=photo_cands,
                                                 video_query=video_query, video_cands=video_cands,
@@ -492,6 +498,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                if video else {}),
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **({"reel_secs": round(reels.SECONDS, 1)} if video else {}),
+            **({"hook_style": str(post.get("hook_style") or "")} if post.get("hook_style") else {}),   # for the weekly report
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
 

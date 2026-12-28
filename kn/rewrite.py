@@ -128,10 +128,19 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    instagram — ख़बर के मुख्य व्यक्ति/संस्था के असली Instagram username (बिना @), ज़्यादा से ज़्यादा 3 — सिर्फ़ जो पक्का पता हो
    (जैसे "smriti_mandhana", "iamsrk", "mumbaipolice", "hyundaiindia"); TV चैनल, न्यूज़ पेज, BCCI/ICC/IPL कभी नहीं; पता न हो तो []।
 9क. cta — reel की आख़िरी बोली जाने वाली लाइन (एंकर voice के बाद बोलेगी), इसी ख़बर के हिसाब से:
-   {{"type": "follow" | "comment" | "share", "say": "..."}} — say 3-7 शब्द, आसान हिंदी, "।" या "?" पर ख़त्म।
-   comment = ख़बर पर लोगों की राय बनती हो (विवाद, अपराध, बड़ा फ़ैसला) — say में ख़बर से जुड़ा सीधा सवाल,
-   जैसे "क्या विराट वर्ल्ड कप जिताएंगे? कमेंट करें।"; share = काम की ख़बर (नौकरी, योजना, दाम, चेतावनी), जैसे
-   "किसान दोस्तों को ज़रूर भेजें।"; follow = बाक़ी, जैसे "क्रिकेट की हर ख़बर के लिए फ़ॉलो करें।"
+   {{"type": "follow" | "comment" | "share", "say": "..."}} — say 3-9 शब्द (ज़्यादा से ज़्यादा 10), आसान हिंदी, "।" या "?" पर ख़त्म।
+   comment (owner 2026-12-28: बहस छेड़ने वाला) — खेल, फ़िल्म/टीवी/सितारे, विवाद, बयानबाज़ी और राजनीतिक तकरार वाली ख़बरों में
+   ज़्यादातर यही: say इसी ख़बर का एक असली दो-तरफ़ा सवाल हो, जिसमें दोनों पक्ष साफ़ हों, ताकि दर्शक कोई एक पक्ष चुनकर
+   लिखे — जैसे "गंभीर सही थे या फैन्स? आप किसके साथ हैं?", "गंभीर का गुस्सा जायज़ था… या ज़्यादा?",
+   "रावण की तारीफ़… अच्छी एक्टिंग या ग़लत संदेश?", "ब्रैड पिट वाली फोटो… मज़ाक या धोखा?"
+   "आपका क्या सोचना है?", "आपकी राय?" जैसा खुला सवाल नहीं — दोनों पक्ष नाम से लिखो ("X सही या Y?", "A या B?").
+   नियम: (1) सवाल ख़बर की असली बहस से, दोनों पक्ष बराबर — कोई जवाब हम तय न करें; (2) कभी "YES लिखें", "1 या 2 लिखें",
+   "दोस्त को टैग करें", "लाइक करें अगर…" नहीं (Facebook ऐसे engagement-bait को दबाता है) — सिर्फ़ सच्चा सवाल;
+   (3) किसी का अपमान/गाली नहीं, जिस पर आरोप नहीं उसे अपराधी नहीं; (4) राजनीति में मुद्दे पर सवाल, किसी पार्टी के पक्ष में नहीं;
+   धर्म, जाति, समुदाय पर कभी बहस नहीं; (5) मौत, हादसा, बीमारी, आपदा में बहस नहीं — सम्मान वाला सवाल, जैसे
+   "ऐसे हादसे कैसे रुकें? आपकी राय?"
+   share = काम की ख़बर (नौकरी, योजना, दाम, चेतावनी), जैसे "किसान दोस्तों को ज़रूर भेजें।";
+   follow = बाक़ी (और जहाँ सच्ची बहस न बनती हो), जैसे "क्रिकेट की हर ख़बर के लिए फ़ॉलो करें।"
    voice में call-to-action मत लिखो — वह सिर्फ़ cta.say में।
 9. first_comment — पोस्ट होते ही पेज ख़ुद पहला कमेंट करेगा: 1-2 छोटी पंक्तियाँ, शुरुआत "📌" से।
    तथ्यों में से कोई एक काम की बात जो description में नहीं है (तारीख़, संख्या, आगे क्या), और आख़िर में पाठकों से
@@ -141,13 +150,20 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    और voice उसी ढंग से लिखो — question चुना है तो reel_hook सवाल ही हो ("?"), you चुना है तो दर्शक से बात, वगैरह।
    reel_hook: ज़्यादा से ज़्यादा 5 शब्द, 26 अक्षर से कम, एक नज़र में पढ़ने लायक। headline दोहराओ मत।
    पूरी तरह सच हो (तथ्यों से), झूठा डर/लालच नहीं। ज़्यादा से ज़्यादा 1 emoji।
-   सबसे ज़रूरी — खुला सवाल (open loop): reel_hook जिज्ञासा जगाए पर नतीजा/जवाब न बताए, ताकि दर्शक रुककर देखे; जवाब
-   voice के दूसरे वाक्य में मिले। ख़राब: "रोहित 179 पर आउट, स्कोर 397" (सब बता दिया) → अच्छा: "रोहित का दोहरा शतक?";
-   ख़राब: "सोना ₹1,26,000 के पार" → अच्छा: "सोने ने फिर रुलाया"।
-   ख़बर में कोई जाना-पहचाना चेहरा या नाम (नेता, खिलाड़ी, फ़िल्मी सितारा, बड़ी कंपनी/ऐप) हो तो वही नाम reel_hook में सबसे पहले।
-   इन 4 में से एक ढंग चुनो: नाम + हैरानी ("शाहरुख की 'किंग' पर बंटे फैंस") · आपकी जेब ("कल से आपका ये ख़र्च बढ़ेगा") ·
-   पास का ख़तरा ("इस वायरस से 3 मौतें") · खुला सवाल ("रोहित-विराट का आखिरी वनडे?")।
-   मौत, हादसे, बीमारी की ख़बर में पहेली मत बनाओ — सीधा, शांत, सच्चा ख़तरा/असर।
+   सबसे ज़रूरी (owner 2026-12-28) — "बड़ा नाम पहले, नतीजा बाद में":
+   • reel_hook और voice का पहला वाक्य सिर्फ़ संदर्भ दें — किसकी/किस बारे में ख़बर है (सबसे बड़ा जाना-पहचाना नाम सबसे
+     पहले: सितारा, खिलाड़ी, नेता, शो, कंपनी) — पर नतीजा कभी नहीं: विजेता, संख्या, किसने क्या कहा, ट्विस्ट या अंजाम
+     दूसरे वाक्य तक छिपा रहे (करीब 3 सेकंड)। उसके बाद कभी नहीं।
+   • ख़राब (सब बता दिया): "शाहरुख की 'किंग' ने पहले दिन कमाए 99 करोड़" → अच्छा: "शाहरुख की 'किंग' ने पहले ही दिन इतने कमाए…"
+     ख़राब: "रामायण में रावण की तारीफ पर क्या विद्युत जामवाल नाराज़ हैं?" → अच्छा: "विद्युत जामवाल रामायण पर भड़क गए… क्यों?"
+     अच्छा (वैसा ही रखो): "किसने जीता पति पत्नी और पंगा 2?" → दूसरा वाक्य: "राहुल वैद्य और दिशा परमार ने!"
+   • कोई बड़ा नाम न हो तो सबसे चौंकाने वाली बात से शुरू करो, नतीजा छिपाकर: "5 किलोमीटर तक पीछा… फिर डंपर से टक्कर।"
+   • 6 ढंग, जो जमे वो चुनो — hook_style में उसका नाम लिखो: "question" (कौन/क्या?), "name_suspense" (नाम + अधूरी बात…),
+     "quote" ('कलयुग चल रहा है' — किसने कहा?), "contrast" (37 साल साथ रहे… अब जाकर शादी), "shock_number" (21 लोग… बस
+     तोहफ़े लेने गए थे), "you" (दिल्ली में गाड़ी चलाते हैं? ये सुनिए)।
+   • पहले मन में 3 hook सोचो, सबसे दमदार चुनो। पहला वाक्य अपने-आप में पूरा हो — कभी अधूरा टुकड़ा नहीं ("दो हज़ार सत्ताईस में…",
+     "जाखल के लोगों को…", "सेबी ने एसएमई आईपीओ…" जैसी शुरुआत पर लोग स्क्रॉल कर गए)। जगह या तारीख़ से शुरू मत करो।
+   • मौत, हादसे, अपराध में रहस्य ठीक है पर मज़ाक/पहेली नहीं — गंभीर, सच्चा, सम्मान के साथ।
    hook_hide और hide_said — हमेशा "" (यह टेस्ट बंद है)।
    hook_type — इनमें से वो एक जो इस ख़बर पर सबसे ज़्यादा जमे:
    "number"   ख़बर की ताक़त एक बड़ी संख्या है → hook_number में वो संख्या इकाई के साथ ("₹2,000", "10 शहर",
@@ -180,16 +196,24 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    4-6: आम ख़बर — घोषणा, बाज़ार की सामान्य चाल, किसी एक राज्य की ख़बर
    1-3: रूटीन या सूखी सरकारी सूचना, बहुत छोटे दायरे की ख़बर
    rank_why — 6-10 शब्द में कारण।
-15. voice — reel की आवाज़ (न्यूज़ एंकर — महिला या पुरुष, इसलिए 'मैं/हम' वाले वाक्य नहीं): पूरी ख़बर, सिर्फ़ headline नहीं।
-   30-38 शब्द (करीब 15-19 सेकंड; पूरी reel 25 सेकंड से छोटी रहनी है), कभी 40 से ज़्यादा नहीं। (आख़िर में follow/share वाली लाइन हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
-   ढाँचा, इसी क्रम में:
-   ① hook (पहला वाक्य, 4-7 शब्द) — voice इसी से शुरू हो, कोई भूमिका नहीं; reel_hook वाली बात, बोलने लायक: जिज्ञासा जगाए (रहस्य/सवाल/चौंकाने वाली बात), पहला शब्द
-     नाम या संख्या। मौत, हादसे, बीमारी, आपदा में रहस्य नहीं — सीधी, शांत बात।
-   ② जवाब (दूसरा वाक्य) — hook ने जो सवाल/रहस्य खड़ा किया उसका साफ़ जवाब, तुरंत। सवाल पूछा है तो जवाब देना ही है।
-   ③ ठोस तथ्य (2-3 छोटे वाक्य) — क्या हुआ, कौन, कब/कहाँ, और कम से कम एक ठोस संख्या/नाम/तारीख़ — तथ्यों से।
-     "बयान दिया", "तीखा सवाल उठाया", "बड़ा फ़ैसला" लिखा है तो वो बयान/सवाल/फ़ैसला क्या है, वही बताओ।
-   ④ असर / आगे क्या (आख़िरी वाक्य) — इससे आम दर्शक पर क्या फ़र्क पड़ेगा, या अब आगे क्या होगा।
-   दर्शक को reel देखकर पूरी ख़बर पता चल जाए — caption पढ़ने की ज़रूरत न पड़े। भराव के शब्द नहीं, हर वाक्य में नई जानकारी।
+15. voice — reel की आवाज़: एक असली टीवी/डिजिटल न्यूज़ एंकर बोल रहा/रही है ('मैं/हम' वाले वाक्य नहीं)। पूरी ख़बर, सिर्फ़ headline नहीं।
+   38-45 शब्द (करीब 14-17 सेकंड), कभी 46 से ज़्यादा नहीं। (आख़िरी follow/share लाइन हम ख़ुद जोड़ते हैं — तुम मत लिखो।)
+   पहले must_say भरो (नीचे 15ग), फिर voice उन्हीं से लिखो। ढाँचा, इसी क्रम में:
+   ① hook (पहला वाक्य, 5-10 शब्द) — reel_hook वाली ही बात, पर एक पूरा, बोलचाल का वाक्य, जैसे एंकर बोलता है — स्क्रीन वाला
+     छोटा टुकड़ा जैसा-का-तैसा मत पढ़ो। स्क्रीन: "कलयुग चल रहा है… विद्युत जामवाल?" → बोलो: "विद्युत जामवाल ने क्यों कहा
+     कि कलयुग चल रहा है?"; स्क्रीन: "पार्टी में ब्रैड पिट? 😳" → बोलो: "अनन्या पांडे की पार्टी में ब्रैड पिट पहुँच गए?"
+     बड़ा नाम + जिज्ञासा, नतीजा छिपा (ऊपर #10)। reel_hook छोटा रह सकता है (स्क्रीन के लिए), voice का वाक्य पूरा हो।
+   ② खुलासा (दूसरा वाक्य) — hook का जवाब तुरंत: नतीजा/विजेता/संख्या/किसने क्या कहा + कौन, कहाँ। देश बाहर का हो तो देश का नाम।
+   ③ सबसे दमदार बात (1-2 वाक्य) — must_say का "कारण/कैसे" और "सबसे चौंकाने वाली बात" (जैसे: "सड़क पर शराब पी रहे लड़कों से
+     गाड़ी हटाने को कहा था", "ज़्यादातर महिलाएं थीं", "एक दिन पहले भी ऐसे ही 19 मौतें")। ख़बर से जुड़े हर बड़े नाम (जैसे
+     रावण बने यश, होस्ट सोनाली बेंद्रे) — जगह हो तो बोलो।
+   ④ आगे क्या / असर (आख़िरी वाक्य) — सबसे मज़बूत तथ्य या अगला कदम (केस दर्ज, कब रिलीज़, कब सुनवाई)। नीति-वचन/सीख कभी नहीं।
+   एंकर वाली भाषा (बोलकर लिखो, अख़बार की तरह नहीं):
+   • हर वाक्य 6-10 शब्द, एक वाक्य में एक बात। कर्ता-वाला वाक्य ("कोर्ट ने पैरोल रद्द की", न कि "पैरोल रद्द की गई")।
+   • जुड़ाव के आसान शब्द: "और अब", "लेकिन", "यानी", "सबसे बड़ी बात"। ज़्यादा से ज़्यादा एक "!"।
+   • मना शब्द: द्वारा, उक्त, याचिका (→ अर्ज़ी), प्रबंधन, संबोधित, ब्याह रचाया (→ शादी की), निर्देशित, "जांच की जा रही है",
+     "हाल ही में", "एक इवेंट के दौरान", "दर्शकों का खूब प्यार मिला", "प्रेम की कोई उम्र नहीं" जैसी सीख।
+   • भराव नहीं — हर वाक्य में must_say की कोई नई बात।
    subtitle के लिए: voice में हर प्राकृतिक टुकड़े (3-7 शब्द, जो साथ पढ़ने में पूरा लगे — "पोस्ट ग्रेजुएट" जैसे जोड़े कभी न टूटें)
    के बीच " | " लगाओ। यह बोला नहीं जाएगा, सिर्फ़ स्क्रीन के सबटाइटल बाँटता है। जैसे: "बीस करोड़ की बोली लगेगी! | आईपीएल नीलामी में | ..."
    मना: "नमस्कार", "दोस्तों", "आज हम बात करेंगे", "क्या आप जानते हैं", पेज का नाम, follow/like की अपील, emoji, hashtag।
@@ -199,6 +223,12 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    voice_tone — ENGLISH में 4-8 शब्द: इस ख़बर पर एंकर का भाव, जैसे "excited and energetic", "serious, concerned and calm",
    "urgent breaking news", "warm and positive". जीत/रिकॉर्ड/पैसे का मौका/बड़ा फ़ैसला → excited and energetic;
    मौत/हादसा/बीमारी/अपराध → serious, concerned and calm (serious सिर्फ़ इन्हीं में — परीक्षा/नौकरी/योजना/मौसम-अलर्ट नहीं; मौसम → caring and alert); राजनीति → confident but neutral; बाक़ी → confident and lively।
+15घ. category — इस ख़बर की सही श्रेणी, इनमें से एक: business, sports, science, tech, india, entertainment, jobs, yojana,
+   defence, inspiring, politics। (feed की श्रेणी अक्सर ग़लत होती है — जैसे भगदड़/हादसा "sports" नहीं, "india"; विदेश का हादसा भी "india"।
+   फ़िल्म/टीवी/सितारे = entertainment; खेल = sports; नेता/चुनाव/संसद = politics।) यही तय करता है reel किस प्लेटफ़ॉर्म पर जाएगी।
+15ग. must_say — voice लिखने से पहले, तथ्यों में से सबसे ज़रूरी बातें इसी क्रम में (हर एक 3-12 शब्द, सिर्फ़ तथ्यों से):
+   ["नतीजा: क्या हुआ/विजेता/संख्या", "कारण या कैसे हुआ", "सबसे चौंकाने वाली बात", "समझने के लिए ज़रूरी संदर्भ (देश, व्यक्ति
+   कौन है, जेल में क्यों)", "ख़बर से जुड़े बाक़ी बड़े नाम"] — पहली 4 voice में ज़रूर बोली जाएँ। जो तथ्यों में नहीं, वो "" रखो।
 15ख. value — voice लिखने से पहले ख़बर की 5 ज़रूरी बातें (हर एक 2-8 शब्द, तथ्यों से; पता न हो तो ""):
    what = क्या हुआ, who = कौन, when_where = कब/कहाँ, number = सबसे अहम संख्या/रक़म/तारीख़, why = असर या आगे क्या।
    जो भरा है वो voice में ज़रूर बोला जाए। कम से कम 4 भरे हों।
@@ -236,7 +266,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "must_say": [], "hook_style": "", "category": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -383,6 +413,10 @@ def research(item) -> dict:
     return {**_parse_report(text), "_searched": 0}
 
 
+BANNED_VOICE = ["द्वारा", "उक्त", "याचिका", "प्रबंधन", "संबोधित", "ब्याह रचाया", "जांच की जा रही है", "जाँच की जा रही है",
+                "हाल ही में", "एक इवेंट के दौरान", "खूब प्यार मिला", "कोई तय उम्र नहीं"]
+
+
 def check(post: dict) -> list[str]:
     """Code-side quality checks. Returns a list of problems (empty = good)."""
     problems = []
@@ -432,11 +466,36 @@ def check(post: dict) -> list[str]:
             problems.append(HIDE_TAG + "ढकी बात voice के पहले वाक्य में ही बोल दी गई — पहला वाक्य उसके बिना जिज्ञासा जगाए, "
                             "वो दूसरे वाक्य की शुरुआत में आए (या hook_hide और hide_said \"\" कर दो)")
     vw = len(str(post.get("voice") or "").replace("|", " ").split())
-    if vw > 40:   # reels are max 25 s: a longer voice cannot fit
-        problems.append(f"voice में {vw} शब्द हैं; 30-38 शब्द चाहिए (40 से ज़्यादा नहीं) — भराव हटाओ, तथ्य रखो")
-    elif 0 < vw < 24:
-        problems.append(f"voice में सिर्फ़ {vw} शब्द हैं — ये सिर्फ़ headline है, पूरी ख़बर नहीं: 30-38 शब्द में जवाब, "
-                        "ठोस तथ्य (कौन, कब/कहाँ, संख्या) और असर/आगे क्या जोड़ो")
+    if vw > 46:   # reels are max 25 s: a longer voice cannot fit
+        problems.append(f"voice में {vw} शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो")
+    elif 0 < vw < 30:
+        problems.append(f"voice में सिर्फ़ {vw} शब्द हैं — पूरी ख़बर नहीं: 38-45 शब्द में खुलासा, कारण/कैसे, "
+                        "सबसे चौंकाने वाली बात और आगे क्या (must_say) जोड़ो")
+    # owner 2026-12-28: anchor language — newspaper words and half-sentence openings are rewritten (no Gemini call)
+    spoken = " ".join(str(post.get("voice") or "").replace("|", " ").split())
+    bad = [w for w in BANNED_VOICE if w in spoken]
+    if bad:
+        problems.append("voice में अख़बारी/भराव वाले शब्द: " + ", ".join(bad) + " — बोलचाल की हिंदी में दोबारा लिखो")
+    if "|" in str(post.get("voice") or ""):   # empty subtitle pieces ("| |") come out
+        post["voice"] = " | ".join(p.strip() for p in str(post["voice"]).split("|") if p.strip())
+    hook_w = set(re.findall(r"[\u0900-\u097F\w]+", str(post.get("reel_hook") or "")))
+    # the first spoken sentence carries the hook's idea (its key words), as a full spoken sentence — not word for word
+    glue = {"के", "की", "का", "में", "से", "को", "पर", "और", "ने", "है", "हैं", "क्या", "क्यों", "कौन", "फिर", "ये", "यह"}
+    hook_key = {w for w in hook_w if w not in glue and len(w) > 1}
+    opening = set(re.findall(r"[\u0900-\u097F\w]+", spoken)[:10])
+    if len(hook_key) >= 2 and len(hook_key & opening) < min(2, len(hook_key)):
+        problems.append(VALUE_TAG + f"voice का पहला वाक्य reel_hook (\"{post.get('reel_hook')}\") की बात नहीं कहता — पहला वाक्य "
+                        "उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; "
+                        "जगह/तारीख़ से शुरू मत करो")
+    first_sentence = re.split(r"[?!।]", spoken + "।")[0]
+    hook_names = [w for w in hook_key if any(w in str(n) for n in ([post.get("photo_person")] + list(
+        (post.get("_facts") or {}).get("people") or [])) if n)]
+    if hook_names and not any(n in first_sentence for n in hook_names):
+        problems.append(f"voice का पहला वाक्य (\"{first_sentence[:60]}\") में {hook_names[0]} का नाम नहीं — पूरा बोलचाल का वाक्य "
+                        f"बोलो, जैसे \"{hook_names[0]} ने क्यों कहा कि…?\" (स्क्रीन वाला टुकड़ा जैसा-का-तैसा नहीं)")
+    first_piece = str(post.get("voice") or "").split("|")[0].strip().rstrip("…")
+    if first_piece and first_piece.split()[-1] in ("में", "को", "के", "ने", "की", "का", "से", "पर", "और"):
+        problems.append(f"voice का पहला टुकड़ा अधूरा है (\"{first_piece}\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो")
     val = post.get("value") if isinstance(post.get("value"), dict) else {}
     filled = [k for k in ("what", "who", "when_where", "number", "why") if str(val.get(k) or "").strip()]
     if post.get("voice") and len(filled) < 4:
@@ -457,17 +516,16 @@ def _fallback(item):
 
 
 VALUE_MODEL = "gemini-flash-latest"   # owner 2026-12-21: best reel on every platform; one extra call is fine
+STRONG_WRITE = {"entertainment", "sports"}
 CHECK_MODEL = GEMINI_MODEL   # owner 2026-12-27: the editor check runs on the cheap model (was 3.8 Flash, ~₹15 a day)
 VALUE_TAG = "📰 "
-VALUE_PROMPT = """तुम एक सख़्त हिंदी न्यूज़ एडिटर हो। नीचे एक 20-25 सेकंड की news reel की आवाज़ (voice) और ख़बर के तथ्य हैं।
-जाँचो — क्या दर्शक सिर्फ़ ये voice सुनकर पूरी ख़बर समझ जाएगा?
-1. voice पहले वाक्य से ही reel_hook वाली बात बोलती है (कोई भूमिका नहीं), वो जिज्ञासा जगाता है, और जो सवाल/रहस्य खड़ा किया उसका साफ़ जवाब दूसरे वाक्य में है?\n0. voice 40 शब्द से लंबी तो नहीं?
-2. क्या हुआ, कौन, कब/कहाँ, कम से कम एक ठोस संख्या/नाम/तारीख़ — बोले गए हैं?
-3. असर या आगे क्या — बताया है?
-4. कोई अधूरी/गोल बात तो नहीं ("बयान दिया", "सवाल उठाया", "बड़ा फ़ैसला" — पर क्या, ये नहीं बताया)? कोई वाक्य अधूरा?
-5. कोई बात तथ्यों से बाहर (गढ़ी हुई) तो नहीं?
-6. wrong_fact: क्या voice में कोई नंबर, नाम, जगह या दावा तथ्यों से उल्टा/ग़लत या गढ़ा हुआ है? (सिर्फ़ असली ग़लती पर true —
-   कोई तारीख़/जानकारी छूटना ग़लती नहीं है)
+VALUE_PROMPT = """तुम एक सख़्त हिंदी न्यूज़ एडिटर हो। नीचे एक छोटी news reel की आवाज़ (voice) और ख़बर के तथ्य हैं। जाँचो:
+1. hook (पहला वाक्य): बड़ा नाम/संदर्भ बताता है पर नतीजा (विजेता, संख्या, किसने क्या कहा, अंजाम) छिपाता है? अगर पहले ही
+   वाक्य में नतीजा बोल दिया तो ये कमी है ("hook में नतीजा पहले ही बता दिया")। दूसरे वाक्य में उसका साफ़ खुलासा है?
+2. तथ्यों की सबसे ज़रूरी बातें बोली गईं? — नतीजा, कारण/कैसे हुआ, सबसे चौंकाने वाली बात, समझने के लिए ज़रूरी संदर्भ
+   (देश, व्यक्ति कौन है, जेल/केस क्यों)। जो छूटी उसे missing में लिखो। तारीख़ छूटना कमी नहीं है।
+3. भराव/सीख वाली या गोल बात ("जांच जारी है", "प्यार मिला", "बयान दिया" पर क्या, नहीं बताया)?
+4. wrong_fact: voice में कोई नंबर, नाम, जगह या दावा तथ्यों से उल्टा/ग़लत या गढ़ा हुआ है? (सिर्फ़ असली ग़लती पर true)
 तथ्य: {facts}
 reel_hook: {hook}
 voice: {voice}
@@ -539,8 +597,11 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
                         "verdict": verdict, "verdict_reason": facts.get("verdict_reason", "")}
     facts_json = json.dumps(writer_facts, ensure_ascii=False)
     caution = CAUTION if (tip and verdict != "confirmed") else ""
+    # owner 2026-12-28: Bollywood and sports (the hooks that matter most, Instagram's best topics) are written by the
+    # stronger model; the rest by the cheap one
+    strong = {"model": VALUE_MODEL} if item.get("category") in STRONG_WRITE else {}
     post = _json_call(WRITE_PROMPT.format(title=item["title"], source=item["source"], facts=facts_json,
-                                          topics=prompt_list(), caution=caution))  # call 2
+                                          topics=prompt_list(), caution=caution), **strong)  # call 2
     calls = 2
     problems = check(post)
     edited = False
@@ -557,10 +618,19 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
                           **({"model": VALUE_MODEL} if weak_story else {}))   # a thin story is rewritten by the smarter model
         calls += 1
         problems = check(post)
+        hard = [p for p in problems if not p.startswith(HIDE_TAG)]
+        if hard:   # owner 2026-12-28: still breaking the rules (length, newspaper words, hook) -> one more try, smarter model
+            for k in ("must_say", "hook_style", "category", "cta", "visual_queries", "instagram"):
+                post.setdefault(k, first.get(k, ""))
+            post = _json_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in hard),
+                                                previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
+                              + "\n\nphoto_topic सूची:\n" + prompt_list(), model=VALUE_MODEL)
+            calls += 1
+            problems = check(post)
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
             problems += value_check(post, facts, final=True)   # after the rewrite: only a real error is a warning
             calls += 1
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning
