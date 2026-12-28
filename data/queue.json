@@ -23933,5 +23933,72 @@
     "story_at": "2026-12-28T20:04:28.326246+05:30",
     "story_fb": "",
     "story_ig": "17928776082456283"
+  },
+  {
+    "id": "zf626f70c7de",
+    "status": "approved",
+    "created": "2026-12-28T21:31:21.968262+05:30",
+    "image": "output/2026-12-28_2131/zf626f70c7de.jpg",
+    "caption": "🚀 आंख की कॉर्निया हवा से सांस कैसे लेती है?\n\nआंख की कॉर्निया में कोई रक्त वाहिका नहीं होती है। यह सीधे हवा से जरूरी ऑक्सीजन सोखकर पारदर्शी बनी रहती है। The human cornea absorbs oxygen directly from the air.\n\nस्रोत: Encyclopaedia Britannica\n📷 फ़ाइल फोटो: Megor1 / Wikimedia Commons (CC BY-SA 3.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HumanBody #EyeFacts #Cornea #ScienceFacts",
+    "source_link": "https://www.britannica.com/science/cornea",
+    "category": "science",
+    "headline": "आंख की कॉर्निया हवा से सांस कैसे लेती है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "मानव शरीर की अनोखी बनावट की रोचक जानकारी।",
+    "gemini_calls": 4,
+    "photo": "commons: A human eye 1 day after a cornea transplant.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:A_human_eye_1_day_after_a_cornea_transplant.jpg",
+        "credit": "Megor1 / Wikimedia Commons (CC BY-SA 3.0)",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-73712/",
+        "credit": "Engin_Akyurt",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-73710/",
+        "credit": "Engin_Akyurt",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 70,
+      "issues": [
+        "1 जगह असली तस्वीर नहीं (सादा बैकग्राउंड)",
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 47 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 कॉर्निया सीधे हवा से ऑक्सीजन लेती है। क्या आपको यह अनोखा फ़ैक्ट पहले पता था?",
+    "format": "reel",
+    "video": "output/2026-12-28_2131/zf626f70c7de.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "आंख की कॉर्निया आखिर सांस कैसे लेती है, इसका राज़ बेहद अनोखा है। दरअसल इसमें कोई रक्त वाहिका नहीं होती, इसलिए यह जरूरी ऑक्सीजन सीधे बाहर की हवा से सोखती है।",
+    "reel_secs": 14.9,
+    "fact": true,
+    "cost_usd": 0.035422,
+    "tg_file": "BAACAgUAAxkDAAIHWmsyiFXNUia0zF7cgXv9J3zIVNiQAALGJQACeraYVW5dbzLi7JDkPQQ"
   }
 ]
