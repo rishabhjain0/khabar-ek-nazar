@@ -104,7 +104,7 @@ def collect(now, replied):
                     out.append({"key": "fb:" + c["id"], "platform": "facebook", "id": c["id"],
                                 "text": (c.get("message") or "").strip(), "headline": head})
             except Exception as e:
-                if "nonexisting field" not in str(e):   # some posts (e.g. fact reels) have no comments field
+                if "nonexisting field" not in str(e) and "does not exist" not in str(e):   # fact reels / removed posts
                     print(f"  FB comments of {pid}: {e}")
         if v.get("ig_id") and IG_USER_ID:
             try:
@@ -166,11 +166,15 @@ def run(now, dry_run=False):
             _post(c["id"] + ("/comments" if c["platform"] == "facebook" else "/replies"), text)
             replied[c["key"]] = now.isoformat()
             done += 1
+            from . import health
+            health.outcome("Comment replies", True, "", "")
             lines.append(f"{'📘' if c['platform'] == 'facebook' else '📸'} “{c['text'][:80]}”\n   ↳ {text}")
             print(f"  replied [{c['platform']}] {c['text'][:50]} -> {text[:60]}")
             time.sleep(REPLY_GAP_SECONDS)          # spaced out, so it never looks like a spam burst
         except Exception as e:                       # not marked: tried again next run
             print(f"  reply failed [{c['platform']}]: {e}")
+            from . import health
+            health.outcome("Comment replies", False, "", f"{c['platform']}: {str(e)[:200]}")
     if not dry_run:
         store.save("replied", replied)
         if lines:

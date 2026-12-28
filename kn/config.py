@@ -160,7 +160,7 @@ CARRY_HOURS = 3
 CARRY_MAX = 2
 # Comment replies (kn/comments.py): after each post run, one Gemini call answers all new comments on posts from
 # the last few days, each reply ending with a follow invite. Spaced out so it never looks like a spam burst.
-REPLY_WINDOW_DAYS = 3
+REPLY_WINDOW_DAYS = 10   # owner 2026-12-28: was 3 — comments on older reels (20 of 32 in 14 days) were never seen
 MAX_REPLIES_PER_RUN = 25
 REPLY_GAP_SECONDS = 4
 # YouTube: only the best reels go up as Shorts — at most YT_DAILY_LIMIT a day, at these slots, YT_MIN_GAP_HOURS apart.
