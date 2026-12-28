@@ -22560,7 +22560,10 @@
     "own_comments": [
       "1929735784955865_1011776708312427",
       "18130600826318308"
-    ]
+    ],
+    "story_at": "2026-12-28T06:33:12.701916+05:30",
+    "story_fb": "2191466391741125",
+    "story_ig": ""
   },
   {
     "id": "48a59a2d6616",
@@ -22607,5 +22610,66 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHIGsxNxfi75eVAo9-RNfDXGxc9FpDAALBIQACVhmIVZ-sWd8rrjCcPQQ",
     "tg_msg": 1824
+  },
+  {
+    "id": "301320b03e6f",
+    "status": "posted",
+    "created": "2026-12-28T06:30:54.461608+05:30",
+    "image": "output/2026-12-28_0630/301320b03e6f.jpg",
+    "caption": "🎬 रामायण में रावण की वाहवाही से विद्युत जामवाल नाराज़\n📍 मुंबई, महाराष्ट्र\n\nअभिनेता विद्युत जामवाल ने फिल्म रामायण में रावण की प्रशंसा पर जताई नाराजगी। Vidyut Jammwal criticized praise of Ravana character in film Ramayana.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @mevidyutjammwal\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VidyutJammwal #Yash #Ramayana #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcThXc0RPU1pYYUdneWJDRE1YVXEtMjN2WW5rNkVnMERuUkdaTFlFalBlSGZyS2QtdFNncGV4ZjdLamY5clUzUHZlWkdqTzBmREw2WnF2RzBHb19XRGhFcXVEZ2luNS0yR2F3U3BNT3MzbjBmUEUxWHVSVGhMcGVRLUUxVVVlTFYyQlk5M3VYU2N3MHZ0bEdmQTBjeHN2R2s5RTFBSm5xdm0xWDlvM29mYWs3VVRqemdiUHhFZUFPYW9Kd0VBWENJMUJPZ1NYYWluZWlhdjNjRjBnVFFiOVZNckdVVnZRcTNReFZVZGFlOERZQzDSAfgBQVVfeXFMTVNDVFJYYXB4cWFxRXQ1RFREVVdOeUlMZTQwMWFsVDNXU05Oai1iOFZnQnJxODhqbHJhM3BPYVoxck5DeXJrX2drVFpZQWJaM0s4czNENFRYQUVVUk9Id2JfVEY5WE8xTW5ZQ1FDMTlvYWx2MFFHZTVVYnk5a1lTR2hBb09JZHVycnQ0MXFQaFQ0NGczY0dwUk5GUkpnTmYwN3FDQ05YT09MVFRaT0F2Tk1YUUxERWtNOFhJdUxrRXJ0XzIxSXlXS1lpazN6aTNWVW5pRFVqT0FvaDJjZHJYY0wyVVhlNTNTR2I0eW9TX2szaDZEMGpjaUY?oc=5",
+    "category": "entertainment",
+    "headline": "रामायण में रावण की वाहवाही से विद्युत जामवाल नाराज़",
+    "score": 23,
+    "rank": 5,
+    "rank_why": "सेलिब्रिटी का बयान होने के कारण लोग देखेंगे।",
+    "gemini_calls": 4,
+    "photo": "Instagram @mevidyutjammwal",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @mevidyutjammwal",
+        "url": "https://www.instagram.com/p/De_Gon9jMKO/",
+        "credit": "📷 @mevidyutjammwal",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @mevidyutjammwal",
+        "url": "https://www.instagram.com/p/De_Gon9jMKO/",
+        "credit": "📷 @mevidyutjammwal",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Yash"
+    ],
+    "first_comment": "📌 विद्युत जामवाल ने हाल ही में मुंबई में आयोजित एक कार्यक्रम के दौरान यह बयान दिया है। क्या फिल्मों में नकारात्मक पात्रों की तारीफ से समाज की सोच बदलती है?",
+    "format": "reel",
+    "video": "output/2026-12-28_0630/301320b03e6f.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "रामायण में रावण की तारीफ पर | क्या अभिनेता विद्युत जामवाल नाराज़ हैं? | हाल ही में मुंबई में एक इवेंट के दौरान | विद्युत ने कहा कि दोस्तों द्वारा रावण की तारीफ से साबित होता है कि | कलयुग चल रहा है।",
+    "reel_secs": 15.9,
+    "auto": true,
+    "cost_usd": 0.020357,
+    "tg_file": "BAACAgUAAxkDAAIHJWsxtU5AanOJe9UcR5dYiM-EydRyAALWIgACVhmQVW97ndyW1qbkPQQ",
+    "fb_post_id": "1336218482012803",
+    "posted": "2026-12-28T06:30:54.461608+05:30",
+    "ig_id": "18011428238794865",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1336218482012803_1781398553406367",
+      "18487305613114849"
+    ]
   }
 ]
