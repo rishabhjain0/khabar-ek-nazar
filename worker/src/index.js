@@ -23,11 +23,11 @@ const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
 // news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 8 slots, the BEST approved post each
 // (owner 2026-12-12: max 8 a day; past 8 every ✅/🚀/⏫ asks for a second confirmation — see onCallback)
-const POST_SLOTS = ["06:30", "07:30", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"];   // kn/config.py POST_SLOTS_IST
+const POST_SLOTS = ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"];   // kn/config.py POST_SLOTS_IST (owner 2026-12-28)
 const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 // OWNER'S RULES (2026-12-12): YouTube max 5 · Facebook max 8 · Instagram as many as we have · Stories often.
 // Instagram-only slots (kn/config.py IG_ONLY_SLOTS_IST): the post job runs and posts the best approved one to Instagram only.
-const IG_SLOTS = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"];
+const IG_SLOTS = ["08:00", "10:00", "20:00", "21:00", "22:00", "23:00"];   // kn/config.py IG_ONLY_SLOTS_IST (owner 2026-12-28)
 const ALL_SLOTS = [...POST_SLOTS, ...IG_SLOTS].sort();
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
@@ -224,11 +224,11 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes).
-Rules: YouTube max 5 Shorts a day; Facebook max 8 posts a day; Instagram as many as there are; Stories (FB+IG) at every slot,
-max 12 a day. At 8 Facebook slots (10:00-20:30) the BEST approved post (highest trending score, minus 1 point per hour
-waiting; ⏫ ones first) goes to Facebook; if none is approved the slot is skipped. After 8 posts in a day, every ✅/🚀/⏫ tap
+Rules: YouTube max 6 Shorts a day (11:00, 13:00, 15:00, 17:00, 19:00, 21:00); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment and sports; Stories (FB+IG) at every slot,
+max 12 a day. At 9 Facebook slots (11:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
+waiting; ⏫ ones first) goes to Facebook (and to Instagram only if it is Bollywood or sports). After 9 posts in a day, every ✅/🚀/⏫ tap
 asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
-08:00, 09:00, 11:00, 14:00, 16:00, 21:30, 22:30, 23:30 (and Facebook slots after Facebook's 8) post the best approved post to Instagram only.
+08:00, 10:00, 20:00, 21:00, 22:00, 23:00 post an approved Bollywood/sports reel to Instagram only; if none is approved the bot makes one itself and posts it (no preview).
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
@@ -1216,11 +1216,7 @@ export default {
     else {
       // An Instagram-only slot with nothing approved has nothing to post: don't start a job for it (saves GitHub
       // Actions minutes). Its Story / leftover work is done by the next half-hourly news run ("catch-up").
-      let skip = false;
-      if (isPost && IG_SLOTS.includes(t)) {
-        const s = await snapshot(env);
-        skip = !s.approved.length && !s.postingNow.length;
-      }
+      let skip = false;   // owner 2026-12-28: Instagram-only slots always run — the bot makes its own Bollywood/sports reel
       if (isPost && !skip) jobs.push(startWorkflow(env, "post.yml", { mode: "slot" }));
       if (isNews) jobs.push(startWorkflow(env, "generate.yml"));
     }

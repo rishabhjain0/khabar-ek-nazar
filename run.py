@@ -23,7 +23,7 @@ from pathlib import Path
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
 from kn.config import (LIST_SKIP, OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
+                       POST_SLOTS_IST, IG_TOPICS, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
                        CARRY_MAX, PHOTO_POSTS, MONTAGE_ON, YT_COPY_MIN_RANK, YT_COPY_A)
@@ -1207,6 +1207,15 @@ def _post_slot(a):
     fb = done_today < DAILY_POST_LIMIT and (fb_slot or bool(urgent) or a.now_only)
     if not fb:
         print(f"Facebook: {done_today}/{DAILY_POST_LIMIT} today{'' if fb_slot else ', Instagram-only slot'} — Instagram only")
+    if not fb_slot and key and not urgent and not a.now_only:
+        # owner 2026-12-28: an Instagram-only slot posts Bollywood/sports only — an approved one, else its own
+        ig_ready = [e for e in approved if e not in stale and e.get("category") in IG_TOPICS]
+        ig_ready.sort(key=lambda e: (bool(e.get("breaking")), e.get("_pri", 0), best_rank(e, now)), reverse=True)
+        if ig_ready:
+            _publish(ig_ready[0], now, a.dry_run, fb=False)
+        else:
+            _ig_autofill(now, a.dry_run)
+        return
     if not urgent and not a.now_only and brk:
         todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (counts toward the daily limit)
         print(f"🚨 breaking first: {brk[0]['headline']}")
@@ -1433,6 +1442,67 @@ def _fb_done_today(now):
                and not k.startswith("z"))   # "z…" = daily fact reels (extra, owner 2026-12-22)
 
 
+def _tg_copy(entry):
+    """Keep a Telegram copy of a reel nobody previewed (the YouTube job downloads the file from Telegram; output/ is
+    not in git). Sent silently and deleted at once — the file id stays valid, the chat stays clean."""
+    try:
+        msg = telegram.send_media(OUTPUT.parent / entry["video"], entry["headline"], video=True, silent=True)
+        if msg and (msg.get("video") or {}).get("file_id"):
+            entry["tg_file"] = msg["video"]["file_id"]
+        if msg and msg.get("message_id"):
+            telegram.delete_message(msg["message_id"])
+    except Exception as e:
+        print(f"  Telegram copy not kept: {str(e)[:80]}")
+
+
+def _ig_autofill(now, dry_run=False):
+    """Owner 2026-12-28: an Instagram-only slot with no approved Bollywood/sports reel — the bot picks the best fresh
+    Bollywood story (else sports) from the news, makes the reel and posts it on Instagram itself. No Telegram preview.
+    Never: stories the bot refuses (sensitive) or ones Google could not confirm / that look old."""
+    q = store.queue()
+    have = {e["id"] for e in q} | set(store.load("posts_log", {}))
+    age = lambda it: ((now - datetime.fromisoformat(it["offered"])).total_seconds() / 3600 if it.get("offered") else 0) + it.get("age_h", 0)
+    pool = lambda items: [it for it in items if it["id"] not in have and it.get("category") in IG_TOPICS and age(it) <= 12]
+    rank = lambda it: (it.get("category") == "entertainment", it.get("score", 0) - age(it))   # Bollywood first
+    cands = sorted(pool(store.load("offered", {}).values()), key=rank, reverse=True)
+    if not cands:
+        cands = sorted(pool(news.fetch_all()), key=rank, reverse=True)
+    folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
+    for item in cands[:3]:
+        usage.start_item()
+        try:
+            post = rewrite.rewrite(item)
+        except Exception as e:
+            print(f"  Instagram auto: rewrite failed ({e})")
+            continue
+        unsure = any(("🔎" in f) or ("🕰️" in f) for f in (post.get("_flags") or []))
+        if post.get("sensitive") or unsure or (post.get("category") and post["category"] not in IG_TOPICS):
+            print(f"  Instagram auto: skipped ({'unverified/old' if unsure else 'sensitive' if post.get('sensitive') else post.get('category')}): {item['title'][:60]}")
+            usage.count("skipped", usd=usage.item_cost())
+            news.mark_seen([item["id"]])
+            continue
+        cost = usage.item_cost()
+        entry = _build(item, post, 0, folder, now, reel=True, remember=not dry_run)
+        if entry.get("format") != "reel" or not entry.get("video") or entry.get("category") not in IG_TOPICS:
+            print(f"  Instagram auto: no reel made for {item['title'][:50]}")
+            continue
+        entry.update(status="approved", auto=True, ig_auto=True, cost_usd=cost + usage.item_cost())
+        usage.count("previews", usd=entry["cost_usd"])
+        print(f"  📸 Instagram auto: {entry['headline']} ({entry.get('category')})")
+        if dry_run:
+            return
+        _tg_copy(entry)
+        q.append(entry)
+        store.save_queue(q)
+        news.mark_seen([item["id"]])
+        news.remember_titles([item["title"]])
+        _publish(entry, now, False, fb=False)
+        telegram.note(f"📸 Instagram पर अपने-आप: {entry['headline'][:40]}")
+        usage.save()
+        return
+    print("Instagram auto: no Bollywood/sports story to make right now")
+
+
 def _publish_ig_only(entry, now):
     """Facebook's daily 8 are used up (or an Instagram-only slot): the post goes to Instagram only."""
     try:
@@ -1479,6 +1549,9 @@ def _publish(entry, now, dry_run, fb=True):
         print(f"[dry-run] would post{'' if fb else ' (Instagram only)'}: {entry['headline']}  ({entry['image']})")
         return
     if not fb:
+        if entry.get("category") not in IG_TOPICS:   # owner 2026-12-28: it waits for a Facebook slot instead
+            print(f"Instagram-only turn: {entry['headline'][:50]} is {entry.get('category')}, not an Instagram topic — waits for Facebook")
+            return
         if instagram.enabled():
             _publish_ig_only(entry, now)
         return
@@ -1553,8 +1626,11 @@ def cmd_check(_):
 
 
 def _post_instagram(entry):
-    """None = Instagram not set up; True = posted; False = failed (silent note, Facebook post stands)."""
+    """None = Instagram not set up (or not its topic); True = posted; False = failed (silent note, Facebook post stands)."""
     if not instagram.enabled():
+        return None
+    if entry.get("category") not in IG_TOPICS:   # owner 2026-12-28: Instagram gets only Bollywood and sports
+        print(f"  Instagram: skipped ({entry.get('category')} is not an Instagram topic)")
         return None
     try:
         if entry.get("format") == "reel":

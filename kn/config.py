@@ -136,12 +136,15 @@ BLOCKED_KEYWORDS = [
 # worst, evening 18-21 best), the BEST approved one at each of the 8 slots. Breaking news also counts.
 # Past 8, the Telegram bot asks for a second confirmation before anything is posted (worker/src/index.js).
 # (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
-POST_SLOTS_IST = ["06:30", "07:30", "10:00", "12:00", "13:30", "15:00", "17:00", "18:30", "19:30", "20:30"]   # 06:30/07:30 added 2026-12-15 (auto, early risers)
-DAILY_POST_LIMIT = 10   # 8 -> 10 on 2026-12-15 (the two early-morning slots)
+POST_SLOTS_IST = ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"]   # owner 2026-12-28: Facebook works 13-19 (morning slots got 7-15 views, 20:30 got 30)
+DAILY_POST_LIMIT = 9    # one per Facebook slot (owner 2026-12-28)
 # OWNER'S RULES (2026-12-12, FB 8 -> 10 on 2026-12-15): YouTube max 5 a day · Facebook max 10 a day · Instagram as many as we have · Stories often.
 # Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
 # Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
-IG_ONLY_SLOTS_IST = ["08:00", "09:00", "11:00", "14:00", "16:00", "21:30", "22:30", "23:30"]
+IG_ONLY_SLOTS_IST = ["08:00", "10:00", "20:00", "21:00", "22:00", "23:00"]   # owner 2026-12-28 (no 09:00/14:00 dips; late evening for Bollywood)
+# owner 2026-12-28: Instagram gets only Bollywood/entertainment and sports (592 / 141 views vs politics 65, schemes 42).
+# At the Instagram-only slots the bot posts an approved one, or makes one itself and posts it (no Telegram message).
+IG_TOPICS = {"entertainment", "sports"}
 ALL_SLOTS_IST = sorted(POST_SLOTS_IST + IG_ONLY_SLOTS_IST)
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
@@ -162,7 +165,7 @@ MAX_REPLIES_PER_RUN = 25
 REPLY_GAP_SECONDS = 4
 # YouTube: only the best reels go up as Shorts — at most YT_DAILY_LIMIT a day, at these slots, YT_MIN_GAP_HOURS apart.
 # At each YouTube slot the highest-'rank' reel posted (on FB/IG) in the last 12 hours that isn't on YouTube yet is uploaded.
-YT_SLOTS_IST = ["10:00", "12:00", "15:00", "17:00", "19:30", "20:30"]   # owner 2026-12-23: no 07:30, 20:30 added (post slots)
+YT_SLOTS_IST = ["11:00", "13:00", "15:00", "17:00", "19:00", "21:00"]   # owner 2026-12-28 (17:00/19:00 best; post or Instagram slots)
 YT_DAILY_LIMIT = 6   # owner 2026-12-23: 6 a day (was 5, and a timing bug let only 3 through)
 YT_MIN_GAP_HOURS = 1   # 19:30 and 20:30 are an hour apart; checked with 20 minutes' slack (uploads finish late)
 # owner 2026-12-23 (YouTube Analytics to 20 Dec): sports 40% / politics 37% of viewers stayed, jobs-schemes 11-16%,
