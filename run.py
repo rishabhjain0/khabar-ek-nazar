@@ -23,7 +23,7 @@ from pathlib import Path
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
 from kn.config import (LIST_SKIP, OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST, IG_TOPICS, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
+                       POST_SLOTS_IST, IG_TOPICS, FB_SKIP, FB_TOPIC_BONUS, YT_MIX_EVERY, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
                        CARRY_MAX, PHOTO_POSTS, MONTAGE_ON, YT_COPY_MIN_RANK, YT_COPY_A)
@@ -1045,7 +1045,10 @@ def _youtube_turn(now, dry_run=False):
         secs = e.get("reel_secs") or (len(str(e.get("voice_text") or "").replace("|", " ").split()) / 2.8 + 1.5)
         return secs >= YT_MIN_SECONDS
 
-    best = max(cands, key=lambda e: (-tier(e), long_enough(e), e.get("rank") or 5, e["posted"]))
+    mix = YT_MIX_EVERY and done_today % YT_MIX_EVERY == YT_MIX_EVERY - 1   # every 5th: any topic (keeps learning)
+    best = max(cands, key=lambda e: (0 if mix else -tier(e), long_enough(e), e.get("rank") or 5, e["posted"]))
+    if mix:
+        print("YouTube: mix turn — any topic")
     print(f"YouTube pick (rank {best.get('rank', '?')}/10 of {len(cands)}): {best['headline']}")
     if dry_run:
         return
@@ -1216,14 +1219,16 @@ def _post_slot(a):
         else:
             _ig_autofill(now, a.dry_run)
         return
+    brk = [e for e in brk if e.get("category") not in FB_SKIP]   # owner 2026-12-28: Bollywood waits for Instagram
     if not urgent and not a.now_only and brk:
         todo = brk[:1]   # 🚨 breaking news: first in line at the very next slot (counts toward the daily limit)
         print(f"🚨 breaking first: {brk[0]['headline']}")
     elif not urgent and not a.now_only:
-        regular = [e for e in approved if e not in stale]
+        regular = [e for e in approved if e not in stale and e.get("category") not in FB_SKIP]
         # ⏫ "post first" items (latest tap first), then the BEST: trending score minus 1 point per hour waited
-        # — same order as the bot's /queue
-        regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now)), reverse=True)
+        # (+ owner 2026-12-28: a bonus for the topics that work on Facebook — India news, sports, politics)
+        regular.sort(key=lambda e: (e.get("_pri", 0), best_rank(e, now) + FB_TOPIC_BONUS.get(e.get("category"), 0)),
+                     reverse=True)
         todo = regular[:1]
     if not todo:
         if not a.now_only and fb:
@@ -1235,7 +1240,7 @@ def _post_slot(a):
         _publish(entry, now, a.dry_run, fb=(fb and done_today + i < DAILY_POST_LIMIT) or bool(entry.get("_fb_force")))
 
 
-AUTO_SKIP = set(LIST_SKIP)   # owner 2026-12-28: no auto-fill from schemes/jobs/tech/science/defence (politics allowed since 16 Dec)
+AUTO_SKIP = set(LIST_SKIP) | set(FB_SKIP)   # the Facebook auto-fill: no Bollywood either (Instagram makes its own)   # owner 2026-12-28: no auto-fill from schemes/jobs/tech/science/defence (politics allowed since 16 Dec)
 
 
 AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)

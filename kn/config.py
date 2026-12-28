@@ -171,8 +171,13 @@ YT_MIN_GAP_HOURS = 1   # 19:30 and 20:30 are an hour apart; checked with 20 minu
 # owner 2026-12-23 (YouTube Analytics to 20 Dec): sports 40% / politics 37% of viewers stayed, jobs-schemes 11-16%,
 # business 21%, tech 17%; reels of 13 s or less got ~310 views vs ~1,000 for 14-20 s. So YouTube takes the first
 # group first, the last group only when nothing else was posted, and prefers reels of 14 s or more.
-YT_TOPIC_TIERS = [{"sports", "politics", "entertainment"}, {"india", "defence", "inspiring", "science", "world"},
-                  {"business", "tech", "jobs", "yojana"}]
+YT_TOPIC_TIERS = [{"sports", "politics", "entertainment"}, {"business", "india"},   # owner 2026-12-28 re-order
+                  {"defence", "inspiring", "science", "tech", "jobs", "yojana"}]
+YT_MIX_EVERY = 5   # every 5th Short of the day ignores the topic order (keeps learning what else works)
+# owner 2026-12-28: Facebook — no Bollywood (16 views; it goes to Instagram/YouTube); India news, sports and politics
+# first (157 / 149 / 121), the rest as a mix (a bonus in the ranking, not a hard rule)
+FB_SKIP = {"entertainment"}
+FB_TOPIC_BONUS = {"india": 3, "sports": 3, "politics": 3}
 YT_MIN_SECONDS = 14
 # Stories (Facebook + Instagram, kn/stories.py): the best-ranked post of the last 12 hours that isn't a Story yet is
 # shared again as a 24-hour Story at these slots (photo posts on a 9:16 blurred canvas; reels as they are).
