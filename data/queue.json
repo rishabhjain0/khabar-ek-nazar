@@ -22738,11 +22738,13 @@
     ],
     "story_at": "2026-12-28T07:34:56.879428+05:30",
     "story_fb": "1524705659535130",
-    "story_ig": "17949674727392896"
+    "story_ig": "17949674727392896",
+    "yt_id": "_wMH3lD8RIA",
+    "yt_at": "2026-12-28T10:03:18.511991+05:30"
   },
   {
     "id": "2b4cdfe20abd",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T10:01:24.996614+05:30",
     "image": "output/2026-12-28_1001/2b4cdfe20abd.jpg",
     "caption": "🗞️ शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा, एक की मौत\n📍 जेसोर, बांग्लादेश\n\nबांग्लादेश में शेख हसीना की वापसी से पहले हिंसा में एक की मौत और कई घायल। Violence in Bangladesh before Sheikh Hasina's return.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 Scottish Government / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #AwamiLeague #BreakingNews",
@@ -22791,9 +22793,73 @@
     "reel_secs": 14.9,
     "auto": true,
     "cost_usd": 0.054114999999999996,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-28T10:21:24.996614+05:30",
     "tg_file": "BAACAgUAAxkDAAIHLGsx5ov9ZiD7Q3NTqn2zLLxv3dTrAAI4JAACVhmQVbX4OlEzAqSqPQQ",
-    "tg_msg": 1836
+    "tg_msg": 1836,
+    "fb_post_id": "1723841076039221",
+    "posted": "2026-12-28T10:31:25.767712+05:30",
+    "ig_id": "18116900522234421",
+    "commented": true,
+    "ig_commented": true,
+    "own_comments": [
+      "1723841076039221_1153101971058729",
+      "18040144082671548"
+    ]
+  },
+  {
+    "id": "1f2c0ea0cb1d",
+    "status": "pending",
+    "created": "2026-12-28T10:33:54.096291+05:30",
+    "image": "output/2026-12-28_1033/1f2c0ea0cb1d.jpg",
+    "caption": "🗞️ कुरनूल में भीषण सड़क हादसा, 6 युवा क्रिकेटरों की मौत\n📍 कुरनूल, आंध्र प्रदेश\n\nआंध्र प्रदेश के कुरनूल जिले में लॉरी की टक्कर से छह युवा क्रिकेटरों की मौत।\nSix young cricketers died after a lorry hit their vehicle in Kurnool, Andhra Pradesh.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Kurnool #AndhraPradesh #RoadAccident #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTEo1Nnh5TnhuamVBOGFNWW05Vzc4Y1NVYmFWamNsa1ZzdVFYLXU2SGIyN1JoMzI0bjNkY0xva00teEs2VHVLenJ6QVhyXzNZX0VLd08xUVF5b1dCeWl1Y2l6cEZlcHY2ZlloU3ZWeDhfNmJZdFQwVmoxTmExQXdXaHNnRDl5RmJ2ME9VNU0tYXVkNXFDSG5zc3AxcVpydW9MTzNlYXBDN2pRbUZETDR6VjhMUmJIWUlhb0h4Q21ERjZ6aEdObUpOcGtJWXo3NnNnTW5OYXBhNzUwd1pzRXBYRm5n?oc=5",
+    "category": "india",
+    "headline": "कुरनूल में भीषण सड़क हादसा, 6 युवा क्रिकेटरों की मौत",
+    "score": 23,
+    "rank": 6,
+    "rank_why": "बड़ी दुर्घटना और छह युवाओं की मौत की दुखद खबर।",
+    "gemini_calls": 5,
+    "photo": "og_image: Jagran",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Jagran",
+        "url": "https://www.jagran.com/news/national-in-andhra-pradesh-a-lorry-collided-with-a-toofan-many-young-cricketers-died-and-many-were-injured-40483590.html",
+        "credit": "फोटो: Jagran",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-215258/",
+        "credit": "JamesBarley1985",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Sugali Ashok, Sugali Krishna, Shikari Vijay"
+    ],
+    "first_comment": "📌 यह हादसा 28 दिसंबर 2026 को तड़के करीब 3 बजे हुआ। क्या हाईवे पर तेज रफ्तार वाहनों पर लगाम लगनी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-28_1033/1f2c0ea0cb1d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "आंध्र प्रदेश के कुरनूल में | भीषण सड़क हादसा हुआ। | तेज रफ्तार लॉरी की टक्कर से | छह युवा क्रिकेटरों की मौत हो गई | और दस घायल हो गए। | सभी खिलाड़ी टूर्नामेंट खेलकर | अपने गांव लौट रहे थे।",
+    "reel_secs": 15.0,
+    "cost_usd": 0.035416,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHLWsx7kA60aJnlhOlbRzqoSQc92CUAAKKJAACVhmQVcdEFOmddwaWPQQ",
+    "tg_msg": 1837
   }
 ]
