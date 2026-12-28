@@ -1,30 +1,4 @@
 {
-  "b8ece512c4f6": {
-    "photos": [
-      "https://cdn.zeenews.com/sites/default/files/2026/12/25/38117-arbaaz-khan-salim-khan-malaika-arora-1.jpg#half0",
-      "https://cdn.zeenews.com/sites/default/files/2026/12/25/38117-arbaaz-khan-salim-khan-malaika-arora-1.jpg#half0",
-      "https://cdn.zeenews.com/sites/default/files/2026/12/25/38117-arbaaz-khan-salim-khan-malaika-arora-1.jpg#half1"
-    ],
-    "videos": [],
-    "at": "2026-12-25T21:33:29.450874+05:30"
-  },
-  "a97c29328af3": {
-    "photos": [
-      "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10913-1280-x-720-2026-12-25t202357382.jpg#half1",
-      "https://cdn-english.zeenews.com/sites/default/files/2026/12/25/10913-1280-x-720-2026-12-25t202357382.jpg#half1",
-      "https://www.livehindustan.com/lh-img/smart/img/2026/12/25/1600x900/Rahul_Gandhi_1798203712748_7Alx_1798203712996_GzSM_83449810-7839-403d-8754-f44826ef295f_k8Jb.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-25T22:37:06.437937+05:30"
-  },
-  "ec0d57f4aea6": {
-    "photos": [
-      "https://imgc.ap7am.com/bimg/cr-20261225en02bed9e691a28470.jpg?format=webp",
-      "https://th-i.thgim.com/public/incoming/y7opd5/article71857277.ece/alternates/LANDSCAPE_1200/20261217254L.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-25T23:33:57.586136+05:30"
-  },
   "5bec90b966b4": {
     "photos": [
       "https://api.openverse.org/v1/images/b8224ba3-b2f8-4165-a17a-4d523aa4f0a0/thumb/",
@@ -542,5 +516,23 @@
     "videos": [],
     "at": "2026-12-28T21:32:05.707127+05:30",
     "focus": ""
+  },
+  "f646222dfd0d": {
+    "photos": [
+      "https://images.jansatta.com/2026/12/Mashrafe-Mortaza.jpg",
+      "https://img.naidunia.com/naidunia/ndnimg/28122026/28_12_2026-musarfa_murtaza_img.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-28T23:32:11.090398+05:30",
+    "focus": "Mashrafe Mortaza former Bangladesh cricket captain"
+  },
+  "85f220f168b4": {
+    "photos": [
+      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b3274dea026d-hdfc-bank-clarified-that-there-was-no-cyber-incident-involving-its-systems-284029572-16x9.jpg",
+      "https://im.rediff.com/news/2023/mar/31security.jpg?fr=money"
+    ],
+    "videos": [],
+    "at": "2026-12-28T23:34:22.255857+05:30",
+    "focus": "HDFC Bank logo and digital banking services"
   }
 }
