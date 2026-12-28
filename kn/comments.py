@@ -104,7 +104,8 @@ def collect(now, replied):
                     out.append({"key": "fb:" + c["id"], "platform": "facebook", "id": c["id"],
                                 "text": (c.get("message") or "").strip(), "headline": head})
             except Exception as e:
-                print(f"  FB comments of {pid}: {e}")
+                if "nonexisting field" not in str(e):   # some posts (e.g. fact reels) have no comments field
+                    print(f"  FB comments of {pid}: {e}")
         if v.get("ig_id") and IG_USER_ID:
             try:
                 for c in _get(v["ig_id"] + "/comments", fields="id,text,username", limit=50):

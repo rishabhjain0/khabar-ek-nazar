@@ -466,6 +466,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                     video_yt = None
         except Exception as e:   # no reel this time: a photo post (only when photo posts are on)
             print(f"  reel failed{', photo post instead' if PHOTO_POSTS else ' (photo posts are off: it will not be posted)'}: {e}")
+            from kn import health
+            health.record("build", "", False, f"reel not made: {post.get('headline', '')[:60]} — {str(e)[:120]}", item["id"])
     if video and footage:   # credit in the caption + a note in the Telegram preview (only if the reel was made)
         post["_video_credit"] = footage["footage_source"]
         post.setdefault("_flags", []).append(f"🎥 असली फ़ुटेज: {footage['footage_source']} — {footage['footage_title'][:70]}")
@@ -482,6 +484,16 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             Path(x).unlink(missing_ok=True)
     if bg and (found or bg_src == "PIB"):
         bg.unlink(missing_ok=True)   # the downloaded source photo is inside the card now; don't keep it in git
+    qual = None
+    if video:   # owner 2026-12-28: every reel is checked before anyone sees it (picture, sound, length, script)
+        try:
+            from kn import quality, health
+            qual = quality.check_reel(video, post)
+            if qual["score"] < quality.PASS:
+                health.record("quality", "", False, f"{qual['score']}/100: {', '.join(qual['issues'])} — {post.get('headline', '')[:50]}", item["id"])
+                print(f"  quality {qual['score']}/100: {qual['issues']}")
+        except Exception as e:
+            print(f"  quality check failed: {e}")
     if remember:   # owner 2026-12-23: Ken (the Telegram helper) rebuilds a story from what it was made of
         _save_story(item, post, now)
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
@@ -490,7 +502,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "category": item["category"], "headline": post["headline"], "score": item.get("score", 0),
             "rank": post.get("rank", 5), "rank_why": post.get("rank_why", ""),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
-            "warnings": post.get("_problems", []) + ([] if video or PHOTO_POSTS else
+            **({"quality": qual} if qual else {}),
+            "warnings": post.get("_problems", []) + ([f"🔍 क्वालिटी {qual['score']}/100: " + ", ".join(qual["issues"])]
+                                                     if qual and qual["score"] < 60 else []) + ([] if video or PHOTO_POSTS else
                         ["🖼 reel नहीं बन पाई — फोटो पोस्ट बंद हैं, यह पोस्ट नहीं होगी"]), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"), **main,
                 **({"hide_word": post.get("hook_hide", "")} if main.get("hook_hide") == "on" else {}),
@@ -717,6 +731,11 @@ def cmd_digest(a):
         _youtube_turn(now, getattr(a, "dry_run", False))
     except Exception as e:
         print(f"YouTube catch-up failed: {e}")
+    try:   # owner 2026-12-28: alert when nothing was posted for 3 hours in posting time
+        from kn import health
+        health.quiet_check(now)
+    except Exception as e:
+        print(f"health check failed: {e}")
     items = news.fetch_all()
     breaking = _breaking(now, items, a.dry_run)       # 🚨 made and posted without waiting for a tap
     carried = [c for c in _carry_over(now) if c.get("category") not in LIST_SKIP]   # ⭐ untapped 🔥 stories stay a few hours
@@ -960,6 +979,24 @@ def _slot_key(now, back_min=75, ahead_min=10):
         if -ahead_min <= cur - m <= back_min:
             best = s
     return f"{now.strftime('%Y-%m-%d')} {best}" if best else None
+
+
+def cmd_insights(a):
+    """Owner 2026-12-28: once a day (09:00) — every reel's numbers (kn/metrics.py), the daily report, and on
+    Mondays the weekly report (kn/report.py). Reels marked as ads (via Ken) are left out of the comparisons."""
+    from kn import metrics, report
+    now = store.now_ist()
+    ads = set()
+    try:
+        if telegram.worker_enabled():
+            ads = set(telegram._worker("GET", "/api/ads").get("ids", []))
+    except Exception as e:
+        print(f"ads list not read: {e}")
+    metrics.collect(now, ads)
+    report.daily(now, send=not a.dry_run)
+    if a.weekly or now.weekday() == 0:
+        report.weekly(now, send=not a.dry_run)
+    usage.save()
 
 
 def cmd_post(a):
@@ -1300,6 +1337,11 @@ def _auto_due(now, dry_run=False):
             print(f"  auto-fill ❌ by you: {e['headline']}")
             if not dry_run:
                 store.log_post(e["id"], status="rejected")
+        elif e["status"] != "approved" and late and (e.get("quality") or {}).get("score", 100) < 60:
+            print(f"  auto-fill: not posted by itself — quality {e['quality']['score']}/100 (needs your ✅): {e['headline']}")
+            if not dry_run:
+                store.log_post(e["id"], auto_wait=False)
+            continue
         elif e["status"] == "approved" or late:
             print(f"  auto-fill {'✅ by you' if e['status'] == 'approved' else 'no answer, deadline passed'}: {e['headline']}")
             if not dry_run:
@@ -1490,6 +1532,10 @@ def _ig_autofill(now, dry_run=False):
         entry = _build(item, post, 0, folder, now, reel=True, remember=not dry_run)
         if entry.get("format") != "reel" or not entry.get("video") or entry.get("category") not in IG_TOPICS:
             print(f"  Instagram auto: no reel made for {item['title'][:50]}")
+            continue
+        if (entry.get("quality") or {}).get("score", 100) < 60:
+            print(f"  Instagram auto: skipped — quality {entry['quality']['score']}/100 {entry['quality']['issues']}")
+            news.mark_seen([item["id"]])
             continue
         entry.update(status="approved", auto=True, ig_auto=True, cost_usd=cost + usage.item_cost())
         usage.count("previews", usd=entry["cost_usd"])
@@ -1745,12 +1791,15 @@ def main():
     st.add_argument("--dry-run", action="store_true")
     rp = sub.add_parser("replies")
     rp.add_argument("--dry-run", action="store_true")
+    ins = sub.add_parser("insights", help="save every reel's numbers, send the daily (and Monday's weekly) report")
+    ins.add_argument("--weekly", action="store_true")
+    ins.add_argument("--dry-run", action="store_true")
     sub.add_parser("status")
     sub.add_parser("check")
     a = ap.parse_args()
     {"preview": cmd_preview, "generate": cmd_generate, "post": cmd_post, "tips": cmd_tips,
      "status": cmd_status, "check": cmd_check,
-     "digest": cmd_digest, "summary": cmd_summary, "replies": cmd_replies, "stories": cmd_stories}[a.cmd](a)
+     "digest": cmd_digest, "summary": cmd_summary, "replies": cmd_replies, "stories": cmd_stories, "insights": cmd_insights}[a.cmd](a)
 
 
 if __name__ == "__main__":

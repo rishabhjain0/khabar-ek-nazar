@@ -319,6 +319,8 @@ def _call(prompt: str, grounding=False, json_mode=True, meta=None, kind="write",
         body["generationConfig"]["responseMimeType"] = "application/json"
     r = requests.post(API.format(model or GEMINI_MODEL), headers={"x-goog-api-key": GEMINI_API_KEY}, json=body, timeout=timeout)
     if r.status_code != 200:
+        from . import health
+        health.problem(f"Gemini {r.status_code}: {r.text[:300]}", "Gemini")
         raise GeminiError(f"Gemini {r.status_code}: {r.text[:300]}")
     j = r.json()
     searches = len((j["candidates"][0].get("groundingMetadata") or {}).get("webSearchQueries") or []) if grounding else 0

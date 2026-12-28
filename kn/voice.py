@@ -86,6 +86,8 @@ def _tts(text, tone, raw, name):
     if r is None:
         raise RuntimeError(f"TTS network error: {err}")
     if r.status_code != 200:
+        from . import health
+        health.problem(f"TTS {r.status_code}: {r.text[:300]}", "Gemini voice")
         raise RuntimeError(f"TTS {r.status_code}: {r.text[:300]}")
     j = r.json()
     usage.add("voice", j, price=VOICE_PRICE)

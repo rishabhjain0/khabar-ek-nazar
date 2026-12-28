@@ -709,6 +709,10 @@ What you can do for a reel story (only these):
   नौकरियाँ / jobs / भर्ती", "कोई नई योजना", "Bollywood news"): use action
   "find_news" with topic = a clear English+Hindi search topic. You will search Google and they pick which story becomes a reel.
 Never say you cannot search: for any "find / search / latest / ढूँढो / बताओ क्या नया है" request use "find_news".
+- MARK AN AD: when they say a reel has / had a paid ad (boost) running ("इस पर ad चल रहा है", "ye boosted tha"), use action
+  "mark_ad" with story_id — that reel is then left out of the performance reports.
+- PERFORMANCE QUESTIONS ("kal kaisa gaya?", "kaunsi voice best hai?", "views kyun gire?"): answer from latest_report in DATA;
+  if it doesn't have the answer, say so and that the full report comes every morning at 9 and on Mondays.
 You cannot: post or approve anything (they press ✅ Approve on the preview), add music, or use TV-channel footage.
 
 Decide one action:
@@ -730,7 +734,7 @@ Message now: {msg}
 They attached a photo to this message: {photo}
 
 Return ONLY JSON:
-{"action": "answer"|"ask"|"propose"|"find_news", "reply": "...", "story_id": "", "topic": "",
+{"action": "answer"|"ask"|"propose"|"find_news"|"mark_ad", "reply": "...", "story_id": "", "topic": "",
  "plan": {"summary": "short Hindi summary of the change", "text": "exact instruction for the words, or empty",
           "recheck": false, "new_pictures": false, "instagram": [], "use_photo": false, "template": ""}}`;
 
@@ -753,6 +757,7 @@ async function onKen(env, msg) {
     replied_message_text: rt && !sid ? String(rt.text || rt.caption || "").slice(0, 600) : undefined,
     recent_stories: recent,
     posted_today: s.postedToday.map((p) => ({ time: istTime(p.at), headline: p.headline })),
+    latest_report: (await env.KV.get("insights:latest")) || "(no report yet)",
   };
   const convText = (conv || []).map((c) => `${c.who}: ${c.text}`).join("\n") || "(none)";
   const prompt = KEN_PROMPT.replace("{data}", () => JSON.stringify(data, null, 1)).replace("{conv}", () => convText)
@@ -776,7 +781,10 @@ async function onKen(env, msg) {
   let reply = String(out.reply || "🤔 समझ नहीं पाया, थोड़ा और बताइए?");
   const story = String(out.story_id || sid || "");
   let sent;
-  if (out.action === "find_news" && (out.topic || text)) {
+  if (out.action === "mark_ad" && story) {
+    await env.KV.put(`ad:${story}`, "1", { expirationTtl: DAY * 60 });
+    sent = await say(env, chat, `🤖 Ken: ${reply || "ठीक है — इस reel को ad वाली मानकर रिपोर्ट से बाहर रखूँगा।"}`, msg.message_id);
+  } else if (out.action === "find_news" && (out.topic || text)) {
     sent = await kenFindNews(env, msg, String(out.topic || text));
     reply = sent && sent.summary ? sent.summary : reply;
   } else if (out.action === "propose" && story) {
@@ -1182,6 +1190,15 @@ export default {
         if (posted_by_day) await env.KV.put("stat:posted_by_day", JSON.stringify(posted_by_day));
         return json({ ok: true });
       }
+      if (url.pathname === "/api/insights" && request.method === "POST") {   // the latest report, for Ken
+        const { text } = await request.json();
+        await env.KV.put("insights:latest", String(text || "").slice(0, 3500), { expirationTtl: DAY * 10 });
+        return json({ ok: true });
+      }
+      if (url.pathname === "/api/ads" && request.method === "GET") {   // reels marked as ads (left out of reports)
+        const keys = await listAll(env, "ad:");
+        return json({ ids: keys.map((k) => k.name.slice(3)) });
+      }
       if (url.pathname === "/api/kenctx" && request.method === "POST") {   // which story a preview is (for Ken)
         const { msg, ctx } = await request.json();
         if (ctx && ctx.id) {
@@ -1221,6 +1238,7 @@ export default {
       if (isNews) jobs.push(startWorkflow(env, "generate.yml"));
     }
     if (t === "22:00") jobs.push(startWorkflow(env, "post.yml", { mode: "summary" }));
+    if (t === "09:00") jobs.push(startWorkflow(env, "post.yml", { mode: "insights" }));   // owner 2026-12-28: numbers + reports
     // safety net: a news tip still waiting 10+ minutes (its instant start failed)
     const waiting = await env.KV.list({ prefix: "request:" });
     if (waiting.keys.length) {

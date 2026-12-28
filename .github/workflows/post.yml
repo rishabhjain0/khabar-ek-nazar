@@ -9,7 +9,7 @@ on:
         description: "where to run: ubuntu-latest (GitHub) or pc (the owner's PC, chosen by the Cloudflare clock when it is online)"
         default: ubuntu-latest
       mode:
-        description: "slot = scheduled post (auto-fills an empty slot), now = only 🚀 items, summary = evening report"
+        description: "slot = scheduled post (auto-fills an empty slot), now = only 🚀 items, summary = evening report, insights = numbers + daily/weekly report"
         default: slot
       ids:
         description: "mode=ids only: comma-separated queue ids of APPROVED items to post right now (manual re-post)"
@@ -66,6 +66,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-flash-lite-latest' }}
         run: |
           if [ "${{ inputs.mode }}" = "summary" ]; then python run.py summary
+          elif [ "${{ inputs.mode }}" = "insights" ]; then python run.py insights
           elif [ "${{ inputs.mode }}" = "now" ]; then python run.py post --now-only
           elif [ "${{ inputs.mode }}" = "ids" ]; then python run.py post --ids "${{ inputs.ids }}"
           else python run.py post; python run.py replies || echo "replies failed (posts are fine)"; fi

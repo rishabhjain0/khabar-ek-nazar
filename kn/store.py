@@ -44,6 +44,11 @@ def log_post(item_id, **fields):
     log = load("posts_log", {})
     log.setdefault(item_id, {}).update(fields)
     save("posts_log", log)
+    try:   # owner 2026-12-28: every posting result goes into the health log (kn/health.py)
+        from . import health
+        health.from_log(item_id, fields)
+    except Exception as e:
+        print(f"    health log: {e}")
 
 
 def save_queue(q):
