@@ -6182,7 +6182,7 @@
   },
   {
     "id": "ab871fa41975",
-    "status": "approved",
+    "status": "expired",
     "created": "2026-12-14T11:30:50.891505+05:30",
     "image": "output/2026-12-14_1130/ab871fa41975.jpg",
     "caption": "🏏 पंजाब किंग्स को मिले 7 करोड़ रुपये, ऑक्शन बजट बढ़ा\n📍 गोवा, भारत\n\nबीसीसीआई ने मार्को यानसेन के संन्यास के बाद पंजाब किंग्स को 7 करोड़ रुपये लौटाए।\nBCCI added 7 crore rupees back to Punjab Kings auction purse after Marco Jansen's retirement.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: Ashwin John / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PunjabKings #IPL2027 #IPLAuction #HindiNews",
@@ -22984,7 +22984,7 @@
   },
   {
     "id": "c67d7d5ac0fe",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T11:31:14.601161+05:30",
     "image": "output/2026-12-28_1131/c67d7d5ac0fe.jpg",
     "caption": "🏛️ मायावती की बसपा ने जारी की पांचवीं सूची, 101 उम्मीदवार घोषित\n📍 लखनऊ, उत्तर प्रदेश\n\nबहुजन समाज पार्टी ने उत्तर प्रदेश विधानसभा चुनाव 2027 के लिए पंद्रह उम्मीदवारों की सूची जारी की।\nBahujan Samaj Party released the fifth list of fifteen candidates for Uttar Pradesh assembly elections 2027.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: etvbharat.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BSP #UPElections2027 #Mayawati #HindiNews",
@@ -23024,14 +23024,20 @@
     "hook_style": "number",
     "auto": true,
     "cost_usd": 0.14708100000000002,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-28T11:51:14.601161+05:30",
     "tg_file": "BAACAgUAAxkDAAIHPGsx-7pshIsfrCdbvJqGyJnLV8-MAAIPJgACeraQVZnvwWDZZbXcPQQ",
-    "tg_msg": 1852
+    "tg_msg": 1852,
+    "fb_post_id": "3416175381900524",
+    "posted": "2026-12-28T12:01:19.810986+05:30",
+    "commented": true,
+    "own_comments": [
+      "3416175381900524_1495451432714065"
+    ]
   },
   {
     "id": "fc7645cf01ff",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-28T11:34:34.098688+05:30",
     "image": "output/2026-12-28_1134/fc7645cf01ff.jpg",
     "caption": "🗞️ श्रीनगर में भारी बर्फबारी, वंदे भारत का वीडियो वायरल\n📍 श्रीनगर, जम्मू-कश्मीर\n\nश्रीनगर में भारी बर्फबारी के बीच वंदे भारत ट्रेन का वीडियो वायरल हुआ है। रिजर्व कोच में भारी भीड़ होने से कन्फर्म टिकट वाले यात्रियों को भारी परेशानी हुई। A viral video shows overcrowded reserved coaches in the Vande Bharat Express amid heavy snowfall. Confirmed passengers faced significant difficulties due to the unexpected rush.\n\nस्रोत: AajTak\n🎥 वीडियो सौजन्य: 📷 @paramonwheels_06\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VandeBharat #SrinagarSnowfall #IndianRailways #ViralNews",
@@ -23074,7 +23080,13 @@
       "🚨 BREAKING — अपने-आप 12:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIHPWsx_Gic83daXPfIy6Mz0atO8e1rAAIQJgACeraQVdw1zgJPehw3PQQ",
-    "tg_msg": 1853
+    "tg_msg": 1853,
+    "fb_post_id": "1629662719178328",
+    "posted": "2026-12-28T12:01:38.321513+05:30",
+    "commented": true,
+    "own_comments": [
+      "1629662719178328_3948243381997028"
+    ]
   },
   {
     "id": "z375931b9e62",
