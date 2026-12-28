@@ -23244,7 +23244,7 @@
   },
   {
     "id": "50735128474e",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T11:40:02.668700+05:30",
     "image": "output/2026-12-28_1140/50735128474e.jpg",
     "caption": "🎬 सारा अली खान ने खरीदा पहला घर, मां संग गृह प्रवेश!\n📍 मुंबई, महाराष्ट्र\n\nसारा अली खान ने मुंबई में खरीदा पहला घर, मां अमृता सिंह संग गृह प्रवेश।\nSara Ali Khan bought her first house in Mumbai and performed Griha Pravesh.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 @saraalikhan95\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SaraAliKhan #AmritaSingh #MumbaiRealEstate #ViralNews",
@@ -23320,7 +23320,16 @@
     "hook_style": "question",
     "cost_usd": 0.074322,
     "tg_file": "BAACAgUAAxkDAAIHQWsx_m2jCrJvMB9qr-fUo--N5JMpAAIYJgACeraQVUbqJ87Shia7PQQ",
-    "tg_msg": 1857
+    "tg_msg": 1857,
+    "ig_id": "17945218701404783",
+    "ig_only": true,
+    "posted": "2026-12-28T15:01:14.878027+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18100822007154321"
+    ],
+    "yt_id": "YapOOScbOAw",
+    "yt_at": "2026-12-28T15:05:34.149981+05:30"
   },
   {
     "id": "b26d33b9c4dc",
@@ -23556,11 +23565,14 @@
     "commented": true,
     "own_comments": [
       "1487193086372511_1687015599585419"
-    ]
+    ],
+    "story_at": "2026-12-28T15:05:41.319311+05:30",
+    "story_fb": "1220871547277499",
+    "story_ig": ""
   },
   {
     "id": "ee99f9fcfc71",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T15:01:14.878027+05:30",
     "image": "output/2026-12-28_1501/ee99f9fcfc71.jpg",
     "caption": "🪖 अमेरिका ने क्यूबा पर किया सटीक सैन्य हमला\n📍 हवाना, क्यूबा\n\nअमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकाने और नौसैनिक शिपयार्ड पर हमला किया।\nUS military launched a precise strike on military bases and a naval shipyard in Havana, Cuba.\n\nस्रोत: BBC हिंदी\n📷 फ़ाइल फोटो: Thomassin Mickaël from Tequila, Jalisco [Mexico], Mexico / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USAmerica #Cuba #Havana #BreakingNews",
@@ -23620,9 +23632,15 @@
     "hook_style": "name_suspense",
     "auto": true,
     "cost_usd": 0.08780299999999999,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-28T15:21:14.878027+05:30",
     "tg_file": "BAACAgUAAxkDAAIHTmsyLRBcDuBEq3yoK7uPPbSLr5KrAAKLJAACeraYVf1rDBEjvdQgPQQ",
-    "tg_msg": 1870
+    "tg_msg": 1870,
+    "fb_post_id": "1038835582116453",
+    "posted": "2026-12-28T15:31:18.349599+05:30",
+    "commented": true,
+    "own_comments": [
+      "1038835582116453_1218999164153974"
+    ]
   }
 ]
