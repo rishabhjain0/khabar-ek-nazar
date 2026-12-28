@@ -23645,7 +23645,7 @@
   },
   {
     "id": "fdba04c53169",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-28T16:01:15.963148+05:30",
     "image": "output/2026-12-28_1601/fdba04c53169.jpg",
     "caption": "📱 टीवीएस अपाचे 2.0 का इंतज़ार, 2027 में आएगी नई जनरेशन\n📍 नई दिल्ली, भारत\n\nटीवीएस मोटर अपनी लोकप्रिय अपाचे सीरीज की अगली पीढ़ी पर काम कर रही है। नई अपाचे 2027 के त्योहारी सीजन में आ सकती है।\nTVS Motor is working on the next generation of its popular Apache series. The new Apache may arrive around the 2027 festive season.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TVSApache #TVSMotor #BikeLaunch #TrendingIndia",
@@ -23708,14 +23708,20 @@
     "hook_style": "name_suspense",
     "auto": true,
     "cost_usd": 0.064601,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-28T16:21:15.963148+05:30",
     "tg_file": "BAACAgUAAxkDAAIHUGsyOwfnPkO0qE1lmB7Ch0sSXjtnAAKlJAACeraYVeMChWjhDkkBPQQ",
-    "tg_msg": 1872
+    "tg_msg": 1872,
+    "fb_post_id": "1200747969321848",
+    "posted": "2026-12-28T16:31:11.998947+05:30",
+    "commented": true,
+    "own_comments": [
+      "1200747969321848_1527033299286530"
+    ]
   },
   {
     "id": "eb3dd289faa4",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-28T16:01:15.963148+05:30",
     "image": "output/2026-12-28_1601/eb3dd289faa4.jpg",
     "caption": "🏏 टीम इंडिया का वर्ल्ड रिकॉर्ड: 1 साल में 29 T20 जीत!\n📍 पुणे, महाराष्ट्र\n\nभारतीय क्रिकेट टीम ने 2026 में 29 टी20 मैच जीतकर नया वर्ल्ड रिकॉर्ड बनाया और मैच में 39 छक्के भी लगे।\nTeam India created world record with 29 T20I wins in 2026, breaking 2022 record.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TeamIndia #T20Cricket #WorldRecord #TrendingIndia",
@@ -23764,6 +23770,13 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.136095,
-    "tg_file": "BAACAgUAAxkDAAIHUWsyO6UYOW0TqZLAoV0vYIw3FnbXAAKnJAACeraYVVpTsaHWZXpGPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHUWsyO6UYOW0TqZLAoV0vYIw3FnbXAAKnJAACeraYVVpTsaHWZXpGPQQ",
+    "ig_id": "17902150788505184",
+    "ig_only": true,
+    "posted": "2026-12-28T16:01:15.963148+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17983104342140414"
+    ]
   }
 ]
