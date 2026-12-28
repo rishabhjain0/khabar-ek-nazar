@@ -1265,6 +1265,10 @@ def captions(post, voice_secs, outro, cta_at):
             out.append([round(max(a, HOOK), 2), round(min(b + 0.15, cta_at or SECONDS), 2), digits(ph.rstrip("।,"))])
         for j in range(len(out) - 1):           # no gaps: a phrase stays until the next one starts
             out[j][1] = out[j + 1][0]
+        if outro and cta_at:   # owner 2026-12-28: the spoken ending line is the last subtitle (the panel was empty)
+            if out:   # the last news line stays until the ending line starts (no blank moment)
+                out[-1][1] = round(cta_at, 2)
+            out.append([round(cta_at, 2), round(SECONDS, 2), digits(outro.rstrip("।. "))])
         return out
     lines = [str(x).strip() for x in (post.get("reel_lines") or post.get("points") or []) if str(x).strip()][:3]
     if not lines:

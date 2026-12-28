@@ -466,13 +466,15 @@ VALUE_PROMPT = """तुम एक सख़्त हिंदी न्यू�
 3. असर या आगे क्या — बताया है?
 4. कोई अधूरी/गोल बात तो नहीं ("बयान दिया", "सवाल उठाया", "बड़ा फ़ैसला" — पर क्या, ये नहीं बताया)? कोई वाक्य अधूरा?
 5. कोई बात तथ्यों से बाहर (गढ़ी हुई) तो नहीं?
+6. wrong_fact: क्या voice में कोई नंबर, नाम, जगह या दावा तथ्यों से उल्टा/ग़लत या गढ़ा हुआ है? (सिर्फ़ असली ग़लती पर true —
+   कोई तारीख़/जानकारी छूटना ग़लती नहीं है)
 तथ्य: {facts}
 reel_hook: {hook}
 voice: {voice}
-केवल JSON: {{"ok": true/false, "missing": ["क्या कमी है, हिंदी में, छोटा"], "score": 1-10}}"""
+केवल JSON: {{"ok": true/false, "missing": ["क्या कमी है, हिंदी में, छोटा"], "wrong_fact": true/false, "wrong": "क्या ग़लत है (अगर है)", "score": 1-10}}"""
 
 
-def value_check(post: dict, facts) -> list[str]:
+def value_check(post: dict, facts, final=False) -> list[str]:
     """The editor pass: does the voice tell the WHOLE story (hook answered, who/what/when-where/number/impact, no
     vague lines)? Returns problems for the fix call (empty = good). Skipped when there is no voice."""
     voice = str(post.get("voice") or "").replace("|", " ").strip()
@@ -485,6 +487,9 @@ def value_check(post: dict, facts) -> list[str]:
         print(f"    value check skipped ({str(e)[:80]})")
         return []
     post["_value_score"] = r.get("score")
+    if final:   # owner 2026-12-28: on the preview only a REAL error (wrong number/name, invented claim), not nitpicks
+        return [VALUE_TAG + "voice में ग़लत तथ्य: " + str(r.get("wrong") or "; ".join(map(str, r.get("missing") or [])))[:200]] \
+            if r.get("wrong_fact") else []
     if r.get("ok") and int(r.get("score") or 0) >= 7:
         return []
     miss = [str(m) for m in (r.get("missing") or []) if str(m).strip()][:4] or ["ख़बर अधूरी है — पूरी जानकारी दो"]
@@ -553,7 +558,7 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         calls += 1
         problems = check(post)
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
-            problems += value_check(post, facts)             # (a fail now only shows as a warning on the preview)
+            problems += value_check(post, facts, final=True)   # after the rewrite: only a real error is a warning
             calls += 1
         for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
