@@ -22739,5 +22739,61 @@
     "story_at": "2026-12-28T07:34:56.879428+05:30",
     "story_fb": "1524705659535130",
     "story_ig": "17949674727392896"
+  },
+  {
+    "id": "2b4cdfe20abd",
+    "status": "pending",
+    "created": "2026-12-28T10:01:24.996614+05:30",
+    "image": "output/2026-12-28_1001/2b4cdfe20abd.jpg",
+    "caption": "🗞️ शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा, एक की मौत\n📍 जेसोर, बांग्लादेश\n\nबांग्लादेश में शेख हसीना की वापसी से पहले हिंसा में एक की मौत और कई घायल। Violence in Bangladesh before Sheikh Hasina's return.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 Scottish Government / flickr (BY)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #AwamiLeague #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVk9YaHc3QnlSdlNaV201M25LQVJmTTB0b2lwbjlMVTBZWVhZSzNUcVgxSldkSm1sb21iYUkwUkdEUlVfZzdzOXlNbWtmUUJ6S1E5ZDFyMk9xUi1xaXFoVUtkV3VRMjdxNVJqcS12SnlvU1Z2dDJ3RVBUNGt4NGtqWE5LVTFIWG1rMTE3cVFXVzktYjEyRkxRVkRDdHc5eEhlSmstS2ZaQmcxOVpRSmJybS1ScVhILXRzRGZpOEhnLTVoSEdPTEt2UlozRHdhVkNvS2dmbC04OHI1UmhaLWJBU3R5UkNuT0tZb0dQeVBB?oc=5",
+    "category": "india",
+    "headline": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा, एक की मौत",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "पड़ोसी देश में हिंसा और राजनीतिक तनाव की बड़ी घटना।",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/26320652@N02/51650035961",
+        "credit": "📷 Scottish Government / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/26320652@N02/51650035961",
+        "credit": "📷 Scottish Government / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "warnings": [
+      "📰 voice में पूरी ख़बर नहीं: शब्द संख्या 40 से कम होनी चाहिए (यह ठीक है, लेकिन संवाद में तारीख या सटीक नाम छूटा है); असर या आगे क्या (शेख हसीना की वापसी पर नजर) का स्पष्ट जिक्र नहीं है; दूसरे वाक्य में जिज्ञासा का साफ और पूरा जवाब नहीं है",
+      "👤 इनकी फ़ोटो नहीं मिली: Tarique Rahman"
+    ],
+    "first_comment": "📌 जेसोर में प्रदर्शनकारियों द्वारा 'जुलाई मेमोरियल' को आग के हवाले कर दिया गया। क्या सीमावर्ती इलाकों में सुरक्षा बढ़ाई जानी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-28_1001/2b4cdfe20abd.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "बांग्लादेश में शेख हसीना की वापसी से पहले हिंसा भड़क गई है | सुरक्षा बलों की गोलीबारी में एक समर्थक और जेसोर में पुलिसकर्मी की मौत हुई | सीमावर्ती इलाकों में अब सुरक्षा कड़ी कर दी गई है",
+    "reel_secs": 14.9,
+    "auto": true,
+    "cost_usd": 0.054114999999999996,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-28T10:21:24.996614+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHLGsx5ov9ZiD7Q3NTqn2zLLxv3dTrAAI4JAACVhmQVbX4OlEzAqSqPQQ",
+    "tg_msg": 1836
   }
 ]
