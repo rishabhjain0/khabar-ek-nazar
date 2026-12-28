@@ -67,7 +67,10 @@ FEEDS = [
 ]
 
 # These don't trend on Google News Top stories as often but get lots of shares; small score bonus so they show up
-CATEGORY_BOOST = {"jobs": 4, "yojana": 4, "defence": 3, "inspiring": 3, "politics": 2, "entertainment": 3}
+CATEGORY_BOOST = {"inspiring": 3, "politics": 2, "entertainment": 3}   # owner 2026-12-28: no boost for jobs/yojana/defence
+# owner 2026-12-28 (views since 15 Dec, all 3 platforms): schemes, jobs, tech, science and defence did badly everywhere.
+# They are left out of the hourly news list and the auto-fill; only real breaking news of these kinds still comes through.
+LIST_SKIP = {"yojana", "jobs", "tech", "science", "defence"}
 # owner 2026-12-22: hot topics (crime, accidents, Bollywood) get a push in the news lists. Legal limits stay in the
 # writer and research rules: no sexual-crime victim identity, no minors, no graphic images, no communal topics.
 HOT_WORDS = ["हत्या", "मर्डर", "गिरफ्तार", "गिरफ़्तार", "हादसा", "हादसे", "भगदड़", "आग ", "फायरिंग", "गोली", "एनकाउंटर",

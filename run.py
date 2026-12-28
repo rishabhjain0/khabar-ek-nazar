@@ -21,7 +21,7 @@ from datetime import datetime, timedelta
 from pathlib import Path
 
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
-from kn.config import (OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
+from kn.config import (LIST_SKIP, OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
                        POST_SLOTS_IST, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
@@ -712,8 +712,9 @@ def cmd_digest(a):
         print(f"YouTube catch-up failed: {e}")
     items = news.fetch_all()
     breaking = _breaking(now, items, a.dry_run)       # 🚨 made and posted without waiting for a tap
-    carried = _carry_over(now)                        # ⭐ untapped 🔥 stories stay a few hours
-    batch = carried + news.pick_batch(items, max(0, a.count - len(carried)))
+    carried = [c for c in _carry_over(now) if c.get("category") not in LIST_SKIP]   # ⭐ untapped 🔥 stories stay a few hours
+    listable = [i for i in items if i.get("category") not in LIST_SKIP]   # schemes/jobs/tech/science/defence: breaking only
+    batch = carried + news.pick_batch(listable, max(0, a.count - len(carried)))
     carried_ids = {c["id"] for c in carried}
     print(f"{len(items)} usable stories; breaking {len(breaking)}; offering {len(batch)} ({len(carried)} carried over)")
     free = _free_room(now)
@@ -1218,7 +1219,7 @@ def _post_slot(a):
         _publish(entry, now, a.dry_run, fb=(fb and done_today + i < DAILY_POST_LIMIT) or bool(entry.get("_fb_force")))
 
 
-AUTO_SKIP = set()   # owner 2026-12-16: politics may be auto-posted too (was {"politics"})
+AUTO_SKIP = set(LIST_SKIP)   # owner 2026-12-28: no auto-fill from schemes/jobs/tech/science/defence (politics allowed since 16 Dec)
 
 
 AUTO_WAIT_MIN = 20   # auto-fill waits this long for your ✅/❌ (owner 2026-12-15)
