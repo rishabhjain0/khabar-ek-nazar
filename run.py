@@ -23,7 +23,7 @@ from pathlib import Path
 from kn import store, news, rewrite, render, telegram, facebook, photos, tips, commons, usage, instagram, visuals, youtube, media, comments, stories, voice, official
 from kn.config import (LIST_SKIP, OUTPUT, KEEP_OUTPUT_DAYS, GEMINI_API_KEY, GEMINI_MODEL, EXPIRE_APPROVED_HOURS, USD_INR,
                        DAILY_POST_LIMIT, ALL_SLOTS_IST, CATEGORIES, TELEGRAM_CHAT_ID,
-                       POST_SLOTS_IST, IG_TOPICS, FB_SKIP, FB_TOPIC_BONUS, YT_MIX_EVERY, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
+                       POST_SLOTS_IST, IG_TOPICS, IG_TIMES, IG_DAILY_LIMIT, FB_SKIP, FB_TOPIC_BONUS, YT_MIX_EVERY, YT_SLOTS_IST, YT_DAILY_LIMIT, YT_MIN_GAP_HOURS, YT_TOPIC_TIERS, YT_MIN_SECONDS,
                        STORY_SLOTS_IST, STORY_DAILY_LIMIT, STORY_MIN_GAP_HOURS, BREAKING_MIN_SCORE,
                        BREAKING_MAX_AGE_H, BREAKING_DAILY_LIMIT, BREAKING_PER_RUN, CARRY_MIN_SCORE, CARRY_HOURS,
                        CARRY_MAX, PHOTO_POSTS, MONTAGE_ON, YT_COPY_MIN_RANK, YT_COPY_A)
@@ -1259,10 +1259,15 @@ def _post_slot(a):
     done_today = _fb_done_today(now)
     key = _slot_key(now)
     fb_slot = bool(key) and key[-5:] in POST_SLOTS_IST
+    global IG_TURN
+    IG_TURN = not key or key[-5:] in IG_TIMES or bool(urgent)   # Instagram only at its 8 times (🚀 taps: any time)
     fb = done_today < DAILY_POST_LIMIT and (fb_slot or bool(urgent) or a.now_only)
     if not fb:
         print(f"Facebook: {done_today}/{DAILY_POST_LIMIT} today{'' if fb_slot else ', Instagram-only slot'} — Instagram only")
     if not fb_slot and key and not urgent and not a.now_only:
+        if _ig_today(now) >= IG_DAILY_LIMIT:
+            print(f"Instagram: {IG_DAILY_LIMIT} reels already today")
+            return
         # owner 2026-12-28: an Instagram-only slot posts Bollywood/sports only — an approved one, else its own
         ig_ready = [e for e in approved if e not in stale and e.get("category") in IG_TOPICS]
         ig_ready.sort(key=lambda e: (bool(e.get("breaking")), e.get("_pri", 0), best_rank(e, now)), reverse=True)
@@ -1287,9 +1292,18 @@ def _post_slot(a):
             _autofill(now, a.dry_run)   # a Facebook slot is never left empty
         else:
             print("Nothing to post.")
-        return
     for i, entry in enumerate(todo):   # several 🚀 at once: Facebook only while it has room
         _publish(entry, now, a.dry_run, fb=(fb and done_today + i < DAILY_POST_LIMIT) or bool(entry.get("_fb_force")))
+    # owner 2026-12-28: at Instagram's times that are also Facebook slots (12, 15, 16, 18), when the Facebook reel is not
+    # Bollywood/sports, Instagram gets an approved Bollywood/sports reel or makes its own
+    if fb_slot and key and key[-5:] in IG_TIMES and not a.now_only and not any(e.get("category") in IG_TOPICS for e in todo) \
+            and _ig_room(now):
+        ig_ready = [e for e in approved if e not in stale and e not in todo and e.get("category") in IG_TOPICS]
+        ig_ready.sort(key=lambda e: (bool(e.get("breaking")), e.get("_pri", 0), best_rank(e, now)), reverse=True)
+        if ig_ready:
+            _publish(ig_ready[0], now, a.dry_run, fb=False)
+        else:
+            _ig_autofill(now, a.dry_run)
 
 
 AUTO_SKIP = set(LIST_SKIP) | set(FB_SKIP)   # the Facebook auto-fill: no Bollywood either (Instagram makes its own)   # owner 2026-12-28: no auto-fill from schemes/jobs/tech/science/defence (politics allowed since 16 Dec)
@@ -1615,6 +1629,9 @@ def _publish(entry, now, dry_run, fb=True):
         print(f"[dry-run] would post{'' if fb else ' (Instagram only)'}: {entry['headline']}  ({entry['image']})")
         return
     if not fb:
+        if not _ig_room(now):
+            print(f"Instagram: not its time / {IG_DAILY_LIMIT} already today — {entry['headline'][:40]} waits")
+            return
         if entry.get("category") not in IG_TOPICS:   # owner 2026-12-28: it waits for a Facebook slot instead
             print(f"Instagram-only turn: {entry['headline'][:50]} is {entry.get('category')}, not an Instagram topic — waits for Facebook")
             return
@@ -1691,9 +1708,25 @@ def cmd_check(_):
     print("Facebook OK, page:", facebook.check_token()) if facebook.enabled() else print("Facebook: FB_PAGE_ID / FB_PAGE_TOKEN not set")
 
 
+IG_TURN = True   # set by _post_slot: is this slot one of Instagram's 8 times? (🚀 posts outside a slot: yes)
+
+
+def _ig_today(now):
+    today = now.strftime("%Y-%m-%d")
+    return sum(1 for v in store.load("posts_log", {}).values() if v.get("ig_id") and str(v.get("posted") or "").startswith(today))
+
+
+def _ig_room(now):
+    """owner 2026-12-28: Instagram — at most IG_DAILY_LIMIT reels a day, only at its times."""
+    return IG_TURN and _ig_today(now) < IG_DAILY_LIMIT
+
+
 def _post_instagram(entry):
     """None = Instagram not set up (or not its topic); True = posted; False = failed (silent note, Facebook post stands)."""
     if not instagram.enabled():
+        return None
+    if not _ig_room(store.now_ist()):
+        print("  Instagram: not its time / 8 already today — Facebook only")
         return None
     if entry.get("category") not in IG_TOPICS:   # owner 2026-12-28: Instagram gets only Bollywood and sports
         print(f"  Instagram: skipped ({entry.get('category')} is not an Instagram topic)")

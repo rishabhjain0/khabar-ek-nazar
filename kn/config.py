@@ -141,7 +141,10 @@ DAILY_POST_LIMIT = 9    # one per Facebook slot (owner 2026-12-28)
 # OWNER'S RULES (2026-12-12, FB 8 -> 10 on 2026-12-15): YouTube max 5 a day · Facebook max 10 a day · Instagram as many as we have · Stories often.
 # Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
 # Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
-IG_ONLY_SLOTS_IST = ["08:00", "10:00", "20:00", "21:00", "22:00", "23:00"]   # owner 2026-12-28 (no 09:00/14:00 dips; late evening for Bollywood)
+# owner 2026-12-28 (later): Instagram posts at most 8 reels a day, at these times only (best hours, no 09:00/14:00 dips)
+IG_TIMES = ["07:00", "10:00", "12:00", "15:00", "16:00", "18:00", "20:00", "22:00"]
+IG_DAILY_LIMIT = 8
+IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 20:00, 22:00 (the rest are Facebook slots too)
 # owner 2026-12-28: Instagram gets only Bollywood/entertainment and sports (592 / 141 views vs politics 65, schemes 42).
 # At the Instagram-only slots the bot posts an approved one, or makes one itself and posts it (no Telegram message).
 IG_TOPICS = {"entertainment", "sports"}

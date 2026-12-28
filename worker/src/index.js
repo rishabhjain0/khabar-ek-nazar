@@ -27,7 +27,7 @@ const POST_SLOTS = ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00
 const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 // OWNER'S RULES (2026-12-12): YouTube max 5 · Facebook max 8 · Instagram as many as we have · Stories often.
 // Instagram-only slots (kn/config.py IG_ONLY_SLOTS_IST): the post job runs and posts the best approved one to Instagram only.
-const IG_SLOTS = ["08:00", "10:00", "20:00", "21:00", "22:00", "23:00"];   // kn/config.py IG_ONLY_SLOTS_IST (owner 2026-12-28)
+const IG_SLOTS = ["07:00", "10:00", "20:00", "22:00"];   // kn/config.py IG_ONLY_SLOTS_IST — Instagram's 8 times are these + 12, 15, 16, 18
 const ALL_SLOTS = [...POST_SLOTS, ...IG_SLOTS].sort();
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
@@ -228,7 +228,7 @@ Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:
 max 12 a day. At 9 Facebook slots (11:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook (and to Instagram only if it is Bollywood or sports). After 9 posts in a day, every ✅/🚀/⏫ tap
 asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
-08:00, 10:00, 20:00, 21:00, 22:00, 23:00 post an approved Bollywood/sports reel to Instagram only; if none is approved the bot makes one itself and posts it (no preview).
+Instagram posts at most 8 reels a day, at 07:00, 10:00, 12:00, 15:00, 16:00, 18:00, 20:00, 22:00 — a Bollywood/sports reel (the Facebook one of that hour if it fits, else an approved one, else the bot makes one itself, no preview).
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
