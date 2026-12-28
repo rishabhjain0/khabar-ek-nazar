@@ -1154,7 +1154,7 @@ def cut_times(caps, total, min_len=2.8, max_len=5.5):
 def build_montage(sources, marks, out):
     """One background video from several shots (videos and photos): shot k runs from marks[k] to marks[k+1]; every
     shot slowly pans in its own direction (photos too). Sources repeat if there are fewer shots than cuts."""
-    W2, H2 = int(W * 1.12) // 2 * 2, int(H * 1.12) // 2 * 2
+    W2, H2 = int(W * 1.06) // 2 * 2, int(H * 1.06) // 2 * 2   # owner 2026-12-28: 6% pan room (was 12%: extra blur)
     pans = [("(iw-ow)*t/D", "(ih-oh)/2"), ("(iw-ow)*(1-t/D)", "(ih-oh)/2"), ("(iw-ow)/2", "(ih-oh)*t/D"),
             ("(iw-ow)/2", "(ih-oh)*(1-t/D)"), ("(iw-ow)*t/D", "(ih-oh)*t/D")]
     ins, chains, labels = [], [], []
@@ -1167,13 +1167,31 @@ def build_montage(sources, marks, out):
         else:
             ins += ["-stream_loop", "-1", "-ss", f"{reuse * 2.5:.2f}", "-t", f"{d + 0.2:.2f}", "-i", str(src)]
         x, y = pans[k % len(pans)]
-        chains.append(f"[{k}:v]fps={FPS},scale={W2}:{H2}:force_original_aspect_ratio=increase,crop={W2}:{H2},setsar=1,"
-                      f"crop={W}:{H}:x='{x.replace('D', str(d))}':y='{y.replace('D', str(d))}',"
-                      f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        wide = False
+        if src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            try:
+                from PIL import Image
+                iw, ih = Image.open(src).size
+                wide = iw / max(ih, 1) > 1.15
+            except Exception:
+                pass
+        if wide:
+            # owner 2026-12-28: a wide photo holds several vertical views — each time it comes back, another part of it
+            # (centre, left, right), slowly panning, instead of the same middle strip again
+            spot = (0.5, 0.12, 0.88)[reuse % 3]
+            px = f"(iw-ow)*({spot}+0.06*(t/{d}-0.5))"
+            chains.append(f"[{k}:v]fps={FPS},scale=-2:{H2}:flags=lanczos,setsar=1,unsharp=5:5:0.6:5:5:0.0,"
+                          f"crop={W}:{H}:x='max(0,min(iw-ow,{px}))':y='(ih-oh)/2',"
+                          f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        else:
+            chains.append(f"[{k}:v]fps={FPS},scale={W2}:{H2}:force_original_aspect_ratio=increase:flags=lanczos,crop={W2}:{H2},setsar=1,"
+                          "unsharp=5:5:0.6:5:5:0.0,"
+                          f"crop={W}:{H}:x='{x.replace('D', str(d))}':y='{y.replace('D', str(d))}',"
+                          f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
         labels.append(f"[s{k}]")
     fc = ";".join(chains) + f";{''.join(labels)}concat=n={len(labels)}:v=1:a=0[v]"
     subprocess.run([_ffmpeg(), "-y", "-loglevel", "error"] + ins + ["-filter_complex", fc, "-map", "[v]", "-an",
-                    "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-pix_fmt", "yuv420p", str(out)], check=True)
+                    "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(out)], check=True)
     return out
 
 
@@ -1576,7 +1594,7 @@ window.setT = (t0) => { _endT(t0);
             browser.close()
             if errors:
                 raise RuntimeError(f"reel page error ({style}): {errors[0]}")
-        out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "21",
+        out_args = ["-c:v", "libx264", "-pix_fmt", "yuv420p", "-preset", "medium", "-crf", "19",
                     "-movflags", "+faststart", "-t", str(SECONDS), str(out_path)]
         events = sfx_events(kind) + ([("impact", hide["rev"] - 0.03, 1.0)] if hide else [])
         if style in OWN_OPENING or style in CLEAN or style in NO_COVER:   # no follow/subscribe taps in these looks

@@ -184,10 +184,18 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         links = [item.get("link", "")] + list((post.get("_facts") or {}).get("_links") or [])
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(5) as ex:
-            ogs = list(ex.map(lambda l: media.og_image_candidate(l, item.get("source", "") if l == item.get("link") else ""), links[:6]))
-        seen_og = set()
+            ogs = [c for lst in ex.map(lambda l: media.article_images(l, item.get("source", "") if l == item.get("link") else ""),
+                                        links[:8]) for c in lst]
+        seen_og, hashes = set(), []
         for og_cand in ogs:
-            if og_cand and og_cand["thumb"] not in seen_og:
+            try:   # owner 2026-12-28: the same photo on several websites counts once
+                hsh = media.image_hash(og_cand["bytes"])
+                if any(bin(hsh ^ h2).count("1") <= 6 for h2 in hashes):
+                    continue
+                hashes.append(hsh)
+            except Exception:
+                pass
+            if og_cand and og_cand["thumb"] not in seen_og and len(seen_og) < 12:
                 seen_og.add(og_cand["thumb"])
                 if og_cand.get("source") in ("", "Publisher"):
                     og_cand["source"] = re.sub(r"^www\.", "", urllib.parse.urlparse(og_cand.get("page", "")).netloc) or "Publisher"
@@ -218,6 +226,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
     picks = store.load("media_picks", {})
     key = lambda c: (c.get("page") if c.get("vis") == "instagram" else "") or c.get("thumb") or c.get("url") or ""   # Instagram links change: use the post link
     old = picks.get(item["id"])
+    focus_now = str((post.get("visual_focus") or {}).get("show") or "") if isinstance(post.get("visual_focus"), dict) else ""
+    if old and old.get("focus", "") != focus_now:   # owner 2026-12-28: a new visual focus = choose the pictures again
+        old = None
     if old and reel:   # the same story built again (retry / YouTube copy): the same pictures, no new check
         pk = {key(c): i for i, c in enumerate(photo_cands)}
         vk = {key(c): i for i, c in enumerate(video_cands)}
@@ -233,7 +244,9 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         try:
             best_p, best_v = commons.pick_media(post["headline"], photo_query=photo_query, photo_cands=photo_cands,
                                                 video_query=video_query, video_cands=video_cands,
-                                                people=(post.get("_facts") or {}).get("people") or [])
+                                                people=(post.get("_facts") or {}).get("people") or [],
+                                                focus=str((post.get("visual_focus") or {}).get("show") or "")
+                                                if isinstance(post.get("visual_focus"), dict) else "")
             post["_calls"] = post.get("_calls", 0) + 1
             # real pictures always first: every article photo the check looked at and did not reject
             real = [i for i, c in enumerate(photo_cands) if c.get("is_og") and i in commons.LAST_SEEN_PHOTOS
@@ -242,7 +255,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             if commons.LAST_GOOD_PHOTOS and (best_p < 0 or best_p not in commons.LAST_GOOD_PHOTOS[:1]):
                 best_p = commons.LAST_GOOD_PHOTOS[0]
             people = [str(p) for p in ((post.get("_facts") or {}).get("people") or [])][:3]
-            if reel and len(people) >= 2:   # owner 2026-12-23: every famous person of the story in the pictures
+            vf = post.get("visual_focus") if isinstance(post.get("visual_focus"), dict) else {}
+            if reel and len(people) >= 2 and vf.get("what", "person") in ("person", ""):   # every famous person (people stories)
                 cover = commons.LAST_PEOPLE_IN
                 main = set(people[:2])   # "together" = the two main people; anyone else gets a shot of their own
                 together = [i for i in commons.LAST_GOOD_PHOTOS if cover.get(("p", i), set()) >= main]
@@ -273,7 +287,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             if reel and (commons.LAST_GOOD_PHOTOS or commons.LAST_GOOD_VIDEOS or best_v >= 0):
                 vids = ([best_v] if best_v >= 0 else []) + [i for i in commons.LAST_GOOD_VIDEOS if i != best_v]
                 picks[item["id"]] = {"photos": [key(photo_cands[i]) for i in commons.LAST_GOOD_PHOTOS],
-                                     "videos": [key(video_cands[i]) for i in vids], "at": store.now_ist().isoformat()}
+                                     "videos": [key(video_cands[i]) for i in vids], "at": store.now_ist().isoformat(),
+                                     "focus": focus_now}
                 cutoff = (store.now_ist() - timedelta(days=3)).isoformat()
                 store.save("media_picks", {k: v for k, v in picks.items() if v.get("at", "") >= cutoff}) if remember else None
         except Exception as e:
@@ -366,7 +381,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         if bg and best_p >= 0:
             got[("p", best_p)] = bg
         for kind, i in good:
-            if len(extras) >= (4 if plan else 3):
+            if len(extras) >= (5 if plan else 4):   # owner 2026-12-28: up to 5 different pictures (was 3)
                 break
             cand = photo_cands[i] if kind == "p" else video_cands[i]
             dest = folder / f"{item['id']}_x{len(extras)}.{'jpg' if kind == 'p' else 'mp4'}"

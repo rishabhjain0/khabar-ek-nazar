@@ -119,11 +119,19 @@ def candidates(item, post):
     found = list((post.get("_facts") or {}).get("instagram") or [])   # from the research Google search (23 Dec)
     people = list(dict.fromkeys(str(u).strip().lstrip("@") for u in found + list(post.get("instagram") or []) if str(u).strip()))[:3]
     people = [u for u in people if re.fullmatch(r"[A-Za-z0-9._]{2,30}", u) and not BAD_HANDLE.search(u)]
+    focus = post.get("visual_focus") if isinstance(post.get("visual_focus"), dict) else {}
+    fkeys = [str(k).lower() for k in (focus.get("keywords") or []) if str(k).strip()]
+    about_focus = lambda c: sum(1 for k in fkeys if k in c.get("about", "").lower())   # caption mentions the focus
     names = [str(n) for n in ((post.get("_facts") or {}).get("people") or []) if str(n).strip()][:3]
     multi = len(names) >= 2   # owner 2026-12-23: every famous person of the story must be in the pictures
     per_person = []
     for u in people:                                   # the story's own people: their latest posts show them
-        mine = _ig_media(u)[:6]
+        mine = _ig_media(u, limit=20 if fkeys else 12)
+        if fkeys and focus.get("what") != "person":   # owner 2026-12-28: their posts ABOUT the story first (the new home…)
+            mine.sort(key=lambda c: -about_focus(c))
+            mine = [c for c in mine if about_focus(c)][:6] or mine[:3]
+        else:
+            mine = mine[:6]
         if multi:   # posts of one that mention another person of the story first (often a photo of them together)
             others = [n for n in names if u.lower().replace("_", "").replace(".", "") not in n.lower().replace(" ", "")]
             key = lambda c: -sum(1 for n in others for part in n.split() if len(part) >= 4 and part.lower() in c["about"].lower())

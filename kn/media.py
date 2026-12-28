@@ -252,6 +252,88 @@ def _decode_gnews(url: str) -> str:
     return url
 
 
+BAD_IMG = re.compile(r"logo|icon|avatar|sprite|placeholder|blank|1x1|pixel|author|banner|advert|/ads?/|emoji|favicon|\.svg|\.gif", re.I)
+
+
+def _img_size(data):
+    from PIL import Image
+    import io
+    try:
+        return Image.open(io.BytesIO(data)).size
+    except Exception:
+        return (0, 0)
+
+
+def article_images(url: str, source: str = "", extra: int = 4) -> list[dict]:
+    """Owner 2026-12-28: the cover photo (og:image) AND up to `extra` large photos from inside the article (photo
+    galleries have many) — each a candidate for the Gemini check. Only big pictures (shorter side 600+ px)."""
+    import urllib.parse
+    from concurrent.futures import ThreadPoolExecutor
+    real_url = _decode_gnews(url) if url else ""
+    if not real_url or "news.google.com" in real_url:
+        return []
+    try:
+        r = requests.get(real_url, headers=UA, timeout=15, allow_redirects=True)
+        html_text = r.text[:600000]
+    except Exception:
+        return []
+    found = []
+    m = (re.search(r'<meta[^>]+(?:property|name)=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']', html_text, re.I)
+         or re.search(r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']og:image["\']', html_text, re.I))
+    if m:
+        found.append(("og", urllib.parse.urljoin(r.url, m.group(1).strip())))
+    for tag in re.findall(r"<img\b[^>]*>", html_text, re.I):
+        srcset = re.search(r'(?:data-)?srcset=["\']([^"\']+)["\']', tag, re.I)
+        best = None
+        if srcset:   # the largest version listed
+            opts = [(int(w), u) for u, w in re.findall(r"(\S+)\s+(\d+)w", srcset.group(1))]
+            if opts:
+                best = max(opts)[1]
+        if not best:
+            src = re.search(r'(?:data-src|data-original|data-lazy-src|src)=["\']([^"\']+)["\']', tag, re.I)
+            best = src.group(1) if src else None
+        if best and not best.startswith("data:"):
+            found.append(("in", urllib.parse.urljoin(r.url, best.strip())))
+    seen, todo = set(), []
+    for kind, u in found:
+        if u in seen or BAD_IMG.search(u) or any(h in u for h in ("google.com", "gstatic.com", "doubleclick")):
+            continue
+        seen.add(u)
+        todo.append((kind, u))
+    todo = todo[:1 + extra * 3]   # look at a few more than we keep: many inline images are small or ads
+
+    def fetch(ku):
+        kind, u = ku
+        try:
+            ir = requests.get(u, headers=UA, timeout=15)
+            ctype = ir.headers.get("content-type", "").split(";")[0].strip().lower()
+            if ir.status_code != 200 or ctype not in ("image/jpeg", "image/png", "image/webp") or len(ir.content) < 15000:
+                return None
+            w, h = _img_size(ir.content)
+            if min(w, h) < (300 if kind == "og" else 600):
+                return None
+            return {"source": source or "Publisher", "title": "og:image" if kind == "og" else "article photo", "thumb": u,
+                    "page": r.url, "bytes": ir.content, "mime": ctype, "is_og": True, "size": (w, h),
+                    "about": (f"Article {'cover photo' if kind == 'og' else 'photo'} ({w}x{h}) from {source or r.url} — "
+                              "reject if it has any TV logo, publisher banner, or agency watermark")}
+        except Exception:
+            return None
+    with ThreadPoolExecutor(6) as ex:
+        got = [c for c in ex.map(fetch, todo) if c]
+    cover = [c for c in got if c["title"] == "og:image"][:1]
+    inner = [c for c in got if c["title"] != "og:image"][:extra]
+    return cover + inner
+
+
+def image_hash(data) -> int:
+    """A tiny picture fingerprint: the same photo from two websites gives (almost) the same number."""
+    from PIL import Image
+    import io
+    im = Image.open(io.BytesIO(data)).convert("L").resize((9, 8))
+    px = list(im.getdata())
+    return sum(1 << i for i in range(64) if px[(i // 8) * 9 + i % 8] > px[(i // 8) * 9 + i % 8 + 1])
+
+
 def og_image_candidate(url: str, source: str = "") -> dict | None:
     """Fetch the publisher's og:image as a candidate for Gemini watermark/relevance verification."""
     if not url:
@@ -319,20 +401,39 @@ def collage_seam(data: bytes):
     return _seam(g.load())
 
 
+def collage_seams(data: bytes) -> list[float]:
+    """Every side-by-side joining line (0-1 across), for collages of 2, 3 or 4 photos (owner 2026-12-28)."""
+    import io
+    from PIL import Image
+    try:
+        g = Image.open(io.BytesIO(data)).convert("L").resize((300, 300))
+    except Exception:
+        return []
+    px, found = g.load(), []
+    for x in range(30, 270):
+        hits = sum(1 for y in range(300) if abs(px[x, y] - px[x - 1, y]) > 28)
+        near = sum(1 for y in range(300) if abs(px[x - 3, y] - px[x - 4, y]) > 28)
+        if hits > 180 and near < 105 and all(abs(x - f) > 45 for f in found):
+            found.append(x)
+    return [f / 300 for f in found]
+
+
 def split_collage(cand: dict) -> list[dict]:
     """[cand] for a normal photo; the two halves for a side-by-side collage; [] for a top-bottom one."""
     import io
     from PIL import Image
-    seam = collage_seam(cand.get("bytes") or b"")
-    if seam is None:
+    seams = collage_seams(cand.get("bytes") or b"")
+    if not seams:
         return [] if stacked_seam(cand.get("bytes") or b"") else [cand]   # banner thumbnail: dropped
     im = Image.open(io.BytesIO(cand["bytes"])).convert("RGB")
-    cut, out = int(im.width * seam), []
-    for k, box in enumerate(((0, 0, cut - 2, im.height), (cut + 2, 0, im.width, im.height))):
+    cuts = [0] + [int(im.width * f) for f in sorted(seams)] + [im.width]
+    out = []
+    for k, box in enumerate((cuts[i] + (2 if i else 0), 0, cuts[i + 1] - (2 if i + 1 < len(cuts) - 1 else 0), im.height)
+                            for i in range(len(cuts) - 1)):
         part = im.crop(box)
         if part.width < 250:
             continue
         buf = io.BytesIO(); part.save(buf, "JPEG", quality=92)
         out.append({**cand, "bytes": buf.getvalue(), "mime": "image/jpeg", "thumb": f"{cand.get('thumb', '')}#half{k}",
-                    "about": cand.get("about", "") + f" (one half of a two-photo collage, {'left' if k == 0 else 'right'})"})
+                    "about": cand.get("about", "") + f" (part {k + 1} of a {len(cuts) - 1}-photo collage)"})
     return out or [cand]

@@ -38,6 +38,9 @@ Rules:
   story about that person they are the best choice — but ONLY if the preview clearly shows THAT person (an account
   also posts other people, brand events and posters: never pick those). Reject any Instagram post whose preview has
   big on-screen text, a title card, a poster/logo design or a promo graphic (our reel puts its own text on top).
+- Prefer sharp, large photos (the size is in the description) — portrait/vertical ones fill a phone screen best; avoid
+  small or blurry ones when a sharper one shows the same thing. good_photos: every DIFFERENT fitting photo (not the same
+  picture twice).
 - NEVER pick a diagram, infographic, chart, map, illustration with labels, or ANY picture with visible words/letters
   on it — even from Wikimedia Commons; and never a picture of a different place/planet/thing than the story names.
   For space stories prefer real NASA photos. best_photo must be the single most striking real picture.
@@ -156,6 +159,19 @@ def _thumb(url: str, width: int) -> str:
     return url.replace("/wikipedia/commons/", "/wikipedia/commons/thumb/", 1) + f"/{width}px-{name}"
 
 
+def _shrink(data: bytes, side=640) -> bytes:
+    """A small JPEG copy for the Gemini check (big article photos cost many more tokens)."""
+    from PIL import Image
+    import io
+    try:
+        im = Image.open(io.BytesIO(data)).convert("RGB")
+        im.thumbnail((side, side))
+        buf = io.BytesIO(); im.save(buf, "JPEG", quality=85)
+        return buf.getvalue()
+    except Exception:
+        return data
+
+
 def _small(url: str) -> bytes:
     if "wikimedia.org" in url:
         return _get(_thumb(url, 500))   # small copy for the Gemini check (cheap)
@@ -170,7 +186,7 @@ LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS = [], []   # every candidate the media check 
 
 
 def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (),
-               video_query: str = "", video_cands: list[dict] = (), people: list[str] = ()) -> tuple[int, int]:
+               video_query: str = "", video_cands: list[dict] = (), people: list[str] = (), focus: str = "") -> tuple[int, int]:
     """One merged Gemini Vision call to pick the best photo and/or video from candidates. Returns (photo_idx, video_idx)."""
     global LAST_BACKUP_VIDEO, LAST_GOOD_PHOTOS, LAST_GOOD_VIDEOS
     LAST_BACKUP_VIDEO = -1
@@ -184,7 +200,7 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
         lines = []
         for idx, c in enumerate(photo_cands):
             try:
-                img_bytes = c["bytes"] if c.get("bytes") else _small(c["thumb"])
+                img_bytes = _shrink(c["bytes"]) if c.get("bytes") else _small(c["thumb"])   # small copy: same cost for more photos
                 mime = c.get("mime") or "image/jpeg"
                 if mime not in ("image/jpeg", "image/png", "image/webp"):
                     mime = "image/jpeg"
@@ -221,6 +237,10 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
         "say which of these people are clearly visible (recognisable face) in people_in, e.g. "
         '{"P0": ["' + people[0] + '"], "V2": ["' + people[0] + '", "' + people[1] + '"]}. '
         "A photo showing them TOGETHER is the best best_photo. Never name a person who is not clearly visible.\n")
+    if focus:   # owner 2026-12-28: what the viewer must SEE (the new home, the derailed train…), not just who is in the news
+        parts.append({"text": f"WHAT THE PICTURES MUST SHOW: {focus}. Pick (and rank first in good_photos/good_videos) the "
+                              "photos/videos that show exactly this. A plain portrait of the person is only a backup when "
+                              "nothing shows it; never pick unrelated posts (other events, ads, other people)."})
     parts.append({"text": MEDIA_CHECK_PROMPT.format(
         headline=headline, sections="\n\n".join(sections), official_rule=OFFICIAL_RULE if has_official else "",
         backup_field='"backup_video": index or -1, ' if has_official else "")

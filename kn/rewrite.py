@@ -121,7 +121,18 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    टीम, संस्था की इमारत या चीज़ (जैसे "Virat Kohli", "Dal Lake Srinagar snow", "ISRO PSLV launch", "Taj Mahal",
    "Indian Railways Vande Bharat")। आम विषय हो (दाम, नियम, टिप्स) जिसकी कोई ख़ास फोटो नहीं बनती, तो ""।
    photo_person — अगर फोटो किसी ख़ास व्यक्ति की होनी चाहिए तो उसका पूरा नाम ENGLISH में (जैसे "Vaibhav Suryavanshi"), वरना ""।
-8ख. visual_queries — reel की तस्वीरें/वीडियो ढूँढने के लिए 2-3 ठोस ENGLISH खोज-शब्द, ख़बर का इरादा समझकर: असली नाम
+8क. visual_focus (owner 2026-12-28) — तस्वीरें ढूँढने से पहले तय करो कि दर्शक को स्क्रीन पर असल में क्या दिखना चाहिए —
+   ख़बर का असली विषय, सिर्फ़ उसमें शामिल व्यक्ति नहीं:
+   {{"what": "person" | "place" | "object" | "event", "show": "ENGLISH में, ठीक-ठीक क्या दिखे", "keywords": ["3-6 छोटे
+   ENGLISH/हिंदी शब्द जो उस चीज़ की तस्वीर/caption में होंगे"]}}
+   उदाहरण: "सारा अली खान ने खरीदा पहला घर" → {{"what": "place", "show": "Sara Ali Khan's new home and her griha pravesh
+   with her mother", "keywords": ["home", "house", "griha pravesh", "puja", "घर", "गृह प्रवेश"]}} (सारा की आम फ़ोटो नहीं!);
+   "कोहली का शतक" → {{"what": "person", "show": "Virat Kohli batting / celebrating a century", "keywords": ["century", "batting"]}};
+   "ट्रेन पटरी से उतरी" → {{"what": "event", "show": "the derailed train at the site", "keywords": ["train", "derail"]}};
+   "नई कार लॉन्च" → {{"what": "object", "show": "the new car", "keywords": [model name]}}।
+   व्यक्ति की फ़ोटो तभी जब ख़बर ख़ुद उस व्यक्ति के बारे में हो (बयान, जीत, लुक)।
+8ख. visual_queries — reel की तस्वीरें/वीडियो ढूँढने के लिए 2-3 ठोस ENGLISH खोज-शब्द — visual_focus.show वाली चीज़ के लिए
+   (सिर्फ़ नाम नहीं: "Sara Ali Khan new home", "Sara Ali Khan griha pravesh"), ख़बर का इरादा समझकर: असली नाम
    (व्यक्ति, जगह, इमारत, टीम, कंपनी, फ़िल्म) और ठोस चीज़ें — हेडलाइन के शब्द नहीं, जो कैमरे में दिखे वो।
    जैसे सेंसेक्स गिरा → ["Bombay Stock Exchange", "Dalal Street Mumbai"]; जलगांव भगदड़ → ["Jalgaon market crowd", "Jalgaon"];
    स्मृति मंधाना नंबर-1 → ["Smriti Mandhana", "India women cricket team"]। "stock market chart falling" जैसे धुंधले शब्द नहीं।
@@ -266,7 +277,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
 
 {caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "must_say": [], "hook_style": "", "category": "", "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "must_say": [], "hook_style": "", "category": "", "visual_focus": {{"what": "", "show": "", "keywords": []}}, "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -632,7 +643,7 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
             problems += value_check(post, facts, final=True)   # after the rewrite: only a real error is a warning
             calls += 1
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category", "visual_focus"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning
