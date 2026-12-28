@@ -23783,5 +23783,58 @@
     "story_at": "2026-12-28T17:01:30.518906+05:30",
     "story_fb": "",
     "story_ig": "17998313196117578"
+  },
+  {
+    "id": "5ac0af5dddab",
+    "status": "approved",
+    "created": "2026-12-28T18:01:17.869771+05:30",
+    "image": "output/2026-12-28_1801/5ac0af5dddab.jpg",
+    "caption": "🎬 इमरान खान को 'बोरिंग' मानती है 12 साल की बेटी!\n📍 मुंबई, महाराष्ट्र\n\nअभिनेता इमरान खान ने 12 साल की बेटी इमारा संग बदलते रिश्ते पर बात की।\nActor Imran Khan shared thoughts on his changing bond with daughter Imara.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ImranKhan #ImaraKhan #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOYnB2NHZ4TGxockd5TWdvQk5HcXJEMVRiUUQ0VW90aXRGZFpyRDd0RV9TNFRYd2xrZWIzdWk4MnVaVkFPQWJWelNpb3UtNEM3NDJrZ0FMeFZkX3FhMjZUM21vV1V3bEQxNjhpb1RBM1JjU3BPLXhEaHdwdy1pbjZZa1dFc3FrZnd6d2hreXlSWjB3U2VOZ1RMT3ZBa3Rxa1I3d3V5NzczSnl1blFOVldvUGlEUjJKOHQ1c0pxTGdzcmZrWkV1RDRYMmlsZVZFZWhmTUN6OUtCYlI4dUVpdHpLcEZCRG5NWlVDQkhQWS1laTlpaFlBdkxTRjNSSzZoV2JUalMzYVE3OVZzSHZkYkkyTzFQTdIBmAJBVV95cUxPME4zRi1TUzEtY2k1Ylo3czFPaW96S29pRnZsMjdxQ0hxX3l0N2RFU2VtYnZfb0g5YzJpbDM1bkpyMEpKWkQtdnlGZ3F0RW9Zcm9VcTZWU2hGbEVEOHU4d29BZ2FsZk1Ha2hnVXNRdUtfVHQ5aW9wYlJxTW5JeEc5YUszd0FxS25KZTlaTFd2aUZQTXVaSzhqTFN2Y0pkZ3lyVXZyZEVyZXBzZVZkYml0NF93a0xFSVRlUDBXTTJ6bkNEcUdYRWZISnVMM25OQjA3OXZWdjR6M0pPeHFQM2ZfNGFUbWdpeHFlZ3RsVlBXZTZnX1dwdjJfMVJPeHhWS0ktQ2VPRThxQVk1bWthMnhVNi1PekdrZU5o?oc=5",
+    "category": "entertainment",
+    "headline": "इमरान खान को 'बोरिंग' मानती है 12 साल की बेटी!",
+    "score": 14,
+    "rank": 5,
+    "rank_why": "सेलिब्रिटी की निजी ज़िंदगी और आम पेरेंटिंग से जुड़ा दिलचस्प बयान।",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/entertainment/bollywood-news/story/actor-imran-khan-emotional-12-year-old-daughter-imara-doesnt-want-him-anymore-relationship-changed-tmovf-dskc-2733015-2026-12-28",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Avantika Malik"
+    ],
+    "first_comment": "📌 इमरान खान ने बताया कि बच्चों के बड़े होने पर माता-पिता के साथ रिश्ते बदलते हैं। क्या आपने भी बच्चों में ऐसा बदलाव देखा है?",
+    "format": "reel",
+    "video": "output/2026-12-28_1801/5ac0af5dddab.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "इमरान खान को उनकी बेटी बोरिंग क्यों मानती है? | अभिनेता इमरान खान ने | बारह साल की बेटी इमारा संग | बदलते रिश्ते पर बात की। | उन्होंने 'सन ऑफ अबिश' में बताया कि | बेटी अब दोस्तों के सामने | उन्हें अनकूल और बोरिंग समझती है।",
+    "reel_secs": 14.8,
+    "hook_style": "question",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.098438,
+    "tg_file": "BAACAgUAAxkDAAIHVGsyVxqBfFtFq3sjx1NZ1tEctxXxAAICJQACeraYVZNgxTblhW1WPQQ"
   }
 ]

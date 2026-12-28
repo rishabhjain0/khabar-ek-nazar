@@ -4482,7 +4482,10 @@
     "own_comments": [
       "1038835582116453_1218999164153974"
     ],
-    "auto_wait": false
+    "auto_wait": false,
+    "story_at": "2026-12-28T18:07:24.024806+05:30",
+    "story_fb": "2059104874762753",
+    "story_ig": ""
   },
   "eb3dd289faa4": {
     "status": "posted",
@@ -4510,5 +4513,16 @@
       "1200747969321848_1527033299286530"
     ],
     "auto_wait": false
+  },
+  "5ac0af5dddab": {
+    "status": "posted",
+    "ig_id": "18085864067742680",
+    "ig_only": true,
+    "posted": "2026-12-28T18:01:17.869771+05:30",
+    "format": "reel",
+    "ig_commented": true,
+    "own_comments": [
+      "18130547405489995"
+    ]
   }
 }
