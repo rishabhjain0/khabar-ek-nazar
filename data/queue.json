@@ -23557,5 +23557,72 @@
     "own_comments": [
       "1487193086372511_1687015599585419"
     ]
+  },
+  {
+    "id": "ee99f9fcfc71",
+    "status": "pending",
+    "created": "2026-12-28T15:01:14.878027+05:30",
+    "image": "output/2026-12-28_1501/ee99f9fcfc71.jpg",
+    "caption": "🪖 अमेरिका ने क्यूबा पर किया सटीक सैन्य हमला\n📍 हवाना, क्यूबा\n\nअमेरिकी सेना ने क्यूबा की राजधानी हवाना में सैन्य ठिकाने और नौसैनिक शिपयार्ड पर हमला किया।\nUS military launched a precise strike on military bases and a naval shipyard in Havana, Cuba.\n\nस्रोत: BBC हिंदी\n📷 फ़ाइल फोटो: Thomassin Mickaël from Tequila, Jalisco [Mexico], Mexico / Wikimedia Commons (CC BY-SA 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#USAmerica #Cuba #Havana #BreakingNews",
+    "source_link": "https://www.bbc.com/hindi/articles/c6lyy795yxvzo?at_medium=RSS&at_campaign=rss",
+    "category": "defence",
+    "headline": "अमेरिका ने क्यूबा पर किया सटीक सैन्य हमला",
+    "score": 17,
+    "rank": 8,
+    "rank_why": "अमेरिका और क्यूबा के बीच बड़े सैन्य टकराव की खबर",
+    "gemini_calls": 6,
+    "photo": "commons: Cuban military truck in Havanna.jpg",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Cuban_military_truck_in_Havanna.jpg",
+        "credit": "Thomassin Mickaël from Tequila, Jalisco [Mexico], Mexico / Wikimedia Commons (CC BY-SA 2.0)",
+        "license": "CC BY-SA 2.0"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-2849/",
+        "credit": "bellergy",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 55 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "📰 voice का पहला वाक्य reel_hook (\"अमेरिका का क्यूबा पर हमला…\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 28 दिसंबर 2026 को किए गए इस हमले के बाद अंतरराष्ट्रीय राजनीति में तनाव बढ़ गया है। क्यूबा और अमेरिका के बीच के इन हालातों पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-28_1501/ee99f9fcfc71.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "अमेरिकी सेना ने क्यूबा की राजधानी हवाना पर बड़ा सैन्य हमला किया है। राष्ट्रपति डोनाल्ड ट्रंप और यूएस सदर्न कमांड के मुताबिक, सैन्य ठिकाने और नौसैनिक शिपयार्ड नष्ट किए गए हैं।",
+    "reel_secs": 14.7,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.08780299999999999,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-28T15:21:14.878027+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHTmsyLRBcDuBEq3yoK7uPPbSLr5KrAAKLJAACeraYVf1rDBEjvdQgPQQ",
+    "tg_msg": 1870
   }
 ]
