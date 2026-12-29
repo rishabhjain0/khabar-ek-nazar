@@ -24883,7 +24883,9 @@
     "commented": true,
     "own_comments": [
       "1698238715285147_1433583078850760"
-    ]
+    ],
+    "yt_id": "rE0U5g2SHcQ",
+    "yt_at": "2026-12-29T17:03:12.723028+05:30"
   },
   {
     "id": "79f4482fbcf9",
@@ -25024,5 +25026,67 @@
     "auto_deadline": "2026-12-29T17:21:20.180942+05:30",
     "tg_file": "BAACAgUAAxkDAAIHhGszmnbuWe67ggOpouby9KUzRn-CAAKcKgACeragVaqYwaXaPZlcPQQ",
     "tg_msg": 1924
+  },
+  {
+    "id": "149702e89059",
+    "status": "pending",
+    "created": "2026-12-29T17:18:17.162403+05:30",
+    "image": "output/2026-12-29_1718/149702e89059.jpg",
+    "caption": "🗞️ सोनमर्ग में 15 फीट बर्फ, जम्मू-कश्मीर में 16 मौतें\n📍 सोनमर्ग, जम्मू-कश्मीर\n\nजम्मू-कश्मीर में 75 घंटे की भारी बर्फबारी से सोनमर्ग में 15 फीट बर्फ जमी और हादसों में 16 लोगों की मौत हुई। Heavy snowfall in Jammu and Kashmir causes 16 deaths and 15 feet snow in Sonmarg.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: deshbandhu.co.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JammuKashmir #Sonmarg #Snowfall #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNemJSWFc5bjRGNmZ0UGkwVFk5enhYelhkTGpNNHp2S3doVDdwNlg0UWtNME5FeHREcVlVMm14QmdzTVdWOWlkOXNNU0V0bTdERjFnb2djRlluc240dXY2cnYyS3FENnZHcC1aS0EtOXhhQVQ2dW9pWl9zRmV6dVZFdkhGakdYVlRCOW5YV3gwbE1rX3NTeXpCMWRWZ1NLdU43Rk5SS1VTajZ5Q0EwMFhJLVZGSTRwd0cxa0tDNS1hQ0Y5QnctZjhZRDJSVVBiQi1qLVRzbGFSd2tTcWl3WGN3SdIB5gFBVV95cUxPemktaEVOZUdPTGJ3VUxXU2dzZU84YkF2dXdxRGdxVTRlREIwMG9rVzE5YVAwdjg4MzYwMU54RzE2VUlhaTVfUXpwTmhnQTUxXy02djFTQWc5cGJCYlBXd0UtNVdoaXp6c1IwZzJPcGFla1NGR2NxZTN3QnFwRmpQQ0NMRkxXckN0M0lIWHNvQ0tld0wxX2lJcS1KakQ3TE1qcmRtQXFUZXBnUER1UldjYmZyZTdpTmhfaVJ3aU1wQnJXTU9OTVM3NllmR0x0MWhxcHdaMXlGeno2RmxoWm42b1lGS25idw?oc=5",
+    "category": "india",
+    "headline": "सोनमर्ग में 15 फीट बर्फ, जम्मू-कश्मीर में 16 मौतें",
+    "score": 18,
+    "rank": 8,
+    "rank_why": "बड़ी आपदा और जनजीवन पर भारी असर",
+    "gemini_calls": 6,
+    "photo": "og_image: deshbandhu.co.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "deshbandhu.co.in",
+        "url": "https://www.deshbandhu.co.in/featured-news/jammu-kashmir-heavy-snowfall-sonamarg-avalanche-16-deaths-338615",
+        "credit": "फोटो: deshbandhu.co.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "aajtak.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "navjivanindia.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"सोनमर्ग में 15 फीट बर्फ!\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 जम्मू-कश्मीर में 75 घंटे लगातार बर्फबारी के बाद प्रशासन और सुरक्षा बल राहत-बचाव में जुटे हैं। क्या इस मौसम की वजह से आपकी यात्रा भी प्रभावित हुई है?",
+    "format": "reel",
+    "video": "output/2026-12-29_1718/149702e89059.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "भारी बर्फबारी ने सोनमर्ग में सबको सन्न कर दिया है। जम्मू-कश्मीर में लगातार पचहत्तर घंटे बर्फबारी से सोनमर्ग में लगभग पंद्रह फीट बर्फ जमा है।",
+    "reel_secs": 13.9,
+    "hook_style": "shock_number",
+    "flags": [
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "cost_usd": 0.082012,
+    "tg_file": "BAACAgUAAxkDAAIHhWsznp3pIn4TUcpRbWdGBq2063zTAAKqKgACeragVSbT_GrX_PGnPQQ",
+    "tg_msg": 1925
   }
 ]
