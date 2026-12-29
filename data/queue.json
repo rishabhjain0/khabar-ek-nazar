@@ -24979,7 +24979,7 @@
   },
   {
     "id": "307054f29149",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T17:01:20.180942+05:30",
     "image": "output/2026-12-29_1701/307054f29149.jpg",
     "caption": "🏛️ खेड़ा साहब, बखेड़ा क्यों खड़ा करते हो? नड्डा-खेड़ा में नोकझोंक\n📍 नई दिल्ली, दिल्ली\n\nराज्यसभा में जेपी नड्डा और पवन खेड़ा के बीच तीखी नोकझोंक हुई। JP Nadda and Pawan Khera clashed in Rajya Sabha.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JPNadda #PawanKhera #RajyaSabha #ParliamentWinterSession",
@@ -25022,14 +25022,20 @@
     "hook_style": "quote",
     "auto": true,
     "cost_usd": 0.09013199999999999,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T17:21:20.180942+05:30",
     "tg_file": "BAACAgUAAxkDAAIHhGszmnbuWe67ggOpouby9KUzRn-CAAKcKgACeragVaqYwaXaPZlcPQQ",
-    "tg_msg": 1924
+    "tg_msg": 1924,
+    "fb_post_id": "2283886212536183",
+    "posted": "2026-12-29T17:26:30.774632+05:30",
+    "commented": true,
+    "own_comments": [
+      "2283886212536183_1800161287735146"
+    ]
   },
   {
     "id": "149702e89059",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T17:18:17.162403+05:30",
     "image": "output/2026-12-29_1718/149702e89059.jpg",
     "caption": "🗞️ सोनमर्ग में 15 फीट बर्फ, जम्मू-कश्मीर में 16 मौतें\n📍 सोनमर्ग, जम्मू-कश्मीर\n\nजम्मू-कश्मीर में 75 घंटे की भारी बर्फबारी से सोनमर्ग में 15 फीट बर्फ जमी और हादसों में 16 लोगों की मौत हुई। Heavy snowfall in Jammu and Kashmir causes 16 deaths and 15 feet snow in Sonmarg.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: deshbandhu.co.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JammuKashmir #Sonmarg #Snowfall #BreakingNews",
@@ -25087,6 +25093,12 @@
     ],
     "cost_usd": 0.082012,
     "tg_file": "BAACAgUAAxkDAAIHhWsznp3pIn4TUcpRbWdGBq2063zTAAKqKgACeragVSbT_GrX_PGnPQQ",
-    "tg_msg": 1925
+    "tg_msg": 1925,
+    "fb_post_id": "2442710659852719",
+    "posted": "2026-12-29T17:26:51.162265+05:30",
+    "commented": true,
+    "own_comments": [
+      "2442710659852719_1009718741897308"
+    ]
   }
 ]
