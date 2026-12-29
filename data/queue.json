@@ -24499,5 +24499,63 @@
     "own_comments": [
       "2288098705434124_1442851491017851"
     ]
+  },
+  {
+    "id": "78790e3482c7",
+    "status": "pending",
+    "created": "2026-12-29T14:01:11.916865+05:30",
+    "image": "output/2026-12-29_1401/78790e3482c7.jpg",
+    "caption": "🏏 विजय हजारे ट्रॉफी: वैभव सूर्यवंशी 45 रन पर आउट!\n📍 भारत\n\nवैभव सूर्यवंशी विजय हजारे ट्रॉफी में रेलवे के खिलाफ 45 रन बनाकर आउट हुए।\nVaibhav Sooryavanshi scored 45 runs against Railways in Vijay Hazare Trophy.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: dnaindia.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #VijayHazareTrophy #BiharCricket #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxObkNpZ3ZfY3NyZ09MeklzMGNyWlpIYm1VdHFLbmlseHN1Z2tNUGp6eU54UUF6SnRnLS02UGRKemtSaERwSjBmYXliNkxZODN1cjRfVmpoNERVOEs5c0JYOVhzU3FZQlhrekpqUmUxQWJUWVN6aDBIRUxMNGoyamRxUXQwWG4zdHBDYkZDTlpYdnZDWEh6VG0tMGlUUWVjd3RKdnJQUmtqVlk5NjV2QVZmaG1uY2FvWW8zZk9qcE5ZUWJEQlZ3dE43RWc3cnJhNF9TeDBzMElLYWRXX1pObE5NZkRJbVBURnFOTENZ?oc=5",
+    "category": "sports",
+    "headline": "विजय हजारे ट्रॉफी: वैभव सूर्यवंशी 45 रन पर आउट!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "उभरते युवा क्रिकेटर का प्रदर्शन जानने की उत्सुकता।",
+    "gemini_calls": 4,
+    "photo": "og_image: dnaindia.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "dnaindia.com",
+        "url": "https://www.dnaindia.com/hindi/sports/news-vaibhav-sooryavanshi-vijay-hazare-trophy-2026-27-bihar-vs-railways-4252352",
+        "credit": "फोटो: dnaindia.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "dnaindia.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "dnaindia.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 वैभव सूर्यवंशी ने 36 गेंदों में सात चौके और एक छक्के की मदद से 45 रन बनाए। क्या उन्हें अपनी पारी थोड़ी संभालकर खेलनी चाहिए थी?",
+    "format": "reel",
+    "video": "output/2026-12-29_1401/78790e3482c7.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "श्रीलंका सीरीज के बाद वैभव सूर्यवंशी मैदान में उतरे लेकिन क्या हुआ? विजय हजारे ट्रॉफी में उन्होंने छत्तीस गेंदों में पैंतालीस रन बनाए। पारी में सात चौके और एक छक्का शामिल था।",
+    "reel_secs": 15.6,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.048258999999999996,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-29T14:21:11.916865+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHdWszcKag_4GJnKYmTDa1Ug9D4RUuAALoKQACeragVelYkcIS7WOTPQQ",
+    "tg_msg": 1909
   }
 ]

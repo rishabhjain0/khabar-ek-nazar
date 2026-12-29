@@ -1,39 +1,4 @@
 {
-  "c5bcf58a7ef1": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/",
-      "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-26T13:19:30.627868+05:30"
-  },
-  "e202a9db5c4d": {
-    "photos": [
-      "https://images.prabhasakshi.com/2026/12/26/snow_large_095429_21.jpg",
-      "https://api.openverse.org/v1/images/84f3e3d4-1c36-4cd2-9524-aee0c08aba79/thumb/",
-      "https://api.openverse.org/v1/images/5123fec9-e16f-4abc-96a2-9c74b46667f0/thumb/"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2024/12/12/246391_medium.jpg",
-      "https://cdn.pixabay.com/video/2023/08/05/174773-852018365_medium.jpg"
-    ],
-    "at": "2026-12-26T13:21:16.779436+05:30"
-  },
-  "12eafdedc066": {
-    "photos": [
-      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/26/1798269339876/sizes/bihar-nawada-vijay-manjhi-mother-funeral-viral-video-770044-hero.webp"
-    ],
-    "videos": [],
-    "at": "2026-12-26T13:34:03.302671+05:30"
-  },
-  "b191010d400e": {
-    "photos": [],
-    "videos": [
-      "https://cdn.pixabay.com/video/2023/03/06/153460-805688493_medium.jpg",
-      "https://cdn.pixabay.com/video/2023/07/31/174006-850361311_medium.jpg"
-    ],
-    "at": "2026-12-26T13:35:39.911397+05:30"
-  },
   "c83945393dd0": {
     "photos": [
       "https://wsrv.nl/?url=storage.googleapis.com%2Fstorage.bharat24live.com%2Farticleimage%2Fimages%2Farticles%2F12-2026%2F179827479481.webp&amp;output=jpg&amp;w=1200&amp;q=85#half0",
@@ -503,5 +468,15 @@
     ],
     "at": "2026-12-29T13:02:06.305500+05:30",
     "focus": "an inspiring Indian woman working"
+  },
+  "78790e3482c7": {
+    "photos": [
+      "https://cdn.dnaindia.com/sites/default/files/2026/12/18/7250026-vaibhav-10.jpg",
+      "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/29/7250891-dhanyog-2026.jpg",
+      "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/29/7250888-yashasvi-jaiswal-1.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-29T14:03:10.143448+05:30",
+    "focus": "Vaibhav Sooryavanshi batting for Bihar in domestic cricket"
   }
 }
