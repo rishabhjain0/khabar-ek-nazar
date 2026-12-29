@@ -224,11 +224,11 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes).
-Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:30); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment and sports; Stories (FB+IG) at every slot,
+Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:30); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment; Stories (FB+IG) at every slot,
 max 12 a day. At 9 Facebook slots (11:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook (and to Instagram only if it is Bollywood or sports). After 9 posts in a day, every ✅/🚀/⏫ tap
 asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
-Instagram posts at most 8 reels a day, at 07:00, 10:00, 12:00, 15:00, 16:00, 18:00, 20:00, 22:00 — a Bollywood/sports reel (the Facebook one of that hour if it fits, else an approved one, else the bot makes one itself, no preview).
+Instagram posts at most 8 reels a day, at 07:00, 10:00, 12:00, 15:00, 16:00, 18:00, 20:00, 22:00 — a Bollywood reel (the Facebook one of that hour if it fits, else an approved one, else the bot makes one itself, no preview).
 Approved auto-news not posted within 12 hours is skipped as stale. News the owner sends (text/screenshot) is
 fact-checked and turned into a preview with a verdict (confirmed / possible / likely false), never rejected; when
 the owner approves it, it is posted immediately. The owner can also tap "🔍 नई ख़बरें खोजो" (or /fetch) to get fresh previews right away, and "💰 ख़र्च" (/cost)
