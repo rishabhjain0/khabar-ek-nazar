@@ -4741,6 +4741,19 @@
     "ig_commented": true,
     "own_comments": [
       "17891265522502863"
-    ]
+    ],
+    "yt_id": "gnaJSQAr8uA",
+    "yt_at": "2026-12-29T18:31:41.967678+05:30"
+  },
+  "a80bf0d758ff": {
+    "status": "posted",
+    "fb_post_id": "1156212480560317",
+    "posted": "2026-12-29T18:31:12.413097+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1156212480560317_1449507096972079"
+    ],
+    "auto_wait": false
   }
 }

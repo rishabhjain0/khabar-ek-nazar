@@ -25099,11 +25099,14 @@
     "commented": true,
     "own_comments": [
       "2442710659852719_1009718741897308"
-    ]
+    ],
+    "story_at": "2026-12-29T18:07:20.591838+05:30",
+    "story_fb": "1493563748942906",
+    "story_ig": ""
   },
   {
     "id": "a80bf0d758ff",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T18:01:05.366281+05:30",
     "image": "output/2026-12-29_1801/a80bf0d758ff.jpg",
     "caption": "🏛️ अखिलेश बोले- बार-बार बयान देने वाले गठबंधन नहीं चाहते\n📍 लखनऊ, उत्तर प्रदेश\n\nसमाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने आगामी यूपी विधानसभा चुनाव को लेकर बयानबाजी कर रहे नेताओं पर नाराजगी जताई है।\nAkhilesh Yadav expressed anger over leaders giving statements regarding the upcoming UP assembly elections.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AkhileshYadav #SamajwadiParty #UPElections2027 #BreakingNews",
@@ -25144,14 +25147,20 @@
     "hook_style": "quote",
     "auto": true,
     "cost_usd": 0.047472,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T18:21:05.366281+05:30",
     "tg_file": "BAACAgUAAxkDAAIHh2szqGCYVXPtcV_5X4-adhHZnaZyAALaKgACeragVTOywRWosrVJPQQ",
-    "tg_msg": 1927
+    "tg_msg": 1927,
+    "fb_post_id": "1156212480560317",
+    "posted": "2026-12-29T18:31:12.413097+05:30",
+    "commented": true,
+    "own_comments": [
+      "1156212480560317_1449507096972079"
+    ]
   },
   {
     "id": "102b0dea0851",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-29T18:01:05.366281+05:30",
     "image": "output/2026-12-29_1801/102b0dea0851.jpg",
     "caption": "🎬 शाहरुख पर भड़के अभिजीत, फ़िल्म 'किंग' से हटा सीन\n📍 बांकुड़ा, पश्चिम बंगाल\n\nशाहरुख खान की फिल्म 'किंग' के दुर्गा पूजा सीन पर गायक अभिजीत भट्टाचार्य ने तीखा विरोध जताया।\nAbhijeet Bhattacharya slammed Shah Rukh Khan over a Durga Puja scene in film King.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: navbharatlive.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #AbhijeetBhattacharya #KingMovie #TrendingIndia",
@@ -25243,6 +25252,15 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.183306,
-    "tg_file": "BAACAgUAAxkDAAIHiGszqSJLXddiwByWsPBcRVs5SSezAALlKgACeragVRzsKCtrK0sXPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHiGszqSJLXddiwByWsPBcRVs5SSezAALlKgACeragVRzsKCtrK0sXPQQ",
+    "ig_id": "18129247291939928",
+    "ig_only": true,
+    "posted": "2026-12-29T18:01:05.366281+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17891265522502863"
+    ],
+    "yt_id": "gnaJSQAr8uA",
+    "yt_at": "2026-12-29T18:31:41.967678+05:30"
   }
 ]
