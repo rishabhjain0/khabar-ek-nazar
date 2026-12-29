@@ -7604,7 +7604,7 @@
   },
   {
     "id": "8a4522b195ed",
-    "status": "approved",
+    "status": "expired",
     "created": "2026-12-15T17:30:51.548841+05:30",
     "image": "output/2026-12-15_1730/8a4522b195ed.jpg",
     "caption": "💰 स्पाइसजेट की उड़ानें 31 दिसंबर तक रद्द, संकट गहराया\n📍 भारत\n\nगंभीर आर्थिक संकट के चलते स्पाइसजेट ने 31 दिसंबर तक उड़ानें रद्द की हैं।\nSpiceJet flight cancellations extended to December 31 amid severe financial crisis.\n\nस्रोत: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SpiceJet #AviationNews #BusinessNews #BreakingNews",
@@ -25100,5 +25100,149 @@
     "own_comments": [
       "2442710659852719_1009718741897308"
     ]
+  },
+  {
+    "id": "a80bf0d758ff",
+    "status": "pending",
+    "created": "2026-12-29T18:01:05.366281+05:30",
+    "image": "output/2026-12-29_1801/a80bf0d758ff.jpg",
+    "caption": "🏛️ अखिलेश बोले- बार-बार बयान देने वाले गठबंधन नहीं चाहते\n📍 लखनऊ, उत्तर प्रदेश\n\nसमाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने आगामी यूपी विधानसभा चुनाव को लेकर बयानबाजी कर रहे नेताओं पर नाराजगी जताई है।\nAkhilesh Yadav expressed anger over leaders giving statements regarding the upcoming UP assembly elections.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AkhileshYadav #SamajwadiParty #UPElections2027 #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPVmM1cjdjamxIQ3UxaFBONUVRbk9hVjBGQXdQd2M2Q0FsdUlaRGh0YXhxN3FUdVV5ZU1EYUpUWms4aVNXdEdUNXJWOXR2UVd4eEREQzlmSmZaTmc1YThNTkFxclRrTUVOakRNeWpPa3BIV21jekxtUXlUWmNVdTRXbjdncWRkbG13M1pEaXpWNktsLWdra3ZYQVFZMXdZT25xZTBhVnBqM2QyajZZbGcwb1gtbmcxUTVTV09QUUpwN0plM1RnQWZqM3RYeTRxa3NLckpjaXVEZ1A4ODlGZi1YLW5XclZ0Tm1sYlgw0gHwAUFVX3lxTE9EY1lzYmJka2c0RmdUMlhUNURDdTZaUlk4SG1XNUp1UHBac2RETGNFRTBwQTFRZ2N1UjdHX3dJczZuV2pid25nc0xOdnlGdFhkLTFrcWxaZlQ4ZlladzJvYlpQVUFtWXRHV0hTQXNhbFk0bmtJbVgyZEdyTTFKYjI5UUN4X2g5MzVHQVVhNzVkazNoTnhfQ0RWNHJDZmtrQ1NnMXBFcFN4amxiSXZvYnotSjFIMDllOFE5eEw3cG5TaThLdUNKMXBiVUFGTlhKTmt2WlpZeEhTeHNTaHFvNXBucFZ0VERhcmdpRmdkRFJ4OA?oc=5",
+    "category": "politics",
+    "headline": "अखिलेश बोले- बार-बार बयान देने वाले गठबंधन नहीं चाहते",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "अखिलेश यादव का राजनीतिक बयान और चुनावी चर्चा",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/uttar-pradesh/story/akhilesh-yadav-warns-leaders-over-sp-congress-alliance-statements-up-election-2027-ntcpkb-rpti-2733993-2026-12-29",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 समाजवादी पार्टी के अध्यक्ष अखिलेश यादव ने आगामी उत्तर प्रदेश विधानसभा चुनाव को लेकर यह बात कही। क्या बयानबाजी से गठबंधन पर असर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-29_1801/a80bf0d758ff.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या बयान देने वाले नेता सच में गठबंधन नहीं चाहते, सपा प्रमुख अखिलेश यादव ने इसी बात पर बड़ा सवाल उठाया है।",
+    "reel_secs": 13.1,
+    "hook_style": "quote",
+    "auto": true,
+    "cost_usd": 0.047472,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-29T18:21:05.366281+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHh2szqGCYVXPtcV_5X4-adhHZnaZyAALaKgACeragVTOywRWosrVJPQQ",
+    "tg_msg": 1927
+  },
+  {
+    "id": "102b0dea0851",
+    "status": "approved",
+    "created": "2026-12-29T18:01:05.366281+05:30",
+    "image": "output/2026-12-29_1801/102b0dea0851.jpg",
+    "caption": "🎬 शाहरुख पर भड़के अभिजीत, फ़िल्म 'किंग' से हटा सीन\n📍 बांकुड़ा, पश्चिम बंगाल\n\nशाहरुख खान की फिल्म 'किंग' के दुर्गा पूजा सीन पर गायक अभिजीत भट्टाचार्य ने तीखा विरोध जताया।\nAbhijeet Bhattacharya slammed Shah Rukh Khan over a Durga Puja scene in film King.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: navbharatlive.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #AbhijeetBhattacharya #KingMovie #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPZy1EZlU4RWpKM0JOR1RmQVk3SV9iT25zSjA0QzJFWkdiOWFpdE1aWGNDc3psSDJiYk9xUkJ5aXpXb0l4RlhxSHVFeERvME1wckZXVUk2R1B3cEV3RjdzTjl3aFptZl9FUktOQVNnVXB1cExmTTBrdkpWblpaZjNjOC1tU2FsYTFGLXU3UEptYWo4VkRQZk9jU1BYZmpvdndFWEtKMjU4NllhZXhNTWFNc0tESmo2Q3o1MTd0OWhkak53Z0J2QnRWc0g5YmlidENubFdVd2ZUdDZRbzNSMTBPQUx4SVlSRmhGN2VQcDZ4X2Q3amw3WHZiVW9ybnQ4X1hHNThRTlBTZ0XSAY4CQVVfeXFMTV95VEo1NEpNbGpRV1RQT0dBVkJOYV9zV3pMdlo0N1ZrZEhsRVZfaE1RblRkNUtDQzRrSVE4dVI4VGRiMHZ3RWtza2QxWE5KeXpTZzNjeFB3eTRjX3lTYU4ybTRqU05JZUl4MUE2dkRWVm9TOXdrZm5sdW9zVWpYdHpLSjZuVWMzNFdYWE96SmlUc2RQMEVOWnhBTWgwM0pGUGE4cU9CTUFiV1lpSWNRcHBvdEtJc25RaTFGd1hISS15Yi1PS3J2emQzVENCNmlUT0JHQVJ2blYtZ05Fc3Q3cjREc3k0UTJSc1pKSEswaUF4UjNMbkFEenRnemlaRkx4cVE0Rm1RSHBJZXBlS1h3?oc=5",
+    "category": "entertainment",
+    "headline": "शाहरुख पर भड़के अभिजीत, फ़िल्म 'किंग' से हटा सीन",
+    "score": 22,
+    "rank": 7,
+    "rank_why": "शाहरुख खान और अभिजीत विवाद से जुड़ा मामला",
+    "gemini_calls": 6,
+    "photo": "og_image: navbharatlive.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "navbharatlive.com",
+        "url": "https://navbharatlive.com/entertainment/abhijeet-bhattacharya-shah-rukh-khan-king-controversy-aan25",
+        "credit": "फोटो: navbharatlive.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/138288302@N08/24830887462",
+        "credit": "📷 Godlywood Studio / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/138288302@N08/24653350740",
+        "credit": "📷 Godlywood Studio / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/138288302@N08/24830887462",
+        "credit": "📷 Godlywood Studio / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/138288302@N08/24653350740",
+        "credit": "📷 Godlywood Studio / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/138288302@N08/24830885202",
+        "credit": "📷 Godlywood Studio / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice का पहला टुकड़ा अधूरा है (\"गायक अभिजीत ने\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो",
+      "👤 इनकी फ़ोटो नहीं मिली: Abhijeet Bhattacharya, Shah Rukh Khan"
+    ],
+    "first_comment": "📌 विवाद बढ़ने के बाद मेकर्स ने फ़िल्म से यह सीन हटा लिया है। इस पूरे मामले पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-29_1801/102b0dea0851.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "गायक अभिजीत ने शाहरुख खान की फ़िल्म 'किंग' के सीन पर तीखी आपत्ति जताई। उन्होंने कहा कि मां दुर्गा का अपमान बर्दाश्त नहीं करेंगे और बॉम्बे आकर देखने की चेतावनी दी।",
+    "reel_secs": 14.2,
+    "hook_style": "question",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.183306,
+    "tg_file": "BAACAgUAAxkDAAIHiGszqSJLXddiwByWsPBcRVs5SSezAALlKgACeragVRzsKCtrK0sXPQQ"
   }
 ]
