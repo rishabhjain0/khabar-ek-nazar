@@ -24427,5 +24427,66 @@
     "cost_usd": 0.101931,
     "tg_file": "BAACAgUAAxkDAAIHbGszVJa2A9eYWn5TpPsDut1JamMmAAKEKQACeragVTw9vM7uoZKoPQQ",
     "error": "Instagram 403: {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'APmK0V33s9qd0RoZ9Ta35o7'}"
+  },
+  {
+    "id": "dd397e2346de",
+    "status": "pending",
+    "created": "2026-12-29T13:01:07.788138+05:30",
+    "image": "output/2026-12-29_1301/dd397e2346de.jpg",
+    "caption": "🌟 कैंसर हराकर नीलम ने खड़ा किया लाखों का कारोबार\n📍 गुरुग्राम, हरियाणा\n\nगुरुग्राम की नीलम ने कैंसर हराकर गुड़ के कारोबार से सैकड़ों महिलाओं को रोजगार दिया।\nNeelam from Gurugram overcame cancer and provided employment to hundreds of women through jaggery business.\n\nस्रोत: ETV Bharat\n📷 फ़ाइल फोटो: फोटो: ETV Bharat\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Gurugram #SuccessStory #WomenEmpowerment #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWnNob2ctZ1pSNlBFbkkyX2plYThUeHRORVlVQWhyVEJzTFYtY0NuV0dWUmYwZ1ZZN19nZFMwVWhCdzU4dVZwZUpRWWlWaTBYUi13R0pKVEVfWTduVWNRbkd4YnpvclJvV0dKYXIwUlJReDdhc3prNXRJVkxRS0R4RzRkaHJiZXpIV2lURTJQOGxVUGN2RExjdEtHdDkzaWRvcUtPd1JBcFFpRjgwbG5HTTRseW9WMmFRdF9aV2o3MmZrX0hOb0ExOHlqOTc4OEQzOHY0RVBTUmdEUnAzcG5uWNIB5gFBVV95cUxPZXZ5dTlIUVJYSU56aHFJMzZKVEh5N1hIUzluVkFSNHN4OENyZEdvZF9fZHg3d2w3bUhkbG9qX3M3bWd3TXZDUllMb1VEMlVGWlJNZ0k3ZEV1OWhkRnJZOXZkYWxkYnJxaVUzcUhGaGYtbU9DTTVuaVNpZ0JLUFhuUDlyRS16MGZjNktWRGQxQkJtUWpRYUxocURVLXNOQkVsWFJyanBJQ2dDWXZkTGw1ZkFYc3dFOEpnVGlMWVEyZXBoN056VmZOd2tuNDk5R053bTd4cTZWZmhheUpwUTkyZFpmUXlRdw?oc=5",
+    "category": "inspiring",
+    "headline": "कैंसर हराकर नीलम ने खड़ा किया लाखों का कारोबार",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "प्रेरणादायक कहानी होने से लोग पसंद करते हैं।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: ETV Bharat",
+    "media": [
+      {
+        "type": "photo",
+        "source": "ETV Bharat",
+        "url": "https://www.etvbharat.com/hi/state/gurugram-neelam-yadav-beats-cancer-builds-successful-jaggery-business-and-empowers-over-800-women-hrs26122901273",
+        "credit": "फोटो: ETV Bharat",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-7269/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "ETV Bharat",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 गुरुग्राम की नीलम ने अपनी मेहनत से न सिर्फ कैंसर को हराया, बल्कि सैकड़ों महिलाओं के लिए मिसाल कायम की। क्या आप ऐसे संघर्ष की कहानियां पढ़ना पसंद करते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-29_1301/dd397e2346de.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "कैंसर को हराया | और फिर क्या किया? | गुरुग्राम की नीलम ने | कैंसर को मात देकर | गुड़ का नया कारोबार शुरू किया। | देखते ही देखते | इसे लाखों का बिजनेस बना दिया | और आठ सौ महिलाओं को | रोजगार देकर उनकी जिंदगी संवारी।",
+    "reel_secs": 17.5,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.049767,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-29T13:21:07.788138+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHcWszYj0xi6hEAqxLuFru6uX1ic0WAAKfKQACeragVdbmmZCo9EXDPQQ",
+    "tg_msg": 1905
   }
 ]
