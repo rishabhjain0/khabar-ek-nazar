@@ -128,7 +128,8 @@ def weekly(now=None, send=True):
         for key, label, fn in (("category", "विषय", lambda v: v), ("hook_style", "hook", lambda v: v), ("voice", "आवाज़", lambda v: v),
                                ("hour", "समय", lambda h: f"{h:02d}:00"), ("secs", "लंबाई", lambda s: "≤15s" if s <= 15 else "16-19s" if s <= 19 else "20s+"),
                                ("style", "लुक", lambda v: {"clean_full": "A", "clean_glass": "C"}.get(v, v)), ("cta", "ending", lambda v: v),
-                               ("real_pics", "असली तस्वीरें", lambda v: "हाँ" if v else "नहीं")):
+                               ("real_pics", "असली तस्वीरें", lambda v: "हाँ" if v else "नहीं"),
+                               ("celeb", "📸 सितारे की पोस्ट से", lambda v: "हाँ" if v else "नहीं")):
             g = _groups(this, plat, key, fn)
             if len(g) >= 2:
                 best = sorted(g.items(), key=lambda kv: -kv[1][1])
@@ -138,6 +139,9 @@ def weekly(now=None, send=True):
         if ranked:
             lines.append("   🔝 " + " | ".join(f"{v:,} {h[:28]}" for v, h in ranked[:3]))
             lines.append("   🔻 " + " | ".join(f"{v:,} {h[:28]}" for v, h in ranked[-3:]))
+    dead = _dead_accounts()
+    if dead:
+        lines.append("\n📸 इन Bollywood accounts से इस हफ़्ते कोई पोस्ट नहीं आई (हटाने लायक़): " + ", ".join(dead[:15]))
     extra = _comment_insights(now)
     if extra:
         lines.append("\n💬 कमेंट्स में लोग क्या कह रहे हैं:\n" + extra)
@@ -222,3 +226,14 @@ def _to_worker(text):
             telegram._worker("POST", "/api/insights", json={"text": text[:3500]})
     except Exception as e:
         print(f"  report not sent to Ken: {e}")
+
+
+def _dead_accounts():
+    """Bollywood accounts that were read but gave no post in the footage library's last 72 h (owner 2026-12-29)."""
+    try:
+        from . import footage, store
+        idx = store.load("footage_index", {})
+        active = {p["handle"] for p in idx.get("posts", {}).values()}
+        return sorted(h for h in footage.accounts() if h in idx.get("swept", {}) and h not in active)
+    except Exception:
+        return []

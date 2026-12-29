@@ -28,7 +28,7 @@ def _frame_stats(video, t, tmp):
                     "-vf", "scale=180:-2", str(out)], check=True)
     im = Image.open(out).convert("L")
     w, h = im.size
-    pic = im.crop((0, int(h * 0.12), w, int(h * 0.55)))   # the picture area above the text panel
+    pic = im.crop((0, int(h * 0.13), w, int(h * 0.42)))   # the picture area (also where a horizontal photo sits)
     st = ImageStat.Stat(pic)
     return st.mean[0], st.stddev[0]
 

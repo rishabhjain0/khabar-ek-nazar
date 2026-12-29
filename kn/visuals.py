@@ -113,6 +113,13 @@ def _nasa(q, n=3):
 SPACE = re.compile(r"planet|moon|mars|venus|jupiter|saturn|sun\b|star|galaxy|space|nasa|isro|rocket|asteroid|comet|orbit|earth from", re.I)
 
 
+def _alive(url):
+    try:
+        return requests.head(url, timeout=10, allow_redirects=True).status_code < 400
+    except Exception:
+        return False
+
+
 def candidates(item, post):
     """(photos, videos) for the media check. Person accounts first, then the category list, then Openverse."""
     photos, videos = [], []
@@ -141,6 +148,40 @@ def candidates(item, post):
         per_person.append(_openverse(" ".join(names[:2]), n=3))
         for n in names:
             per_person.append(_openverse(n, n=2))
+    own, lib = [], []
+    cp = item.get("celeb_post") or post.get("celeb_post")
+    if cp:   # owner 2026-12-29: news made from a celebrity's post -> that post's own photos/video come first
+        from . import footage
+        got = [x for x in (cp.get("media") or []) if _alive(x["url"])] or footage.fresh_media(cp["handle"], cp["media_id"])
+        if any(x["kind"] == "video" for x in got) and not any(x["kind"] == "photo" for x in got):
+            vx = next(x for x in got if x["kind"] == "video")   # the reel's cover: usually the clearest shot of the star
+            if vx.get("thumb") and vx["thumb"] != vx["url"]:
+                got = [{"kind": "photo", "url": vx["thumb"], "thumb": vx["thumb"]}] + got
+        for x in got:
+            own.append({"vis": "instagram", "kind": x["kind"], "url": x["url"], "thumb": x["thumb"], "own_post": True,
+                        "source": f"Instagram @{cp['handle']}", "about": f"THE POST THIS STORY IS ABOUT, @{cp['handle']}: "
+                        + re.sub(r"\s+", " ", cp.get("caption", ""))[:140], "credit": f"📷 @{cp['handle']}",
+                        "page": cp.get("permalink", ""), "age_h": 1, "license": "Instagram post (owner-approved use)"})
+    if item.get("category") == "entertainment" and not item.get("fact"):
+        try:   # the footage library: posts of the last 48 h about these people — celebrity / studio first, media pages last
+            from . import footage
+            who = [cp["star"]] if cp and cp.get("star") else names   # 📸: more footage of THAT star only
+            hits = [h for h in footage.search(who, words=[] if cp else fkeys) if not cp or h["id"] != cp["media_id"]]
+            hits = sorted(hits, key=lambda h: h.get("group") == "media")[:3]   # newest first, media pages last
+            for h in hits:
+                for x in ([x for x in (h.get("media") or []) if _alive(x["url"])] or footage.fresh_media(h["handle"], h["id"]))[:3]:
+                    lib.append({"vis": "instagram", "kind": x["kind"], "url": x["url"], "thumb": x["thumb"],
+                                "source": f"Instagram @{h['handle']}", "about": f"Instagram @{h['handle']}: "
+                                + re.sub(r"\s+", " ", h.get("caption", ""))[:140], "credit": f"📷 @{h['handle']}",
+                                "page": h.get("permalink", ""), "age_h": 1, "license": "Instagram post (owner-approved use)"})
+            if lib:
+                print(f"  footage library: {len(lib)} items from {len(hits)} posts")
+        except Exception as e:
+            print(f"  footage library skipped: {str(e)[:100]}")
+    if cp:
+        post["_own_post_found"] = bool(own)
+    for c in own + lib:
+        (videos if c["kind"] == "video" else photos).append(c)
     for k in range(max((len(x) for x in per_person), default=0)):   # take turns, so nobody is crowded out
         for lst in per_person:
             if k < len(lst):
@@ -148,6 +189,8 @@ def candidates(item, post):
     story = _words(post.get("headline", "")) | _words(" ".join(post.get("visual_queries") or [])) | _words(item.get("title", ""))
     seen = set(people)
     budget = 10   # Instagram allows only so many look-ups an hour: at most 10 category accounts per story
+    if lib or own:
+        budget = 3   # the footage library already covered the Bollywood accounts
     for lst in ([] if item.get("fact") else CAT_LISTS.get(item.get("category", ""), [])):   # facts: no news accounts
         for u in ACCOUNTS.get(lst, [])[:12]:
             if u in seen:

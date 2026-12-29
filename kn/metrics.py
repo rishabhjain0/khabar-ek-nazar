@@ -105,7 +105,8 @@ def attrs(e, logged):
             "secs": e.get("reel_secs"), "cta": e.get("end_cta", ""), "shots": 1 + sum(1 for m in media if m.get("role") == "extra shot"),
             "real_pics": any(m.get("source") and "pixabay" not in str(m.get("source")).lower() for m in media),
             "ig_auto": bool(e.get("ig_auto")), "breaking": bool(e.get("breaking")), "auto": bool(e.get("auto")),
-            "fact": str(e.get("id", "")).startswith("z"), "quality": (e.get("quality") or {}).get("score")}
+            "fact": str(e.get("id", "")).startswith("z"), "quality": (e.get("quality") or {}).get("score"),
+            "celeb": bool(e.get("celeb_post"))}
 
 
 def collect(now=None, ads=None):

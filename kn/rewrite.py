@@ -567,6 +567,39 @@ def value_check(post: dict, facts, final=False) -> list[str]:
     return [VALUE_TAG + "voice में पूरी ख़बर नहीं: " + "; ".join(miss)]
 
 
+CELEB_STYLE = """
+
+★ यह ख़बर एक सितारे की अपनी Instagram पोस्ट से बनी है (@{handle}). आज की तारीख़: {today} — जो तारीख़ बीत चुकी है उसके लिए भूतकाल ("रिलीज़ हुई", "रिलीज़ होगी" नहीं)। यह पोस्ट {star} ने ख़ुद अपने account पर शेयर की है (किसी और ने नहीं)। पोस्ट ही इसका पक्का स्रोत है:
+  पोस्ट में दिखा: {shows}
+  caption की ख़ास बात: {quote}
+  संदर्भ: {context}
+  फ़ैन्स क्यों रुकेंगे: {angle}
+इस तरह की ख़बर के नियम (बाक़ी सब नियम भी लागू):
+- कहानी = सितारे ने क्या शेयर किया / क्या दिखाया। "Instagram पर शेयर किया / पोस्ट की" साफ़ बोलो।
+- hook: सितारे का नाम + पोस्ट की सबसे चौंकाने वाली या प्यारी बात; असली खुलासा दूसरी लाइन में।
+- voice का पहला वाक्य सितारे के नाम से ही शुरू हो और hook की बात पूरे वाक्य में कहे (फ़िल्म/दूसरे सितारे के नाम से शुरू मत करो)।
+  ✅ सही: "अभिषेक बच्चन का ऐसा ख़तरनाक लुक आपने पहले नहीं देखा होगा! | फ़िल्म 'किंग' में वे विलेन बने हैं…"
+  ❌ ग़लत: "शाहरुख खान की फ़िल्म किंग से | अभिषेक बच्चन का लुक…" (पहला टुकड़ा अधूरा, सितारा बाद में)
+- voice 38-45 शब्द, इससे ज़्यादा कभी नहीं — कम बातें, पर चटपटी।
+- अंदाज़: चटपटा, मज़ेदार, फ़ैन्स वाली उत्सुकता — पर anchor जैसा साफ़; एक मज़ेदार/ख़ास detail ज़रूर (caption की लाइन हिंदी में)।
+- संदर्भ की एक लाइन: यह क्यों ख़ास है (फ़िल्म, रिश्ता, पुरानी बात) — सिर्फ़ जो तथ्यों में पक्का है।
+- जो पोस्ट में नहीं दिखा या कहा, वह मत गढ़ो। रिश्ते, प्रेग्नेंसी, सेहत, झगड़े का अंदाज़ा कभी नहीं। किसी का मज़ाक या शरीर पर टिप्पणी नहीं।
+- "फ़ैन्स दीवाने हो गए / कमेंट्स की बाढ़" तभी, जब तथ्यों में लिखा हो।
+- cta: इसी पोस्ट से जुड़ा दो-तरफ़ा सवाल (जैसे "आपको कौन-सा लुक ज़्यादा पसंद — पुराना या नया?")।
+"""
+
+
+def _star_first(post, cp):
+    """The first voice piece names the star (any part of the name, Hindi or English, or the handle)."""
+    first = str(post.get("voice") or "").split("|")[0].lower()
+    star = str(cp.get("star") or "")
+    names = [p.lower() for p in star.split() if len(p) >= 3] + [cp.get("handle", "").lower()]
+    if any(n and n in first for n in names):
+        return True
+    hi = str(post.get("reel_hook") or "").split()[:1]   # the hook names the star in Hindi (e.g. "अभिषेक")
+    return bool(hi and len(hi[0]) >= 3 and hi[0].strip("?!,") in first)
+
+
 def rewrite(item, tip=False, picked=False, facts=None) -> dict:
     """tip=True: news you sent to the bot. Never skipped — instead flagged with a verification
     verdict (shown only to you in Telegram) and written cautiously if not confirmed.
@@ -577,6 +610,11 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         return _fallback(item)
 
     facts = facts or research(item)                          # call 1 (already done by the breaking test: reused)
+    cp = item.get("celeb_post")
+    if cp and not facts.get("sensitive"):   # owner 2026-12-29: the post itself is the proof — it is new, it happened
+        facts = {**facts, "instagram_post": {k: cp.get(k, "") for k in ("handle", "shows", "quote", "caption", "context")},
+                 "found": True, "is_new": True, "verdict": "confirmed", "first_reported": item.get("published", "")[:10]}
+        facts["_searched"] = facts.get("_searched") or 1
     verdict = facts.get("verdict") or ("confirmed" if facts.get("found") else "plausible")
     if verdict not in VERDICT_LABEL:
         verdict = "plausible"
@@ -610,6 +648,10 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
                         "verdict": verdict, "verdict_reason": facts.get("verdict_reason", "")}
     facts_json = json.dumps(writer_facts, ensure_ascii=False)
     caution = CAUTION if (tip and verdict != "confirmed") else ""
+    if cp:
+        caution += CELEB_STYLE.format(today=store.now_ist().strftime("%d %B %Y"),
+                                      **{k: str(cp.get(k) or "-").replace("{", "(").replace("}", ")")
+                                         for k in ("handle", "shows", "quote", "context", "angle", "star")})
     # owner 2026-12-28: Bollywood and sports (the hooks that matter most, Instagram's best topics) are written by the
     # stronger model; the rest by the cheap one
     strong = {"model": VALUE_MODEL} if item.get("category") in STRONG_WRITE else {}
@@ -646,6 +688,23 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category", "visual_focus"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
+    if cp and post.get("voice"):   # owner 2026-12-29: a 📸 script must open with the star (Gemini forgets 1 time in 3)
+        for _ in range(2):
+            if _star_first(post, cp):
+                break
+            star = cp.get("star") or cp.get("handle")
+            fixed = _json_call(FIX_PROMPT.format(problems=f"- voice का पहला टुकड़ा '{star}' के नाम से शुरू हो और अपने-आप में पूरा, "
+                                                 "जिज्ञासा जगाने वाला वाक्य हो (फ़िल्म या किसी और सितारे से शुरू नहीं)। बाक़ी बातें वही रखो, 38-45 शब्द।",
+                                                 previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
+                               + "\n\nphoto_topic सूची:\n" + prompt_list(), model=VALUE_MODEL)
+            calls += 1
+            if fixed.get("voice"):
+                for k in post:
+                    fixed.setdefault(k, post[k])
+                post = fixed
+        problems = check(post)
+        if not _star_first(post, cp):
+            problems.append(f"📸 voice {cp.get('star') or cp.get('handle')} के नाम से शुरू नहीं होती")
     if any(p.startswith(HIDE_TAG) for p in problems):   # still wrong after the fix: no hidden word, no warning
         post["hook_hide"], post["hide_said"] = "", ""
         problems = [p for p in problems if not p.startswith(HIDE_TAG)]

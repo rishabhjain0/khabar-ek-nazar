@@ -1151,6 +1151,28 @@ def cut_times(caps, total, min_len=2.8, max_len=5.5):
     return marks + [round(total, 2)]
 
 
+WIDE_TOP = 330   # where a horizontal photo starts: below the logo, closer to the text (owner 2026-12-28)
+
+
+FIT_TOP = 200    # where a 4:5 / square picture starts (below the logo), on a blurred copy of itself
+
+
+def _photo_ratio(src):
+    """width / height of a photo or video file, else None."""
+    try:
+        if Path(src).suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
+            from PIL import Image
+            iw, ih = Image.open(src).size
+        else:
+            import imageio_ffmpeg
+            gen = imageio_ffmpeg.read_frames(str(src))
+            iw, ih = next(gen)["size"]
+            gen.close()
+        return iw / max(ih, 1)
+    except Exception:
+        return None
+
+
 def build_montage(sources, marks, out):
     """One background video from several shots (videos and photos): shot k runs from marks[k] to marks[k+1]; every
     shot slowly pans in its own direction (photos too). Sources repeat if there are fewer shots than cuts."""
@@ -1167,21 +1189,33 @@ def build_montage(sources, marks, out):
         else:
             ins += ["-stream_loop", "-1", "-ss", f"{reuse * 2.5:.2f}", "-t", f"{d + 0.2:.2f}", "-i", str(src)]
         x, y = pans[k % len(pans)]
-        wide = False
-        if src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp"):
-            try:
-                from PIL import Image
-                iw, ih = Image.open(src).size
-                wide = iw / max(ih, 1) > 1.15
-            except Exception:
-                pass
-        if wide:
-            # owner 2026-12-28: a wide photo holds several vertical views — each time it comes back, another part of it
-            # (centre, left, right), slowly panning, instead of the same middle strip again
-            spot = (0.5, 0.12, 0.88)[reuse % 3]
-            px = f"(iw-ow)*({spot}+0.06*(t/{d}-0.5))"
-            chains.append(f"[{k}:v]fps={FPS},scale=-2:{H2}:flags=lanczos,setsar=1,unsharp=5:5:0.6:5:5:0.0,"
-                          f"crop={W}:{H}:x='max(0,min(iw-ow,{px}))':y='(ih-oh)/2',"
+        ar = _photo_ratio(src)
+        photo = src.suffix.lower() in (".jpg", ".jpeg", ".png", ".webp")
+        if ar and 0.62 < ar <= 1.15:
+            # owner 2026-12-29: keep the original shape — a 4:5 / square picture is shown WHOLE (no cutting, no zoom),
+            # on a dark blurred copy of itself that fills the screen
+            hf = min(H - FIT_TOP, int(W / ar) // 2 * 2)
+            chains.append(f"[{k}:v]fps={FPS},setsar=1,split[a{k}][b{k}];"
+                          f"[a{k}]scale={W // 4}:{H // 4}:force_original_aspect_ratio=increase,crop={W // 4}:{H // 4},"
+                          f"boxblur=12:2,scale={W}:{H},eq=brightness=-0.22[bg{k}];"
+                          f"[b{k}]scale={W}:{hf}:force_original_aspect_ratio=decrease:flags=lanczos,unsharp=5:5:0.5:5:5:0.0[fg{k}];"
+                          f"[bg{k}][fg{k}]overlay=(W-w)/2:{FIT_TOP},trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        elif ar and ar <= 0.62 and not photo:
+            # a tall clip (Instagram reels, Shorts): full screen exactly as it is — no extra zoom
+            chains.append(f"[{k}:v]fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,"
+                          f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        elif ar and ar > 1.15 and not photo:
+            # a horizontal clip: whole at the top, black below (like horizontal photos), no pan
+            hb = min(860, int(W / ar) // 2 * 2)
+            chains.append(f"[{k}:v]fps={FPS},scale={W}:{hb}:flags=lanczos,setsar=1,pad={W}:{H}:0:{WIDE_TOP}:black,"
+                          f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
+        elif ar and ar > 1.15:
+            # owner 2026-12-28: a horizontal photo is shown WHOLE at the top (below the logo, in the safe area), with
+            # a slow pan; the bottom stays black, where our text sits — no cutting, no blurry 3x enlarging
+            hb = min(860, int(W / ar) // 2 * 2)
+            ws = int(W * 1.05) // 2 * 2
+            chains.append(f"[{k}:v]fps={FPS},scale={ws}:-2:flags=lanczos,setsar=1,unsharp=5:5:0.5:5:5:0.0,"
+                          f"crop={W}:{hb}:x='(iw-ow)*t/{d}':y='(ih-oh)/2',pad={W}:{H}:0:{WIDE_TOP}:black,"
                           f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
         else:
             chains.append(f"[{k}:v]fps={FPS},scale={W2}:{H2}:force_original_aspect_ratio=increase:flags=lanczos,crop={W2}:{H2},setsar=1,"
@@ -1189,6 +1223,7 @@ def build_montage(sources, marks, out):
                           f"crop={W}:{H}:x='{x.replace('D', str(d))}':y='{y.replace('D', str(d))}',"
                           f"trim=duration={d},setpts=PTS-STARTPTS[s{k}]")
         labels.append(f"[s{k}]")
+    chains = [c.replace(",trim=duration=", ",setsar=1,trim=duration=") for c in chains]   # odd sizes: same pixel shape for concat
     fc = ";".join(chains) + f";{''.join(labels)}concat=n={len(labels)}:v=1:a=0[v]"
     subprocess.run([_ffmpeg(), "-y", "-loglevel", "error"] + ins + ["-filter_complex", fc, "-map", "[v]", "-an",
                     "-c:v", "libx264", "-preset", "fast", "-crf", "18", "-pix_fmt", "yuv420p", str(out)], check=True)
@@ -1473,7 +1508,7 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
                         "-q:v", "3", str(blurred)], check=True)
         photo = blurred
     montage, cuts = None, []
-    if style in CLEAN and extras and not credit and not hook_plain:
+    if style in CLEAN and (extras or (photo and not video and (_photo_ratio(photo) or 0) > 0.62)) and not credit and not hook_plain:
         # owner 2026-12-22: several shots instead of one static picture, cut at the anchor's phrases
         caps0 = captions(post, voice_secs if voice else 0.0, end_cta(item)["say"] if voice else "", cta_at)
         srcs = [s for s in ([video] if video else []) + ([photo] if photo and not video else []) + list(extras) if s]
@@ -1482,7 +1517,7 @@ def render_reel(item: dict, post: dict, out_path: Path, date_text: str, photo: P
         first = str(post.get("_first_shot") or "")
         if first:   # the people picture (or the photo of them together) opens the reel
             srcs = [s for s in srcs if str(s) == first] + [s for s in srcs if str(s) != first]
-        if len(srcs) >= 2:
+        if len(srcs) >= 2 or (len(srcs) == 1 and (_photo_ratio(srcs[0]) or 0) > 0.62):   # one wide / 4:5 photo: whole, original shape
             marks = cut_times(caps0, SECONDS)
             montage = out_path.parent / f"{out_path.stem}_montage.mp4"
             out_path.parent.mkdir(parents=True, exist_ok=True)

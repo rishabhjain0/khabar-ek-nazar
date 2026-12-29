@@ -46,6 +46,16 @@ FEEDS = [
     ("tech", _G.format("TECHNOLOGY")),
     ("india", _G.format("NATION")),
     ("entertainment", _G.format("ENTERTAINMENT")),
+    # owner 2026-12-29: more Bollywood for Instagram (text + photos only, never their videos). 3rd value = source name
+    ("entertainment", _S.format("बॉलीवुड")),
+    ("entertainment", _S.format("बिग+बॉस+OR+टीवी+सीरियल+OR+टीवी+एक्ट्रेस")),
+    ("entertainment", "https://hindi.news18.com/rss/khabar/entertainment/entertainment.xml", "News18 हिंदी"),
+    ("entertainment", "https://www.amarujala.com/rss/entertainment.xml", "Amar Ujala"),
+    ("entertainment", "https://www.abplive.com/entertainment/feed", "ABP Live"),
+    ("entertainment", "https://hindi.filmibeat.com/rss/filmibeat-hindi-fb.xml", "Filmibeat हिंदी"),
+    ("entertainment", "https://www.koimoi.com/feed/", "Koimoi"),
+    ("entertainment", "https://www.bollywoodhungama.com/feed/", "Bollywood Hungama"),
+    ("entertainment", "https://www.pinkvilla.com/rss.xml", "Pinkvilla"),
     ("india", "https://feeds.bbci.co.uk/hindi/rss.xml"),
     ("sports", _S.format("क्रिकेट+टीम+इंडिया")),
     ("jobs", _S.format("सरकारी+नौकरी+भर्ती")),
@@ -100,6 +110,7 @@ TRUSTED_SOURCES = [
     "news18", "zee", "tv9", "patrika", "lallantop", "cricinfo", "olympic", "91mobiles",
     "moneycontrol", "business standard", "economic times", "isro", "pib", "news24", "times now",
     "republic bharat", "zee business", "jagran josh", "the better india",
+    "filmibeat", "koimoi", "bollywood hungama", "pinkvilla",   # owner 2026-12-29: Bollywood sources
 ]
 
 # --- Gemini prices (USD) for OUR cost log (kn/usage.py). gemini-flash-lite-latest = Gemini 3.5 Flash-Lite.

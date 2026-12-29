@@ -86,10 +86,13 @@ def fetch_all(verbose=False):
     # all feeds are downloaded at the same time (same order of results as before) — saves GitHub Actions minutes
     from concurrent.futures import ThreadPoolExecutor
     with ThreadPoolExecutor(max_workers=12) as pool:
-        parsed = list(pool.map(lambda cu: feedparser.parse(cu[1]), FEEDS))
-    for (cat, url), feed in zip(FEEDS, parsed):
+        parsed = list(pool.map(lambda cu: feedparser.parse(cu[1], agent="Mozilla/5.0 (khabar-ek-nazar news reader)"), FEEDS))
+    for fd, feed in zip(FEEDS, parsed):
+        cat, url, fixed = fd[0], fd[1], (fd[2] if len(fd) > 2 else "")
         for rank, e in enumerate(feed.entries):
             title, source = _split_source(_clean(e.get("title", "")), e)
+            if fixed:   # a publisher's own feed: its name, not the default
+                source = fixed
             raw_summary = e.get("summary", "")
             summary = _clean(raw_summary)
             if summary.startswith(title[:30]):  # Google News summary repeats the title

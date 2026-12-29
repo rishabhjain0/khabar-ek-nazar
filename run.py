@@ -218,6 +218,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 print(f"  real visuals offered: {len(vp)} photos, {len(vv)} videos (Instagram / Openverse)")
         except Exception as e:
             print(f"    real-visual search skipped: {str(e)[:120]}")
+    if item.get("celeb_post") and reel and not post.get("_own_post_found"):   # owner 2026-12-29: never a 📸 reel without the post
+        post["_problems"] = list(post.get("_problems") or []) + ["📸 सितारे की अपनी पोस्ट नहीं मिल पाई — reel ग़लत तस्वीरों से बन सकती है"]
+        post["_no_own_post"] = True
+        print("  📸 the star's own post could not be fetched")
     if post.get("_exclude"):   # Ken: "use other pictures" — never the ones the last version used
         ex = set(post["_exclude"])
         photo_cands = [c for c in photo_cands if (c.get("thumb") or c.get("url") or "") not in ex]
@@ -252,11 +256,25 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             real = [i for i, c in enumerate(photo_cands) if c.get("is_og") and i in commons.LAST_SEEN_PHOTOS
                     and i not in commons.LAST_REJECTED_PHOTOS]
             commons.LAST_GOOD_PHOTOS = real + [i for i in commons.LAST_GOOD_PHOTOS if i not in real]
+            # owner 2026-12-29: a story made from a celebrity's post opens with that post (unless the check rejected it)
+            ownp = [i for i, c in enumerate(photo_cands) if c.get("own_post")]   # the star's own post: always usable
+            if ownp:
+                best_p = ownp[0]
+            ownv = [i for i, c in enumerate(video_cands) if c.get("own_post")]
+            if ownp:
+                commons.LAST_GOOD_PHOTOS = ownp + [i for i in commons.LAST_GOOD_PHOTOS if i not in ownp]
+            if ownv:   # the post IS the story: its video always opens the reel
+                best_v = ownv[0]
+                commons.LAST_GOOD_VIDEOS = ownv + [i for i in commons.LAST_GOOD_VIDEOS if i not in ownv]
+            elif ownp:   # a photo post: only that star's own clips may join it
+                mine = "Instagram @" + item["celeb_post"]["handle"]
+                commons.LAST_GOOD_VIDEOS = [i for i in commons.LAST_GOOD_VIDEOS if video_cands[i].get("source") == mine]
+                best_v = commons.LAST_GOOD_VIDEOS[0] if commons.LAST_GOOD_VIDEOS else -1
             if commons.LAST_GOOD_PHOTOS and (best_p < 0 or best_p not in commons.LAST_GOOD_PHOTOS[:1]):
                 best_p = commons.LAST_GOOD_PHOTOS[0]
             people = [str(p) for p in ((post.get("_facts") or {}).get("people") or [])][:3]
             vf = post.get("visual_focus") if isinstance(post.get("visual_focus"), dict) else {}
-            if reel and len(people) >= 2 and vf.get("what", "person") in ("person", ""):   # every famous person (people stories)
+            if reel and len(people) >= 2 and vf.get("what", "person") in ("person", "") and not item.get("celeb_post"):   # every famous person (people stories; not 📸 — the post leads)
                 cover = commons.LAST_PEOPLE_IN
                 main = set(people[:2])   # "together" = the two main people; anyone else gets a shot of their own
                 together = [i for i in commons.LAST_GOOD_PHOTOS if cover.get(("p", i), set()) >= main]
@@ -426,6 +444,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                     used.append({**(xinfo or {}), "role": "extra shot"})
         if clip and bg and (found or bg_src == "PIB") and bg not in extras:   # the real photo joins the clip
             extras.insert(0, bg)
+        if item.get("celeb_post") and bg:   # 📸: the post's cover (the star's face) opens the reel, then its video
+            if bg not in extras:
+                extras.insert(0, bg)
+            post["_first_shot"] = str(bg)
         stock_src = lambda m: "pixabay" in str((m or {}).get("source", "")).lower() or "pexels" in str((m or {}).get("source", "")).lower()
         post["_stock_files"] = [str(folder / f"{item['id']}_s{k}.mp4") for k in range(4)] + \
             ([str(clip)] if clip and stock_src(next((m for m in used if m.get("type") == "video" and m.get("role") != "extra shot"), {})) else []) + \
@@ -439,8 +461,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             facts = post.get("_facts") or {}   # political / crime stories filed under 'india' also get Charon
             vo_name = voice.pick(item["category"], bool(facts.get("crime") or facts.get("politics")), story_id=item["id"])
             from kn import reel as reels
-            if len(str(post["voice"]).replace("|", " ").split()) > 42:   # still too long after Gemini's fix
-                post["voice"] = voice.fit_words(post["voice"], 40)
+            if len(str(post["voice"]).replace("|", " ").split()) > 46:   # still too long after Gemini's fix (the writer's limit is 46)
+                post["voice"] = voice.fit_words(post["voice"], 45)
                 print(f"  voice shortened to fit the reel: {post['voice']}")
             vo_secs = voice.speak(post["voice"], post.get("voice_tone", ""), vo, name=vo_name,
                                   outro=reels.end_cta(item)["say"])
@@ -528,6 +550,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             **({"voiced": True, "voice_name": vo_name, "voice_text": post["voice"]} if video and vo else {}),
             **({"reel_secs": round(reels.SECONDS, 1)} if video else {}),
             **({"hook_style": str(post.get("hook_style") or "")} if post.get("hook_style") else {}),   # for the weekly report
+            **({"celeb_post": (item.get("celeb_post") or {}).get("handle", "")} if item.get("celeb_post") else {}),   # 📸 (29 Dec)
+            **({"no_own_post": True} if post.get("_no_own_post") else {}),
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
@@ -751,10 +775,18 @@ def cmd_digest(a):
         health.quiet_check(now)
     except Exception as e:
         print(f"health check failed: {e}")
+    celeb = []
+    try:   # owner 2026-12-29: the Bollywood footage library + news made from celebrity posts
+        from kn import footage, celebnews
+        footage.sweep(now)
+        celeb = celebnews.run(now, a.dry_run)
+    except Exception as e:
+        print(f"celebrity posts skipped: {e}")
     items = news.fetch_all()
     breaking = _breaking(now, items, a.dry_run)       # 🚨 made and posted without waiting for a tap
     carried = [c for c in _carry_over(now) if c.get("category") not in LIST_SKIP]   # ⭐ untapped 🔥 stories stay a few hours
     listable = [i for i in items if i.get("category") not in LIST_SKIP]   # schemes/jobs/tech/science/defence: breaking only
+    carried = [c for c in celeb if c["id"] not in {x["id"] for x in carried}] + carried   # 📸 celebrity-post news first
     batch = carried + news.pick_batch(listable, max(0, a.count - len(carried)))
     carried_ids = {c["id"] for c in carried}
     print(f"{len(items)} usable stories; breaking {len(breaking)}; offering {len(batch)} ({len(carried)} carried over)")
@@ -763,7 +795,7 @@ def cmd_digest(a):
     reel_row = []
     for n, it in enumerate(batch, 1):
         _, emoji, _ = CATEGORIES.get(it["category"], ("", "📰", ""))
-        hot = " 🔥" if it.get("trending") else ""
+        hot = " 📸" if it.get("celeb_post") else " 🔥" if it.get("trending") else ""
         title = it["title"] if len(it["title"]) <= 95 else it["title"][:92].rsplit(" ", 1)[0] + "…"
         since = f" · ⏳ {it['offered'][11:16]} से सूची में" if it["id"] in carried_ids else ""
         lines += [f"{n}. {emoji} {title}{hot}", f"     {it['source']} · {it['age_h']:g} घं.{since}", ""]
@@ -1539,7 +1571,7 @@ def _ig_autofill(now, dry_run=False):
     have = {e["id"] for e in q} | set(store.load("posts_log", {}))
     age = lambda it: ((now - datetime.fromisoformat(it["offered"])).total_seconds() / 3600 if it.get("offered") else 0) + it.get("age_h", 0)
     pool = lambda items: [it for it in items if it["id"] not in have and it.get("category") in IG_TOPICS and age(it) <= 12]
-    rank = lambda it: (it.get("category") == "entertainment", it.get("score", 0) - age(it))   # Bollywood first
+    rank = lambda it: (bool(it.get("celeb_post")), it.get("category") == "entertainment", it.get("score", 0) - age(it))   # 📸 first
     cands = sorted(pool(store.load("offered", {}).values()), key=rank, reverse=True)
     if not cands:
         cands = sorted(pool(news.fetch_all()), key=rank, reverse=True)
@@ -1561,6 +1593,9 @@ def _ig_autofill(now, dry_run=False):
         entry = _build(item, post, 0, folder, now, reel=True, remember=not dry_run)
         if entry.get("format") != "reel" or not entry.get("video") or entry.get("category") not in IG_TOPICS:
             print(f"  Instagram auto: no reel made for {item['title'][:50]}")
+            continue
+        if entry.get("no_own_post"):
+            print("  Instagram auto: skipped — the star's own post could not be fetched")
             continue
         if (entry.get("quality") or {}).get("score", 100) < 60:
             print(f"  Instagram auto: skipped — quality {entry['quality']['score']}/100 {entry['quality']['issues']}")
