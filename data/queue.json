@@ -24751,7 +24751,7 @@
   },
   {
     "id": "z0deef7f8038",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-29T15:31:29.243619+05:30",
     "image": "output/2026-12-29_1531/z0deef7f8038.jpg",
     "caption": "🚀 पानी पर तैरने वाला अनोखा ग्रह कौन?\n\nशनि सौरमंडल का अकेला ऐसा ग्रह है जिसका औसत घनत्व 0.69 ग्राम प्रति घन सेमी है, जो पानी के 1.0 ग्राम प्रति घन सेमी से कम है।\n\nस्रोत: NASA Science\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#शनिग्रह #अंतरिक्ष #SaturnFacts #ScienceFacts",
@@ -24815,6 +24815,158 @@
     "reel_secs": 18.2,
     "fact": true,
     "cost_usd": 0.032444,
-    "tg_file": "BAACAgUAAxkDAAIHfmszhg6a3kgClQkQ4dx2kt-Yvr-_AAI8KgACeragVf3lPhQOf9iPPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHfmszhg6a3kgClQkQ4dx2kt-Yvr-_AAI8KgACeragVf3lPhQOf9iPPQQ",
+    "fb_post_id": "2050123268965231",
+    "posted": "2026-12-29T15:31:29.243619+05:30",
+    "commented": true,
+    "own_comments": [
+      "2050123268965231_1809862667808748"
+    ],
+    "story_at": "2026-12-29T16:41:55.074123+05:30",
+    "story_fb": "1158616370273552",
+    "story_ig": ""
+  },
+  {
+    "id": "1ebcd57f4d15",
+    "status": "pending",
+    "created": "2026-12-29T16:30:53.323210+05:30",
+    "image": "output/2026-12-29_1630/1ebcd57f4d15.jpg",
+    "caption": "🏛️ प्रियंका गांधी बोलीं, राहुल का सच कई बार चुभता है!\n📍 नई दिल्ली, भारत\n\nप्रियंका गांधी ने राहुल गांधी का बचाव करते हुए कहा कि उनका सच चुभता है। Priyanka Gandhi defends Rahul Gandhi stating his hard truth pricks.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: agniban.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PriyankaGandhi #RahulGandhi #Parliament #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeVg3N1JoZkhJWk5YOW4ycGQ1Z19INTEycmttY2VZcmlfdHkxVjhaWTNxUDVaR1RzSVlBOHJ2Mm5KRXVQLUJsSHFodG8xQVk2UzBmbzNUZ0Y4ZDFWSXR4elAySzBEOGRXTVhZX1Y5RjZVcFRDeWZueTJnX2lybFMydEJnQWlCeWJBVDFGQmV6NXB5MUthTHNOdU1VQW1Yb2RTX2lxdlktWm41QTZKbml1UVZqWGFYdFFrUWU1cjRvSkdYS2FGZUZmbWF0X3Q0aXo3a2ZBSzh2SjVfTHFQSnlGUVFfTVdhOWd3ZllCNU9vYlpxZWRT0gH6AUFVX3lxTE9PTFBVWGlzZlExaU1iaHloQmJXRm0zeWhUZDQtcVlzVEEzV2hUQ0RDY2Q0bEZQT29KWkpFeEZwVGR0OU1VdHlEdFBxdkZ5Q2E3d3lpUURiWGZJb2x0TzZYcEFUeHYyWV9KbnZBVFNkMXJrcGIwVmxHSXEwTFE3UWttZUk4a0ZGdW1jRXpkLTJyQ3RCVDhsM2xWajB2X1BXeXBJanFpWG81ZUowVDc0Q0JjX0k3aDNiOElHSzEtVTEySWgtZXFlbkh3bHNEc0JPeDk1U2xQdHdsWlM2NUtaYWR1cnMzNVhzSFVvYktHeTRkOXBOWGVOaDk3emc?oc=5",
+    "category": "politics",
+    "headline": "प्रियंका गांधी बोलीं, राहुल का सच कई बार चुभता है!",
+    "score": 18,
+    "rank": 6,
+    "rank_why": "प्रमुख नेताओं का बयान और राजनीतिक चर्चा का विषय",
+    "gemini_calls": 6,
+    "photo": "og_image: agniban.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "agniban.com",
+        "url": "https://www.agniban.com/sometimes-rahuls-words-sting-even-me-but-then-i-realize-he-is-actually-speaking-the-truth-priyanka-says-coming-to-her-brothers-defense/",
+        "credit": "फोटो: agniban.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"राहुल का सच चुभता है?\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "voice का पहला टुकड़ा अधूरा है (\"संसद में प्रियंका गांधी ने\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो"
+    ],
+    "first_comment": "📌 प्रियंका गांधी ने संसद परिसर में मीडिया से बातचीत के दौरान यह बयान दिया है। क्या आपको लगता है कि नेताओं के ऐसे बयानों से राजनीति पर असर पड़ता है?",
+    "format": "reel",
+    "video": "output/2026-12-29_1630/1ebcd57f4d15.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "संसद में प्रियंका गांधी ने राहुल गांधी का बचाव किया। उन्होंने कहा कि राहुल का कड़ा सच कई बार उन्हें भी चुभता है, पर बाद में अहसास होता है कि वे सच बोल रहे थे।",
+    "reel_secs": 14.9,
+    "hook_style": "quote",
+    "auto": true,
+    "cost_usd": 0.08440500000000001,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-29T16:50:53.323210+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHgGszk3_x2aeJ5WzLbwIAAfBtIgABsBsAApMqAAJ6tqBVOYSPBEwvavY9BA",
+    "tg_msg": 1920
+  },
+  {
+    "id": "79f4482fbcf9",
+    "status": "posted",
+    "created": "2026-12-29T16:30:53.323210+05:30",
+    "image": "output/2026-12-29_1630/79f4482fbcf9.jpg",
+    "caption": "🎬 आंचल खुराना ने खोली कास्टिंग काउच की पोल!\n📍 नई दिल्ली, भारत\n\nआंचल खुराना ने इंटरव्यू में कास्टिंग काउच का सच बताते हुए प्रोड्यूसर के बयान का खुलासा किया कि वह सोएगा जरूर पर काम नहीं देगा।\nAanchal Khurana exposed casting couch reality and shocking producer remarks in latest interview.\n\nस्रोत: AajTak\n🎥 वीडियो सौजन्य: 📷 @iaanchalkhurana\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AanchalKhurana #CastingCouch #TVIndustry #BollywoodNews",
+    "source_link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNUWdUdDl4THZYQlBCMXl5QW1OVGpjT3pVZDh4ZS1QUmRNWVB2THdua2x5VXlSNGRiLXpEekZNU1d0em5zMW9KbGlwb1hpRWk0RXF5a3FTNzdBT09mREM3cnBaUGptQ3UtLVNGWG5LeUFTMTcwa09qcTR1cDdGaExLWmZPRnAya2cyUkpKelVoNnNRLWZySS1pMHZxb1BqcmdlR2V5NFJOa3ZwNVB5OUtqVkNsdE1nZVA0Z3QyQVZTMUpkdUZtMVJHNl9oTTFQUzc5N2xtM0NkX0NhdHFDd1JyWFVGRTZSS1lIUGJnYWlhM2c1ekFZbDVuMUYxdlA5WmljZWN1VmNGZTVudWhacmRfWEl30gGXAkFVX3lxTE5YLUtjUy11eG5YbzdTWF9SV2V0bGl3RWhSTDNHLUxfSTFweWJmNi1LRG5CM0hWc0RmUU8zT1ZaTm11OG5iTE45VHNibEEwa01Xd1VXNGNmVzVJRkdNNG53M2Uta2hieWNLdHl2QmN1MjByMllvdERPWlhDWDJ2X05QR2ZDWnBpczBDZk5mSEpWdnd6SHk5SGZEbkh4N1dFS2d0UDFTX3NFNmRhOEtfR0RnVDkwNG9ydUVtYUhmeGNQUFBKTGptMU1qcXd2RjBhNXJCSXNYTGo2RUVmNHUzelRqUFFLQzVZa1hwTGFRVDFYMGd0QzJndjBFMjY1TWRocG53UWJjR0FYRjREVkRZUHkxVVhxcDZyYw?oc=5",
+    "category": "entertainment",
+    "headline": "आंचल खुराना ने खोली कास्टिंग काउच की पोल!",
+    "score": 22,
+    "rank": 6,
+    "rank_why": "टीवी एक्ट्रेस का कास्टिंग काउच और प्रोड्यूसर के बयान पर बड़ा खुलासा",
+    "gemini_calls": 6,
+    "photo": "Instagram @iaanchalkhurana video + tv_streaming",
+    "media": [
+      {
+        "type": "video",
+        "source": "Instagram @iaanchalkhurana",
+        "url": "https://www.instagram.com/reel/DgzjRwuhHI6/",
+        "credit": "📷 @iaanchalkhurana",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iaanchalkhurana",
+        "url": "https://www.instagram.com/reel/DhfPG9uhCgf/",
+        "credit": "📷 @iaanchalkhurana",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iaanchalkhurana",
+        "url": "https://www.instagram.com/reel/Dhc8hGGhYlM/",
+        "credit": "📷 @iaanchalkhurana",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iaanchalkhurana",
+        "url": "https://www.instagram.com/reel/DhAunRCIIHX/",
+        "credit": "📷 @iaanchalkhurana",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iaanchalkhurana",
+        "url": "https://www.instagram.com/reel/DhAFvunBh2I/",
+        "credit": "📷 @iaanchalkhurana",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 आंचल खुराना ने पार्टी का किस्सा साझा कर इंडस्ट्री का स्याह चेहरा उजागर किया है। ऐसे लोगों पर क्या एक्शन होना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-29_1630/79f4482fbcf9.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "टीवी एक्ट्रेस आंचल खुराना ने ऐसा कौन सा बड़ा खुलासा किया है? उन्होंने कास्टिंग काउच पर खुलासा करते हुए बताया कि एक पार्टी में प्रोड्यूसर ने कहा था वह सोएगा जरूर पर काम नहीं देगा।",
+    "reel_secs": 14.5,
+    "hook_style": "question",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.11522199999999999,
+    "tg_file": "BAACAgUAAxkDAAIHgWszlBiehOBkQUxQQaobCOdL7__-AAKUKgACeragVc4xH3vRagd_PQQ",
+    "ig_id": "18125050076276810",
+    "ig_only": true,
+    "posted": "2026-12-29T16:30:53.323210+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17920510101559739"
+    ]
   }
 ]
