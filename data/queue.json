@@ -25487,5 +25487,68 @@
     "cost_usd": 0.052818,
     "tg_file": "BAACAgUAAxkDAAIHlWsz6Y6AsWqWr0s7yZNxxHi9OMBHAAJyKwACeragVeYwqNkv1HHKPQQ",
     "tg_msg": 1941
+  },
+  {
+    "id": "f22bcbb3b3ba",
+    "status": "approved",
+    "created": "2026-12-29T23:31:18.149224+05:30",
+    "image": "output/2026-12-29_2331/f22bcbb3b3ba.jpg",
+    "caption": "📱 गूगल पर साइबर हमला, दो एआई मॉडल का कोड लीक\n📍 सैन फ्रांसिस्को, अमेरिका\n\nगूगल पर साइबर हमले में दो जेमिनी एआई मॉडल का कोड लीक हुआ है।\nGoogle experienced a cyber attack with two Gemini AI models code leaked.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Google #GeminiAI #CyberAttack #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaEVndmtRWmRfbDQ5aHN1bXFSUjNpNldHSlV2bWlXSTFyRU9ha0F0QnRnc3h1TTI3Z2hpa1ZHQ29VaGJfdVdWeFp2dC0xTTQ2LVJQbG5OQ0FTbXNQNmdEU2JvX3NnSnVqc0o1Z1BPQUU1OXVITjltWm5QRG9yRXdMRDRMaXdsemZ3OEloSUtHeWRwWGxRODhPdC00VkstWkVSdFRUQjQ5LWJIdHU1cklHSGNHOFNBQdIBuwFBVV95cUxPbGEtbGxRUmpwcThNNFRLckN2S05nT3c1M2picDNaXzd2NWJteUlGOUVwaVJVSTA5VlQtQjFSM25pdzlKc3hiT0U5QVVLU2t0T0l1bE5va2lrWWpSOEdwaTRIYVlIelZGTHh0UXJUdktkRmVZLVVvUnYxWlFuTkRkQ2o2TUwtU24xd0FfN2ptZ0R6TWo2dGYxUUE0eHM3eWtwRklRWDNCa1VEd0lvWE5kbEhzVEYzdTdHMTc0?oc=5",
+    "category": "tech",
+    "headline": "गूगल पर साइबर हमला, दो एआई मॉडल का कोड लीक",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "गूगल पर बड़ा साइबर हमला और एआई कोड चोरी।",
+    "gemini_calls": 6,
+    "photo": "Pixabay video + internet_apps",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-41263/",
+        "credit": "viarami",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-4733/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "तस्वीरें बहुत अँधेरी"
+      ]
+    },
+    "warnings": [],
+    "first_comment": "📌 गूगल ने स्पष्ट किया है कि इस घटना में यूजर्स या कस्टमर्स के डेटा तक हैकर्स की कोई पहुंच नहीं हुई है। क्या टेक कंपनियों को सुरक्षा बढ़ानी चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-29_2331/f22bcbb3b3ba.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "गूगल पर एक बड़ा साइबर हमला हुआ है! | अमेरिका के सैन फ्रांसिस्को में हैकर्स ने | कंपनी के कर्मचारी की लॉगिन डिटेल चुराकर | दो जेमिनी एआई मॉडल के कोड उड़ा लिए। | हालांकि गूगल के मुताबिक, | इस हमले में यूजर्स के डेटा को | कोई नुकसान नहीं पहुंचा है।",
+    "reel_secs": 17.7,
+    "hook_style": "question",
+    "cost_usd": 0.050122,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप कल 11:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHlmsz9gYk0wABnIaZAjLZ84Zq7m9LMAACeCsAAnq2oFUzedgM_-dFsj0E",
+    "tg_msg": 1942
   }
 ]
