@@ -1205,6 +1205,13 @@
       "out": 37,
       "searches": 0,
       "usd": 0.000294
+    },
+    "celeb_pick": {
+      "calls": 1,
+      "in": 1688,
+      "out": 551,
+      "searches": 0,
+      "usd": 0.004994
     }
   }
 }
