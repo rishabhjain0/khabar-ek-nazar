@@ -24498,11 +24498,14 @@
     "commented": true,
     "own_comments": [
       "2288098705434124_1442851491017851"
-    ]
+    ],
+    "story_at": "2026-12-29T14:04:48.065531+05:30",
+    "story_fb": "1841147286965588",
+    "story_ig": ""
   },
   {
     "id": "78790e3482c7",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T14:01:11.916865+05:30",
     "image": "output/2026-12-29_1401/78790e3482c7.jpg",
     "caption": "🏏 विजय हजारे ट्रॉफी: वैभव सूर्यवंशी 45 रन पर आउट!\n📍 भारत\n\nवैभव सूर्यवंशी विजय हजारे ट्रॉफी में रेलवे के खिलाफ 45 रन बनाकर आउट हुए।\nVaibhav Sooryavanshi scored 45 runs against Railways in Vijay Hazare Trophy.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: dnaindia.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #VijayHazareTrophy #BiharCricket #TrendingIndia",
@@ -24553,9 +24556,15 @@
     "hook_style": "name_suspense",
     "auto": true,
     "cost_usd": 0.048258999999999996,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T14:21:11.916865+05:30",
     "tg_file": "BAACAgUAAxkDAAIHdWszcKag_4GJnKYmTDa1Ug9D4RUuAALoKQACeragVelYkcIS7WOTPQQ",
-    "tg_msg": 1909
+    "tg_msg": 1909,
+    "fb_post_id": "1201571695702914",
+    "posted": "2026-12-29T14:31:44.062089+05:30",
+    "commented": true,
+    "own_comments": [
+      "1201571695702914_1533646185497816"
+    ]
   }
 ]
