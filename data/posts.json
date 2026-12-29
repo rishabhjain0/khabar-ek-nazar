@@ -9416,5 +9416,68 @@
       "source": "Dainik Bhaskar",
       "score": 18
     }
+  },
+  "zc02de0eaf86": {
+    "at": "2026-12-29T10:31:13.093922+05:30",
+    "post": {
+      "headline": "साइकिल पर पहुंचा था भारत का पहला रॉकेट!",
+      "highlight": "पहला रॉकेट",
+      "points": [
+        "21 नवंबर 1963 को हुआ प्रक्षेपण",
+        "रॉकेट के पुर्जे और पेलोड साइकिल-बैलगाड़ी से ढोए",
+        "चर्च भवन को बनाया कंट्रोल रूम"
+      ],
+      "description": "भारत का पहला रॉकेट प्रक्षेपण केरल के थुंबा में हुआ था। इसके पुर्जे और पेलोड साइकिल तथा बैलगाड़ी पर ढोए गए थे। India's first rocket launch took place at Thumba in 1963.",
+      "photo_topic": "space_rocket",
+      "photo_search": "Thumba rocket launch 1963",
+      "broll": "rocket launch space",
+      "visual_queries": [
+        "Thumba rocket bicycle",
+        "Nike Apache rocket Thumba"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसे अनोखे इतिहास के लिए फ़ॉलो करें।"
+      },
+      "hashtags": [
+        "#ISRO",
+        "#Thumba",
+        "#SpaceHistory",
+        "#India"
+      ],
+      "first_comment": "📌 भारत के अंतरिक्ष सफर की शुरुआत इसी सादगी से हुई थी। क्या आप इसरो के इस इतिहास के बारे में जानते थे?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "पहला रॉकेट किस पर ढोया गया?",
+      "value": {
+        "what": "भारत का पहला रॉकेट प्रक्षेपण",
+        "who": "भारतीय वैज्ञानिक",
+        "when_where": "21 नवंबर 1963, थुंबा (केरल)",
+        "number": "1963",
+        "why": "भारतीय अंतरिक्ष कार्यक्रम की ऐतिहासिक शुरुआत"
+      },
+      "fact_tags": [
+        "🚀 पहला रॉकेट",
+        "📍 थुंबा केरल",
+        "📚 Press Information Bureau (PIB)"
+      ],
+      "voice": "क्या आप जानते हैं भारत का पहला रॉकेट किस पर ढोया गया था? इक्कीस नवंबर उन्नीस सौ तिरसठ को केरल के थुंबा में रॉकेट के पुर्जे और पेलोड साइकिल तथा बैलगाड़ी पर ढोए गए थे।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "भारतीय अंतरिक्ष इतिहास का अत्यंत रोचक और प्रेरक तथ्य",
+      "sensitive": false,
+      "_facts": {}
+    },
+    "item": {
+      "id": "zc02de0eaf86",
+      "category": "india",
+      "title": "क्या आप जानते हैं भारत के पहले रॉकेट को किस पर ढोया गया था?",
+      "link": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=165749",
+      "source": "Press Information Bureau (PIB)",
+      "score": 20,
+      "fact": true
+    }
   }
 }

@@ -24192,7 +24192,7 @@
   },
   {
     "id": "0171f6f6a18a",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-29T10:00:52.553025+05:30",
     "image": "output/2026-12-29_1000/0171f6f6a18a.jpg",
     "caption": "🏏 शुभमन गिल बने वनडे के 'ब्रैडमैन'!\n📍 भारत\n\nशुभमन गिल ने 2026 में 96.50 के औसत से 1,158 रन बनाए।\nShubman Gill scored 1,158 ODI runs in 2026 with incredible average.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @shubmangill\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShubmanGill #IndianCricket #TeamIndia #CricketNews",
@@ -24237,6 +24237,79 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.11995,
-    "tg_file": "BAACAgUAAxkDAAIHZ2szOBvtUS8SPBQuEW-9lIwk9kxvAAJbKQACeragVXFe4dq-c_9VPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHZ2szOBvtUS8SPBQuEW-9lIwk9kxvAAJbKQACeragVXFe4dq-c_9VPQQ",
+    "ig_id": "18144495808631504",
+    "ig_only": true,
+    "posted": "2026-12-29T10:00:52.553025+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18665883652010946"
+    ],
+    "story_at": "2026-12-29T10:05:52.604467+05:30",
+    "story_fb": "",
+    "story_ig": "18340059949263526"
+  },
+  {
+    "id": "zc02de0eaf86",
+    "status": "approved",
+    "created": "2026-12-29T10:31:13.093922+05:30",
+    "image": "output/2026-12-29_1031/zc02de0eaf86.jpg",
+    "caption": "🗞️ साइकिल पर पहुंचा था भारत का पहला रॉकेट!\n\nभारत का पहला रॉकेट प्रक्षेपण केरल के थुंबा में हुआ था। इसके पुर्जे और पेलोड साइकिल तथा बैलगाड़ी पर ढोए गए थे। India's first rocket launch took place at Thumba in 1963.\n\nस्रोत: Press Information Bureau (PIB)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ISRO #Thumba #SpaceHistory #India",
+    "source_link": "https://pib.gov.in/newsite/PrintRelease.aspx?relid=165749",
+    "category": "india",
+    "headline": "साइकिल पर पहुंचा था भारत का पहला रॉकेट!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भारतीय अंतरिक्ष इतिहास का अत्यंत रोचक और प्रेरक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + space_rocket",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-228/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 भारत के अंतरिक्ष सफर की शुरुआत इसी सादगी से हुई थी। क्या आप इसरो के इस इतिहास के बारे में जानते थे?",
+    "format": "reel",
+    "video": "output/2026-12-29_1031/zc02de0eaf86.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं भारत का पहला रॉकेट किस पर ढोया गया था? इक्कीस नवंबर उन्नीस सौ तिरसठ को केरल के थुंबा में रॉकेट के पुर्जे और पेलोड साइकिल तथा बैलगाड़ी पर ढोए गए थे।",
+    "reel_secs": 15.8,
+    "fact": true,
+    "cost_usd": 0.048551,
+    "tg_file": "BAACAgUAAxkDAAIHaWszPzGCmJgMiLAaVUB-jc7Wq9SpAAJiKQACeragVa-oLsnmNBvrPQQ"
   }
 ]
