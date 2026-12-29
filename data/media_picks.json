@@ -1,18 +1,4 @@
 {
-  "c4290ef05d61": {
-    "photos": [
-      "https://images.timesnownews.com/thumb/msid-156727788,thumbsize-1063066,width-1280,height-720,resizemode-75/156727788.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-26T19:33:06.225658+05:30"
-  },
-  "c82b2bb886fc": {
-    "photos": [
-      "https://media.ibc24.in/wp-content/uploads/2026/12/Cricter-01.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-26T19:35:28.555075+05:30"
-  },
   "9b59bcfc2c15": {
     "photos": [
       "https://media.assettype.com/navbharatlive%2Fimport%2Fwp-content%2Fuploads%2F2026%2F03%2Fmallikarjun-kharge-and-rahul-gandhi.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
@@ -538,5 +524,13 @@
     "videos": [],
     "at": "2026-12-29T19:02:15.994995+05:30",
     "focus": "Priyanka Gandhi speaking to media outside parliament"
+  },
+  "2be01db33392": {
+    "photos": [
+      "https://images.filmibeat.com/hi/img/2026/12/amrapalidubey1-95231798551900.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-29T20:02:08.807656+05:30",
+    "focus": "Amrapali Dubey smiling during an interview"
   }
 }

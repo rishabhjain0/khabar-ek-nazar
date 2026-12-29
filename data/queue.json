@@ -25318,5 +25318,53 @@
     "own_comments": [
       "1175022255511958_1730046831974884"
     ]
+  },
+  {
+    "id": "2be01db33392",
+    "status": "approved",
+    "created": "2026-12-29T20:01:08.955977+05:30",
+    "image": "output/2026-12-29_2001/2be01db33392.jpg",
+    "caption": "🎬 आम्रपाली दुबे बिना शादी के बनेंगी मां!\n\nभोजपुरी एक्ट्रेस आम्रपाली दुबे ने बिना शादी के बेटी गोद लेने का फ़ैसला किया।\nBhojpuri actress Amrapali Dubey to adopt baby girl without getting married.\n\nस्रोत: Filmibeat हिंदी\n📷 फ़ाइल फोटो: फोटो: Filmibeat हिंदी\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AmrapaliDubey #BhojpuriCinema #Adoption #TrendingIndia",
+    "source_link": "https://hindi.filmibeat.com/bhojpuri-movies/amrapali-dubey-at-39-applies-to-adopt-a-baby-girl-inspired-by-sushmita-sen-179397.html",
+    "category": "entertainment",
+    "headline": "आम्रपाली दुबे बिना शादी के बनेंगी मां!",
+    "score": 17,
+    "rank": 7,
+    "rank_why": "भोजपुरी की टॉप एक्ट्रेस का सिंगल मदर बनने का बड़ा फ़ैसला।",
+    "gemini_calls": 5,
+    "photo": "og_image: Filmibeat हिंदी",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Filmibeat हिंदी",
+        "url": "https://hindi.filmibeat.com/bhojpuri-movies/amrapali-dubey-at-39-applies-to-adopt-a-baby-girl-inspired-by-sushmita-sen-179397.html",
+        "credit": "फोटो: Filmibeat हिंदी",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Sushmita Sen"
+    ],
+    "first_comment": "📌 आम्रपाली दुबे ने बताया कि वे सुष्मिता सेन से प्रेरित हैं और अब कानूनी प्रक्रिया पूरी होने का इंतज़ार कर रही हैं। आपका इस पर क्या सोचना है?",
+    "format": "reel",
+    "video": "output/2026-12-29_2001/2be01db33392.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "भोजपुरी सिनेमा की मशहूर एक्ट्रेस | आम्रपाली दुबे अब बिना शादी किए | मां बनने जा रही हैं। | उनतालीस साल की आम्रपाली ने | बेटी गोद लेने के लिए | कानूनी प्रक्रिया शुरू कर दी है। | उन्होंने सुष्मिता सेन से प्रेरित होकर | यह बड़ा फ़ैसला लिया है।",
+    "reel_secs": 19.1,
+    "hook_style": "question",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.100222,
+    "tg_file": "BAACAgUAAxkDAAIHjGszxKsGdIqgprSZxcvFDBh-OEePAAIuKwACeragVasPMbvyXRLOPQQ"
   }
 ]
