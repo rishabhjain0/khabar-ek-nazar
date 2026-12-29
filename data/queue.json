@@ -24123,5 +24123,61 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHXmsypNc5IBoI96SWYQFRywaSrInZAAKAJgACeraYVdAFG8s6SnHjPQQ",
     "tg_msg": 1886
+  },
+  {
+    "id": "10d12bfd1ae0",
+    "status": "approved",
+    "created": "2026-12-29T07:00:56.970271+05:30",
+    "image": "output/2026-12-29_0700/10d12bfd1ae0.jpg",
+    "caption": "🏏 विराट की कार घिरी: नसीरुद्दीन और कपिल देव क्या बोले?\n📍 काबिनी, कर्नाटक\n\nकाबिनी में विराट-अनुष्का की गाड़ी घिरी, नसीरुद्दीन शाह और कपिल देव ने जताई चिंता।\nNaseeruddin Shah and Kapil Dev react after mob surrounds Virat Kohli car in Kabini.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: livehindustan.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ViratKohli #NaseeruddinShah #KapilDev #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTSTBtR1ZDNm1JeFFxNDB5UURhUVJjaThJRWJNZzdEZlBta2k4ZWNiUjJYeVZhOFBHTE5WSEFXZGZkZ1RmUkdndEx2bHg2MUhaZmpOQkxzb3JuaF9z0gFiQVVfeXFMUHdGaGQ4NjIwYzA0R0FJZFRrYW1rLWZvUk1Zc3ZzQmluYmpsWGltWjRiYUVMUVFqbjhVUnhnU1ozWDVHdEJ4X3dNWVVLdm1yMVpkM3plTUY5ODdYT0NlSGk2SkE?oc=5",
+    "category": "sports",
+    "headline": "विराट की कार घिरी: नसीरुद्दीन और कपिल देव क्या बोले?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "विराट कोहली और दो दिग्गजों की तीखी प्रतिक्रिया",
+    "gemini_calls": 6,
+    "photo": "Wikimedia Commons video + og_image: livehindustan.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "livehindustan.com",
+        "url": "https://www.livehindustan.com/national/naseeruddin-shah-supports-virat-kohli-and-anushka-sharma-after-fan-crowd-incident-201798456618289.html",
+        "credit": "फोटो: livehindustan.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm",
+        "credit": "S A R E D D Y / Wikimedia Commons (CC BY 3.0)",
+        "license": "CC BY 3.0",
+        "representative": false
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Naseeruddin Shah, Kapil Dev"
+    ],
+    "first_comment": "📌 नसीरुद्दीन शाह ने कहा कि बच्चों के डरने का यह अनुभव बेहद भयानक रहा। क्या सार्वजनिक जगहों पर मशहूर हस्तियों की प्राइवेसी का सम्मान होना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-29_0700/10d12bfd1ae0.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "विराट कोहली की कार को भीड़ ने अचानक क्यों घेरा? यह वाकया कर्नाटक के काबिनी में हुआ, जहाँ भीड़ ने विराट और अनुष्का शर्मा की गाड़ी घेरी।",
+    "reel_secs": 13.5,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.150283,
+    "tg_file": "BAACAgUAAxkDAAIHYWszDgwpSi-ebBF58CaNL33ofZoUAAKQJwACeraYVR0Xb1howNVlPQQ"
   }
 ]

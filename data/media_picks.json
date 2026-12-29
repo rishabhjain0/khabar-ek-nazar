@@ -1,13 +1,4 @@
 {
-  "5bec90b966b4": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b8224ba3-b2f8-4165-a17a-4d523aa4f0a0/thumb/",
-      "https://api.openverse.org/v1/images/6a2a041b-5a6d-48bd-9485-9a8b193effe7/thumb/",
-      "https://api.openverse.org/v1/images/2d73913d-38ca-477b-a3f6-26516fde44a7/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-26T06:31:39.642769+05:30"
-  },
   "ab8ae6564a9b": {
     "photos": [
       "https://www.jagranimages.com/images/2026/12/26/template/image/New-Project-(80)-1798247723672_v.webp",
@@ -534,5 +525,15 @@
     "videos": [],
     "at": "2026-12-28T23:34:22.255857+05:30",
     "focus": "HDFC Bank logo and digital banking services"
+  },
+  "10d12bfd1ae0": {
+    "photos": [
+      "https://www.livehindustan.com/lh-img/smart/img/2026/08/11/1600x900/default-image256x144_1786437165393_45965a82-1a63-464f-86d1-543d9b8d64bf.jpg"
+    ],
+    "videos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm/500px-Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
+    ],
+    "at": "2026-12-29T07:02:17.771799+05:30",
+    "focus": "Virat Kohli and Anushka Sharma in a car"
   }
 }
