@@ -1,23 +1,4 @@
 {
-  "zaa6b54270d7": {
-    "photos": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chenab_Rail_Bridge%2C_Reasi_district%2C_Jammu_and_Kashmir%2C_India.jpg/1280px-Chenab_Rail_Bridge%2C_Reasi_district%2C_Jammu_and_Kashmir%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2023/09/01/178660-860350593_medium.jpg",
-      "https://cdn.pixabay.com/video/2023/08/13/175888-854230237_medium.jpg"
-    ],
-    "at": "2026-12-26T10:33:15.161080+05:30"
-  },
-  "16b1bbfe25ce": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b8224ba3-b2f8-4165-a17a-4d523aa4f0a0/thumb/",
-      "https://api.openverse.org/v1/images/6a2a041b-5a6d-48bd-9485-9a8b193effe7/thumb/",
-      "https://api.openverse.org/v1/images/2d73913d-38ca-477b-a3f6-26516fde44a7/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-26T12:02:45.323091+05:30"
-  },
   "6013b5635f00": {
     "photos": [
       "https://img.naidunia.com/naidunia/ndnimg/26122026/26_12_2026-gold_silver_2026_(16).jpg",
@@ -514,5 +495,22 @@
     ],
     "at": "2026-12-29T10:32:02.786326+05:30",
     "focus": ""
+  },
+  "45cb3b690308": {
+    "photos": [
+      "https://media.assettype.com/freepressjournal/2026-12-28/2t2qxs6o/20261228168L.jpg",
+      "https://media.assettype.com/freepressjournal/2026-12-28/xiuoefca/hasina.jpg"
+    ],
+    "videos": [],
+    "at": "2026-12-29T12:02:07.389348+05:30",
+    "focus": "Sheikh Hasina speaking or political news coverage"
+  },
+  "ebf03e6689b7": {
+    "photos": [
+      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/28/3bd95f3622495bbdc7175ba8a37db48d1798469378260209_original.jpg?impolicy=abp_cdn&imwidth=1200"
+    ],
+    "videos": [],
+    "at": "2026-12-29T12:04:15.976840+05:30",
+    "focus": "Shah Rukh Khan in his latest movie look or promotional event"
   }
 }
