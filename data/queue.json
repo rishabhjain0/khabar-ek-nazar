@@ -24247,11 +24247,13 @@
     ],
     "story_at": "2026-12-29T10:05:52.604467+05:30",
     "story_fb": "",
-    "story_ig": "18340059949263526"
+    "story_ig": "18340059949263526",
+    "yt_id": "w_hNbvWhhu8",
+    "yt_at": "2026-12-29T11:00:58.015240+05:30"
   },
   {
     "id": "zc02de0eaf86",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-29T10:31:13.093922+05:30",
     "image": "output/2026-12-29_1031/zc02de0eaf86.jpg",
     "caption": "🗞️ साइकिल पर पहुंचा था भारत का पहला रॉकेट!\n\nभारत का पहला रॉकेट प्रक्षेपण केरल के थुंबा में हुआ था। इसके पुर्जे और पेलोड साइकिल तथा बैलगाड़ी पर ढोए गए थे। India's first rocket launch took place at Thumba in 1963.\n\nस्रोत: Press Information Bureau (PIB)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ISRO #Thumba #SpaceHistory #India",
@@ -24310,6 +24312,12 @@
     "reel_secs": 15.8,
     "fact": true,
     "cost_usd": 0.048551,
-    "tg_file": "BAACAgUAAxkDAAIHaWszPzGCmJgMiLAaVUB-jc7Wq9SpAAJiKQACeragVa-oLsnmNBvrPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHaWszPzGCmJgMiLAaVUB-jc7Wq9SpAAJiKQACeragVa-oLsnmNBvrPQQ",
+    "fb_post_id": "2293738924689085",
+    "posted": "2026-12-29T10:31:13.093922+05:30",
+    "commented": true,
+    "own_comments": [
+      "2293738924689085_30611039205165264"
+    ]
   }
 ]
