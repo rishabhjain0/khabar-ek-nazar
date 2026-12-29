@@ -147,7 +147,7 @@ IG_DAILY_LIMIT = 8
 IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 20:00, 22:00 (the rest are Facebook slots too)
 # owner 2026-12-28: Instagram gets only Bollywood/entertainment and sports (592 / 141 views vs politics 65, schemes 42).
 # At the Instagram-only slots the bot posts an approved one, or makes one itself and posts it (no Telegram message).
-IG_TOPICS = {"entertainment", "sports"}
+IG_TOPICS = {"entertainment"}   # owner 2026-12-29: Bollywood/entertainment only (sports removed: not working on Instagram)
 ALL_SLOTS_IST = sorted(POST_SLOTS_IST + IG_ONLY_SLOTS_IST)
 # 🚨 Breaking news (run.py _breaking, in the hourly list job): a story on Google News Top stories (🔥), at most
 # BREAKING_MAX_AGE_H old, with trending score >= BREAKING_MIN_SCORE is written + made into a voiced reel right away,
