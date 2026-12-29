@@ -24828,7 +24828,7 @@
   },
   {
     "id": "1ebcd57f4d15",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T16:30:53.323210+05:30",
     "image": "output/2026-12-29_1630/1ebcd57f4d15.jpg",
     "caption": "🏛️ प्रियंका गांधी बोलीं, राहुल का सच कई बार चुभता है!\n📍 नई दिल्ली, भारत\n\nप्रियंका गांधी ने राहुल गांधी का बचाव करते हुए कहा कि उनका सच चुभता है। Priyanka Gandhi defends Rahul Gandhi stating his hard truth pricks.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: agniban.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PriyankaGandhi #RahulGandhi #Parliament #HindiNews",
@@ -24874,10 +24874,16 @@
     "hook_style": "quote",
     "auto": true,
     "cost_usd": 0.08440500000000001,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T16:50:53.323210+05:30",
     "tg_file": "BAACAgUAAxkDAAIHgGszk3_x2aeJ5WzLbwIAAfBtIgABsBsAApMqAAJ6tqBVOYSPBEwvavY9BA",
-    "tg_msg": 1920
+    "tg_msg": 1920,
+    "fb_post_id": "1698238715285147",
+    "posted": "2026-12-29T17:01:04.846184+05:30",
+    "commented": true,
+    "own_comments": [
+      "1698238715285147_1433583078850760"
+    ]
   },
   {
     "id": "79f4482fbcf9",
@@ -24968,5 +24974,55 @@
     "own_comments": [
       "17920510101559739"
     ]
+  },
+  {
+    "id": "307054f29149",
+    "status": "pending",
+    "created": "2026-12-29T17:01:20.180942+05:30",
+    "image": "output/2026-12-29_1701/307054f29149.jpg",
+    "caption": "🏛️ खेड़ा साहब, बखेड़ा क्यों खड़ा करते हो? नड्डा-खेड़ा में नोकझोंक\n📍 नई दिल्ली, दिल्ली\n\nराज्यसभा में जेपी नड्डा और पवन खेड़ा के बीच तीखी नोकझोंक हुई। JP Nadda and Pawan Khera clashed in Rajya Sabha.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JPNadda #PawanKhera #RajyaSabha #ParliamentWinterSession",
+    "source_link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0ZNRzR4VGxZcXBKYm55b0wtSXJwbThtN203cEI4Z28wN2FGemlkUmJncU9NWGw1bHJBUFZBRFpOR3NiNkZjdTlDZERNYkt0ZnBycUF6U3RIZWRfSmNGUmtEMjVKUV83aHJweHFEeWd2dE5uRTUxT3lsVXBkWERtTjJvaHRsbUdzYTVEZWdrVnpPWFZRa21DMnFnczYwSTZaY204d2pJd0NOUTVWaUppdHplTnJQYVVhR0tod00zMGY4WDBmc0VucmhTSFJ1Z9IB0wFBVV95cUxQb01KeElqNW1Ud0NwV0ZHRGlGclNVaGtsUmxZX0FFOWs3dlBRRFUwMnN5eFQxX1BxeXBieWhfWjJ1V28yWHJpenZ2NXo0VmE2OUEzLWExSDFyd1lfUlhfbnF3QkJ5MHRFbG9vS3pPamZTbnZSY3pNOHYzMk95T0hCcnN3RjRuWjVzUGhxM0JTS3JiS2FLMHR5VVlidElSSnVpbzNOQ2JiWkxYUU1GRTUyRFlFOEF3RkRNWno0ZElvcXNiblBMdVp1QXc4S1ZaTnliY0Z3?oc=5",
+    "category": "politics",
+    "headline": "खेड़ा साहब, बखेड़ा क्यों खड़ा करते हो? नड्डा-खेड़ा में नोकझोंक",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "संसद में नेताओं की तीखी नोकझोंक पर बड़ी चर्चा।",
+    "gemini_calls": 5,
+    "photo": "og_image: prabhatkhabar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/national/pawan-kheda-rajya-sabha-tribal-issues-jp-nadda-congress-debate",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Pawan Khera"
+    ],
+    "first_comment": "📌 राज्यसभा में आदिवासी समुदाय से जुड़े मुद्दों पर चर्चा के दौरान यह तीखी नोकझोंक हुई। क्या संसद में इस तरह की बहस से मुद्दों का समाधान होता है?",
+    "format": "reel",
+    "video": "output/2026-12-29_1701/307054f29149.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "खेड़ा साहब, बखेड़ा क्यों खड़ा कर रहे हैं? संसद के शीतकालीन सत्र में राज्यसभा के अंदर आदिवासी समुदाय के मुद्दों पर तीखी बहस हुई।",
+    "reel_secs": 13.0,
+    "hook_style": "quote",
+    "auto": true,
+    "cost_usd": 0.09013199999999999,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-29T17:21:20.180942+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHhGszmnbuWe67ggOpouby9KUzRn-CAAKcKgACeragVaqYwaXaPZlcPQQ",
+    "tg_msg": 1924
   }
 ]
