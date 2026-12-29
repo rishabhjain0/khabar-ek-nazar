@@ -24189,5 +24189,54 @@
     "story_at": "2026-12-29T07:04:47.799699+05:30",
     "story_fb": "",
     "story_ig": "18137834857880762"
+  },
+  {
+    "id": "0171f6f6a18a",
+    "status": "approved",
+    "created": "2026-12-29T10:00:52.553025+05:30",
+    "image": "output/2026-12-29_1000/0171f6f6a18a.jpg",
+    "caption": "🏏 शुभमन गिल बने वनडे के 'ब्रैडमैन'!\n📍 भारत\n\nशुभमन गिल ने 2026 में 96.50 के औसत से 1,158 रन बनाए।\nShubman Gill scored 1,158 ODI runs in 2026 with incredible average.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @shubmangill\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShubmanGill #IndianCricket #TeamIndia #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVFNSc0xXX1JCN0NiNFRXVWR5VTJnVVBxZ1pSOTNlVUxYRlpCdnNDZ1VjREVlMEwtVjZ6clZCeHREdGlfTW5XdHpqM3ZvUUtubTN5cndMU2pfZlZIem5hNVNMS0pzS0lQTUxIQkhnZHVkQnlkckxXaWowR1lISHN0aGVsUm5JWFQ5eF9BVUpXdTVxeFY3UzBfcWUzcy03Z09vRENJZC1hRzJqWV9rRlZjRmVUdGdNUzdLajE1RXZDQdIBxAFBVV95cUxOT3IzeEtXeFFxTDdiVmwtWDg4V1doOGNrWUtYMFRJRzdGcjNVZExLdXFKNDF1S3dYdm9uamo1UVdWTDZIcmVzaVFuX3lCTmhHcl9aQTRvaDNkLWl0NmtsZVdXMEcwVU1TNVBhcDBXeGRwUURIQTdsQ2hza0V1NGZJTGpwLWZZbkstYzdEb3FoSFZvZ00tc2gwdFZaLUwya3R2a1hEX25ETFF1Ykd2bVo1XzhkTTc2T1VSc2xuYk1XS2otUUdm?oc=5",
+    "category": "sports",
+    "headline": "शुभमन गिल बने वनडे के 'ब्रैडमैन'!",
+    "score": 18,
+    "rank": 7,
+    "rank_why": "गिल का ब्रैडमैन जैसा औसत और दोहरा शतक क्रिकेट फैंस को जोड़ेगा।",
+    "gemini_calls": 6,
+    "photo": "Instagram @shubmangill",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @shubmangill",
+        "url": "https://www.instagram.com/p/DhIwwEHgJcD/",
+        "credit": "📷 @shubmangill",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Ishan Kishan, Abhishek Sharma"
+    ],
+    "first_comment": "📌 गिल ने 117 गेंदों में दोहरा शतक पूरा किया था। क्या शुभमन गिल मौजूदा दौर के सबसे बेहतरीन वनडे बल्लेबाज़ हैं?",
+    "format": "reel",
+    "video": "output/2026-12-29_1000/0171f6f6a18a.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "शुभमन गिल बने वनडे के ब्रैडमैन! वर्ष दो हज़ार छब्बीस के आंकड़े बताते हैं कि उन्होंने सोलह पारियों में ग्यारह सौ अट्ठावन रन ठोके। वेस्टइंडीज के खिलाफ नाबाद दो सौ तेईस रन बनाए।",
+    "reel_secs": 16.2,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.11995,
+    "tg_file": "BAACAgUAAxkDAAIHZ2szOBvtUS8SPBQuEW-9lIwk9kxvAAJbKQACeragVXFe4dq-c_9VPQQ"
   }
 ]

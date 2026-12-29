@@ -1,42 +1,4 @@
 {
-  "ab8ae6564a9b": {
-    "photos": [
-      "https://www.jagranimages.com/images/2026/12/26/template/image/New-Project-(80)-1798247723672_v.webp",
-      "https://www.thestatesman.com/wp-content/uploads/2025/02/Untitled-design-2025-02-28T212643.462-jpg.webp"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2017/03/12/8359-208052066_medium.jpg"
-    ],
-    "at": "2026-12-26T07:32:19.626885+05:30"
-  },
-  "65bc2096d2f1": {
-    "photos": [
-      "https://www.jagranimages.com/images/2026/12/26/template/image/rahul-bjp-congress-1798242091062_v.webp#half0",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Rahul_Gandhi_%282008%29.jpg/1280px-Rahul_Gandhi_%282008%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://upload.wikimedia.org/wikipedia/commons/2/20/Rahul_Gandhi_%28cropped%29_2008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Rahul_Gandhi_in_Shillong_%28cropped%29.jpg/1280px-Rahul_Gandhi_in_Shillong_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [],
-    "at": "2026-12-26T07:35:08.716267+05:30"
-  },
-  "d123faf9e651": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b2f1fb2b1db5-zulqarnain-haider-260017415-16x9.jpg",
-      "https://api.openverse.org/v1/images/767cd341-ee8f-4bed-9570-074cb66c735f/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-26T08:31:34.896482+05:30"
-  },
-  "c89ff1927e4d": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b2c14d8c-6a27-4312-97cb-df0687e10bc1/thumb/",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Sheikh_Hasina_in_2023.jpg/1280px-Sheikh_Hasina_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Sheikh_Hasina_2023.jpg/1280px-Sheikh_Hasina_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Sheikh_Hasina_Gopalganj_in_2023.jpg/1280px-Sheikh_Hasina_Gopalganj_in_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [],
-    "at": "2026-12-26T10:01:58.682846+05:30"
-  },
   "zaa6b54270d7": {
     "photos": [
       "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Chenab_Rail_Bridge%2C_Reasi_district%2C_Jammu_and_Kashmir%2C_India.jpg/1280px-Chenab_Rail_Bridge%2C_Reasi_district%2C_Jammu_and_Kashmir%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
@@ -535,5 +497,13 @@
     ],
     "at": "2026-12-29T07:02:17.771799+05:30",
     "focus": "Virat Kohli and Anushka Sharma in a car"
+  },
+  "0171f6f6a18a": {
+    "photos": [
+      "https://www.instagram.com/p/DhIwwEHgJcD/"
+    ],
+    "videos": [],
+    "at": "2026-12-29T10:02:08.161761+05:30",
+    "focus": "Shubman Gill celebrating double century in ODI"
   }
 }
