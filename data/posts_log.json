@@ -4704,5 +4704,26 @@
     "auto_wait": false,
     "yt_id": "rE0U5g2SHcQ",
     "yt_at": "2026-12-29T17:03:12.723028+05:30"
+  },
+  "307054f29149": {
+    "status": "posted",
+    "fb_post_id": "2283886212536183",
+    "posted": "2026-12-29T17:26:30.774632+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "2283886212536183_1800161287735146"
+    ],
+    "auto_wait": false
+  },
+  "149702e89059": {
+    "status": "posted",
+    "fb_post_id": "2442710659852719",
+    "posted": "2026-12-29T17:26:51.162265+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "2442710659852719_1009718741897308"
+    ]
   }
 }
