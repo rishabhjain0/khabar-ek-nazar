@@ -4599,5 +4599,16 @@
   "ebf03e6689b7": {
     "status": "failed",
     "error": "Instagram 403: {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'APmK0V33s9qd0RoZ9Ta35o7'}"
+  },
+  "45cb3b690308": {
+    "status": "posted",
+    "fb_post_id": "1844683050131908",
+    "posted": "2026-12-29T12:31:12.113037+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1844683050131908_1730454508743555"
+    ],
+    "auto_wait": false
   }
 }

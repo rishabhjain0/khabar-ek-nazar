@@ -24322,7 +24322,7 @@
   },
   {
     "id": "45cb3b690308",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T12:01:09.255657+05:30",
     "image": "output/2026-12-29_1201/45cb3b690308.jpg",
     "caption": "🏛️ शेख़ हसीना फिर से बांग्लादेश लौटने की कोशिश करेंगी\n📍 पेट्रापोल, पश्चिम बंगाल\n\nशेख़ हसीना ने बांग्लादेश लौटने की इच्छा जताई, बेटे साजीब वाजेद ने सुरक्षा जोखिमों पर असहमति जताई। Sheikh Hasina plans to return to Bangladesh, but son Sajeeb Wazed opposes due to security risks.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: फोटो: freepressjournal.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SheikhHasina #Bangladesh #SajeebWazed #BreakingNews",
@@ -24370,14 +24370,20 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.027376,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T12:21:09.255657+05:30",
     "tg_file": "BAACAgUAAxkDAAIHa2szVBwM6_9cXC8n1PXxaMCU2v5jAAKBKQACeragVQ0bBAGIdRGIPQQ",
-    "tg_msg": 1899
+    "tg_msg": 1899,
+    "fb_post_id": "1844683050131908",
+    "posted": "2026-12-29T12:31:12.113037+05:30",
+    "commented": true,
+    "own_comments": [
+      "1844683050131908_1730454508743555"
+    ]
   },
   {
     "id": "ebf03e6689b7",
-    "status": "approved",
+    "status": "failed",
     "created": "2026-12-29T12:01:09.255657+05:30",
     "image": "output/2026-12-29_1201/ebf03e6689b7.jpg",
     "caption": "🎬 शाहरुख की 'किंग' ने 'धमाल 4' को पछाड़ा!\n\nशाहरुख खान की फिल्म किंग ने पांच दिनों में कुल 184 करोड़ रुपये कमा लिए।\nShah Rukh Khan movie King crosses 184 crore box office collection in India.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: फोटो: ABP News\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #BoxOffice #TrendingIndia",
@@ -24419,6 +24425,7 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.101931,
-    "tg_file": "BAACAgUAAxkDAAIHbGszVJa2A9eYWn5TpPsDut1JamMmAAKEKQACeragVTw9vM7uoZKoPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHbGszVJa2A9eYWn5TpPsDut1JamMmAAKEKQACeragVTw9vM7uoZKoPQQ",
+    "error": "Instagram 403: {'message': '(#4) Application request limit reached', 'code': 4, 'type': 'OAuthException', 'is_transient': True, 'fbtrace_id': 'APmK0V33s9qd0RoZ9Ta35o7'}"
   }
 ]
