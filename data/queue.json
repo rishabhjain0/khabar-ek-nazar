@@ -24188,7 +24188,9 @@
     ],
     "story_at": "2026-12-29T07:04:47.799699+05:30",
     "story_fb": "",
-    "story_ig": "18137834857880762"
+    "story_ig": "18137834857880762",
+    "yt_id": "s0oyZa4AAsM",
+    "yt_at": "2026-12-29T13:03:18.533501+05:30"
   },
   {
     "id": "0171f6f6a18a",
@@ -24318,7 +24320,10 @@
     "commented": true,
     "own_comments": [
       "2293738924689085_30611039205165264"
-    ]
+    ],
+    "story_at": "2026-12-29T13:03:28.819180+05:30",
+    "story_fb": "1544170114250183",
+    "story_ig": ""
   },
   {
     "id": "45cb3b690308",
@@ -24430,7 +24435,7 @@
   },
   {
     "id": "dd397e2346de",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-29T13:01:07.788138+05:30",
     "image": "output/2026-12-29_1301/dd397e2346de.jpg",
     "caption": "🌟 कैंसर हराकर नीलम ने खड़ा किया लाखों का कारोबार\n📍 गुरुग्राम, हरियाणा\n\nगुरुग्राम की नीलम ने कैंसर हराकर गुड़ के कारोबार से सैकड़ों महिलाओं को रोजगार दिया।\nNeelam from Gurugram overcame cancer and provided employment to hundreds of women through jaggery business.\n\nस्रोत: ETV Bharat\n📷 फ़ाइल फोटो: फोटो: ETV Bharat\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Gurugram #SuccessStory #WomenEmpowerment #TrendingIndia",
@@ -24484,9 +24489,15 @@
     "hook_style": "name_suspense",
     "auto": true,
     "cost_usd": 0.049767,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-29T13:21:07.788138+05:30",
     "tg_file": "BAACAgUAAxkDAAIHcWszYj0xi6hEAqxLuFru6uX1ic0WAAKfKQACeragVdbmmZCo9EXDPQQ",
-    "tg_msg": 1905
+    "tg_msg": 1905,
+    "fb_post_id": "2288098705434124",
+    "posted": "2026-12-29T13:31:09.296154+05:30",
+    "commented": true,
+    "own_comments": [
+      "2288098705434124_1442851491017851"
+    ]
   }
 ]
