@@ -1,227 +1,4 @@
 {
-  "ed1aafaaed4a": {
-    "at": "2026-12-25T20:31:38.509609+05:30",
-    "post": {
-      "headline": "मेघालय की अवैध कोयला खदान में विस्फोट, 8 की मौत",
-      "highlight": "8 की मौत",
-      "points": [
-        "ईस्ट जैंतिया हिल्स में हुआ बड़ा हादसा",
-        "अवैध रैट-होल खनन के दौरान हुआ विस्फोट",
-        "खदान के अंदर कई मजदूरों के फंसे होने की आशंका"
-      ],
-      "subline": "",
-      "description": "मेघालय के ईस्ट जैंतिया हिल्स में अवैध रैट-होल कोयला खदान में विस्फोट से 8 लोगों की मौत।\nExplosion in an illegal rat-hole coal mine in East Jaintia Hills, Meghalaya kills 8.",
-      "photo_topic": "climate_pollution",
-      "hashtags": [
-        "#Meghalaya",
-        "#CoalMine",
-        "#EastJaintiaHills",
-        "#BreakingNews"
-      ],
-      "location": "ईस्ट जैंतिया हिल्स, मेघालय",
-      "photo_search": "Meghalaya coal mine",
-      "photo_person": "",
-      "visual_queries": [
-        "Meghalaya coal mine",
-        "East Jaintia Hills",
-        "coal mining accident"
-      ],
-      "instagram": [],
-      "cta": {
-        "type": "share",
-        "say": "खतरनाक अवैध खनन पर यह जानकारी ज़रूर शेयर करें।"
-      },
-      "first_comment": "📌 24 दिसंबर 2026 को हुई इस घटना की पुष्टि उपायुक्त मनीष कुमार ने की है। इस तरह के अवैध खनन में सुरक्षा न होने से अक्सर मजदूरों की जान जाती है।",
-      "reel_format": "plain",
-      "reel_format_2": "question",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "मेघालय खदान में बड़ा विस्फोट",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "breaking",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "मेघालय के ईस्ट जैंतिया हिल्स में अवैध रैट-होल खदान में विस्फोट हुआ।",
-        "इस भीषण हादसे में कम से कम आठ लोगों की मौत हो गई है।",
-        "कई अन्य मजदूरों के अंदर फंसे होने की आशंका जताई जा रही है।"
-      ],
-      "broll": "coal mine disaster rescue site",
-      "rank": 6,
-      "rank_why": "बड़ी दुर्घटना और आठ लोगों की मौत की खबर।",
-      "value": {
-        "what": "कोयला खदान में विस्फोट",
-        "who": "आठ मजदूर",
-        "when_where": "ईस्ट जैंतिया हिल्स, मेघालय",
-        "number": "आठ",
-        "why": "खदान के अंदर कई मजदूरों के फंसे होने की आशंका"
-      },
-      "fact_tags": [
-        "📍 मेघालय",
-        "⚠️ अवैध खदान",
-        "🚨 आठ मौतें"
-      ],
-      "voice": "मेघालय के ईस्ट जैंतिया हिल्स में | अवैध रैट-होल कोयला खदान में | भीषण विस्फोट हुआ है। | इस दर्दनाक हादसे में | कम से कम आठ मजदूरों की | मौत हो गई है। | कई अन्य लोग | अंदर फंसे हुए हैं।",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "फोटो: jagran.com",
-      "_facts": {
-        "what_happened": "मेघालय के ईस्ट जैंतिया हिल्स जिले में थांगस्को गांव के पास एक अवैध 'रैट-होल' कोयला खदान में विस्फोट हो गया। इस दुर्घटना में कम से कम 8 लोगों की मौत हो गई है और कई अन्य मजदूरों के खदान के अंदर फंसे होने की आशंका है। प्रशासन और पुलिस मामले की जांच कर रही है तथा एफआईआर दर्ज करने की प्रक्रिया शुरू कर दी गई है।",
-        "key_facts": [
-          "24 दिसंबर 2026 को घटना हुई",
-          "ईस्ट जैंतिया हिल्स, मेघालय में स्थित खदान",
-          "कम से कम 8 लोगों की मौत",
-          "उपायुक्त मनीष कुमार ने घटना की पुष्टि की",
-          "अवैध रैट-होल खनन के दौरान हुआ विस्फोट"
-        ],
-        "why_it_matters": "इस तरह की अवैध खदानों में सुरक्षा के इंतजाम न होने के कारण अक्सर गरीब मजदूरों की जान चली जाती है, जिससे उनके परिवारों पर बड़ा संकट आ जाता है।",
-        "what_next": "",
-        "location": "ईस्ट जैंतिया हिल्स, मेघालय",
-        "main_source": "Jagran",
-        "instagram": [],
-        "people": [
-          "Manish Kumar"
-        ],
-        "sensitive": false,
-        "politics": false,
-        "crime": true,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqtyXUsELJ1sVElVxW83aFprMAI8-8vNWvJ5FMnGzNAtEmfxENMo1HbC2J9bsCHLEuNUW1iNYQlxk7kQrV0XZySVYZdaUipJv5UdBCN41Grn9WZumP5-FZvCTq0Khl1f332ULb1Kw6oBmpgmWzcTB4GvtDbW9dmpSnbXFyAQhl8jJrFIkiw-QMdNgsNUR93N1MMPoBpNgpYmcXxGCSl60azCE5Vce4AJgPs4nqzpvL2TEFpg=="
-        ]
-      }
-    },
-    "item": {
-      "id": "ed1aafaaed4a",
-      "category": "india",
-      "title": "मेघालय की अवैध 'रैट-होल' कोयला खदान में विस्फोट, 8 की मौत; कई लोगों के फंसे होने की आशंका",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcEpjMjl2bDNFbmFmOFIwTEVTX0NVMjRVaVczeFFiYks0RGJMNEpoUlh2MTdwdVoySkdqekVqaDl3LWRRTFhFNjRieXRQcDBGOUtydnRkUjhOMzY5NDVCa3pzUjNVMDFzT09Tb3BvRlQ4Y25Bd0pFMjFsTnR5dG1sVVpDeEZZYmpPWFhRQVlfYVhabS1VR0MyclZDcnMzd2VYSlRxY3NnN0pDN2psU1luSW96YWZ3aEMwcTVXTFEwa0pYMUQ4?oc=5",
-      "source": "Jagran",
-      "score": 21
-    }
-  },
-  "b8ece512c4f6": {
-    "at": "2026-12-25T21:32:20.715070+05:30",
-    "post": {
-      "headline": "1998 में अरबाज को मिला था पिता का घर छोड़ने का फरमान",
-      "highlight": "अरबाज को मिला था पिता का घर छोड़ने का फरमान",
-      "points": [
-        "मलाइका अरोड़ा से शादी के बाद मिला निर्देश",
-        "सलीम खान ने दी थी अलग घर में रहने की सलाह",
-        "संयुक्त परिवार की तुलना में निजता पर दिया जोर"
-      ],
-      "subline": "",
-      "description": "अभिनेता अरबाज खान ने मलाइका अरोड़ा से 1998 में शादी के बाद पिता सलीम खान द्वारा घर छोड़ने के निर्देश का खुलासा किया।\nActor Arbaaz Khan revealed that Salim Khan asked him to leave the family home after his 1998 marriage to Malaika Arora.",
-      "photo_topic": "cinema_movie",
-      "hashtags": [
-        "#ArbaazKhan",
-        "#MalaikaArora",
-        "#SalimKhan",
-        "#TrendingIndia"
-      ],
-      "location": "भारत",
-      "photo_search": "Arbaaz Khan Malaika Arora",
-      "photo_person": "Arbaaz Khan",
-      "visual_queries": [
-        "Arbaaz Khan",
-        "Malaika Arora"
-      ],
-      "instagram": [
-        "arbaazkhanofficial",
-        "malaikaaroraofficial"
-      ],
-      "cta": {
-        "type": "comment",
-        "say": "क्या अलग रहना सही है? कमेंट करें।"
-      },
-      "first_comment": "📌 सलीम खान का मानना था कि अलग घर में रहने से पारिवारिक विवादों से बचा जा सकता है। क्या आप इस सोच से सहमत हैं?",
-      "reel_format": "question",
-      "reel_format_2": "three",
-      "three_title": "अरबाज-मलाइका की शादी",
-      "three": [
-        "1998 में हुई थी शादी",
-        "पिता ने दिया अलग रहने का फरमान",
-        "निजता और आज़ादी पर दिया जोर"
-      ],
-      "reel_hook": "अरबाज को घर छोड़ने का फरमान?",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "question",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "अभिनेता अरबाज खान ने एक इंटरव्यू में बड़ा खुलासा किया है।",
-        "उन्नीस सौ अटठानवे में मलाइका अरोड़ा से शादी के बाद पिता सलीम खान ने उन्हें घर छोड़ने को कहा था।",
-        "पिता का मानना था कि अलग घर में रहने से नए जोड़े को निजता और आज़ादी मिलती है।"
-      ],
-      "broll": "",
-      "rank": 6,
-      "rank_why": "सेलिब्रिटी से जुड़ा पुराना किस्सा और दिलचस्प पारिवारिक फैसला।",
-      "value": {
-        "what": "पिता सलीम खान ने घर छोड़ने का निर्देश दिया",
-        "who": "अरबाज खान और मलाइका अरोड़ा",
-        "when_where": "1998 में शादी के बाद",
-        "number": "1998",
-        "why": "नए जोड़े को निजता और आज़ादी देने के लिए"
-      },
-      "fact_tags": [
-        "🎬 अरबाज खान",
-        "📅 साल उन्नीस सौ अटठानवे",
-        "🏡 परिवार का फैसला"
-      ],
-      "voice": "उन्नीस सौ अटठानवे में | मलाइका अरोड़ा से शादी के बाद | सलीम खान ने अरबाज को | अलग घर लेने को कहा था। | उनका मानना था कि | अलग रहने से निजता मिलती है | और पारिवारिक विवाद टलते हैं।",
-      "voice_tone": "confident and lively",
-      "sensitive": false,
-      "_photo_credit": "फोटो: zeenews.com",
-      "_facts": {
-        "what_happened": "अभिनेता अरबाज खान ने एक इंटरव्यू में खुलासा किया है कि 1998 में जब उनकी शादी मलाइका अरोड़ा से हुई थी, तब उनके पिता सलीम खान ने उन्हें परिवार का घर छोड़ने और अलग रहने का निर्देश दिया था। अरबाज के अनुसार, उस वक्त उनका करियर नया था और आर्थिक स्थिति भी बहुत मजबूत नहीं थी, फिर भी पिता ने अलग रहने पर जोर दिया। सलीम खान का मानना था कि हर महिला को अपना घर चाहिए होता है और शादीशुदा जिंदगी में स्वतंत्रता होने से पारिवारिक विवादों से बचा जा सकता है।",
-        "key_facts": [
-          "1998 में अरबाज खान और मलाइका अरोड़ा की शादी हुई थी",
-          "सलीम खान ने अरबाज को पास में ही किराए का घर लेकर रहने की सलाह दी थी",
-          "अरबाज ने यह खुलासा 'ऊषा काकडे प्रोडक्शंस' के यूट्यूब चैनल को दिए इंटरव्यू में किया",
-          "सलीम खान का मानना था कि संयुक्त परिवार की तुलना में अलग घर में नए जोड़े को निजता और आजादी मिलती है"
-        ],
-        "why_it_matters": "यह सोच दर्शाती है कि शादी के बाद नए जोड़ों को अपनी निजता और स्वतंत्रता देना पारिवारिक रिश्तों को मजबूत बनाए रखने में कितना मददगार हो सकता है।",
-        "what_next": "",
-        "location": "",
-        "main_source": "ABP News",
-        "instagram": [
-          "arbaazkhanofficial",
-          "malaikaaroraofficial"
-        ],
-        "people": [
-          "Arbaaz Khan",
-          "Salim Khan",
-          "Malaika Arora"
-        ],
-        "sensitive": false,
-        "politics": false,
-        "crime": false,
-        "breaking": false,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpDF3BhMcbq2-lKgKDVE0IoYMPOOhV-MpLmNoZga9w2SINCZs-2EwKarOaxbamz2xODqLJlp43C64Th62ilk7q2PSu3hvnxJAuZaWZejV-0V6822TiutNjcJBgtotO6q9wsEUIRHv56hbC1S3nqmIZj-y8qtVLqtwIpQBf3vMux_kpwByCuNpTom5Cjxfqw2amaC6VbA01OLxtp4TeR5WlezwE-kEPwALeyLQpeDFHxsmzvjotrPYssdrihfSm",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHeAz_GemzHbAkPjuhWBMIVpxp9K2tTVonULyli1taGFm6231OooDhlowj35jO4Wgs2WcEGThVHmtzx9LfZVpZVVgObbMKt3KivP-8YCznSgLXyTsJwZm5hoYm2Yy_TmPzShdKYUSUbDi4lLX9xTiY_om6bxNayDhn1YIkHyRx8c-5MAc7QgfJIRHIwZCMUNJASAs87u6ZjRAYCMBMfoL4mSbooDdMjh5syBVGpabxuAZL8O_2BmbdNvKCYD_fIURpcpj_k-JBF0pfnfbOUd2nS6ov0e8wv08FgfcYKPoXZuSdCo-uVVcrd6GJW-ZcuUqvS18gjslrsL9I8_DO37zucIvSFqwZCLxCY845Z5fMp5ybv7cWt16UtLg5128576o4VMhS3bfZOxVnEcqJ5K_me",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt1zPkUNbYPIPJpe7NVhPXtYZSyzJOr7Q8z9Cvq1IeOhF76ECuNJSBKwvE2ovfTJVf5Yfaa32g8hidJC-iDkZdqNlfd5SSmm8vfIz3lTJo_GnW1eVYIbjeybTJgWOS7sIK5mTYA3gVtu5C3Z0IEvMepeeFh5LmTtHguvo0fEljaNUDNbB7bzTYOJjEl9ae1Y4Kfae3msd-xj0qjJmLq5T8gvW4xnqLKfjP9I3-bjxr0EjxObLrRuYG-rmk5tOcryU=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4ID_X_LU_woS2wfYqOBKRaH9Z2VGuidvhrXBLkvtx2ad6DwhllwStNjobA03UeJwp731m8NQobL5dLhVRmwjoiclaZw8wwZvEIFTvVuEADpMeiNbha0u93Y9v0k0-LbA_ltKwws5R9gy42gYgphiX9dWRV8I8ZWVkN1kB-t1xjDQw1RnPxlrIPYx9XyAhjzh5zV4UnkFho4-etJ2m84QrYiw0vdis4Ml27hLCg-SHo5fZgHf-mVqwpmChqlJLdPi6plVRpLkcPA==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJGSBp3jqiJOuLyR_VCy0h0DbAw--x1ImzHwvmcJGjlJb1Vgywe4NIaQpHOSOFDoBbzjxvVvzkWZ2dqfYOiHc0-jernMCortEbbgRVBa5FTgepn-y4Ilxc4Bf-VEaqbYFjiE83RZWkFJnStw6md0K0VDJ5AtzVNyEol4lMDZ_87HZ-jfxyQQCdJwLIFEUfbsn0aZBjFnxeNthhWyouE8mu_oquPJw38kud0YO_0SnwfOnWb-OvnGdNWlVTaGZ5JsM52gshSqOK5PpOY8At-jVTXUygPEWQqA==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFK9Sg_qY0sIbqoXg1B8f9nz2njX6cphMiK6lHfa38SjT4yLGWQ3r55dBxZKthDCHDXw_H5hAKeom3WWmrW9lEV8o1e6mQ2XEZCZhdE_yPe1MdSph0hJf5-ptWg1x2dTnUDrmPJ8KRXQe0O8mLeVm3apKrcvXCVKRlUQRAJxTLpdcRY2P-EllOrI3Q39OUuRccr3ir0OEsaSZmQ_NiYkRf9dcIES8YD8vRr_wNp_oIda47N8QD1szHipRLkkGuwTPHc38xtY9xoboBkLKk="
-        ]
-      }
-    },
-    "item": {
-      "id": "b8ece512c4f6",
-      "category": "entertainment",
-      "title": "ये घर छोड़ दो..., मलाइका से शादी के बाद अरबाज खान को मिला था पिता का फरमान, जानें वजह",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQlZ4OU15N0ZTQWo5RGRKaFROc2NPV2pBLXlRQ3pyM3FlT3lkSC1KN0pudDI5cGZ6MDVVSTVORkpaM0ozQTVDaGdkTExfZmp6S0hKNGhZYktIWlI1RWo2c1NyR3Z5QUU0NWZ1eGw3dUhDb01qSUs4RW5sWUpfamc5OTZRc0EtWk5nbzVvVGwwRC11eWloOGpLLVVBcFd6UW53NXB5MWhMN0hNVXlGa0g1dFhrSXlhN0NlUDh3UzhqazNZUVdvdlhmcmtKX2p3OFFsZmlkVldpVmVDWkFIUUHSAeMBQVVfeXFMUERHcGltNGRmajBTSnhlcGE3dHNvcjdaWllOTGFlclFaMlNfX1lZbklFWVNrRVMwRTdhTGRoakRqVDROQjB3NWQ5QVE0YjdkOTBFbTRyZ0FncmItRzlBblNSVV9DdFctanNNOWNuV0ZsQTYtS0UtMXp5SzdzVE9rQlczS2VjOWVMVXlmdm9uRXV2Q3cyV1ZqUzFsZUdzWW5CcWIzcGJSRXp3dERRQ1JuaGtNaDdSMGdZZ1BZazhhRzJJaXhDMzJnemlBUnpsc2JoQkxoSkNTVDJKdTc2Z3lZZzJqZ1E?oc=5",
-      "source": "ABP News",
-      "score": 24
-    }
-  },
   "a97c29328af3": {
     "at": "2026-12-25T22:35:26.374750+05:30",
     "post": {
@@ -9535,6 +9312,139 @@
       "summary": "Amrapali Dubey Adopting Baby Girl: भोजपुरी सिनेमा की मशहूर एक्ट्रेस आम्रपाली दुबे अपनी निजी जिंदगी को लेकर चर्चा में हैं। खबरों के मुताबिक, एक्ट्रेस ने बच्चा गोद लेने की इच्छा जताते हुए इसके लिए आवेदन किया है। बताया जा रहा है",
       "link": "https://hindi.filmibeat.com/bhojpuri-movies/amrapali-dubey-at-39-applies-to-adopt-a-baby-girl-inspired-by-sushmita-sen-179397.html",
       "source": "Filmibeat हिंदी",
+      "score": 17
+    }
+  },
+  "cd66594722a0": {
+    "at": "2026-12-29T22:02:36.781380+05:30",
+    "post": {
+      "headline": "शाहरुख की रेड चिलीज की वेबसाइट हैक!",
+      "highlight": "वेबसाइट हैक",
+      "points": [
+        "होमपेज पर दिखा 'धुरंधर' मीम और चेतावनी",
+        "स्क्रीनशॉट में दिखा 'Hacked by Clara' मैसेज",
+        "फिल्म विवाद के बीच वेबसाइट डाउन, बयान का इंतज़ार"
+      ],
+      "subline": "",
+      "description": "शाहरुख खान की कंपनी रेड चिलीज की वेबसाइट हैक होने का दावा सामने आया है।\nShah Rukh Khan's Red Chillies Entertainment website reportedly hacked amid King controversy.",
+      "photo_topic": "cinema_movie",
+      "hashtags": [
+        "#ShahRukhKhan",
+        "#RedChillies",
+        "#KingMovie",
+        "#ViralNews"
+      ],
+      "location": "",
+      "photo_search": "Shah Rukh Khan",
+      "photo_person": "Shah Rukh Khan",
+      "visual_queries": [
+        "Shah Rukh Khan Red Chillies",
+        "Shah Rukh Khan King movie"
+      ],
+      "instagram": [
+        "iamsrk",
+        "ranveersingh"
+      ],
+      "cta": {
+        "type": "comment",
+        "say": "क्या यह सोची-समझी साज़िश है या शरारत?"
+      },
+      "must_say": [
+        "रेड चिलीज की वेबसाइट हैक होने का दावा",
+        "होमपेज पर 'धुरंधर' मीम और चेतावनी दिखी",
+        "वेबसाइट डाउन होकर एरर दिखाने लगी",
+        "फिल्म 'किंग' के सीन पर विवाद चल रहा है",
+        "रणवीर सिंह और शाहरुख खान"
+      ],
+      "hook_style": "question",
+      "category": "entertainment",
+      "visual_focus": {
+        "what": "person",
+        "show": "Shah Rukh Khan at an event",
+        "keywords": [
+          "Shah Rukh Khan",
+          "Red Chillies",
+          "King"
+        ]
+      },
+      "first_comment": "📌 स्क्रीनशॉट में 'Hacked by Clara' का मैसेज दिखा था, जिसके बाद वेबसाइट डाउन हो गई। क्या आपको लगता है कि फिल्मों के विवाद अब डिजिटल हमलों तक पहुँच रहे हैं?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "three_title": "",
+      "three": [],
+      "reel_hook": "शाहरुख की वेबसाइट हैक?",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "question",
+      "hook_number": "",
+      "compare": {},
+      "reel_lines": [
+        "शाहरुख खान की कंपनी रेड चिलीज की वेबसाइट हैक होने का दावा हुआ।",
+        "होमपेज पर 'धुरंधर' मीम और 'Hacked by Clara' का संदेश दिखाई दिया।",
+        "फिल्म 'किंग' विवाद के बीच हुई इस घटना पर आधिकारिक बयान का इंतज़ार है।"
+      ],
+      "broll": "",
+      "rank": 7,
+      "rank_why": "शाहरुख खान और रेड चिलीज से जुड़ा साइबर विवाद।",
+      "value": {
+        "what": "रेड चिलीज की वेबसाइट हैक होने का दावा",
+        "who": "शाहरुख खान और रेड चिलीज",
+        "when_where": "29 दिसंबर 2026",
+        "number": "",
+        "why": "साइबर सुरक्षा पर सवाल, आधिकारिक बयान का इंतज़ार"
+      },
+      "fact_tags": [
+        "🎬 शाहरुख खान",
+        "💻 रेड चिलीज",
+        "⚠️ वेबसाइट डाउन"
+      ],
+      "voice": "शाहरुख खान की फिल्म 'किंग' के सीन पर विवाद के बीच | रेड चिलीज की वेबसाइट हैक होने का दावा है। | होमपेज पर रणवीर सिंह का 'धुरंधर' मीम | और चेतावनी दिखी। | इसके बाद वेबसाइट तुरंत डाउन होकर एरर दिखाने लगी है।",
+      "voice_tone": "confident and lively",
+      "sensitive": false,
+      "_photo_credit": "फोटो: navbharatlive.com",
+      "_facts": {
+        "what_happened": "शाहरुख खान की फिल्म 'किंग' को लेकर चल रहे विवाद के बीच उनकी प्रोडक्शन कंपनी रेड चिलीज एंटरटेनमेंट की आधिकारिक वेबसाइट कथित तौर पर हैक होने का दावा सामने आया है। सोशल मीडिया पर वायरल स्क्रीनशॉट में वेबसाइट के होमपेज पर रणवीर सिंह की फिल्म 'धुरंधर' का मीम और 'Hacked by Clara' का चेतावनी भरा संदेश दिखाई दिया। इस घटना के बाद रेड चिलीज की वेबसाइट डाउन हो गई और एरर दिखाने लगी।",
+        "key_facts": [
+          "रेड चिलीज एंटरटेनमेंट",
+          "शाहरुख खान",
+          "29 दिसंबर 2026",
+          "'Hacked by Clara' और 'धुरंधर' मीम वायरल",
+          "फिल्म 'किंग' के दुर्गा पूजा सीन पर विवाद"
+        ],
+        "why_it_matters": "यह मामला दिखाता है कि फिल्मों को लेकर पैदा होने वाले सामाजिक या सांस्कृतिक विवाद किस तरह मशहूर हस्तियों और कंपनियों की डिजिटल व साइबर सुरक्षा को प्रभावित कर सकते हैं।",
+        "what_next": "रेड चिलीज एंटरटेनमेंट और शाहरुख खान की आधिकारिक टीम की ओर से इस साइबर हमले या तकनीकी खराबी पर आधिकारिक बयान का इंतजार है।",
+        "location": "",
+        "main_source": "AajTak",
+        "instagram": [
+          "iamsrk",
+          "ranveersingh"
+        ],
+        "people": [
+          "Shah Rukh Khan",
+          "Ranveer Singh"
+        ],
+        "sensitive": false,
+        "politics": false,
+        "crime": true,
+        "breaking": false,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHYDxkQILpPmNXgrJB4R08LdgPYy6rRgAKEq4DBCGCn6vmYoeIO4IML_iKzpZ3zVCLvf0V0sbNyEcyrin8QE-D_jhrmAm-noy4mwEFCuWlQ__NUPcjscv8puPgvNzRDW5c8yvQVHpvo1IANLa9fbn96tkINC2aQKK65P4PLOURI2YaXavN2yYP10ajEK8MQHx3MZnpllasm5gNt0UGP0aF8_bVHOpmUWBv65yXKWggo8dqdAiQtZd_RJKRfBrP6j-MpANRsTFWTEQVJgjyupyO2TCabNQfvzvEN6StIxEr3oZFvN6i",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo9v6kCiRDiSMZgPnMeWucfKCIo6yHkRh_lhNI008VL-Qmj0AMywFLr5fIRCE3lFIjNWcR6N8K4qkDt7-j1m8LeMrz3aaOmGPuRIfYWXqEU0gXcxUXRg4q3U1fA-QAOHvSvDBspQavVzKuRvwxMrMVMg2qXqAe1qidGeX1MHw6rhvum4f4Dk-mRsD60CyCWyEBDIfIJAupHw22-bNMwjmiZg==",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYNWQOfVsnqye640LpIWrZEjdgN3JvOh-8EifCPHriOuh9GYbGNVK7Yc5ItJ-mQ_FEmhsiOt5lVrns9-6aaWZaFppWP02mBOAbYBnvsiIfJ0Pzhj9KOypM6dxB5RnVfEQ6L-OI1jF21fXUyeaPWnA0fKlmludl64pp99ICf0D4qzSQzctJTofZVLDgIv-OkgjYAWVg",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGkA0rLtqhNixeJNah7Fnp5CGTlJeXah1rA5K_ocqAQ5OYmU98dfrtKk2ytx9eNJvyaZE9lM9YSCYbduiY4RRRk6L_AmMjchbCsxbQ2TDrQQF3_v6ogDF4pP5LegCU-IAUHx6rL_hfgbgVC4jQdBbRxRemeHc7_rZ60ROBojW_JnCoq9MKTQ5ChLlDjx6y6ywAIpOezqC4pNdkAU0yli6Oq_b1EtvSnfm6Cs_U5Slg3Cd_CcEAUuWFHx8G8otdKLiNLpI5jzJMCRzam_GpXPnmbTpk=",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGs1gXAnkYGgbXlxSdnQYP8RrKzD8jp26Cj2_AMqvA8hHNTDkYgez8wIx6BZnycGGgqgDDk2mDpCrh_CyRYhF7OQg--h2vpdi_xqH5JeI3-y32T9xXd0kbFMDjAnFe8XQqzoue5ExUdnBzF_7LO-HUUWG8Z2wzyNpBl6ikiyEoN4h2qa1G5kT-sVBmKbwrAMeSZNTj7NPVxgMS9x7L5aH9T6Z9lSdUThQY02uGpe-4DhZXUOyh9S8mHLTB2xTMvSq9FNRH5QoN_4SL7ebgWFus1xr_M",
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJTNz0xRqCRefnkq7ph6dyVA91CT5nvoWC3MZvhJVJtOLDD-PKeTqUpr4t1QDWbOZ5eUmrGCQsAuxJDjzU0U_waijo1bquqpBJPNReZnG7KV5oegRRf76HJVmUJSlN7q-Ka0a5idPwQqTBrbp6fmDDQCu5tGE2_WPuMA1CDppZWpu85Bht1cxkoUQs7VbGXpdxpwiWaEVgz8OGmyk9gIwe-R2XfHOTRIo7De-mGEDC11zc_97WBgGyczuxIYfrwFfI"
+        ]
+      }
+    },
+    "item": {
+      "id": "cd66594722a0",
+      "category": "entertainment",
+      "title": "SRK Website Hacked: 'किंग' को लगी नजर! शाहरुख की रेड चिलीज की वेबसाइट हैक, वायरल हुआ धुरंधर का मीम",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNTlZKaDFtZ19xQVE1cEZqOTRfMkx6Vjlpdl9vN2NFWWVZMThCS3Y0aG44bjdCbEN2R3hVaXFiMTQ1RHVOcTRNOWhDcVRvaWMwREFmQU1QVUUtbDJWUTRMR2lOek0tT2pIMkdISUJxcUd0Sk5XTjVmRFRJbHFEVGVQbUpxekF2UWdpZVNsX1B3c2UtQ0gtNkRoY0hXNmhDckp4N2ZENGcxZkVrQUJWN0RlZGc3cmhadThLNmU5VXVsU3ZoQUxoQURFTGRlT3F3UlV3M2JuVTF6NDZuNmhMRmxONmJfTkdXNDhDWHljdk1tc0dvY2dUVHg2RWlmb19kYzZTbU55T9IBigJBVV95cUxPbmxtUVpVZFhJR2tUS25tS0RIb2NBOFg3QmJlTWVpVkhUVTZKN0JTOGc5aXgxWGpremN2bHYwd0NfZWlXUWNaU2JmdHhWeU8tSFZWczVfTkR0aE05TkZDZ1VKUlg4M2ZPcFh0bnQ0elJoR1dmTlN0d2dEcnJ3TWdNdE90Z0hHbEZUenlRZDNBaDhTWjV1NHJvNEY0RllmanhVaTlkMUlfUkhmRjhmbXZQdEFwNzJmbDFhekVMN1oxRUJ6TVloY1lhT3RhRXJnNjg1OEwzX0ZLV2Mwbk1ZeHYtYnRmbk5IbTNoT3B0UGhBdG0yYVVyVklGQ0xVdnpFel9uMDkyZUM5b1RFZw?oc=5",
+      "source": "AajTak",
       "score": 17
     }
   }

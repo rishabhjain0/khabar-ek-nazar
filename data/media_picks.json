@@ -1,19 +1,4 @@
 {
-  "9b59bcfc2c15": {
-    "photos": [
-      "https://media.assettype.com/navbharatlive%2Fimport%2Fwp-content%2Fuploads%2F2026%2F03%2Fmallikarjun-kharge-and-rahul-gandhi.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
-    ],
-    "videos": [],
-    "at": "2026-12-26T21:33:52.583057+05:30"
-  },
-  "z16cc0fa3d88": {
-    "photos": [],
-    "videos": [
-      "https://cdn.pixabay.com/video/2025/09/14/304019_medium.jpg",
-      "https://cdn.pixabay.com/video/2021/01/29/63427-506377691_medium.jpg"
-    ],
-    "at": "2026-12-26T21:36:22.099044+05:30"
-  },
   "95b83b3ddd3b": {
     "photos": [
       "https://www.jagranimages.com/images/2026/12/26/template/image/Diksha-Rajput-Cracks-Lekhpal-Police-Home-Guard-Exams-1798305632997_v.webp",
@@ -532,5 +517,14 @@
     "videos": [],
     "at": "2026-12-29T20:02:08.807656+05:30",
     "focus": "Amrapali Dubey smiling during an interview"
+  },
+  "cd66594722a0": {
+    "photos": [
+      "https://media.assettype.com/navbharatlive%2F2026-12-29%2Fetkidwwk%2FShah-Rukh-Khan-Red-Chillies-Wesbsite-Hacked.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100#half0",
+      "https://media.assettype.com/navbharatlive%2F2026-12-29%2Fetkidwwk%2FShah-Rukh-Khan-Red-Chillies-Wesbsite-Hacked.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100#half1"
+    ],
+    "videos": [],
+    "at": "2026-12-29T22:06:54.703773+05:30",
+    "focus": "Shah Rukh Khan at an event"
   }
 }
