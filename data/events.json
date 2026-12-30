@@ -595,6 +595,22 @@
       "ok": true,
       "detail": "",
       "id": "cdf62fe1cc0c"
+    },
+    {
+      "t": "18:02",
+      "kind": "build",
+      "platform": "",
+      "ok": false,
+      "detail": "reel not made: शेयर बाजार में भयंकर गिरावट, निवेशकों के 4 लाख करोड़ स्वाहा — Page.screenshot: Protocol error (Page.captureScreenshot): Unable to capture screenshot\nCall log:\n  - taking page screens",
+      "id": "be8acc548688"
+    },
+    {
+      "t": "18:04",
+      "kind": "post",
+      "platform": "Instagram",
+      "ok": true,
+      "detail": "",
+      "id": "caaaece355ed"
     }
   ]
 }

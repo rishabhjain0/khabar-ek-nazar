@@ -4932,7 +4932,10 @@
       "18026697092730563"
     ],
     "yt_id": "YASFFpHnobY",
-    "yt_at": "2026-12-30T17:01:47.963639+05:30"
+    "yt_at": "2026-12-30T17:01:47.963639+05:30",
+    "story_at": "2026-12-30T18:04:49.785503+05:30",
+    "story_fb": "",
+    "story_ig": "18009724902042212"
   },
   "155ba9acbffe": {
     "status": "expired"
@@ -4949,5 +4952,20 @@
     "story_at": "2026-12-30T17:01:57.997035+05:30",
     "story_fb": "2151172675535728",
     "story_ig": ""
+  },
+  "be8acc548688": {
+    "status": "skipped",
+    "error": "photo posts are off (owner 2026-12-20)"
+  },
+  "caaaece355ed": {
+    "status": "posted",
+    "ig_id": "18175644913474069",
+    "ig_only": true,
+    "posted": "2026-12-30T18:01:03.500129+05:30",
+    "format": "reel",
+    "ig_commented": true,
+    "own_comments": [
+      "18006739818044001"
+    ]
   }
 }
