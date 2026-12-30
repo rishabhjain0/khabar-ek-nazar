@@ -4930,6 +4930,24 @@
     "ig_commented": true,
     "own_comments": [
       "18026697092730563"
-    ]
+    ],
+    "yt_id": "YASFFpHnobY",
+    "yt_at": "2026-12-30T17:01:47.963639+05:30"
+  },
+  "155ba9acbffe": {
+    "status": "expired"
+  },
+  "8fc5f73eab67": {
+    "status": "posted",
+    "fb_post_id": "1880986906254609",
+    "posted": "2026-12-30T17:01:17.273209+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1880986906254609_1889561859131456"
+    ],
+    "story_at": "2026-12-30T17:01:57.997035+05:30",
+    "story_fb": "2151172675535728",
+    "story_ig": ""
   }
 }
