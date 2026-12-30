@@ -2180,6 +2180,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2191,7 +2192,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.98
+        "age_d": 7.98
       },
       "d1": {
         "views": 4,
@@ -2212,6 +2213,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 6.09
+      },
+      "d7": {
+        "views": 4,
+        "reach": null,
+        "avg_watch_s": 6.14,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.98
       }
     },
     "Instagram": {
@@ -2225,7 +2236,7 @@
         "skip_rate": 60,
         "likes": 1,
         "comments": 1,
-        "age_d": 6.98
+        "age_d": 7.98
       },
       "d1": {
         "views": 8,
@@ -2250,6 +2261,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 6.09
+      },
+      "d7": {
+        "views": 8,
+        "reach": 5,
+        "saved": 0,
+        "shares": 1,
+        "total_interactions": 3,
+        "avg_watch_s": 9.332,
+        "skip_rate": 60,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 7.98
       }
     },
     "YouTube": {
@@ -2257,10 +2280,10 @@
         "views": 204,
         "likes": 0,
         "comments": 0,
-        "stayed_pct": 31.0,
+        "stayed_pct": 30.9,
         "watched_pct": 66.4,
         "subs": 1,
-        "age_d": 6.98
+        "age_d": 7.98
       },
       "d1": {
         "views": 204,
@@ -2273,6 +2296,15 @@
         "likes": 0,
         "comments": 0,
         "age_d": 6.09
+      },
+      "d7": {
+        "views": 204,
+        "likes": 0,
+        "comments": 0,
+        "stayed_pct": 30.9,
+        "watched_pct": 66.4,
+        "subs": 1,
+        "age_d": 7.98
       }
     }
   },
@@ -2295,6 +2327,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2306,7 +2339,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.96
+        "age_d": 7.96
       },
       "d1": {
         "views": 5,
@@ -2327,6 +2360,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 6.08
+      },
+      "d7": {
+        "views": 5,
+        "reach": null,
+        "avg_watch_s": 4.486,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.96
       }
     },
     "Instagram": {
@@ -2340,7 +2383,7 @@
         "skip_rate": 55.9,
         "likes": 1,
         "comments": 1,
-        "age_d": 6.96
+        "age_d": 7.96
       },
       "d1": {
         "views": 124,
@@ -2365,6 +2408,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 6.08
+      },
+      "d7": {
+        "views": 124,
+        "reach": 107,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 5.27,
+        "skip_rate": 55.9,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 7.96
       }
     },
     "YouTube": {
@@ -2372,10 +2427,10 @@
         "views": 568,
         "likes": 2,
         "comments": 0,
-        "stayed_pct": 36.7,
-        "watched_pct": 63.0,
+        "stayed_pct": 36.8,
+        "watched_pct": 62.7,
         "subs": 1,
-        "age_d": 6.96
+        "age_d": 7.96
       },
       "d1": {
         "views": 567,
@@ -2388,6 +2443,15 @@
         "likes": 2,
         "comments": 0,
         "age_d": 6.08
+      },
+      "d7": {
+        "views": 568,
+        "likes": 2,
+        "comments": 0,
+        "stayed_pct": 36.8,
+        "watched_pct": 62.7,
+        "subs": 1,
+        "age_d": 7.96
       }
     }
   },
@@ -2410,6 +2474,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2421,7 +2486,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.86
+        "age_d": 7.86
       },
       "d1": {
         "views": 8,
@@ -2442,6 +2507,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.98
+      },
+      "d7": {
+        "views": 8,
+        "reach": null,
+        "avg_watch_s": 4.687,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.86
       }
     },
     "Instagram": {
@@ -2455,7 +2530,7 @@
         "skip_rate": 53.7,
         "likes": 0,
         "comments": 1,
-        "age_d": 6.86
+        "age_d": 7.86
       },
       "d1": {
         "views": 119,
@@ -2480,6 +2555,18 @@
         "likes": null,
         "comments": null,
         "age_d": 5.98
+      },
+      "d7": {
+        "views": 119,
+        "reach": 110,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 4.84,
+        "skip_rate": 53.7,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 7.86
       }
     }
   },
@@ -2502,18 +2589,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 16,
+        "views": 17,
         "reach": null,
-        "avg_watch_s": 1.963,
+        "avg_watch_s": 1.85,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.85
+        "age_d": 7.85
       },
       "d1": {
         "views": 16,
@@ -2534,20 +2622,30 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.97
+      },
+      "d7": {
+        "views": 17,
+        "reach": null,
+        "avg_watch_s": 1.85,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.85
       }
     },
     "Instagram": {
       "now": {
-        "views": 2461,
-        "reach": 1985,
+        "views": 2591,
+        "reach": 2090,
         "saved": 3,
         "shares": 1,
         "total_interactions": 15,
-        "avg_watch_s": 7.067,
-        "skip_rate": 42.2,
+        "avg_watch_s": 7.03,
+        "skip_rate": 42.5,
         "likes": 10,
         "comments": 1,
-        "age_d": 6.85
+        "age_d": 7.85
       },
       "d1": {
         "views": 2325,
@@ -2572,6 +2670,18 @@
         "likes": 10,
         "comments": 1,
         "age_d": 5.97
+      },
+      "d7": {
+        "views": 2591,
+        "reach": 2090,
+        "saved": 3,
+        "shares": 1,
+        "total_interactions": 15,
+        "avg_watch_s": 7.03,
+        "skip_rate": 42.5,
+        "likes": 10,
+        "comments": 1,
+        "age_d": 7.85
       }
     }
   },
@@ -2594,6 +2704,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2605,7 +2716,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.77
+        "age_d": 7.77
       },
       "d1": {
         "views": 213,
@@ -2626,6 +2737,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.89
+      },
+      "d7": {
+        "views": 214,
+        "reach": null,
+        "avg_watch_s": 3.151,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.77
       }
     },
     "Instagram": {
@@ -2639,7 +2760,7 @@
         "skip_rate": 66.1,
         "likes": 4,
         "comments": 1,
-        "age_d": 6.77
+        "age_d": 7.77
       },
       "d1": {
         "views": 130,
@@ -2664,6 +2785,18 @@
         "likes": 4,
         "comments": 1,
         "age_d": 5.89
+      },
+      "d7": {
+        "views": 131,
+        "reach": 115,
+        "saved": 0,
+        "shares": 2,
+        "total_interactions": 7,
+        "avg_watch_s": 4.415,
+        "skip_rate": 66.1,
+        "likes": 4,
+        "comments": 1,
+        "age_d": 7.77
       }
     },
     "YouTube": {
@@ -2674,7 +2807,7 @@
         "stayed_pct": 31.4,
         "watched_pct": 79.2,
         "subs": 0,
-        "age_d": 6.77
+        "age_d": 7.77
       },
       "d1": {
         "views": 389,
@@ -2687,6 +2820,15 @@
         "likes": 1,
         "comments": 0,
         "age_d": 5.89
+      },
+      "d7": {
+        "views": 389,
+        "likes": 1,
+        "comments": 0,
+        "stayed_pct": 31.4,
+        "watched_pct": 79.2,
+        "subs": 0,
+        "age_d": 7.77
       }
     }
   },
@@ -2709,6 +2851,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2720,7 +2863,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.73
+        "age_d": 7.73
       },
       "d1": {
         "views": 239,
@@ -2741,6 +2884,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.85
+      },
+      "d7": {
+        "views": 239,
+        "reach": null,
+        "avg_watch_s": 3.29,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.73
       }
     },
     "Instagram": {
@@ -2754,7 +2907,7 @@
         "skip_rate": 69.6,
         "likes": 1,
         "comments": 1,
-        "age_d": 6.73
+        "age_d": 7.73
       },
       "d1": {
         "views": 126,
@@ -2779,6 +2932,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 5.85
+      },
+      "d7": {
+        "views": 126,
+        "reach": 116,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 3.318,
+        "skip_rate": 69.6,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 7.73
       }
     }
   },
@@ -2801,6 +2966,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2812,7 +2978,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.7
+        "age_d": 7.7
       },
       "d1": {
         "views": 240,
@@ -2833,6 +2999,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.82
+      },
+      "d7": {
+        "views": 240,
+        "reach": null,
+        "avg_watch_s": 3.448,
+        "follows": 2,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.7
       }
     },
     "Instagram": {
@@ -2846,7 +3022,7 @@
         "skip_rate": 65.9,
         "likes": 4,
         "comments": 1,
-        "age_d": 6.7
+        "age_d": 7.7
       },
       "d1": {
         "views": 158,
@@ -2871,6 +3047,18 @@
         "likes": 4,
         "comments": 1,
         "age_d": 5.82
+      },
+      "d7": {
+        "views": 158,
+        "reach": 130,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 5,
+        "avg_watch_s": 5.86,
+        "skip_rate": 65.9,
+        "likes": 4,
+        "comments": 1,
+        "age_d": 7.7
       }
     }
   },
@@ -2893,6 +3081,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -2904,7 +3093,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.67
+        "age_d": 7.67
       },
       "d1": {
         "views": 237,
@@ -2925,6 +3114,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.78
+      },
+      "d7": {
+        "views": 237,
+        "reach": null,
+        "avg_watch_s": 2.973,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.67
       }
     },
     "Instagram": {
@@ -2938,7 +3137,7 @@
         "skip_rate": 49.1,
         "likes": 2,
         "comments": 1,
-        "age_d": 6.67
+        "age_d": 7.67
       },
       "d1": {
         "views": 118,
@@ -2963,6 +3162,18 @@
         "likes": 2,
         "comments": 1,
         "age_d": 5.78
+      },
+      "d7": {
+        "views": 118,
+        "reach": 109,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 4.774,
+        "skip_rate": 49.1,
+        "likes": 2,
+        "comments": 1,
+        "age_d": 7.67
       }
     },
     "YouTube": {
@@ -2970,10 +3181,10 @@
         "views": 86,
         "likes": 2,
         "comments": 0,
-        "stayed_pct": 24.7,
+        "stayed_pct": 24.4,
         "watched_pct": 49.7,
         "subs": 0,
-        "age_d": 6.67
+        "age_d": 7.67
       },
       "d1": {
         "views": 86,
@@ -2986,6 +3197,15 @@
         "likes": 2,
         "comments": 0,
         "age_d": 5.78
+      },
+      "d7": {
+        "views": 86,
+        "likes": 2,
+        "comments": 0,
+        "stayed_pct": 24.4,
+        "watched_pct": 49.7,
+        "subs": 0,
+        "age_d": 7.67
       }
     }
   },
@@ -3008,6 +3228,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3019,7 +3240,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.64
+        "age_d": 7.64
       },
       "d1": {
         "views": 351,
@@ -3040,6 +3261,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.76
+      },
+      "d7": {
+        "views": 352,
+        "reach": null,
+        "avg_watch_s": 2.687,
+        "follows": 2,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.64
       }
     },
     "Instagram": {
@@ -3053,7 +3284,7 @@
         "skip_rate": 70,
         "likes": 3,
         "comments": 0,
-        "age_d": 6.64
+        "age_d": 7.64
       },
       "d1": {
         "views": 188,
@@ -3078,6 +3309,18 @@
         "likes": 3,
         "comments": 0,
         "age_d": 5.76
+      },
+      "d7": {
+        "views": 188,
+        "reach": 165,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 4.282,
+        "skip_rate": 70,
+        "likes": 3,
+        "comments": 0,
+        "age_d": 7.64
       }
     }
   },
@@ -3100,6 +3343,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -3113,7 +3357,7 @@
         "skip_rate": 49.1,
         "likes": 1,
         "comments": 1,
-        "age_d": 6.6
+        "age_d": 7.6
       },
       "d1": {
         "views": 117,
@@ -3138,6 +3382,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 5.72
+      },
+      "d7": {
+        "views": 117,
+        "reach": 109,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 5.028,
+        "skip_rate": 49.1,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 7.6
       }
     },
     "YouTube": {
@@ -3145,10 +3401,10 @@
         "views": 118,
         "likes": 0,
         "comments": 0,
-        "stayed_pct": 29.9,
+        "stayed_pct": 29.7,
         "watched_pct": 49.1,
         "subs": 1,
-        "age_d": 6.6
+        "age_d": 7.6
       },
       "d1": {
         "views": 118,
@@ -3161,6 +3417,15 @@
         "likes": 0,
         "comments": 0,
         "age_d": 5.72
+      },
+      "d7": {
+        "views": 118,
+        "likes": 0,
+        "comments": 0,
+        "stayed_pct": 29.7,
+        "watched_pct": 49.1,
+        "subs": 1,
+        "age_d": 7.6
       }
     }
   },
@@ -3183,6 +3448,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3194,7 +3460,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.57
+        "age_d": 7.57
       },
       "d1": {
         "views": 267,
@@ -3215,6 +3481,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.69
+      },
+      "d7": {
+        "views": 267,
+        "reach": null,
+        "avg_watch_s": 5.899,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.57
       }
     },
     "Instagram": {
@@ -3228,7 +3504,7 @@
         "skip_rate": 55.5,
         "likes": 0,
         "comments": 1,
-        "age_d": 6.57
+        "age_d": 7.57
       },
       "d1": {
         "views": 125,
@@ -3253,6 +3529,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 5.69
+      },
+      "d7": {
+        "views": 125,
+        "reach": 107,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.549,
+        "skip_rate": 55.5,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 7.57
       }
     }
   },
@@ -3275,6 +3563,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3286,7 +3575,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.53
+        "age_d": 7.53
       },
       "d1": {
         "views": 4,
@@ -3307,6 +3596,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.65
+      },
+      "d7": {
+        "views": 4,
+        "reach": null,
+        "avg_watch_s": 5.221,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.53
       }
     },
     "Instagram": {
@@ -3320,7 +3619,7 @@
         "skip_rate": 36.5,
         "likes": 4,
         "comments": 1,
-        "age_d": 6.53
+        "age_d": 7.53
       },
       "d1": {
         "views": 208,
@@ -3345,6 +3644,18 @@
         "likes": 4,
         "comments": 1,
         "age_d": 5.65
+      },
+      "d7": {
+        "views": 208,
+        "reach": 190,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 5,
+        "avg_watch_s": 6.443,
+        "skip_rate": 36.5,
+        "likes": 4,
+        "comments": 1,
+        "age_d": 7.53
       }
     }
   },
@@ -3367,6 +3678,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3378,7 +3690,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.53
+        "age_d": 7.53
       },
       "d1": {
         "views": 5,
@@ -3399,6 +3711,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.65
+      },
+      "d7": {
+        "views": 5,
+        "reach": null,
+        "avg_watch_s": 8.3,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.53
       }
     }
   },
@@ -3421,6 +3743,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3432,7 +3755,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.52
+        "age_d": 7.52
       },
       "d1": {
         "views": 7,
@@ -3453,6 +3776,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.64
+      },
+      "d7": {
+        "views": 7,
+        "reach": null,
+        "avg_watch_s": 4.774,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.52
       }
     }
   },
@@ -3475,6 +3808,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3486,7 +3820,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.51
+        "age_d": 7.51
       },
       "d1": {
         "views": 3,
@@ -3507,6 +3841,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.63
+      },
+      "d7": {
+        "views": 4,
+        "reach": null,
+        "avg_watch_s": 4.266,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.51
       }
     },
     "Instagram": {
@@ -3520,7 +3864,7 @@
         "skip_rate": 57.1,
         "likes": 1,
         "comments": 1,
-        "age_d": 6.51
+        "age_d": 7.51
       },
       "d1": {
         "views": 115,
@@ -3545,6 +3889,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 5.63
+      },
+      "d7": {
+        "views": 115,
+        "reach": 108,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 5.883,
+        "skip_rate": 57.1,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 7.51
       }
     }
   },
@@ -3567,6 +3923,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3578,7 +3935,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 6.06
+        "age_d": 7.06
       },
       "d1": {
         "views": 7,
@@ -3599,6 +3956,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 5.18
+      },
+      "d7": {
+        "views": 7,
+        "reach": null,
+        "avg_watch_s": 8.189,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 7.06
       }
     },
     "Instagram": {
@@ -3612,7 +3979,7 @@
         "skip_rate": 41.3,
         "likes": 24,
         "comments": 1,
-        "age_d": 6.06
+        "age_d": 7.06
       },
       "d1": {
         "views": 1488,
@@ -3637,6 +4004,18 @@
         "likes": 24,
         "comments": 1,
         "age_d": 5.18
+      },
+      "d7": {
+        "views": 1488,
+        "reach": 1211,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 25,
+        "avg_watch_s": 8.477,
+        "skip_rate": 41.3,
+        "likes": 24,
+        "comments": 1,
+        "age_d": 7.06
       }
     },
     "YouTube": {
@@ -3644,10 +4023,10 @@
         "views": 1090,
         "likes": 7,
         "comments": 0,
-        "stayed_pct": 42.8,
+        "stayed_pct": 42.7,
         "watched_pct": 82.5,
         "subs": 0,
-        "age_d": 6.06
+        "age_d": 7.06
       },
       "d1": {
         "views": 1088,
@@ -3660,6 +4039,15 @@
         "likes": 7,
         "comments": 0,
         "age_d": 5.18
+      },
+      "d7": {
+        "views": 1090,
+        "likes": 7,
+        "comments": 0,
+        "stayed_pct": 42.7,
+        "watched_pct": 82.5,
+        "subs": 0,
+        "age_d": 7.06
       }
     }
   },
@@ -3682,6 +4070,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3693,7 +4082,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.94
+        "age_d": 6.94
       },
       "d1": {
         "views": 15,
@@ -3718,16 +4107,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 1361,
-        "reach": 1134,
+        "views": 1364,
+        "reach": 1138,
         "saved": 1,
         "shares": 2,
         "total_interactions": 20,
-        "avg_watch_s": 5.995,
-        "skip_rate": 58.1,
+        "avg_watch_s": 5.987,
+        "skip_rate": 58.2,
         "likes": 15,
         "comments": 1,
-        "age_d": 5.94
+        "age_d": 6.94
       },
       "d1": {
         "views": 1360,
@@ -3774,6 +4163,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -3787,7 +4177,7 @@
         "skip_rate": 56.8,
         "likes": 4,
         "comments": 1,
-        "age_d": 5.92
+        "age_d": 6.92
       },
       "d1": {
         "views": 172,
@@ -3834,6 +4224,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3845,7 +4236,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.88
+        "age_d": 6.88
       },
       "d1": {
         "views": 21,
@@ -3879,7 +4270,7 @@
         "skip_rate": 44.4,
         "likes": 2,
         "comments": 1,
-        "age_d": 5.88
+        "age_d": 6.88
       },
       "d1": {
         "views": 151,
@@ -3926,6 +4317,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -3937,7 +4329,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.88
+        "age_d": 6.87
       },
       "d1": {
         "views": 5,
@@ -3971,7 +4363,7 @@
         "skip_rate": 57.3,
         "likes": 3,
         "comments": 1,
-        "age_d": 5.88
+        "age_d": 6.87
       },
       "d1": {
         "views": 133,
@@ -4018,6 +4410,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4029,7 +4422,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.85
+        "age_d": 6.85
       },
       "d1": {
         "views": 4,
@@ -4063,7 +4456,7 @@
         "skip_rate": 44.4,
         "likes": 20,
         "comments": 1,
-        "age_d": 5.85
+        "age_d": 6.85
       },
       "d1": {
         "views": 1171,
@@ -4110,6 +4503,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": true
     },
     "Facebook": {
@@ -4121,7 +4515,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.85
+        "age_d": 6.85
       },
       "d1": {
         "views": 6940,
@@ -4155,7 +4549,7 @@
         "skip_rate": 48.7,
         "likes": 5,
         "comments": 1,
-        "age_d": 5.85
+        "age_d": 6.85
       },
       "d1": {
         "views": 141,
@@ -4202,6 +4596,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4213,7 +4608,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.81
+        "age_d": 6.81
       },
       "d1": {
         "views": 283,
@@ -4247,7 +4642,7 @@
         "skip_rate": 61.6,
         "likes": 5,
         "comments": 1,
-        "age_d": 5.81
+        "age_d": 6.81
       },
       "d1": {
         "views": 189,
@@ -4279,10 +4674,10 @@
         "views": 123,
         "likes": 1,
         "comments": 0,
-        "stayed_pct": 21.3,
+        "stayed_pct": 21.1,
         "watched_pct": 75.9,
         "subs": 0,
-        "age_d": 5.81
+        "age_d": 6.81
       },
       "d1": {
         "views": 123,
@@ -4317,20 +4712,21 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 63,
-        "reach": 56,
+        "views": 64,
+        "reach": 57,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "avg_watch_s": 3.397,
-        "skip_rate": 75.4,
+        "avg_watch_s": 3.38,
+        "skip_rate": 75.9,
         "likes": 1,
         "comments": 1,
-        "age_d": 5.79
+        "age_d": 6.79
       },
       "d1": {
         "views": 63,
@@ -4377,6 +4773,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4388,7 +4785,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.75
+        "age_d": 6.75
       },
       "d1": {
         "views": 222,
@@ -4422,7 +4819,7 @@
         "skip_rate": 71.9,
         "likes": 0,
         "comments": 1,
-        "age_d": 5.75
+        "age_d": 6.75
       },
       "d1": {
         "views": 110,
@@ -4469,20 +4866,21 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 3233,
-        "reach": 2573,
+        "views": 3254,
+        "reach": 2587,
         "saved": 4,
         "shares": 18,
         "total_interactions": 56,
-        "avg_watch_s": 8.61,
-        "skip_rate": 38.4,
+        "avg_watch_s": 8.593,
+        "skip_rate": 38.5,
         "likes": 29,
         "comments": 4,
-        "age_d": 5.71
+        "age_d": 6.71
       },
       "d1": {
         "views": 3180,
@@ -4529,6 +4927,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4540,7 +4939,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.67
+        "age_d": 6.67
       },
       "d1": {
         "views": 226,
@@ -4574,7 +4973,7 @@
         "skip_rate": 72.1,
         "likes": 3,
         "comments": 1,
-        "age_d": 5.67
+        "age_d": 6.67
       },
       "d1": {
         "views": 113,
@@ -4621,6 +5020,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4632,7 +5032,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.65
+        "age_d": 6.65
       },
       "d1": {
         "views": 187,
@@ -4666,7 +5066,7 @@
         "skip_rate": 66.7,
         "likes": 3,
         "comments": 1,
-        "age_d": 5.65
+        "age_d": 6.65
       },
       "d1": {
         "views": 125,
@@ -4713,6 +5113,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4724,7 +5125,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.56
+        "age_d": 6.56
       },
       "d1": {
         "views": 147,
@@ -4758,7 +5159,7 @@
         "skip_rate": 55.9,
         "likes": 4,
         "comments": 2,
-        "age_d": 5.56
+        "age_d": 6.56
       },
       "d1": {
         "views": 136,
@@ -4791,9 +5192,9 @@
         "likes": 21,
         "comments": 1,
         "stayed_pct": 51.5,
-        "watched_pct": 90.2,
+        "watched_pct": 90.0,
         "subs": 8,
-        "age_d": 5.56
+        "age_d": 6.56
       },
       "d1": {
         "views": 2785,
@@ -4828,6 +5229,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4839,7 +5241,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.55
+        "age_d": 6.55
       },
       "d1": {
         "views": 251,
@@ -4873,7 +5275,7 @@
         "skip_rate": 75,
         "likes": 1,
         "comments": 1,
-        "age_d": 5.55
+        "age_d": 6.55
       },
       "d1": {
         "views": 53,
@@ -4920,6 +5322,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -4933,7 +5336,7 @@
         "skip_rate": 59.3,
         "likes": 0,
         "comments": 1,
-        "age_d": 5.52
+        "age_d": 6.52
       },
       "d1": {
         "skip_rate": 59.3,
@@ -4968,6 +5371,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -4979,7 +5383,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.1
+        "age_d": 6.1
       },
       "d1": {
         "views": 19,
@@ -5013,7 +5417,7 @@
         "skip_rate": 78.3,
         "likes": 2,
         "comments": 1,
-        "age_d": 5.1
+        "age_d": 6.1
       },
       "d1": {
         "views": 592,
@@ -5048,7 +5452,7 @@
         "stayed_pct": 10.0,
         "watched_pct": 65.1,
         "subs": 1,
-        "age_d": 5.1
+        "age_d": 6.1
       },
       "d1": {
         "views": 260,
@@ -5083,6 +5487,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5094,7 +5499,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 5.06
+        "age_d": 6.06
       },
       "d1": {
         "views": 15,
@@ -5128,7 +5533,7 @@
         "skip_rate": 60,
         "likes": 2,
         "comments": 1,
-        "age_d": 5.06
+        "age_d": 6.06
       },
       "d1": {
         "views": 119,
@@ -5163,7 +5568,7 @@
         "stayed_pct": 23.3,
         "watched_pct": 56.6,
         "subs": 0,
-        "age_d": 5.06
+        "age_d": 6.06
       },
       "d1": {
         "views": 103,
@@ -5198,6 +5603,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -5211,7 +5617,7 @@
         "skip_rate": 73.5,
         "likes": 1,
         "comments": 1,
-        "age_d": 5.02
+        "age_d": 6.02
       },
       "d1": {
         "views": 112,
@@ -5258,18 +5664,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 57,
+        "views": 58,
         "reach": null,
-        "avg_watch_s": 6.444,
+        "avg_watch_s": 6.318,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.96
+        "age_d": 5.96
       },
       "d1": {
         "views": 57,
@@ -5303,7 +5710,7 @@
         "skip_rate": 54.6,
         "likes": 1,
         "comments": 1,
-        "age_d": 4.96
+        "age_d": 5.96
       },
       "d1": {
         "views": 124,
@@ -5332,13 +5739,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 238,
+        "views": 241,
         "likes": 6,
         "comments": 0,
         "stayed_pct": 30.3,
         "watched_pct": 65.8,
         "subs": 0,
-        "age_d": 4.96
+        "age_d": 5.96
       },
       "d1": {
         "views": 238,
@@ -5373,6 +5780,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5384,7 +5792,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.85
+        "age_d": 5.85
       },
       "d1": {
         "views": 11,
@@ -5418,7 +5826,7 @@
         "skip_rate": 89.7,
         "likes": 0,
         "comments": 1,
-        "age_d": 4.85
+        "age_d": 5.85
       },
       "d1": {
         "views": 42,
@@ -5465,6 +5873,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5476,7 +5885,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.84
+        "age_d": 5.84
       },
       "d1": {
         "views": null,
@@ -5510,7 +5919,7 @@
         "skip_rate": 65.8,
         "likes": 2,
         "comments": 0,
-        "age_d": 4.84
+        "age_d": 5.84
       },
       "d1": {
         "views": 88,
@@ -5557,6 +5966,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5568,7 +5978,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.81
+        "age_d": 5.81
       },
       "d1": {
         "views": 241,
@@ -5593,16 +6003,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 310,
+        "views": 311,
         "reach": 273,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 5.442,
-        "skip_rate": 47.8,
+        "avg_watch_s": 5.425,
+        "skip_rate": 48,
         "likes": 1,
         "comments": 0,
-        "age_d": 4.81
+        "age_d": 5.81
       },
       "d1": {
         "views": 310,
@@ -5649,6 +6059,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5660,7 +6071,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.81
+        "age_d": 5.81
       },
       "d1": {
         "views": 218,
@@ -5694,7 +6105,7 @@
         "skip_rate": 66.7,
         "likes": 1,
         "comments": 0,
-        "age_d": 4.81
+        "age_d": 5.81
       },
       "d1": {
         "views": 4,
@@ -5741,6 +6152,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5752,7 +6164,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.75
+        "age_d": 5.75
       },
       "d1": {
         "views": 160,
@@ -5786,7 +6198,7 @@
         "skip_rate": 49.5,
         "likes": 3,
         "comments": 1,
-        "age_d": 4.75
+        "age_d": 5.75
       },
       "d1": {
         "views": 121,
@@ -5818,10 +6230,10 @@
         "views": 672,
         "likes": 17,
         "comments": 1,
-        "stayed_pct": 50.2,
-        "watched_pct": 71.1,
-        "subs": 4,
-        "age_d": 4.75
+        "stayed_pct": 50.7,
+        "watched_pct": 70.9,
+        "subs": 5,
+        "age_d": 5.75
       },
       "d1": {
         "views": 670,
@@ -5856,6 +6268,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -5867,7 +6280,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.65
+        "age_d": 5.65
       },
       "d1": {
         "views": 99,
@@ -5892,16 +6305,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 130,
+        "views": 131,
         "reach": 118,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
-        "avg_watch_s": 4.7,
-        "skip_rate": 59.3,
+        "avg_watch_s": 4.684,
+        "skip_rate": 59.7,
         "likes": 4,
         "comments": 1,
-        "age_d": 4.65
+        "age_d": 5.65
       },
       "d1": {
         "views": 130,
@@ -5936,7 +6349,7 @@
         "stayed_pct": 17.4,
         "watched_pct": 47.2,
         "subs": 0,
-        "age_d": 4.65
+        "age_d": 5.65
       },
       "d1": {
         "views": 121,
@@ -5971,18 +6384,19 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 89,
+        "views": 90,
         "reach": null,
-        "avg_watch_s": 5.422,
+        "avg_watch_s": 5.389,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.6
+        "age_d": 5.6
       },
       "d1": {
         "views": 85,
@@ -6007,16 +6421,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 75,
-        "reach": 68,
+        "views": 76,
+        "reach": 69,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "avg_watch_s": 3.682,
-        "skip_rate": 70.6,
+        "avg_watch_s": 3.638,
+        "skip_rate": 71,
         "likes": 1,
         "comments": 1,
-        "age_d": 4.6
+        "age_d": 5.6
       },
       "d1": {
         "views": 75,
@@ -6063,6 +6477,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6074,7 +6489,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.56
+        "age_d": 5.56
       },
       "d1": {
         "views": 28,
@@ -6108,7 +6523,7 @@
         "skip_rate": 79.6,
         "likes": 1,
         "comments": 1,
-        "age_d": 4.56
+        "age_d": 5.56
       },
       "d1": {
         "views": 63,
@@ -6155,6 +6570,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6166,7 +6582,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.56
+        "age_d": 5.56
       },
       "d1": {
         "views": 7,
@@ -6191,16 +6607,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 121,
-        "reach": 113,
+        "views": 122,
+        "reach": 114,
         "saved": 0,
         "shares": 0,
         "total_interactions": 3,
-        "avg_watch_s": 5.064,
-        "skip_rate": 45.1,
+        "avg_watch_s": 5.036,
+        "skip_rate": 45.6,
         "likes": 2,
         "comments": 1,
-        "age_d": 4.56
+        "age_d": 5.56
       },
       "d1": {
         "views": 121,
@@ -6235,7 +6651,7 @@
         "stayed_pct": 17.7,
         "watched_pct": 45.4,
         "subs": 0,
-        "age_d": 4.56
+        "age_d": 5.56
       },
       "d1": {
         "views": 62,
@@ -6270,6 +6686,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6281,7 +6698,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.1
+        "age_d": 5.1
       },
       "d1": {
         "views": 11,
@@ -6315,7 +6732,7 @@
         "skip_rate": 84.4,
         "likes": 1,
         "comments": 1,
-        "age_d": 4.1
+        "age_d": 5.1
       },
       "d1": {
         "views": 36,
@@ -6362,6 +6779,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6373,7 +6791,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 4.06
+        "age_d": 5.06
       },
       "d1": {
         "views": 7,
@@ -6407,7 +6825,7 @@
         "skip_rate": 50,
         "likes": 5,
         "comments": 1,
-        "age_d": 4.06
+        "age_d": 5.06
       },
       "d1": {
         "views": 141,
@@ -6439,10 +6857,10 @@
         "views": 140,
         "likes": 3,
         "comments": 0,
-        "stayed_pct": 19.0,
+        "stayed_pct": 19.3,
         "watched_pct": 62.0,
         "subs": 0,
-        "age_d": 4.06
+        "age_d": 5.06
       },
       "d1": {
         "views": 141,
@@ -6477,6 +6895,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -6490,7 +6909,7 @@
         "skip_rate": 35.1,
         "likes": 3,
         "comments": 1,
-        "age_d": 3.98
+        "age_d": 4.98
       },
       "d1": {
         "views": 130,
@@ -6537,6 +6956,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6548,7 +6968,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.98
+        "age_d": 4.98
       },
       "d1": {
         "views": 10,
@@ -6573,16 +6993,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 142,
-        "reach": 120,
+        "views": 144,
+        "reach": 121,
         "saved": 0,
         "shares": 0,
         "total_interactions": 5,
-        "avg_watch_s": 4.499,
-        "skip_rate": 64.2,
+        "avg_watch_s": 4.475,
+        "skip_rate": 64.5,
         "likes": 3,
         "comments": 1,
-        "age_d": 3.98
+        "age_d": 4.98
       },
       "d1": {
         "views": 142,
@@ -6629,6 +7049,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6640,7 +7061,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.94
+        "age_d": 4.94
       },
       "d1": {
         "views": 13,
@@ -6665,16 +7086,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 1326,
+        "views": 1328,
         "reach": 1088,
         "saved": 2,
         "shares": 1,
         "total_interactions": 25,
-        "avg_watch_s": 7.421,
+        "avg_watch_s": 7.42,
         "skip_rate": 52.2,
         "likes": 17,
         "comments": 1,
-        "age_d": 3.94
+        "age_d": 4.94
       },
       "d1": {
         "views": 1326,
@@ -6706,10 +7127,10 @@
         "views": 309,
         "likes": 1,
         "comments": 0,
-        "stayed_pct": 23.2,
-        "watched_pct": 55.4,
+        "stayed_pct": 23.6,
+        "watched_pct": 55.0,
         "subs": 1,
-        "age_d": 3.94
+        "age_d": 4.94
       },
       "d1": {
         "views": 309,
@@ -6744,6 +7165,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6755,7 +7177,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.85
+        "age_d": 4.85
       },
       "d1": {
         "views": 18,
@@ -6789,7 +7211,7 @@
         "skip_rate": 82.1,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.85
+        "age_d": 4.85
       },
       "d1": {
         "views": 28,
@@ -6836,6 +7258,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6847,7 +7270,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 97,
@@ -6881,7 +7304,7 @@
         "skip_rate": 81.1,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 42,
@@ -6928,6 +7351,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -6939,7 +7363,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 131,
@@ -6973,7 +7397,7 @@
         "skip_rate": 80,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 33,
@@ -7020,6 +7444,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7031,7 +7456,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": null,
@@ -7056,16 +7481,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 20,
-        "reach": 18,
+        "views": 21,
+        "reach": 19,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 2.866,
-        "skip_rate": 77.8,
+        "avg_watch_s": 2.766,
+        "skip_rate": 78.9,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 18,
@@ -7097,10 +7522,10 @@
         "views": 41,
         "likes": 1,
         "comments": 0,
-        "stayed_pct": 16.3,
+        "stayed_pct": 17.1,
         "watched_pct": 35.5,
         "subs": 0,
-        "age_d": 3.77
+        "age_d": 4.77
       },
       "d1": {
         "views": 41,
@@ -7138,18 +7563,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 439,
+        "views": 461,
         "reach": null,
-        "avg_watch_s": 5.286,
+        "avg_watch_s": 5.616,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.75
+        "age_d": 4.75
       },
       "d1": {
         "views": 431,
@@ -7174,16 +7600,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 596,
-        "reach": 474,
+        "views": 615,
+        "reach": 483,
         "saved": 0,
         "shares": 5,
-        "total_interactions": 11,
-        "avg_watch_s": 6.965,
-        "skip_rate": 49.2,
-        "likes": 5,
+        "total_interactions": 10,
+        "avg_watch_s": 6.98,
+        "skip_rate": 49.5,
+        "likes": 4,
         "comments": 1,
-        "age_d": 3.75
+        "age_d": 4.75
       },
       "d1": {
         "views": 561,
@@ -7212,13 +7638,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 336,
+        "views": 340,
         "likes": 0,
         "comments": 0,
-        "stayed_pct": 23.2,
-        "watched_pct": 55.9,
+        "stayed_pct": 23.7,
+        "watched_pct": 55.8,
         "subs": 1,
-        "age_d": 3.75
+        "age_d": 4.75
       },
       "d1": {
         "views": 333,
@@ -7256,6 +7682,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -7269,7 +7696,7 @@
         "skip_rate": 36.9,
         "likes": 20,
         "comments": 1,
-        "age_d": 3.71
+        "age_d": 4.71
       },
       "d1": {
         "views": 1274,
@@ -7298,13 +7725,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 1688,
+        "views": 1692,
         "likes": 31,
         "comments": 0,
-        "stayed_pct": 57.4,
-        "watched_pct": 85.2,
+        "stayed_pct": 57.3,
+        "watched_pct": 85.3,
         "subs": 2,
-        "age_d": 3.71
+        "age_d": 4.71
       },
       "d1": {
         "views": 1686,
@@ -7342,18 +7769,19 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 170,
+        "views": 171,
         "reach": null,
-        "avg_watch_s": 3.553,
+        "avg_watch_s": 3.588,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.67
+        "age_d": 4.67
       },
       "d1": {
         "views": 168,
@@ -7378,16 +7806,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 125,
-        "reach": 113,
+        "views": 126,
+        "reach": 114,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 4.031,
-        "skip_rate": 63.1,
+        "avg_watch_s": 4.008,
+        "skip_rate": 63.4,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.67
+        "age_d": 4.67
       },
       "d1": {
         "views": 125,
@@ -7434,6 +7862,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7445,7 +7874,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.66
+        "age_d": 4.66
       },
       "d1": {
         "views": 106,
@@ -7479,7 +7908,7 @@
         "skip_rate": 54.5,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.66
+        "age_d": 4.66
       },
       "d1": {
         "views": 37,
@@ -7526,6 +7955,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7537,7 +7967,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 3.6
+        "age_d": 4.6
       },
       "d1": {
         "views": 270,
@@ -7571,7 +8001,7 @@
         "skip_rate": 49.5,
         "likes": 2,
         "comments": 1,
-        "age_d": 3.6
+        "age_d": 4.6
       },
       "d1": {
         "views": 125,
@@ -7600,13 +8030,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 996,
+        "views": 1001,
         "likes": 10,
         "comments": 0,
         "stayed_pct": 49.1,
         "watched_pct": 88.8,
         "subs": 1,
-        "age_d": 3.6
+        "age_d": 4.6
       },
       "d1": {
         "views": 992,
@@ -7644,6 +8074,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -7657,7 +8088,7 @@
         "skip_rate": 71.6,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.56
+        "age_d": 4.56
       },
       "d1": {
         "views": 109,
@@ -7704,6 +8135,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -7717,7 +8149,7 @@
         "skip_rate": 73.6,
         "likes": 0,
         "comments": 1,
-        "age_d": 3.48
+        "age_d": 4.48
       },
       "d1": {
         "views": 122,
@@ -7764,6 +8196,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7775,7 +8208,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 9,
@@ -7786,6 +8219,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 9,
+        "reach": null,
+        "avg_watch_s": 5.831,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.87
       }
     },
     "Instagram": {
@@ -7799,7 +8242,7 @@
         "skip_rate": 75,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 5,
@@ -7812,6 +8255,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 5,
+        "reach": 4,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 2.51,
+        "skip_rate": 75,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.87
       }
     }
   },
@@ -7834,6 +8289,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7845,7 +8301,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 19,
@@ -7856,20 +8312,30 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 19,
+        "reach": null,
+        "avg_watch_s": 5.111,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.87
       }
     },
     "Instagram": {
       "now": {
-        "views": 125,
-        "reach": 111,
+        "views": 126,
+        "reach": 112,
         "saved": 0,
         "shares": 3,
         "total_interactions": 4,
-        "avg_watch_s": 5.384,
-        "skip_rate": 62.2,
+        "avg_watch_s": 5.399,
+        "skip_rate": 61.6,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 124,
@@ -7882,23 +8348,44 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 126,
+        "reach": 112,
+        "saved": 0,
+        "shares": 3,
+        "total_interactions": 4,
+        "avg_watch_s": 5.399,
+        "skip_rate": 61.6,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.87
       }
     },
     "YouTube": {
       "now": {
-        "views": 1086,
+        "views": 1094,
         "likes": 5,
         "comments": 0,
-        "stayed_pct": 35.5,
-        "watched_pct": 102.4,
+        "stayed_pct": 36.6,
+        "watched_pct": 103.0,
         "subs": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 956,
         "likes": 4,
         "comments": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 1094,
+        "likes": 5,
+        "comments": 0,
+        "stayed_pct": 36.6,
+        "watched_pct": 103.0,
+        "subs": 0,
+        "age_d": 3.87
       }
     }
   },
@@ -7921,6 +8408,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -7932,7 +8420,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 7,
@@ -7943,12 +8431,22 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 7,
+        "reach": null,
+        "avg_watch_s": 4.806,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.87
       }
     },
     "Instagram": {
       "now": {
         "views": 191,
-        "reach": 165,
+        "reach": 166,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
@@ -7956,7 +8454,7 @@
         "skip_rate": 49.4,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 190,
@@ -7969,6 +8467,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 191,
+        "reach": 166,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 6.598,
+        "skip_rate": 49.4,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.87
       }
     }
   },
@@ -7991,6 +8501,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8002,7 +8513,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 11,
@@ -8013,6 +8524,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 11,
+        "reach": null,
+        "avg_watch_s": 4.259,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.87
       }
     },
     "Instagram": {
@@ -8026,7 +8547,7 @@
         "skip_rate": 55.4,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 128,
@@ -8039,6 +8560,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 128,
+        "reach": 113,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 6.018,
+        "skip_rate": 55.4,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.87
       }
     },
     "YouTube": {
@@ -8046,16 +8579,25 @@
         "views": 74,
         "likes": 2,
         "comments": 0,
-        "stayed_pct": 20.0,
-        "watched_pct": 50.3,
+        "stayed_pct": 21.1,
+        "watched_pct": 58.8,
         "subs": 0,
-        "age_d": 2.87
+        "age_d": 3.87
       },
       "d1": {
         "views": 71,
         "likes": 2,
         "comments": 0,
         "age_d": 1.99
+      },
+      "d3": {
+        "views": 74,
+        "likes": 2,
+        "comments": 0,
+        "stayed_pct": 21.1,
+        "watched_pct": 58.8,
+        "subs": 0,
+        "age_d": 3.87
       }
     }
   },
@@ -8078,6 +8620,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8089,7 +8632,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.85
+        "age_d": 3.85
       },
       "d1": {
         "views": 15,
@@ -8100,6 +8643,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.97
+      },
+      "d3": {
+        "views": 17,
+        "reach": null,
+        "avg_watch_s": 5.477,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.85
       }
     },
     "Instagram": {
@@ -8113,7 +8666,7 @@
         "skip_rate": 55.2,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.85
+        "age_d": 3.85
       },
       "d1": {
         "views": 34,
@@ -8126,6 +8679,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.97
+      },
+      "d3": {
+        "views": 34,
+        "reach": 26,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 4.779,
+        "skip_rate": 55.2,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.85
       }
     },
     "YouTube": {
@@ -8133,16 +8698,25 @@
         "views": 151,
         "likes": 4,
         "comments": 0,
-        "stayed_pct": 21.2,
+        "stayed_pct": 21.1,
         "watched_pct": 60.0,
         "subs": 0,
-        "age_d": 2.85
+        "age_d": 3.85
       },
       "d1": {
         "views": 151,
         "likes": 4,
         "comments": 0,
         "age_d": 1.97
+      },
+      "d3": {
+        "views": 151,
+        "likes": 4,
+        "comments": 0,
+        "stayed_pct": 21.1,
+        "watched_pct": 60.0,
+        "subs": 0,
+        "age_d": 3.85
       }
     }
   },
@@ -8165,6 +8739,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8176,7 +8751,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.82
+        "age_d": 3.82
       },
       "d1": {
         "views": 9,
@@ -8187,6 +8762,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.94
+      },
+      "d3": {
+        "views": 9,
+        "reach": null,
+        "avg_watch_s": 1.611,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.82
       }
     },
     "Instagram": {
@@ -8200,7 +8785,7 @@
         "skip_rate": 61.2,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.82
+        "age_d": 3.82
       },
       "d1": {
         "views": 132,
@@ -8213,6 +8798,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.94
+      },
+      "d3": {
+        "views": 132,
+        "reach": 111,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 5.817,
+        "skip_rate": 61.2,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.82
       }
     }
   },
@@ -8235,6 +8832,7 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8246,7 +8844,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.81
+        "age_d": 3.81
       },
       "d1": {
         "views": 244,
@@ -8257,6 +8855,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.93
+      },
+      "d3": {
+        "views": 244,
+        "reach": null,
+        "avg_watch_s": 2.229,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.81
       }
     },
     "Instagram": {
@@ -8270,7 +8878,7 @@
         "skip_rate": 63.2,
         "likes": 3,
         "comments": 1,
-        "age_d": 2.81
+        "age_d": 3.81
       },
       "d1": {
         "views": 114,
@@ -8283,6 +8891,18 @@
         "likes": 3,
         "comments": 1,
         "age_d": 1.93
+      },
+      "d3": {
+        "views": 114,
+        "reach": 105,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 3.679,
+        "skip_rate": 63.2,
+        "likes": 3,
+        "comments": 1,
+        "age_d": 3.81
       }
     },
     "YouTube": {
@@ -8290,16 +8910,25 @@
         "views": 164,
         "likes": 0,
         "comments": 0,
-        "stayed_pct": 15.7,
-        "watched_pct": 62.9,
+        "stayed_pct": 16.5,
+        "watched_pct": 64.3,
         "subs": 0,
-        "age_d": 2.81
+        "age_d": 3.81
       },
       "d1": {
         "views": 164,
         "likes": 0,
         "comments": 0,
         "age_d": 1.93
+      },
+      "d3": {
+        "views": 164,
+        "likes": 0,
+        "comments": 0,
+        "stayed_pct": 16.5,
+        "watched_pct": 64.3,
+        "subs": 0,
+        "age_d": 3.81
       }
     }
   },
@@ -8322,18 +8951,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 307,
+        "views": 310,
         "reach": null,
-        "avg_watch_s": 3.6,
+        "avg_watch_s": 3.705,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.75
+        "age_d": 3.75
       },
       "d1": {
         "views": 307,
@@ -8344,20 +8974,30 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.87
+      },
+      "d3": {
+        "views": 310,
+        "reach": null,
+        "avg_watch_s": 3.705,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.75
       }
     },
     "Instagram": {
       "now": {
-        "views": 122,
-        "reach": 111,
+        "views": 123,
+        "reach": 112,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 4.309,
-        "skip_rate": 58.9,
+        "avg_watch_s": 4.276,
+        "skip_rate": 59.3,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.75
+        "age_d": 3.75
       },
       "d1": {
         "views": 122,
@@ -8370,6 +9010,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.87
+      },
+      "d3": {
+        "views": 123,
+        "reach": 112,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 4.276,
+        "skip_rate": 59.3,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.75
       }
     }
   },
@@ -8392,20 +9044,21 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 164,
-        "reach": 136,
+        "views": 165,
+        "reach": 137,
         "saved": 0,
         "shares": 6,
         "total_interactions": 9,
-        "avg_watch_s": 5.604,
-        "skip_rate": 58.7,
+        "avg_watch_s": 5.572,
+        "skip_rate": 59,
         "likes": 2,
         "comments": 1,
-        "age_d": 2.69
+        "age_d": 3.69
       },
       "d1": {
         "views": 164,
@@ -8418,6 +9071,18 @@
         "likes": 2,
         "comments": 1,
         "age_d": 1.8
+      },
+      "d3": {
+        "views": 165,
+        "reach": 137,
+        "saved": 0,
+        "shares": 6,
+        "total_interactions": 9,
+        "avg_watch_s": 5.572,
+        "skip_rate": 59,
+        "likes": 2,
+        "comments": 1,
+        "age_d": 3.69
       }
     }
   },
@@ -8440,6 +9105,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8451,7 +9117,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.65
+        "age_d": 3.65
       },
       "d1": {
         "views": 217,
@@ -8462,6 +9128,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.76
+      },
+      "d3": {
+        "views": 217,
+        "reach": null,
+        "avg_watch_s": 6.308,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.65
       }
     },
     "Instagram": {
@@ -8475,7 +9151,7 @@
         "skip_rate": 70.7,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.65
+        "age_d": 3.65
       },
       "d1": {
         "views": 51,
@@ -8488,6 +9164,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.76
+      },
+      "d3": {
+        "views": 51,
+        "reach": 40,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 4.179,
+        "skip_rate": 70.7,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.65
       }
     }
   },
@@ -8510,6 +9198,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8521,7 +9210,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.56
+        "age_d": 3.56
       },
       "d1": {
         "views": 72,
@@ -8532,6 +9221,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.68
+      },
+      "d3": {
+        "views": 72,
+        "reach": null,
+        "avg_watch_s": 4.074,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.56
       }
     },
     "Instagram": {
@@ -8545,7 +9244,7 @@
         "skip_rate": 60,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.56
+        "age_d": 3.56
       },
       "d1": {
         "views": 32,
@@ -8558,23 +9257,44 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.68
+      },
+      "d3": {
+        "views": 32,
+        "reach": 29,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.883,
+        "skip_rate": 60,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.56
       }
     },
     "YouTube": {
       "now": {
-        "views": 542,
+        "views": 573,
         "likes": 15,
         "comments": 0,
-        "stayed_pct": 31.1,
-        "watched_pct": 65.0,
+        "stayed_pct": 33.0,
+        "watched_pct": 66.1,
         "subs": 0,
-        "age_d": 2.56
+        "age_d": 3.56
       },
       "d1": {
         "views": 535,
         "likes": 14,
         "comments": 0,
         "age_d": 1.68
+      },
+      "d3": {
+        "views": 573,
+        "likes": 15,
+        "comments": 0,
+        "stayed_pct": 33.0,
+        "watched_pct": 66.1,
+        "subs": 0,
+        "age_d": 3.56
       }
     }
   },
@@ -8597,6 +9317,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8608,7 +9329,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.52
+        "age_d": 3.52
       },
       "d1": {
         "views": 42,
@@ -8619,6 +9340,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.64
+      },
+      "d3": {
+        "views": 42,
+        "reach": null,
+        "avg_watch_s": 5.601,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.52
       }
     },
     "Instagram": {
@@ -8632,7 +9363,7 @@
         "skip_rate": 63.6,
         "likes": 2,
         "comments": 1,
-        "age_d": 2.52
+        "age_d": 3.52
       },
       "d1": {
         "views": 152,
@@ -8645,6 +9376,18 @@
         "likes": 2,
         "comments": 1,
         "age_d": 1.64
+      },
+      "d3": {
+        "views": 153,
+        "reach": 137,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 4.549,
+        "skip_rate": 63.6,
+        "likes": 2,
+        "comments": 1,
+        "age_d": 3.52
       }
     },
     "YouTube": {
@@ -8652,16 +9395,25 @@
         "views": 817,
         "likes": 9,
         "comments": 0,
-        "stayed_pct": 35.0,
-        "watched_pct": 62.9,
+        "stayed_pct": 35.5,
+        "watched_pct": 65.0,
         "subs": 0,
-        "age_d": 2.52
+        "age_d": 3.52
       },
       "d1": {
         "views": 804,
         "likes": 9,
         "comments": 0,
         "age_d": 1.64
+      },
+      "d3": {
+        "views": 817,
+        "likes": 9,
+        "comments": 0,
+        "stayed_pct": 35.5,
+        "watched_pct": 65.0,
+        "subs": 0,
+        "age_d": 3.52
       }
     }
   },
@@ -8684,6 +9436,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8695,7 +9448,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.48
+        "age_d": 3.48
       },
       "d1": {
         "views": 86,
@@ -8706,6 +9459,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.6
+      },
+      "d3": {
+        "views": 86,
+        "reach": null,
+        "avg_watch_s": 1.807,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.48
       }
     },
     "Instagram": {
@@ -8719,7 +9482,7 @@
         "skip_rate": 46.8,
         "likes": 2,
         "comments": 0,
-        "age_d": 2.48
+        "age_d": 3.48
       },
       "d1": {
         "views": 424,
@@ -8732,6 +9495,18 @@
         "likes": 2,
         "comments": 0,
         "age_d": 1.6
+      },
+      "d3": {
+        "views": 424,
+        "reach": 391,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 2,
+        "avg_watch_s": 6.102,
+        "skip_rate": 46.8,
+        "likes": 2,
+        "comments": 0,
+        "age_d": 3.48
       }
     }
   },
@@ -8754,6 +9529,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8765,7 +9541,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.1
+        "age_d": 3.1
       },
       "d1": {
         "views": 6,
@@ -8776,20 +9552,30 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.22
+      },
+      "d3": {
+        "views": 7,
+        "reach": null,
+        "avg_watch_s": 1.489,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.1
       }
     },
     "Instagram": {
       "now": {
-        "views": 71,
-        "reach": 61,
+        "views": 78,
+        "reach": 64,
         "saved": 1,
         "shares": 0,
         "total_interactions": 3,
-        "avg_watch_s": 4.505,
-        "skip_rate": 73,
+        "avg_watch_s": 4.411,
+        "skip_rate": 73.5,
         "likes": 1,
         "comments": 1,
-        "age_d": 2.1
+        "age_d": 3.1
       },
       "d1": {
         "views": 68,
@@ -8802,6 +9588,18 @@
         "likes": 1,
         "comments": 1,
         "age_d": 1.22
+      },
+      "d3": {
+        "views": 78,
+        "reach": 64,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 4.411,
+        "skip_rate": 73.5,
+        "likes": 1,
+        "comments": 1,
+        "age_d": 3.1
       }
     }
   },
@@ -8824,18 +9622,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 0,
+        "views": 1,
         "reach": null,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 3.242,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 2.06
+        "age_d": 3.06
       },
       "d1": {
         "views": 0,
@@ -8846,6 +9645,16 @@
         "comments": null,
         "shares": 0,
         "age_d": 1.18
+      },
+      "d3": {
+        "views": 1,
+        "reach": null,
+        "avg_watch_s": 3.242,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 3.06
       }
     },
     "Instagram": {
@@ -8859,7 +9668,7 @@
         "skip_rate": 90.9,
         "likes": 0,
         "comments": 1,
-        "age_d": 2.06
+        "age_d": 3.06
       },
       "d1": {
         "views": 13,
@@ -8872,6 +9681,18 @@
         "likes": 0,
         "comments": 1,
         "age_d": 1.18
+      },
+      "d3": {
+        "views": 14,
+        "reach": 10,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.316,
+        "skip_rate": 90.9,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 3.06
       }
     },
     "YouTube": {
@@ -8879,16 +9700,25 @@
         "views": 64,
         "likes": 1,
         "comments": 0,
-        "stayed_pct": 33.3,
-        "watched_pct": 63.7,
+        "stayed_pct": 29.0,
+        "watched_pct": 72.2,
         "subs": 0,
-        "age_d": 2.06
+        "age_d": 3.06
       },
       "d1": {
         "views": 61,
         "likes": 1,
         "comments": 0,
         "age_d": 1.18
+      },
+      "d3": {
+        "views": 64,
+        "likes": 1,
+        "comments": 0,
+        "stayed_pct": 29.0,
+        "watched_pct": 72.2,
+        "subs": 0,
+        "age_d": 3.06
       }
     }
   },
@@ -8911,6 +9741,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -8922,7 +9753,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.94
+        "age_d": 2.94
       },
       "d1": {
         "views": 1,
@@ -8937,16 +9768,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 2,
-        "reach": 2,
+        "views": 4,
+        "reach": 4,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "avg_watch_s": 6.043,
-        "skip_rate": 50,
+        "avg_watch_s": 3.774,
+        "skip_rate": 75,
         "likes": 1,
         "comments": 1,
-        "age_d": 1.94
+        "age_d": 2.94
       },
       "d1": {
         "views": 2,
@@ -8963,13 +9794,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 78,
+        "views": 79,
         "likes": 0,
         "comments": 0,
-        "stayed_pct": 0.0,
-        "watched_pct": 0,
+        "stayed_pct": 21.1,
+        "watched_pct": 51.6,
         "subs": 0,
-        "age_d": 1.94
+        "age_d": 2.94
       },
       "d1": {
         "views": 74,
@@ -8998,6 +9829,7 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -9009,7 +9841,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.85
+        "age_d": 2.85
       },
       "d1": {
         "views": 17,
@@ -9033,7 +9865,7 @@
         "skip_rate": 61.6,
         "likes": 4,
         "comments": 1,
-        "age_d": 1.85
+        "age_d": 2.85
       },
       "d1": {
         "views": 127,
@@ -9053,7 +9885,10 @@
         "views": 170,
         "likes": 0,
         "comments": 0,
-        "age_d": 1.85
+        "stayed_pct": 19.9,
+        "watched_pct": 56.3,
+        "subs": 0,
+        "age_d": 2.85
       },
       "d1": {
         "views": 170,
@@ -9082,6 +9917,7 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
@@ -9093,7 +9929,7 @@
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.81
+        "age_d": 2.81
       },
       "d1": {
         "views": 211,
@@ -9108,16 +9944,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 4,
-        "reach": 3,
+        "views": 7,
+        "reach": 5,
         "saved": 0,
         "shares": 0,
         "total_interactions": 2,
-        "avg_watch_s": 5.965,
-        "skip_rate": 66.7,
+        "avg_watch_s": 4.914,
+        "skip_rate": 60,
         "likes": 1,
         "comments": 1,
-        "age_d": 1.81
+        "age_d": 2.81
       },
       "d1": {
         "views": 4,
@@ -9152,18 +9988,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 226,
+        "views": 227,
         "reach": null,
-        "avg_watch_s": 3.691,
+        "avg_watch_s": 3.684,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.77
+        "age_d": 2.77
       },
       "d1": {
         "views": 226,
@@ -9187,7 +10024,7 @@
         "skip_rate": 80.6,
         "likes": 0,
         "comments": 1,
-        "age_d": 1.77
+        "age_d": 2.77
       },
       "d1": {
         "views": 36,
@@ -9207,7 +10044,10 @@
         "views": 17,
         "likes": 1,
         "comments": 0,
-        "age_d": 1.77
+        "stayed_pct": 12.5,
+        "watched_pct": 34.1,
+        "subs": 0,
+        "age_d": 2.77
       },
       "d1": {
         "views": 17,
@@ -9236,18 +10076,19 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 10,
+        "views": 12,
         "reach": null,
-        "avg_watch_s": 3.181,
+        "avg_watch_s": 3.889,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.75
+        "age_d": 2.75
       },
       "d1": {
         "views": 10,
@@ -9271,7 +10112,7 @@
         "skip_rate": 50,
         "likes": 2,
         "comments": 1,
-        "age_d": 1.75
+        "age_d": 2.75
       },
       "d1": {
         "views": 148,
@@ -9288,10 +10129,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 85,
+        "views": 86,
         "likes": 0,
         "comments": 0,
-        "age_d": 1.75
+        "stayed_pct": 17.3,
+        "watched_pct": 64.9,
+        "subs": 0,
+        "age_d": 2.75
       },
       "d1": {
         "views": 85,
@@ -9320,20 +10164,21 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 1227,
-        "reach": 1069,
+        "views": 1232,
+        "reach": 1074,
         "saved": 1,
         "shares": 0,
         "total_interactions": 25,
-        "avg_watch_s": 6.27,
+        "avg_watch_s": 6.264,
         "skip_rate": 46.1,
         "likes": 23,
         "comments": 1,
-        "age_d": 1.7
+        "age_d": 2.7
       },
       "d1": {
         "views": 1227,
@@ -9350,10 +10195,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 1038,
+        "views": 1048,
         "likes": 26,
         "comments": 0,
-        "age_d": 1.7
+        "stayed_pct": 41.5,
+        "watched_pct": 57.6,
+        "subs": 2,
+        "age_d": 2.7
       },
       "d1": {
         "views": 1038,
@@ -9382,18 +10230,19 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 18,
+        "views": 19,
         "reach": null,
-        "avg_watch_s": 15.843,
+        "avg_watch_s": 14.96,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.68
+        "age_d": 2.68
       },
       "d1": {
         "views": 18,
@@ -9417,7 +10266,7 @@
         "skip_rate": 62.5,
         "likes": 1,
         "comments": 1,
-        "age_d": 1.68
+        "age_d": 2.68
       },
       "d1": {
         "views": 113,
@@ -9452,18 +10301,19 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 10,
+        "views": 12,
         "reach": null,
-        "avg_watch_s": 3.568,
+        "avg_watch_s": 3.566,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.67
+        "age_d": 2.67
       },
       "d1": {
         "views": 10,
@@ -9478,16 +10328,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 44,
-        "reach": 41,
+        "views": 45,
+        "reach": 42,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 3.409,
-        "skip_rate": 56.1,
+        "avg_watch_s": 3.378,
+        "skip_rate": 57.1,
         "likes": 0,
         "comments": 1,
-        "age_d": 1.67
+        "age_d": 2.67
       },
       "d1": {
         "views": 44,
@@ -9522,18 +10372,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 303,
+        "views": 308,
         "reach": null,
-        "avg_watch_s": 3.552,
+        "avg_watch_s": 3.547,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.56
+        "age_d": 2.56
       },
       "d1": {
         "views": 303,
@@ -9548,16 +10399,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 6176,
-        "reach": 5114,
+        "views": 6303,
+        "reach": 5210,
         "saved": 3,
         "shares": 0,
-        "total_interactions": 74,
-        "avg_watch_s": 7.778,
-        "skip_rate": 44.2,
-        "likes": 66,
+        "total_interactions": 75,
+        "avg_watch_s": 7.75,
+        "skip_rate": 44.3,
+        "likes": 67,
         "comments": 3,
-        "age_d": 1.56
+        "age_d": 2.56
       },
       "d1": {
         "views": 6176,
@@ -9592,18 +10443,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 8,
+        "views": 14,
         "reach": null,
-        "avg_watch_s": 15.959,
+        "avg_watch_s": 18.401,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.52
+        "age_d": 2.52
       },
       "d1": {
         "views": 8,
@@ -9618,16 +10470,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 118,
-        "reach": 107,
+        "views": 120,
+        "reach": 109,
         "saved": 0,
         "shares": 1,
         "total_interactions": 2,
-        "avg_watch_s": 6.393,
-        "skip_rate": 42.5,
+        "avg_watch_s": 6.3,
+        "skip_rate": 43.5,
         "likes": 0,
         "comments": 1,
-        "age_d": 1.52
+        "age_d": 2.52
       },
       "d1": {
         "views": 118,
@@ -9662,18 +10514,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 11,
+        "views": 15,
         "reach": null,
-        "avg_watch_s": 6.286,
+        "avg_watch_s": 4.897,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.48
+        "age_d": 2.48
       },
       "d1": {
         "views": 11,
@@ -9688,16 +10541,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 127,
-        "reach": 113,
+        "views": 131,
+        "reach": 116,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 4.227,
-        "skip_rate": 61.9,
+        "avg_watch_s": 4.178,
+        "skip_rate": 62.1,
         "likes": 0,
         "comments": 1,
-        "age_d": 1.48
+        "age_d": 2.48
       },
       "d1": {
         "views": 127,
@@ -9732,18 +10585,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 0,
+        "views": 6,
         "reach": null,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 2.46,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.1
+        "age_d": 2.1
       },
       "d1": {
         "views": 0,
@@ -9758,16 +10612,16 @@
     },
     "Instagram": {
       "now": {
-        "views": 1241,
-        "reach": 1064,
+        "views": 1242,
+        "reach": 1068,
         "saved": 1,
         "shares": 0,
         "total_interactions": 17,
-        "avg_watch_s": 6.518,
-        "skip_rate": 37.8,
+        "avg_watch_s": 6.507,
+        "skip_rate": 38,
         "likes": 14,
         "comments": 1,
-        "age_d": 1.1
+        "age_d": 2.1
       },
       "d1": {
         "views": 1241,
@@ -9784,10 +10638,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 252,
+        "views": 318,
         "likes": 3,
         "comments": 0,
-        "age_d": 1.1
+        "stayed_pct": 15.4,
+        "watched_pct": 127.2,
+        "subs": 0,
+        "age_d": 2.1
       },
       "d1": {
         "views": 252,
@@ -9816,18 +10673,19 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 7,
+        "views": 10,
         "reach": null,
-        "avg_watch_s": 6.466,
+        "avg_watch_s": 7.037,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 1.06
+        "age_d": 2.06
       },
       "d1": {
         "views": 7,
@@ -9851,7 +10709,7 @@
         "skip_rate": 55.6,
         "likes": 0,
         "comments": 1,
-        "age_d": 1.06
+        "age_d": 2.06
       },
       "d1": {
         "views": 111,
@@ -9868,10 +10726,13 @@
     },
     "YouTube": {
       "now": {
-        "views": 161,
+        "views": 181,
         "likes": 2,
         "comments": 0,
-        "age_d": 1.06
+        "stayed_pct": 27.2,
+        "watched_pct": 69.3,
+        "subs": 0,
+        "age_d": 2.06
       },
       "d1": {
         "views": 161,
@@ -9900,18 +10761,29 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 1,
+        "views": 4,
         "reach": null,
-        "avg_watch_s": 0.049,
+        "avg_watch_s": 2.796,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.94
+        "age_d": 1.94
+      },
+      "d1": {
+        "views": 4,
+        "reach": null,
+        "avg_watch_s": 2.796,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.94
       }
     },
     "Instagram": {
@@ -9925,7 +10797,19 @@
         "skip_rate": 57,
         "likes": 0,
         "comments": 1,
-        "age_d": 0.94
+        "age_d": 1.94
+      },
+      "d1": {
+        "views": 113,
+        "reach": 97,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 4.922,
+        "skip_rate": 57,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 1.94
       }
     }
   },
@@ -9948,18 +10832,29 @@
       "auto": false,
       "fact": true,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 1,
+        "views": 3,
         "reach": null,
-        "avg_watch_s": 16.614,
+        "avg_watch_s": 7.556,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.89
+        "age_d": 1.89
+      },
+      "d1": {
+        "views": 3,
+        "reach": null,
+        "avg_watch_s": 7.556,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.89
       }
     }
   },
@@ -9982,18 +10877,29 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 6,
+        "views": 12,
         "reach": null,
-        "avg_watch_s": 20.575,
+        "avg_watch_s": 6.289,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.87
+        "age_d": 1.87
+      },
+      "d1": {
+        "views": 12,
+        "reach": null,
+        "avg_watch_s": 6.289,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.87
       }
     }
   },
@@ -10016,18 +10922,29 @@
       "auto": true,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 3,
+        "views": 13,
         "reach": null,
-        "avg_watch_s": 6.83,
+        "avg_watch_s": 17.425,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.87
+        "age_d": 1.87
+      },
+      "d1": {
+        "views": 13,
+        "reach": null,
+        "avg_watch_s": 17.425,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.87
       }
     }
   },
@@ -10050,18 +10967,29 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 0,
+        "views": 9,
         "reach": null,
-        "avg_watch_s": 0.0,
+        "avg_watch_s": 7.793,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.83
+        "age_d": 1.83
+      },
+      "d1": {
+        "views": 9,
+        "reach": null,
+        "avg_watch_s": 7.793,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.83
       }
     },
     "Instagram": {
@@ -10075,15 +11003,39 @@
         "skip_rate": 25.4,
         "likes": 9,
         "comments": 1,
-        "age_d": 0.83
+        "age_d": 1.83
+      },
+      "d1": {
+        "views": 161,
+        "reach": 112,
+        "saved": 2,
+        "shares": 0,
+        "total_interactions": 13,
+        "avg_watch_s": 10.595,
+        "skip_rate": 25.4,
+        "likes": 9,
+        "comments": 1,
+        "age_d": 1.83
       }
     },
     "YouTube": {
       "now": {
-        "views": 760,
-        "likes": 8,
+        "views": 1014,
+        "likes": 13,
         "comments": 0,
-        "age_d": 0.83
+        "stayed_pct": 35.3,
+        "watched_pct": 65.9,
+        "subs": 0,
+        "age_d": 1.83
+      },
+      "d1": {
+        "views": 1014,
+        "likes": 13,
+        "comments": 0,
+        "stayed_pct": 35.3,
+        "watched_pct": 65.9,
+        "subs": 0,
+        "age_d": 1.83
       }
     }
   },
@@ -10106,18 +11058,29 @@
       "auto": true,
       "fact": false,
       "quality": 100,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 291,
+        "views": 294,
         "reach": null,
-        "avg_watch_s": 2.897,
+        "avg_watch_s": 2.946,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.77
+        "age_d": 1.77
+      },
+      "d1": {
+        "views": 294,
+        "reach": null,
+        "avg_watch_s": 2.946,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.77
       }
     }
   },
@@ -10140,28 +11103,47 @@
       "auto": false,
       "fact": false,
       "quality": null,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 1357,
-        "reach": 1128,
+        "views": 1369,
+        "reach": 1142,
         "saved": 2,
         "shares": 0,
         "total_interactions": 14,
-        "avg_watch_s": 8.21,
-        "skip_rate": 42.2,
+        "avg_watch_s": 8.193,
+        "skip_rate": 42.5,
         "likes": 10,
         "comments": 1,
-        "age_d": 0.75
+        "age_d": 1.75
+      },
+      "d1": {
+        "views": 1369,
+        "reach": 1142,
+        "saved": 2,
+        "shares": 0,
+        "total_interactions": 14,
+        "avg_watch_s": 8.193,
+        "skip_rate": 42.5,
+        "likes": 10,
+        "comments": 1,
+        "age_d": 1.75
       }
     },
     "YouTube": {
       "now": {
-        "views": 1303,
-        "likes": 12,
+        "views": 1684,
+        "likes": 15,
         "comments": 0,
-        "age_d": 0.75
+        "age_d": 1.75
+      },
+      "d1": {
+        "views": 1684,
+        "likes": 15,
+        "comments": 0,
+        "age_d": 1.75
       }
     }
   },
@@ -10184,18 +11166,29 @@
       "auto": true,
       "fact": false,
       "quality": 90,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 180,
+        "views": 183,
         "reach": null,
-        "avg_watch_s": 5.27,
+        "avg_watch_s": 5.235,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.73
+        "age_d": 1.73
+      },
+      "d1": {
+        "views": 183,
+        "reach": null,
+        "avg_watch_s": 5.235,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.73
       }
     }
   },
@@ -10218,6 +11211,7 @@
       "auto": true,
       "fact": false,
       "quality": 80,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
@@ -10231,15 +11225,33 @@
         "skip_rate": 56.3,
         "likes": 2,
         "comments": 1,
-        "age_d": 0.71
+        "age_d": 1.71
+      },
+      "d1": {
+        "views": 142,
+        "reach": 104,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 6.915,
+        "skip_rate": 56.3,
+        "likes": 2,
+        "comments": 1,
+        "age_d": 1.71
       }
     },
     "YouTube": {
       "now": {
-        "views": 139,
+        "views": 147,
         "likes": 1,
         "comments": 0,
-        "age_d": 0.71
+        "age_d": 1.71
+      },
+      "d1": {
+        "views": 147,
+        "likes": 1,
+        "comments": 0,
+        "age_d": 1.71
       }
     }
   },
@@ -10262,18 +11274,29 @@
       "auto": true,
       "fact": false,
       "quality": 100,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 276,
+        "views": 283,
         "reach": null,
         "avg_watch_s": 2.81,
         "follows": 1,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.69
+        "age_d": 1.69
+      },
+      "d1": {
+        "views": 283,
+        "reach": null,
+        "avg_watch_s": 2.81,
+        "follows": 1,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.69
       }
     }
   },
@@ -10296,28 +11319,47 @@
       "auto": true,
       "fact": false,
       "quality": 100,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 1270,
-        "reach": 1095,
+        "views": 1295,
+        "reach": 1124,
         "saved": 0,
         "shares": 0,
         "total_interactions": 6,
-        "avg_watch_s": 5.858,
+        "avg_watch_s": 5.852,
         "skip_rate": 42.4,
         "likes": 5,
         "comments": 1,
-        "age_d": 0.62
+        "age_d": 1.62
+      },
+      "d1": {
+        "views": 1295,
+        "reach": 1124,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 6,
+        "avg_watch_s": 5.852,
+        "skip_rate": 42.4,
+        "likes": 5,
+        "comments": 1,
+        "age_d": 1.62
       }
     },
     "YouTube": {
       "now": {
-        "views": 278,
+        "views": 378,
         "likes": 0,
         "comments": 0,
-        "age_d": 0.62
+        "age_d": 1.62
+      },
+      "d1": {
+        "views": 378,
+        "likes": 0,
+        "comments": 0,
+        "age_d": 1.62
       }
     }
   },
@@ -10340,28 +11382,47 @@
       "auto": true,
       "fact": false,
       "quality": 100,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 1529,
-        "reach": 1293,
+        "views": 1618,
+        "reach": 1372,
         "saved": 2,
         "shares": 2,
-        "total_interactions": 26,
-        "avg_watch_s": 7.321,
-        "skip_rate": 42,
-        "likes": 20,
+        "total_interactions": 30,
+        "avg_watch_s": 7.339,
+        "skip_rate": 42.2,
+        "likes": 24,
         "comments": 1,
-        "age_d": 0.54
+        "age_d": 1.54
+      },
+      "d1": {
+        "views": 1618,
+        "reach": 1372,
+        "saved": 2,
+        "shares": 2,
+        "total_interactions": 30,
+        "avg_watch_s": 7.339,
+        "skip_rate": 42.2,
+        "likes": 24,
+        "comments": 1,
+        "age_d": 1.54
       }
     },
     "YouTube": {
       "now": {
-        "views": 490,
-        "likes": 6,
+        "views": 561,
+        "likes": 8,
         "comments": 0,
-        "age_d": 0.54
+        "age_d": 1.54
+      },
+      "d1": {
+        "views": 561,
+        "likes": 8,
+        "comments": 0,
+        "age_d": 1.54
       }
     }
   },
@@ -10384,18 +11445,29 @@
       "auto": false,
       "fact": true,
       "quality": 70,
+      "celeb": false,
       "ad": false
     },
     "Facebook": {
       "now": {
-        "views": 221,
+        "views": 230,
         "reach": null,
-        "avg_watch_s": 3.238,
+        "avg_watch_s": 3.206,
         "follows": 0,
         "likes": null,
         "comments": null,
         "shares": 0,
-        "age_d": 0.48
+        "age_d": 1.48
+      },
+      "d1": {
+        "views": 230,
+        "reach": null,
+        "avg_watch_s": 3.206,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 1.48
       }
     }
   },
@@ -10418,18 +11490,700 @@
       "auto": true,
       "fact": false,
       "quality": 100,
+      "celeb": false,
       "ad": false
     },
     "Instagram": {
       "now": {
-        "views": 109,
-        "reach": 97,
+        "views": 115,
+        "reach": 101,
         "saved": 0,
         "shares": 0,
         "total_interactions": 1,
-        "avg_watch_s": 3.799,
-        "skip_rate": 49,
+        "avg_watch_s": 3.87,
+        "skip_rate": 48.1,
         "likes": 0,
+        "comments": 1,
+        "age_d": 1.08
+      },
+      "d1": {
+        "views": 115,
+        "reach": 101,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.87,
+        "skip_rate": 48.1,
+        "likes": 0,
+        "comments": 1,
+        "age_d": 1.08
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 95,
+        "likes": 1,
+        "comments": 0,
+        "age_d": 1.08
+      },
+      "d1": {
+        "views": 95,
+        "likes": 1,
+        "comments": 0,
+        "age_d": 1.08
+      }
+    }
+  },
+  "0171f6f6a18a": {
+    "attrs": {
+      "headline": "शुभमन गिल बने वनडे के 'ब्रैडमैन'!",
+      "category": "sports",
+      "posted": "2026-12-29T10:00",
+      "hour": 10,
+      "hook_style": "name_suspense",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Kore",
+      "secs": 16.2,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 147,
+        "reach": 112,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 11,
+        "avg_watch_s": 7.47,
+        "skip_rate": 42.7,
+        "likes": 10,
+        "comments": 1,
+        "age_d": 0.96
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 74,
+        "likes": 0,
+        "comments": 0,
+        "age_d": 0.96
+      }
+    }
+  },
+  "zc02de0eaf86": {
+    "attrs": {
+      "headline": "साइकिल पर पहुंचा था भारत का पहला रॉकेट!",
+      "category": "india",
+      "posted": "2026-12-29T10:31",
+      "hour": 10,
+      "hook_style": "",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Sulafat",
+      "secs": 15.8,
+      "cta": "follow",
+      "shots": 3,
+      "real_pics": false,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": false,
+      "fact": true,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 301,
+        "reach": null,
+        "avg_watch_s": 4.253,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.94
+      }
+    }
+  },
+  "45cb3b690308": {
+    "attrs": {
+      "headline": "शेख़ हसीना फिर से बांग्लादेश लौटने की कोशिश करेंगी",
+      "category": "politics",
+      "posted": "2026-12-29T12:31",
+      "hour": 12,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Achernar",
+      "secs": 12.0,
+      "cta": "follow",
+      "shots": 2,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 268,
+        "reach": null,
+        "avg_watch_s": 3.237,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.85
+      }
+    }
+  },
+  "dd397e2346de": {
+    "attrs": {
+      "headline": "कैंसर हराकर नीलम ने खड़ा किया लाखों का कारोबार",
+      "category": "inspiring",
+      "posted": "2026-12-29T13:31",
+      "hour": 13,
+      "hook_style": "name_suspense",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Achernar",
+      "secs": 17.5,
+      "cta": "share",
+      "shots": 2,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 26,
+        "reach": null,
+        "avg_watch_s": 6.64,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.81
+      }
+    }
+  },
+  "78790e3482c7": {
+    "attrs": {
+      "headline": "विजय हजारे ट्रॉफी: वैभव सूर्यवंशी 45 रन पर आउट!",
+      "category": "sports",
+      "posted": "2026-12-29T14:31",
+      "hour": 14,
+      "hook_style": "name_suspense",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Kore",
+      "secs": 15.6,
+      "cta": "comment",
+      "shots": 3,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 156,
+        "reach": null,
+        "avg_watch_s": 4.873,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.77
+      }
+    }
+  },
+  "f5bd36b5ecc5": {
+    "attrs": {
+      "headline": "शाहरुख की 'किंग' पर विवाद, मुंबई में शिकायत दर्ज!",
+      "category": "entertainment",
+      "posted": "2026-12-29T15:01",
+      "hour": 15,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Kore",
+      "secs": 16.4,
+      "cta": "comment",
+      "shots": 2,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 1271,
+        "reach": 1049,
+        "saved": 1,
+        "shares": 1,
+        "total_interactions": 18,
+        "avg_watch_s": 6.746,
+        "skip_rate": 46.7,
+        "likes": 14,
+        "comments": 1,
+        "age_d": 0.75
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 825,
+        "likes": 16,
+        "comments": 0,
+        "age_d": 0.75
+      }
+    }
+  },
+  "d96ae35e518b": {
+    "attrs": {
+      "headline": "राज्यसभा में मल्लिकार्जुन खड़गे का आरएसएस-बीजेपी पर हमला",
+      "category": "politics",
+      "posted": "2026-12-29T15:31",
+      "hour": 15,
+      "hook_style": "name_suspense",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Sulafat",
+      "secs": 17.1,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": false,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": null,
+        "reach": null,
+        "avg_watch_s": 0.0,
+        "follows": null,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.73
+      }
+    }
+  },
+  "z0deef7f8038": {
+    "attrs": {
+      "headline": "पानी पर तैरने वाला अनोखा ग्रह कौन?",
+      "category": "science",
+      "posted": "2026-12-29T15:31",
+      "hour": 15,
+      "hook_style": "",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Kore",
+      "secs": 18.2,
+      "cta": "follow",
+      "shots": 3,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": false,
+      "fact": true,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 298,
+        "reach": null,
+        "avg_watch_s": 4.597,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.73
+      }
+    }
+  },
+  "79f4482fbcf9": {
+    "attrs": {
+      "headline": "आंचल खुराना ने खोली कास्टिंग काउच की पोल!",
+      "category": "entertainment",
+      "posted": "2026-12-29T16:30",
+      "hour": 16,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Achernar",
+      "secs": 14.5,
+      "cta": "comment",
+      "shots": 5,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 2,
+        "reach": 2,
+        "saved": 1,
+        "shares": 0,
+        "total_interactions": 5,
+        "avg_watch_s": 19.286,
+        "skip_rate": 50,
+        "likes": 2,
+        "comments": 1,
+        "age_d": 0.69
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 226,
+        "likes": 0,
+        "comments": 0,
+        "age_d": 0.69
+      }
+    }
+  },
+  "1ebcd57f4d15": {
+    "attrs": {
+      "headline": "प्रियंका गांधी बोलीं, राहुल का सच कई बार चुभता है!",
+      "category": "politics",
+      "posted": "2026-12-29T17:01",
+      "hour": 17,
+      "hook_style": "quote",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Kore",
+      "secs": 14.9,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 92,
+        "reach": null,
+        "avg_watch_s": 3.674,
+        "follows": 1,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.67
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 948,
+        "likes": 20,
+        "comments": 1,
+        "age_d": 0.67
+      }
+    }
+  },
+  "307054f29149": {
+    "attrs": {
+      "headline": "खेड़ा साहब, बखेड़ा क्यों खड़ा करते हो? नड्डा-खेड़ा में नोकझोंक",
+      "category": "politics",
+      "posted": "2026-12-29T17:26",
+      "hour": 17,
+      "hook_style": "quote",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Sulafat",
+      "secs": 13.0,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 52,
+        "reach": null,
+        "avg_watch_s": 4.616,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.65
+      }
+    }
+  },
+  "149702e89059": {
+    "attrs": {
+      "headline": "सोनमर्ग में 15 फीट बर्फ, जम्मू-कश्मीर में 16 मौतें",
+      "category": "india",
+      "posted": "2026-12-29T17:26",
+      "hour": 17,
+      "hook_style": "shock_number",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Sulafat",
+      "secs": 13.9,
+      "cta": "share",
+      "shots": 3,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": false,
+      "fact": false,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 31,
+        "reach": null,
+        "avg_watch_s": 3.11,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.65
+      }
+    }
+  },
+  "102b0dea0851": {
+    "attrs": {
+      "headline": "शाहरुख पर भड़के अभिजीत, फ़िल्म 'किंग' से हटा सीन",
+      "category": "entertainment",
+      "posted": "2026-12-29T18:01",
+      "hour": 18,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Kore",
+      "secs": 14.2,
+      "cta": "comment",
+      "shots": 6,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 90,
+      "celeb": false,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 211,
+        "reach": 170,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 4,
+        "avg_watch_s": 4.643,
+        "skip_rate": 66.3,
+        "likes": 3,
+        "comments": 1,
+        "age_d": 0.62
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 952,
+        "likes": 5,
+        "comments": 0,
+        "age_d": 0.62
+      }
+    }
+  },
+  "a80bf0d758ff": {
+    "attrs": {
+      "headline": "अखिलेश बोले- बार-बार बयान देने वाले गठबंधन नहीं चाहते",
+      "category": "politics",
+      "posted": "2026-12-29T18:31",
+      "hour": 18,
+      "hook_style": "quote",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Achernar",
+      "secs": 13.1,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 25,
+        "reach": null,
+        "avg_watch_s": 4.587,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.6
+      }
+    }
+  },
+  "a5c1966ed813": {
+    "attrs": {
+      "headline": "राहुल गांधी का सच मुझे भी ठीक नहीं लगता: प्रियंका",
+      "category": "politics",
+      "posted": "2026-12-29T19:31",
+      "hour": 19,
+      "hook_style": "quote",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Sulafat",
+      "secs": 13.5,
+      "cta": "follow",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": false,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Facebook": {
+      "now": {
+        "views": 27,
+        "reach": null,
+        "avg_watch_s": 6.658,
+        "follows": 0,
+        "likes": null,
+        "comments": null,
+        "shares": 0,
+        "age_d": 0.56
+      }
+    }
+  },
+  "2be01db33392": {
+    "attrs": {
+      "headline": "आम्रपाली दुबे बिना शादी के बनेंगी मां!",
+      "category": "entertainment",
+      "posted": "2026-12-29T20:01",
+      "hour": 20,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_full",
+      "voice": "Sulafat",
+      "secs": 19.1,
+      "cta": "comment",
+      "shots": 1,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 100,
+      "celeb": false,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 1235,
+        "reach": 1041,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 10,
+        "avg_watch_s": 6.197,
+        "skip_rate": 56.7,
+        "likes": 8,
+        "comments": 1,
+        "age_d": 0.54
+      }
+    },
+    "YouTube": {
+      "now": {
+        "views": 1028,
+        "likes": 6,
+        "comments": 0,
+        "age_d": 0.54
+      }
+    }
+  },
+  "c696cddd6173": {
+    "attrs": {
+      "headline": "शाहरुख की रेड चिलीज वेबसाइट पर साइबर अटैक!",
+      "category": "entertainment",
+      "posted": "2026-12-30T07:00",
+      "hour": 7,
+      "hook_style": "question",
+      "hook": "",
+      "style": "clean_glass",
+      "voice": "Sulafat",
+      "secs": 17.2,
+      "cta": "comment",
+      "shots": 4,
+      "real_pics": true,
+      "ig_auto": true,
+      "breaking": false,
+      "auto": true,
+      "fact": false,
+      "quality": 90,
+      "celeb": true,
+      "ad": false
+    },
+    "Instagram": {
+      "now": {
+        "views": 594,
+        "reach": 448,
+        "saved": 0,
+        "shares": 0,
+        "total_interactions": 7,
+        "avg_watch_s": 7.484,
+        "skip_rate": 35.8,
+        "likes": 6,
         "comments": 1,
         "age_d": 0.08
       }
