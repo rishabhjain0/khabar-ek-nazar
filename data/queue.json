@@ -26152,7 +26152,7 @@
   },
   {
     "id": "fd01a5aaa75d",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-30T15:01:12.790686+05:30",
     "image": "output/2026-12-30_1501/fd01a5aaa75d.jpg",
     "caption": "🏛️ आदिवासी कल्याण: संसद में विपक्ष पर बरसे पीएम मोदी\n📍 नई दिल्ली\n\nसंसद में आदिवासी कल्याण पर चर्चा के बीच पीएम मोदी ने विपक्ष के झूठ का पर्दाफाश करने की बात कही है। Prime Minister Narendra Modi targeted the opposition over tribal welfare discussions in Parliament.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: bhaskar.com\n🎥 वीडियो सौजन्य: 📷 @kiren.rijiju\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #Parliament #TribalWelfare #TrendingIndia",
@@ -26220,14 +26220,20 @@
     "hook_style": "quote",
     "auto": true,
     "cost_usd": 0.128046,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-30T15:21:12.790686+05:30",
     "tg_file": "BAACAgUAAxkDAAIHuGs00B_ouxSGDgABKX2fLZ3Mt6HX7AACCiIAAsqUqFWdmHNlfw7DXD0E",
-    "tg_msg": 1976
+    "tg_msg": 1976,
+    "fb_post_id": "1653030585993421",
+    "posted": "2026-12-30T15:31:07.478856+05:30",
+    "commented": true,
+    "own_comments": [
+      "1653030585993421_1498350572270978"
+    ]
   },
   {
     "id": "c5ffc6dd1a7f",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-30T15:01:12.790686+05:30",
     "image": "output/2026-12-30_1501/c5ffc6dd1a7f.jpg",
     "caption": "🎬 इमरान खान और जेनेलिया डिसूजा 18 साल बाद साथ दिखे!\n📍 मुंबई, महाराष्ट्र\n\nइमरान खान और जेनेलिया डिसूजा 18 साल बाद फिल्म में साथ नजर आए।\nImran Khan and Genelia D'Souza reunite on screen after 18 years.\n\nस्रोत: Instagram @voompla\n📷 फ़ाइल फोटो: 📷 @voompla\n🎥 वीडियो सौजन्य: 📷 @voompla\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ImranKhan #GeneliaDSouza #JaaneTuYaJaaneNa #TrendingIndia",
@@ -26299,6 +26305,83 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.216858,
-    "tg_file": "BAACAgUAAxkDAAIHuWs00TnEO35WV5wkOLoBBmXBlJfzAAIPIgACypSoVXcX2GK6Z-SbPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHuWs00TnEO35WV5wkOLoBBmXBlJfzAAIPIgACypSoVXcX2GK6Z-SbPQQ",
+    "ig_id": "18063976883564457",
+    "ig_only": true,
+    "posted": "2026-12-30T15:01:12.790686+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18188719207428197"
+    ],
+    "yt_id": "VPG0WHEtaQU",
+    "yt_at": "2026-12-30T15:13:03.283526+05:30"
+  },
+  {
+    "id": "429d2d322938",
+    "status": "approved",
+    "created": "2026-12-30T15:31:28.169589+05:30",
+    "image": "output/2026-12-30_1531/429d2d322938.jpg",
+    "caption": "💰 क्यूपिड लिमिटेड के शेयर 28% गिरे, निवेशकों को नुकसान\n📍 भारत\n\nक्यूपिड लिमिटेड के शेयरों में भारी गिरावट से निवेशकों को प्रति शेयर 106 रुपये का नुकसान हुआ।\nCupid Ltd shares crashed 28 percent causing heavy losses to investors.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CupidLtd #ShareMarket #StockCrash #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbFk5bG1GSUI1dEhRRTFBX09kS1BWQXJzaHFkQjJPcjFzT2RHOFczektoSWhWYlFKUlNwV2l6eEZBWUNEYkh3djAzeXBOM2s2T2tNaEYwUHVUTkd6bkdJSlo3TGd1UDdRQnl4LTdZNENIaHRMWVR4aTgtTW5uMkRIQTJOTnRtalhNSkV1UzZSelRISll1azlHNUtZNjlWbzllVUl2V3VUZmlVY2x4YzEyZW5MQjNGSlZ0Mmd6MGoyV0hhaVdfQ3FKYdIBzgFBVV95cUxNY2dlaThiTFZOcFUzWFVVLTZFYmktY2RybU1pY3ZHRUlPNV9qSDJRTkNsRHFDdlJ0eWZxbWdSSWxIWXJvQ25XUDlXbHZpWGRwTGd6ZXZJc1VJWTMyeU5ZZktqY1dhZ3owY3JrWlJzT2pWdVR6RFVuMm5YcnpkcVlFU0FnRDNLdWx4Wlk5NnFIaGxJWXZlMkZaV0NhVVY5LVF6NF9zRHc5SGZodEh6R1ByU1l2WlBwUDNIOUlkcmQtdm5jMnRkX2Y1eHZ1T3JhZw?oc=5",
+    "category": "business",
+    "headline": "क्यूपिड लिमिटेड के शेयर 28% गिरे, निवेशकों को नुकसान",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "शेयर बाजार की बड़ी गिरावट से निवेशकों को नुकसान।",
+    "gemini_calls": 5,
+    "photo": "og_image: AajTak",
+    "media": [
+      {
+        "type": "photo",
+        "source": "AajTak",
+        "url": "https://www.aajtak.in/business/news/story/cupid-share-crash-28-percent-fall-six-lower-circuit-in-day-tutd-dskc-2734760-2026-12-30",
+        "credit": "फोटो: AajTak",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-7676/",
+        "credit": "tiburi",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-31556/",
+        "credit": "EM80",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 30 दिसंबर 2026 को क्यूपिड लिमिटेड के शेयरों में यह भारी गिरावट दर्ज की गई। क्या आपने इस स्टॉक में निवेश किया है?",
+    "format": "reel",
+    "video": "output/2026-12-30_1531/429d2d322938.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "अट्ठाइस प्रतिशत गिर गए क्यूपिड लिमिटेड के शेयर! | एनएसई के फ्यूचर्स एंड ऑप्शंस सेगमेंट में एंट्री के बाद | शेयर दो सौ तिहत्तर रुपये के स्तर पर आ गए। | इससे निवेशकों को प्रति शेयर | एक सौ छह रुपये का भारी नुकसान उठाना पड़ा।",
+    "reel_secs": 15.4,
+    "hook_style": "number",
+    "cost_usd": 0.034959,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 16:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHums01vtXw_R_zvXtQlPR4Zl0EnWUAAIkIgACypSoVcDrKeH2m36VPQQ",
+    "tg_msg": 1978
   }
 ]
