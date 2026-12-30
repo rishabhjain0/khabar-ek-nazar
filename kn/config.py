@@ -238,3 +238,7 @@ HASHTAG_TEST_UNTIL = "2026-12-16"          # IST date; no extra tags after this 
 HASHTAG_TEST_POOL = ["#viral", "#trending", "#news", "#breakingnews", "#india", "#trendingnow", "#viralnews",
                      "#latestnews"]
 HASHTAG_TEST_POOL_2 = ["#1mviews", "#creator", "#foryoupage", "#originalcreator"]   # owner's tags: +1 per post
+
+# owner 2026-12-31: fact reels paused for some time (cost: fact research + writing on the stronger model,
+# median 204 views vs 282 for news). True = the daily fact menu and the 2 fact reels come back.
+FACTS_ON = False

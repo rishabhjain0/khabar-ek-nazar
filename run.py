@@ -845,6 +845,9 @@ def _fact_turn(now, dry_run=False):
     the oldest fact from the fact line as a reel (directly — you already chose it). Extra posts: they are not part
     of the news slots and do not count toward Facebook's daily news limit."""
     from kn import facts
+    from kn.config import FACTS_ON
+    if not FACTS_ON:   # owner 2026-12-31: paused — no fact menu, no fact reels, no Gemini spent on them
+        return
     picked = telegram.fact_decisions()
     if picked:
         n = facts.apply_decisions(picked)
