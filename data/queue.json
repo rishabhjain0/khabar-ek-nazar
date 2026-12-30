@@ -25550,5 +25550,72 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHlmsz9gYk0wABnIaZAjLZ84Zq7m9LMAACeCsAAnq2oFUzedgM_-dFsj0E",
     "tg_msg": 1942
+  },
+  {
+    "id": "c696cddd6173",
+    "status": "approved",
+    "created": "2026-12-30T07:00:47.169553+05:30",
+    "image": "output/2026-12-30_0700/c696cddd6173.jpg",
+    "caption": "🎬 शाहरुख की रेड चिलीज वेबसाइट पर साइबर अटैक!\n📍 मुंबई, महाराष्ट्र\n\nशाहरुख खान के प्रोडक्शन हाउस रेड चिलीज की वेबसाइट पर कथित साइबर अटैक हुआ।\nAlleged cyber attack hits Shah Rukh Khan production house Red Chillies Entertainment website.\n\nस्रोत: Instagram @filmfare\n📷 फ़ाइल फोटो: 📷 @filmfare\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #RedChilliesEntertainment #CyberAttack #TrendingIndia",
+    "source_link": "https://www.instagram.com/p/Dhih9xyo73y/",
+    "category": "entertainment",
+    "headline": "शाहरुख की रेड चिलीज वेबसाइट पर साइबर अटैक!",
+    "score": 35.82,
+    "rank": 7,
+    "rank_why": "शाहरुख खान और रेड चिलीज से जुड़ा बड़ा मामला।",
+    "gemini_calls": 6,
+    "photo": "Instagram @filmfare",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @filmfare",
+        "url": "https://www.instagram.com/p/Dhih9xyo73y/",
+        "credit": "📷 @filmfare",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "theprint.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "businesstoday.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "gulfnews.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"शाहरुख की वेबसाइट हैक? 😳\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 सोशल मीडिया पर वायरल स्क्रीनशॉट में वेबसाइट डाउन होने का दावा है। क्या आपको भी यह वेबसाइट डाउन दिखी?",
+    "format": "reel",
+    "video": "output/2026-12-30_0700/c696cddd6173.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "शाहरुख खान और गौरी खान के प्रोडक्शन हाउस | रेड चिलीज वेबसाइट पर कथित साइबर अटैक हुआ है। | वायरल स्क्रीनशॉट में हैकर क्लारा ने | फ़िल्म किंग विवाद के बीच बॉलीवुड पर निशाना साधा। | हालांकि शाहरुख खान की तरफ से | अभी कोई आधिकारिक पुष्टि नहीं हुई।",
+    "reel_secs": 17.2,
+    "hook_style": "question",
+    "celeb_post": "filmfare",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.147749,
+    "tg_file": "BAACAgUAAxkDAAIHmWs0X0OCIeaH3gJS6TuIiUpCVNiQAAJbIAACypSoVUJe7NeSVis-PQQ"
   }
 ]
