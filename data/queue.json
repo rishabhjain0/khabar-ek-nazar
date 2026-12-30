@@ -8402,7 +8402,7 @@
   },
   {
     "id": "155ba9acbffe",
-    "status": "approved",
+    "status": "expired",
     "created": "2026-12-16T15:30:53.528650+05:30",
     "image": "output/2026-12-16_1530/155ba9acbffe.jpg",
     "caption": "🗞️ पुरुषों के यौन उत्पीड़न पर BNS में कानून नहीं\n📍 नई दिल्ली\n\nपुरुषों के यौन उत्पीड़न पर BNS में कानून न होने पर सुप्रीम कोर्ट ने केंद्र से जवाब मांगा है। Supreme Court seeks centre response on gender-neutral sexual harassment laws in BNS.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: Jagran\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SupremeCourt #IndianLaw #GenderNeutral #BreakingNews",
@@ -25801,7 +25801,7 @@
   },
   {
     "id": "8fc5f73eab67",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-30T09:36:56.546697+05:30",
     "image": "output/2026-12-30_0936/8fc5f73eab67.jpg",
     "caption": "🗞️ उत्तर भारत में 2 जनवरी से बारिश-बर्फबारी का अलर्ट\n📍 उत्तर भारत\n\nउत्तर भारत में 2 जनवरी से पश्चिमी विक्षोभ सक्रिय होने से बारिश, बर्फबारी और घने कोहरे की चेतावनी जारी की गई है, जिससे यातायात प्रभावित हो सकता है। Western Disturbance from Jan 2 to bring rain, snow, and dense fog across North India.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#WeatherUpdate #WesternDisturbance #DenseFog #WinterAlert",
@@ -25863,7 +25863,16 @@
     "hook_style": "you",
     "cost_usd": 0.064492,
     "tg_file": "BAACAgUAAxkDAAIHq2s0g--qmFBpD144Cm8I5co9VQaTAAK9IAACypSoVf9990E85Q-0PQQ",
-    "tg_msg": 1963
+    "tg_msg": 1963,
+    "fb_post_id": "1880986906254609",
+    "posted": "2026-12-30T17:01:17.273209+05:30",
+    "commented": true,
+    "own_comments": [
+      "1880986906254609_1889561859131456"
+    ],
+    "story_at": "2026-12-30T17:01:57.997035+05:30",
+    "story_fb": "2151172675535728",
+    "story_ig": ""
   },
   {
     "id": "0b780bfda701",
@@ -26448,6 +26457,8 @@
     "ig_commented": true,
     "own_comments": [
       "18026697092730563"
-    ]
+    ],
+    "yt_id": "YASFFpHnobY",
+    "yt_at": "2026-12-30T17:01:47.963639+05:30"
   }
 ]
