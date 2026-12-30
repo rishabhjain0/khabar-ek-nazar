@@ -26718,5 +26718,53 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHwms1D5wv2BO3Z__VuSKNoARLPdd3AALUIgACypSoVdTr9ttbLJfEPQQ",
     "tg_msg": 1986
+  },
+  {
+    "id": "cec690ebfc1d",
+    "status": "approved",
+    "created": "2026-12-30T20:01:13.358151+05:30",
+    "image": "output/2026-12-30_2001/cec690ebfc1d.jpg",
+    "caption": "🎬 राखी सावंत बनीं लेडी गागा? नया लुक वायरल!\n\nराखी सावंत के पॉडकास्ट वाले नए ब्लॉन्ड लुक की सोशल मीडिया पर चर्चा।\nRakhi Sawant blonde curls look goes viral with Lady Gaga comparisons.\n\nस्रोत: Instagram @filmygyan\n📷 फ़ाइल फोटो: 📷 @filmygyan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RakhiSawant #LadyGaga #Filmygyan #ViralNews",
+    "source_link": "https://www.instagram.com/reel/DhkmRp_yxYH/",
+    "category": "entertainment",
+    "headline": "राखी सावंत बनीं लेडी गागा? नया लुक वायरल!",
+    "score": 34.82,
+    "rank": 5,
+    "rank_why": "राखी सावंत का अतरंगी लुक सोशल मीडिया पर चर्चा बटोरता है।",
+    "gemini_calls": 4,
+    "photo": "Instagram @filmygyan",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @filmygyan",
+        "url": "https://www.instagram.com/reel/DhkmRp_yxYH/",
+        "credit": "📷 @filmygyan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 राखी सावंत अक्सर अपने अनोखे फैशन से सबको चौंकाती हैं। आपको उनका यह नया अवतार कैसा लगा?",
+    "format": "reel",
+    "video": "output/2026-12-30_2001/cec690ebfc1d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "राखी सावंत का ऐसा अवतार | आपने पहले कभी नहीं देखा होगा! | एक पॉडकास्ट में राखी | बड़े ब्लॉन्ड घुंघराले बालों | और गॉगल्स में नज़र आईं। | इंस्टाग्राम पर शेयर वीडियो में | उनके इस बोल्ड फैशन की तुलना | सीधे पॉप स्टार लेडी गागा से हुई।",
+    "reel_secs": 18.6,
+    "hook_style": "question",
+    "celeb_post": "filmygyan",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.097788,
+    "tg_file": "BAACAgUAAxkDAAIHxGs1FlNP6SUlAdwzgbnzId9PWVL1AALfIgACypSoVZiXbMhLX_6VPQQ"
   }
 ]
