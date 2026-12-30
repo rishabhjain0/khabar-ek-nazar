@@ -23,11 +23,11 @@ const IST_MS = 5.5 * 3600 * 1000;
 // keep in sync with .github/workflows/post.yml and generate.yml
 // news list every hour at :30 (06:30-23:30, top 5 stories, you pick 🎬/🖼️); Facebook: 8 slots, the BEST approved post each
 // (owner 2026-12-12: max 8 a day; past 8 every ✅/🚀/⏫ asks for a second confirmation — see onCallback)
-const POST_SLOTS = ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"];   // kn/config.py POST_SLOTS_IST (owner 2026-12-28)
+const POST_SLOTS = ["13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"];   // kn/config.py POST_SLOTS_IST (owner 2026-12-30: 7 a day)
 const DAILY_POST_LIMIT = 10;   // run.py DAILY_POST_LIMIT
 // OWNER'S RULES (2026-12-12): YouTube max 5 · Facebook max 8 · Instagram as many as we have · Stories often.
 // Instagram-only slots (kn/config.py IG_ONLY_SLOTS_IST): the post job runs and posts the best approved one to Instagram only.
-const IG_SLOTS = ["07:00", "10:00", "20:00", "22:00"];   // kn/config.py IG_ONLY_SLOTS_IST — Instagram's 8 times are these + 12, 15, 16, 18
+const IG_SLOTS = ["07:00", "10:00", "12:00", "20:00", "22:00"];   // kn/config.py IG_ONLY_SLOTS_IST — Instagram's 8 times are these + 15, 16, 18
 const ALL_SLOTS = [...POST_SLOTS, ...IG_SLOTS].sort();
 const NEWS_SLOTS = Array.from({ length: 18 }, (_, i) => `${String(6 + i).padStart(2, "0")}:30`);
 const EXPIRE_HOURS = 12;   // approved auto-news older than this is skipped (run.py EXPIRE_APPROVED_HOURS)
@@ -224,8 +224,8 @@ publishers cover it, freshness) and sends the 5 most trending as a list here, ea
 Only the stories the owner picks are written with Gemini (headline + description + photo, and a 10-second reel if
 🎬 was picked) and come back as previews ~2-4 minutes later. The owner then taps ✅/❌ or 🚀 Post now (posts within
 ~1-2 minutes).
-Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:30); Facebook max 9 posts a day; Instagram gets ONLY Bollywood/entertainment; Stories (FB+IG) at every slot,
-max 12 a day. At 9 Facebook slots (11:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
+Rules: YouTube max 7 Shorts a day (11:00, 13:00, 15:00, 17:00, 18:30, 20:00, 21:30); Facebook max 7 posts a day; Instagram gets ONLY Bollywood/entertainment; Stories (FB+IG) at every slot,
+max 12 a day. At 7 Facebook slots (13:00-19:00, hourly) the BEST approved post (highest trending score, minus 1 point per hour
 waiting; ⏫ ones first) goes to Facebook (and to Instagram only if it is Bollywood or sports). After 9 posts in a day, every ✅/🚀/⏫ tap
 asks for a second confirmation ('हाँ, Instagram पर पोस्ट करो' posts it right away on Instagram ONLY). Instagram-only slots
 Instagram posts at most 8 reels a day, at 07:00, 10:00, 12:00, 15:00, 16:00, 18:00, 20:00, 22:00 — a Bollywood reel (the Facebook one of that hour if it fits, else an approved one, else the bot makes one itself, no preview).

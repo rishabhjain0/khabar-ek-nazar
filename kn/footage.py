@@ -32,10 +32,14 @@ FIELDS = ("id,caption,timestamp,like_count,comments_count,media_type,media_produ
 
 
 def accounts():
+    """kn/bolly_accounts.json + the accounts the bot found itself (data/bolly_extra.json, 30 Dec)."""
     try:
-        return json.loads(ACCOUNTS_FILE.read_text(encoding="utf-8"))
+        acc = json.loads(ACCOUNTS_FILE.read_text(encoding="utf-8"))
     except Exception:
-        return {}
+        acc = {}
+    for h, a in (store.load("bolly_extra", {}) or {}).items():
+        acc.setdefault(h, a)
+    return acc
 
 
 def _g():
@@ -133,15 +137,18 @@ def search(names, words=(), hours=48, now=None):
     now = now or store.now_ist()
     acc = accounts()
     names = [n.lower() for n in names if n and len(n) > 2]
-    toks = {t for n in names for t in re.findall(r"[a-zऀ-ॿ]{3,}", n)}
+    # owner 2026-12-30: "Imran Khan" must not match every "...khan" account or a caption naming "Imran" and "Salman Khan"
+    parts = [re.findall(r"[a-zऀ-ॿ]{2,}", n) for n in names]
+    joined = ["".join(p) for p in parts if p]
     words = [w.lower() for w in words if w]
     out = []
     for p in store.load("footage_index", {}).get("posts", {}).values():
         if (now - datetime.fromisoformat(p["t"])).total_seconds() / 3600 > hours or not p.get("file"):
             continue
         cap = p["caption"].lower()
-        own = any(t in p["handle"].replace("_", "").replace(".", "") for t in toks)
-        named = any(n in cap for n in names) or sum(1 for t in toks if t in cap) >= 2
+        hd = p["handle"].replace("_", "").replace(".", "")
+        own = any(len(ps) >= 2 and all(t in hd for t in ps) or (len(ps) == 1 and ps[0] in hd and len(ps[0]) >= 5) for ps in parts)
+        named = any(n in cap for n in names) or any(j in cap.replace(" ", "") for j in joined if len(j) >= 7)
         if (own or named) and (not words or any(w in cap for w in words) or own):
             out.append({**p, "group": acc.get(p["handle"], {}).get("group", "")})
     out.sort(key=lambda p: p["t"], reverse=True)

@@ -19,6 +19,7 @@ from pathlib import Path
 
 import requests
 
+from . import store
 from .config import FB_PAGE_TOKEN, IG_USER_ID
 
 ACCOUNTS = json.loads((Path(__file__).with_name("ig_accounts.json")).read_text(encoding="utf-8"))
@@ -113,6 +114,69 @@ def _nasa(q, n=3):
 SPACE = re.compile(r"planet|moon|mars|venus|jupiter|saturn|sun\b|star|galaxy|space|nasa|isro|rocket|asteroid|comet|orbit|earth from", re.I)
 
 
+def _check_handle(h, name):
+    """(followers, display name) if @h is a readable account whose name looks like `name`, else None."""
+    f = f"business_discovery.username({h}){{username,name,followers_count}}"
+    try:
+        r = requests.get(_g() + IG_USER_ID, params={"fields": f, "access_token": FB_PAGE_TOKEN}, timeout=20).json()
+    except Exception:
+        return None
+    bd = r.get("business_discovery")
+    if not bd:
+        return None
+    shown = (str(bd.get("name") or "") + " " + h).lower().replace(".", "").replace("_", "")
+    parts = [p for p in re.findall(r"[a-z]{3,}", name.lower())]
+    if not parts or not all(p in shown for p in parts[-1:]) or bd.get("followers_count", 0) < 50_000:
+        return None   # a fan page / someone else
+    return bd.get("followers_count", 0)
+
+
+def find_handles(names):
+    """owner 2026-12-30: the bot did not find @archanapuransingh because the research did not mention it. For each
+    person: our Bollywood list, then the cache, then the usual username patterns (checked with Instagram, at most 4
+    reads a name). Every find is remembered (data/ig_handles.json) and joins the footage library (data/bolly_extra.json)."""
+    from . import footage
+    cache = store.load("ig_handles", {})
+    acc = footage.accounts()
+    out = []
+    for name in names[:3]:
+        parts = re.findall(r"[a-z]{2,}", str(name).lower())
+        if len(parts) < 2:
+            continue
+        key = " ".join(parts)
+        hit = cache.get(key)
+        if hit is not None and not hit.get("handle") and hit.get("at", "") < (store.now_ist() - __import__("datetime").timedelta(days=7)).isoformat()[:10]:
+            hit = None   # not found a week ago: try again
+        if hit is not None:
+            if hit.get("handle"):
+                out.append(hit["handle"])
+            continue
+        joined = "".join(parts)
+        mine = [h for h in acc if all(p in h.replace(".", "").replace("_", "") for p in parts)]
+        found = mine[0] if mine else None
+        if not found:
+            f, l = parts[0], parts[-1]
+            for h in dict.fromkeys([joined, f"{f}.{l}" if len(parts) == 2 else ".".join(parts), f"{f}_{l}",
+                                    f"{joined}official", f"iam{f}", f"{joined}_", f"the{joined}", f"real{joined}"]):
+                if not re.fullmatch(r"[a-z0-9._]{2,30}", h):
+                    continue
+                if _check_handle(h, key):
+                    found = h
+                    break
+                if h == f"{joined}_":   # at most 4 tries a name (the Instagram limit)
+                    break
+        cache[key] = {"handle": found or "", "at": store.now_ist().isoformat()[:10]}
+        if found:
+            out.append(found)
+            if found not in acc:
+                extra = store.load("bolly_extra", {})
+                extra[found] = {"group": "found", "tier": "B", "followers": 0, "name": key}
+                store.save("bolly_extra", extra)
+                print(f"  Instagram account found for {name}: @{found} (added to the Bollywood list)")
+    store.save("ig_handles", cache)
+    return out
+
+
 def _alive(url):
     try:
         return requests.head(url, timeout=10, allow_redirects=True).status_code < 400
@@ -126,6 +190,14 @@ def candidates(item, post):
     found = list((post.get("_facts") or {}).get("instagram") or [])   # from the research Google search (23 Dec)
     people = list(dict.fromkeys(str(u).strip().lstrip("@") for u in found + list(post.get("instagram") or []) if str(u).strip()))[:3]
     people = [u for u in people if re.fullmatch(r"[A-Za-z0-9._]{2,30}", u) and not BAD_HANDLE.search(u)]
+    if item.get("category") == "entertainment" and len(people) < 2:   # the research forgot someone's account
+        try:
+            for h in find_handles([str(n) for n in ((post.get("_facts") or {}).get("people") or [])][:3]):
+                if h.lower() not in {p.lower() for p in people}:
+                    people.append(h)
+            people = people[:3]
+        except Exception as e:
+            print(f"  account finder skipped: {str(e)[:80]}")
     focus = post.get("visual_focus") if isinstance(post.get("visual_focus"), dict) else {}
     fkeys = [str(k).lower() for k in (focus.get("keywords") or []) if str(k).strip()]
     about_focus = lambda c: sum(1 for k in fkeys if k in c.get("about", "").lower())   # caption mentions the focus

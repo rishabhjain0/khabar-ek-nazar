@@ -182,10 +182,12 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 print(f"    commons photo search skipped ({photo_query}): {str(e)[:120]}")
         # owner 2026-12-22: the photo of EVERY article about the story (the news link + the pages the writer read)
         links = [item.get("link", "")] + list((post.get("_facts") or {}).get("_links") or [])
+        if item.get("celeb_post"):   # owner 2026-12-30: a 📸 reel shows only the star's own posts (articles had look-alikes)
+            links = []
         from concurrent.futures import ThreadPoolExecutor
         with ThreadPoolExecutor(5) as ex:
-            ogs = [c for lst in ex.map(lambda l: media.article_images(l, item.get("source", "") if l == item.get("link") else ""),
-                                        links[:8]) for c in lst]
+            ogs = [{**c, "main_article": i == 0} for i, lst in enumerate(ex.map(
+                lambda l: media.article_images(l, item.get("source", "") if l == item.get("link") else ""), links[:8])) for c in lst]
         seen_og, hashes = set(), []
         for og_cand in ogs:
             try:   # owner 2026-12-28: the same photo on several websites counts once
@@ -1570,7 +1572,9 @@ def _ig_autofill(now, dry_run=False):
     q = store.queue()
     have = {e["id"] for e in q} | set(store.load("posts_log", {}))
     age = lambda it: ((now - datetime.fromisoformat(it["offered"])).total_seconds() / 3600 if it.get("offered") else 0) + it.get("age_h", 0)
-    pool = lambda items: [it for it in items if it["id"] not in have and it.get("category") in IG_TOPICS and age(it) <= 12]
+    done = [news.tokens(t) for t, _ in news._recent_titles()] + [news.tokens(e.get("headline", "")) for e in q if e.get("status") in ("approved", "posted")]
+    fresh = lambda it: not any(news.same_story(news.tokens(it.get("title", "")), d) for d in done)   # owner 2026-12-30: no repeats
+    pool = lambda items: [it for it in items if it["id"] not in have and it.get("category") in IG_TOPICS and age(it) <= 12 and fresh(it)]
     rank = lambda it: (bool(it.get("celeb_post")), it.get("category") == "entertainment", it.get("score", 0) - age(it))   # 📸 first
     cands = sorted(pool(store.load("offered", {}).values()), key=rank, reverse=True)
     if not cands:

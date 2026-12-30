@@ -147,15 +147,16 @@ BLOCKED_KEYWORDS = [
 # worst, evening 18-21 best), the BEST approved one at each of the 8 slots. Breaking news also counts.
 # Past 8, the Telegram bot asks for a second confirmation before anything is posted (worker/src/index.js).
 # (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
-POST_SLOTS_IST = ["11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"]   # owner 2026-12-28: Facebook works 13-19 (morning slots got 7-15 views, 20:30 got 30)
-DAILY_POST_LIMIT = 9    # one per Facebook slot (owner 2026-12-28)
+POST_SLOTS_IST = ["13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"]   # owner 2026-12-30: 11 and 12 dropped (median 12-13 views)
+# (was 11:00-19:00, owner 2026-12-28)   # owner 2026-12-28: Facebook works 13-19 (morning slots got 7-15 views, 20:30 got 30)
+DAILY_POST_LIMIT = 7    # one per Facebook slot (owner 2026-12-30, was 9)
 # OWNER'S RULES (2026-12-12, FB 8 -> 10 on 2026-12-15): YouTube max 5 a day · Facebook max 10 a day · Instagram as many as we have · Stories often.
 # Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
 # Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
 # owner 2026-12-28 (later): Instagram posts at most 8 reels a day, at these times only (best hours, no 09:00/14:00 dips)
 IG_TIMES = ["07:00", "10:00", "12:00", "15:00", "16:00", "18:00", "20:00", "22:00"]
 IG_DAILY_LIMIT = 8
-IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 20:00, 22:00 (the rest are Facebook slots too)
+IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 12:00, 20:00, 22:00 (the rest are Facebook slots too)
 # owner 2026-12-28: Instagram gets only Bollywood/entertainment and sports (592 / 141 views vs politics 65, schemes 42).
 # At the Instagram-only slots the bot posts an approved one, or makes one itself and posts it (no Telegram message).
 IG_TOPICS = {"entertainment"}   # owner 2026-12-29: Bollywood/entertainment only (sports removed: not working on Instagram)

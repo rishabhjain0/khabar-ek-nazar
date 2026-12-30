@@ -68,6 +68,8 @@ def candidates(now=None):
         if not (MIN_AGE_MIN / 60 <= age_h <= MAX_AGE_H) or p["id"] in used or AD.search(p.get("caption", "")):
             continue
         a = acc.get(p["handle"], {})
+        if a.get("group") == "media":   # owner 2026-12-30: paparazzi / media pages are backup footage only, never 📸 news
+            continue
         usual = footage.usual_likes(p["handle"]) or max(1, a.get("followers", 0) * 0.01)
         # a young post has had less time: compare with what the usual post has by now (~ half after 2 h)
         expected = usual * min(1.0, 0.35 + age_h / 3)
@@ -159,7 +161,23 @@ def run(now=None, dry_run=False):
         print("celebrity posts: nothing doing better than usual right now")
         return []
     picks = pick(cands)
-    items = [to_item(c, p, now) for c, p in picks]
+    items = []
+    from . import news
+    recent = [news.tokens(x) for x, _ in news._recent_titles()]   # what we covered in the last 48 h
+    recent += [news.tokens(o.get("title", "")) for o in store.load("offered", {}).values()
+               if o.get("celeb_post") and str(o.get("offered", "")) >= (now - __import__("datetime").timedelta(hours=48)).isoformat()]
+    stars = {str((o.get("celeb_post") or {}).get("star", "")).lower() for o in store.load("offered", {}).values()
+             if o.get("celeb_post") and str(o.get("offered", "")) >= (now - __import__("datetime").timedelta(hours=24)).isoformat()}
+    for c, p in picks:   # owner 2026-12-30: the same moment from two accounts was posted twice (2nd got 6 views)
+        it = to_item(c, p, now)
+        tok = news.tokens(it["title"])
+        star = str(p.get("star") or "").lower()
+        if any(news.same_story(tok, r) for r in recent) or (star and star in stars):
+            print(f"celebrity posts: skipped, already covered: {it['title'][:50]}")
+            continue
+        recent.append(tok)
+        stars.add(star)
+        items.append(it)
     print(f"celebrity posts: {len(cands)} candidates, {len(items)} news: " + " | ".join(i["title"][:40] for i in items))
     if dry_run or not items:
         return items
