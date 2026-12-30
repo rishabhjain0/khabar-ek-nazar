@@ -26600,7 +26600,9 @@
     "ig_commented": true,
     "own_comments": [
       "18006739818044001"
-    ]
+    ],
+    "yt_id": "mz_phnfr9Tw",
+    "yt_at": "2026-12-30T21:31:16.583714+05:30"
   },
   {
     "id": "f222775078c7",
@@ -26837,7 +26839,7 @@
   },
   {
     "id": "zbe1dbea2472",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-30T20:31:13.303221+05:30",
     "image": "output/2026-12-30_2031/zbe1dbea2472.jpg",
     "caption": "🚀 आकाशीय बिजली सूरज से कितनी गुना गर्म होती है?\n\nआकाशीय बिजली हवा को पचास हज़ार डिग्री फ़ारेनहाइट यानी करीब सत्ताईस हज़ार सात सौ डिग्री सेल्सियस तक गर्म कर सकती है। नोआ के अनुसार यह तापमान सूरज की सतह से करीब पांच गुना ज्यादा है। Lightning heats air up to 50,000°F, five times hotter than the Sun.\n\nस्रोत: National Oceanic and Atmospheric Administration (NOAA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Lightning #ScienceFacts #SunFacts #KhabarEkNazar",
@@ -26910,6 +26912,12 @@
     "reel_secs": 20.1,
     "fact": true,
     "cost_usd": 0.043986,
-    "tg_file": "BAACAgUAAxkDAAIHx2s1HcmX15MhhdmOrRuoUn47hEtHAALpIgACypSoVQYHvJZPRlJAPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHx2s1HcmX15MhhdmOrRuoUn47hEtHAALpIgACypSoVQYHvJZPRlJAPQQ",
+    "fb_post_id": "30381533704788054",
+    "posted": "2026-12-30T20:31:13.303221+05:30",
+    "commented": true,
+    "own_comments": [
+      "30381533704788054_1183484664473930"
+    ]
   }
 ]
