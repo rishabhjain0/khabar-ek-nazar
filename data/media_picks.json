@@ -1,22 +1,4 @@
 {
-  "0b12e527f635": {
-    "photos": [
-      "https://images.filmibeat.com/hi/img/2026/12/rahulanddisha2-22541798373330.jpg#half0",
-      "https://images.filmibeat.com/hi/img/2026/12/rahulanddisha2-22541798373330.jpg#half1"
-    ],
-    "videos": [],
-    "at": "2026-12-27T18:31:31.748122+05:30"
-  },
-  "b1a4122e82cf": {
-    "photos": [
-      "https://www.jagranimages.com/images/2026/12/27/template/image/joe-root-(1)-1798366544346_v.webp",
-      "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/27/461f465b-f448-49b7-b377-0bea46f1522b-730x548_1798372188921.jpg",
-      "https://images.thedailyjagran.com/images/2026/12/27/template/image/Joe-Root-(1)-1798364639773.webp",
-      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/27/8c3b2d06a55e4f6d9a22601799dc09671798369054748975_original.jpg?impolicy=abp_cdn&imwidth=1200"
-    ],
-    "videos": [],
-    "at": "2026-12-27T18:34:28.842413+05:30"
-  },
   "1f9f5bd6506c": {
     "photos": [
       "https://api.openverse.org/v1/images/fac9b4b7-e8b3-4258-94f2-a8e4f886ab1b/thumb/",
@@ -604,5 +586,13 @@
     "videos": [],
     "at": "2026-12-30T18:03:19.571921+05:30",
     "focus": "Alia Bhatt in a cabaret dress and feather headpiece"
+  },
+  "f222775078c7": {
+    "photos": [
+      "https://media.assettype.com/navbharatlive%2F2026-12-30%2Fnwdcq174%2FVaibhav-Sooryavanshi-icc-rankings.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
+    ],
+    "videos": [],
+    "at": "2026-12-30T19:02:13.653246+05:30",
+    "focus": "Vaibhav Suryavanshi batting on the cricket pitch"
   }
 }

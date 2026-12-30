@@ -26601,5 +26601,58 @@
     "own_comments": [
       "18006739818044001"
     ]
+  },
+  {
+    "id": "f222775078c7",
+    "status": "pending",
+    "created": "2026-12-30T19:01:08.742569+05:30",
+    "image": "output/2026-12-30_1901/f222775078c7.jpg",
+    "caption": "🏏 ICC रैंकिंग: 15 साल के वैभव सूर्यवंशी 14वें नंबर पर!\n📍 दुबई, संयुक्त अरब अमीरात\n\nआईसीसी टी20 रैंकिंग में 15 वर्षीय वैभव सूर्यवंशी 14वें स्थान पर पहुंचे।\nVaibhav Suryavanshi jumps to 14th spot in latest ICC T20 rankings.\n\nस्रोत: Amar Ujala\n📷 फ़ाइल फोटो: फोटो: navbharatlive.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #ICCRankings #TeamIndia #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNcjU4aFZ2UHYwczkzMVc4VDZ3cWZqTmtVX1FHRmZoUWR6ZWRxcHRiOXB2cWRkYkJ1VDRWNThaWmF4UUJkcGM5SmxkVjVDcHJRdXFJNE4wRzFadzFsYTlWR25aOVJ5djRPVjBmbFlZXzM4bHNRNVlxVmVuUEhkek1JN3poNjNyemxJTTgxNDRCRXEtYnRreHAzQnhlOHQzNnB6LVVSNFltckRYNWdDdTFIVVEzWXdNSTRKVzBfTUhRbGliSUFIUWg3TklmSHBGWEhlbVhLbU51WWFkSWh5?oc=5",
+    "category": "sports",
+    "headline": "ICC रैंकिंग: 15 साल के वैभव सूर्यवंशी 14वें नंबर पर!",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "15 साल के भारतीय खिलाड़ी की आईसीसी रैंकिंग में बड़ी उपलब्धि",
+    "gemini_calls": 6,
+    "photo": "og_image: navbharatlive.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "navbharatlive.com",
+        "url": "https://navbharatlive.com/sports/cricket/icc-t20-rankings-vaibhav-sooryavanshi-jumps-27-spots-abhishek-sharma-joint-number-1-ars24",
+        "credit": "फोटो: navbharatlive.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"15 साल का नया स्टार? 🏏\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "👤 इनकी फ़ोटो नहीं मिली: Vaibhav Sooryavanshi, Shubman Gill, Virat Kohli"
+    ],
+    "first_comment": "📌 आईसीसी वनडे रैंकिंग में शुभमन गिल नंबर-1 पर बरकरार हैं और विराट कोहली दूसरे स्थान पर हैं। क्या वैभव को जल्द टीम इंडिया में बड़ा मौका मिलना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-30_1901/f222775078c7.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या पंद्रह साल के वैभव सूर्यवंशी | भारतीय क्रिकेट के नए सुपरस्टार बन चुके हैं? | आईसीसी टी20 रैंकिंग में | उन्होंने सत्ताईस पायदान उछलकर | चौदहवां स्थान हासिल किया है। | उधर वनडे में शुभमन गिल पहले, | विराट कोहली दूसरे और | जसप्रीत बुमराह चौबीसवें नंबर पर पहुंचे।",
+    "reel_secs": 19.9,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.11377799999999999,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-30T19:21:08.742569+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHwWs1CCMx_Rjip9SFNOPzUvVtov6OAAK9IgACypSoVYHQC_mdVZ38PQQ",
+    "tg_msg": 1985
   }
 ]
