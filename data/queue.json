@@ -25872,7 +25872,9 @@
     ],
     "story_at": "2026-12-30T17:01:57.997035+05:30",
     "story_fb": "2151172675535728",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "7ZcRghkBjCw",
+    "yt_at": "2026-12-30T18:30:52.678019+05:30"
   },
   {
     "id": "0b780bfda701",
@@ -26459,7 +26461,10 @@
       "18026697092730563"
     ],
     "yt_id": "YASFFpHnobY",
-    "yt_at": "2026-12-30T17:01:47.963639+05:30"
+    "yt_at": "2026-12-30T17:01:47.963639+05:30",
+    "story_at": "2026-12-30T18:04:49.785503+05:30",
+    "story_fb": "",
+    "story_ig": "18009724902042212"
   },
   {
     "id": "be8acc548688",
@@ -26508,7 +26513,7 @@
   },
   {
     "id": "caaaece355ed",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-30T18:01:03.500129+05:30",
     "image": "output/2026-12-30_1801/caaaece355ed.jpg",
     "caption": "🎬 आलिया भट्ट का कैबरे अवतार, 'लव एंड वॉर' का फर्स्ट लुक!\n\nसंजय लीला भंसाली की फिल्म लव एंड वॉर से आलिया भट्ट का फर्स्ट लुक जारी हुआ।\nAlia Bhatt glamorous cabaret first look revealed from Sanjay Leela Bhansali film Love and War.\n\nस्रोत: Instagram @bhansaliproductions\n📷 फ़ाइल फोटो: 📷 @bhansaliproductions\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#LoveAndWar #AliaBhatt #SanjayLeelaBhansali #TrendingIndia",
@@ -26588,6 +26593,13 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.137471,
-    "tg_file": "BAACAgUAAxkDAAIHv2s0-kqZF1eIMXohFv5aHjLIc4ejAAKtIgACypSoVeIL_Y2ixbP3PQQ"
+    "tg_file": "BAACAgUAAxkDAAIHv2s0-kqZF1eIMXohFv5aHjLIc4ejAAKtIgACypSoVeIL_Y2ixbP3PQQ",
+    "ig_id": "18175644913474069",
+    "ig_only": true,
+    "posted": "2026-12-30T18:01:03.500129+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18006739818044001"
+    ]
   }
 ]
