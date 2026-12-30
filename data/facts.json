@@ -326,9 +326,10 @@
     "claim_en": "A lightning strike can heat the surrounding air channel up to 50,000 degrees Fahrenheit (approximately 27,700°C), which is about five times hotter than the surface of the Sun.",
     "source_url2": "https://www.weather.gov/safety/lightning-temperature",
     "id": "zbe1dbea2472",
-    "status": "approved",
+    "status": "posted",
     "offered": "2026-12-23T08:31:37.460258+05:30",
-    "approved": "2026-12-23T10:36:31.630226+05:30"
+    "approved": "2026-12-23T10:36:31.630226+05:30",
+    "posted": "2026-12-30T20:31:13.303221+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं कि भारत का मंगलयान किस तारीख को मंगल पहुंचा था?",

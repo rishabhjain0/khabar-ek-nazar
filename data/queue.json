@@ -26659,7 +26659,12 @@
     "commented": true,
     "own_comments": [
       "1949814789532234_1803332690764117"
-    ]
+    ],
+    "yt_id": "DNCDPT1wX2I",
+    "yt_at": "2026-12-30T20:05:54.163510+05:30",
+    "story_at": "2026-12-30T20:06:01.977657+05:30",
+    "story_fb": "1412507210813004",
+    "story_ig": ""
   },
   {
     "id": "76d5b0ddf12f",
@@ -26721,7 +26726,7 @@
   },
   {
     "id": "cec690ebfc1d",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-30T20:01:13.358151+05:30",
     "image": "output/2026-12-30_2001/cec690ebfc1d.jpg",
     "caption": "🎬 राखी सावंत बनीं लेडी गागा? नया लुक वायरल!\n\nराखी सावंत के पॉडकास्ट वाले नए ब्लॉन्ड लुक की सोशल मीडिया पर चर्चा।\nRakhi Sawant blonde curls look goes viral with Lady Gaga comparisons.\n\nस्रोत: Instagram @filmygyan\n📷 फ़ाइल फोटो: 📷 @filmygyan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RakhiSawant #LadyGaga #Filmygyan #ViralNews",
@@ -26765,6 +26770,146 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.097788,
-    "tg_file": "BAACAgUAAxkDAAIHxGs1FlNP6SUlAdwzgbnzId9PWVL1AALfIgACypSoVZiXbMhLX_6VPQQ"
+    "tg_file": "BAACAgUAAxkDAAIHxGs1FlNP6SUlAdwzgbnzId9PWVL1AALfIgACypSoVZiXbMhLX_6VPQQ",
+    "ig_id": "17971330697981645",
+    "ig_only": true,
+    "posted": "2026-12-30T20:01:13.358151+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18141075517584461"
+    ]
+  },
+  {
+    "id": "5f6df604d573",
+    "status": "pending",
+    "created": "2026-12-30T20:31:13.303221+05:30",
+    "image": "output/2026-12-30_2031/5f6df604d573.jpg",
+    "caption": "🗞️ ब्राजील के गोलकीपर डायोजेनिस की नाव हादसे में मौत\n📍 रियो डी जेनेरियो, ब्राजील\n\nब्राजील के गोलकीपर डायोजेनिस विनिसियस और उनके परिजनों की नाव हादसे में मौत हुई।\nBrazilian goalkeeper Diogenes Vinicius and family died in a tragic boat accident.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: independent.co.uk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DiogenesVinicius #SantosFC #Brazil #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQajFDaEdXVXhFNDA4LVpEN1E2NHF6MDhrWnVKWC1hN3NIUmkzV21OVEZzdTV0Rm0ycmFkZ196VFZQYkd5THBhN3V6SkhqSzNBakRsQ2k4dHQ2Q1JNeFZqeUQyXzlDSjhlVDRMcEtGSnB3WlBRM1VNVWh0c2FneHVTOWR2ZHB2WlFEZHl6ZG81Q0N5T2VETXN5ekl6TGZxMmplbHRPYWMzYXpVa1IxRnhVU2pGeElGQXRkemRnX1F4VkYxM21XX2Rvb3NjWFZMLVdPWUHSAdcBQVVfeXFMTUtKa1BOakNOZDJGLUIxT0lGZ2dvVm43V2JxcmdRdjAtMlpsR29saFA2RjRDdDBNLTFfNXFFbVZnNDJsR0lrVGhZNGRPSHg2dk82OGt6VDVFRnM3ZHpQLWJlaTNfZmctczRXX2tmeFpVRTZMb3IxZDgxNW83ekRQbjRkbllxTlFaWjlhQ0Yyc1RqV2p1b2V0QVJKWHo3TU5VTktNZXRIcFV2QXU2Wks0OEZrbDRFZThEbTV5SWdmb3JYMFFjNGZQbnZrbmJqSG9CTE9sV3Awemc?oc=5",
+    "category": "india",
+    "headline": "ब्राजील के गोलकीपर डायोजेनिस की नाव हादसे में मौत",
+    "score": 24,
+    "rank": 6,
+    "rank_why": "ब्राजील के मशहूर फुटबॉलर और परिवार की दर्दनाक मौत",
+    "gemini_calls": 4,
+    "photo": "og_image: independent.co.uk",
+    "media": [
+      {
+        "type": "photo",
+        "source": "independent.co.uk",
+        "url": "https://www.independent.co.uk/bulletin/sport/diogenes-vinicius-da-silva-death-brazil-b3110156.html",
+        "credit": "फोटो: independent.co.uk",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "skysports.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Miguel Vinicius, Vilma Maria Silva"
+    ],
+    "first_comment": "📌 सांतोस क्लब ने इस दर्दनाक हादसे के बाद तीन दिन के आधिकारिक शोक का ऐलान किया है। ऐसे हादसों को रोकने के लिए क्या किया जाना चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-30_2031/5f6df604d573.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ब्राजील के गोलकीपर | डायोजेनिस विनिसियस के साथ | दर्दनाक हादसा हुआ। | रियो डी जेनेरियो में | नाव पलटने से | पच्चीस साल के गोलकीपर की | मौत हो गई। | इस हादसे में | उनके ग्यारह महीने के बेटे | और मां की भी | जान चली गई।",
+    "reel_secs": 17.9,
+    "hook_style": "name_suspense",
+    "cost_usd": 0.042197,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHxWs1HVEFOfVlaqTHcLSE0_ZwlFQJAALlIgACypSoVQKwVW6TisffPQQ",
+    "tg_msg": 1989
+  },
+  {
+    "id": "zbe1dbea2472",
+    "status": "approved",
+    "created": "2026-12-30T20:31:13.303221+05:30",
+    "image": "output/2026-12-30_2031/zbe1dbea2472.jpg",
+    "caption": "🚀 आकाशीय बिजली सूरज से कितनी गुना गर्म होती है?\n\nआकाशीय बिजली हवा को पचास हज़ार डिग्री फ़ारेनहाइट यानी करीब सत्ताईस हज़ार सात सौ डिग्री सेल्सियस तक गर्म कर सकती है। नोआ के अनुसार यह तापमान सूरज की सतह से करीब पांच गुना ज्यादा है। Lightning heats air up to 50,000°F, five times hotter than the Sun.\n\nस्रोत: National Oceanic and Atmospheric Administration (NOAA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Lightning #ScienceFacts #SunFacts #KhabarEkNazar",
+    "source_link": "https://www.weather.gov/safety/lightning-temperature",
+    "category": "science",
+    "headline": "आकाशीय बिजली सूरज से कितनी गुना गर्म होती है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "सूर्य और बिजली की यह तुलना काफी चौंकाने वाली है",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + weather_rain",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-226276/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "NASA",
+        "url": "https://images.nasa.gov/details/S74-23458",
+        "credit": "📷 NASA",
+        "license": "NASA public domain",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "NASA",
+        "url": "https://images.nasa.gov/details/AFRC2017-0233-005",
+        "credit": "📷 NASA",
+        "license": "NASA public domain",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-16160/",
+        "credit": "Macb3t",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 30,
+      "issues": [
+        "2 जगह काली स्क्रीन",
+        "1 जगह असली तस्वीर नहीं (सादा बैकग्राउंड)"
+      ]
+    },
+    "warnings": [
+      "🔍 क्वालिटी 30/100: 2 जगह काली स्क्रीन, 1 जगह असली तस्वीर नहीं (सादा बैकग्राउंड)"
+    ],
+    "first_comment": "📌 आकाशीय बिजली सूर्य की सतह से भी पांच गुना ज्यादा गर्म हो सकती है! क्या आपको पहले यह बात पता थी?",
+    "format": "reel",
+    "video": "output/2026-12-30_2031/zbe1dbea2472.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं आकाशीय बिजली कितनी गर्म होती है? | यह हवा को पचास हज़ार डिग्री फ़ारेनहाइट यानी लगभग सत्ताईस हज़ार सात सौ डिग्री सेल्सियस तक गर्म कर सकती है। | अमेरिकी एजेंसी नोआ के अनुसार, यह तापमान सूरज की सतह से करीब पांच गुना ज्यादा है!",
+    "reel_secs": 20.1,
+    "fact": true,
+    "cost_usd": 0.043986,
+    "tg_file": "BAACAgUAAxkDAAIHx2s1HcmX15MhhdmOrRuoUn47hEtHAALpIgACypSoVQYHvJZPRlJAPQQ"
   }
 ]
