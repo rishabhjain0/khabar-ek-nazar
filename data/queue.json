@@ -26149,5 +26149,156 @@
     ],
     "yt_id": "mA1AZNjF7WQ",
     "yt_at": "2026-12-30T13:01:28.775676+05:30"
+  },
+  {
+    "id": "fd01a5aaa75d",
+    "status": "pending",
+    "created": "2026-12-30T15:01:12.790686+05:30",
+    "image": "output/2026-12-30_1501/fd01a5aaa75d.jpg",
+    "caption": "🏛️ आदिवासी कल्याण: संसद में विपक्ष पर बरसे पीएम मोदी\n📍 नई दिल्ली\n\nसंसद में आदिवासी कल्याण पर चर्चा के बीच पीएम मोदी ने विपक्ष के झूठ का पर्दाफाश करने की बात कही है। Prime Minister Narendra Modi targeted the opposition over tribal welfare discussions in Parliament.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: bhaskar.com\n🎥 वीडियो सौजन्य: 📷 @kiren.rijiju\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #Parliament #TribalWelfare #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOUjdXcDRuQkpoLVJCb1ZQREhPb3NxRkhGQ1lEQjExSnpyVFZRand2UzBITzdZNG9QM2JpcVpPR3gxM1RDUjhXVmIzc2NFNkhlbG54cER6ZUpaTzYxZlpuSDFtc3B0UUJkUFRtdEJ4U2RWdjZxMUxIYm94ckVYM0l4bGtTdHM1M2RUbUx4bkxoYnNtelR5ZDZac285ZHJrX2NYbVZ5bWpMdzJXLTFMdFNLMkp2OEFVVHV6Yk1nWUdQZnh2QkVxSWlCMmZVajEtQ09MdXNJWnRhNlBCSFA1M0JrWDRUeVZXZw?oc=5",
+    "category": "politics",
+    "headline": "आदिवासी कल्याण: संसद में विपक्ष पर बरसे पीएम मोदी",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "संसद में राजनीतिक टकराव और आदिवासी कल्याण की चर्चा।",
+    "gemini_calls": 6,
+    "photo": "Instagram @kiren.rijiju video + og_image: bhaskar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "bhaskar.com",
+        "url": "https://www.bhaskar.com/g/national/news/parliament-tribal-rights-debate-pm-modi-statement-opposition-lies-140142609.html",
+        "credit": "फोटो: bhaskar.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @kiren.rijiju",
+        "url": "https://www.instagram.com/reel/DhhRB4aOpto/",
+        "credit": "📷 @kiren.rijiju",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @kiren.rijiju",
+        "url": "https://www.instagram.com/reel/DhfKmzlOZpp/",
+        "credit": "📷 @kiren.rijiju",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 51 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "👤 इनकी फ़ोटो नहीं मिली: Jual Oram, Kiren Rijiju"
+    ],
+    "first_comment": "📌 प्रधानमंत्री नरेंद्र मोदी ने 30 दिसंबर 2026 को सोशल मीडिया पर यह बात कही। | क्या संसद में आदिवासी कल्याण के मुद्दों पर राजनीति हो रही है?",
+    "format": "reel",
+    "video": "output/2026-12-30_1501/fd01a5aaa75d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "संसद में विपक्ष का बड़ा झूठ बेनकाब हो गया है। पीएम नरेंद्र मोदी ने आदिवासी कल्याण पर संसद में हुई चर्चा की सराहना की। उन्होंने कहा कि भाजपा सांसदों ने सदन में मजबूती से तथ्य सामने रखे।",
+    "reel_secs": 15.1,
+    "hook_style": "quote",
+    "auto": true,
+    "cost_usd": 0.128046,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-30T15:21:12.790686+05:30",
+    "tg_file": "BAACAgUAAxkDAAIHuGs00B_ouxSGDgABKX2fLZ3Mt6HX7AACCiIAAsqUqFWdmHNlfw7DXD0E",
+    "tg_msg": 1976
+  },
+  {
+    "id": "c5ffc6dd1a7f",
+    "status": "approved",
+    "created": "2026-12-30T15:01:12.790686+05:30",
+    "image": "output/2026-12-30_1501/c5ffc6dd1a7f.jpg",
+    "caption": "🎬 इमरान खान और जेनेलिया डिसूजा 18 साल बाद साथ दिखे!\n📍 मुंबई, महाराष्ट्र\n\nइमरान खान और जेनेलिया डिसूजा 18 साल बाद फिल्म में साथ नजर आए।\nImran Khan and Genelia D'Souza reunite on screen after 18 years.\n\nस्रोत: Instagram @voompla\n📷 फ़ाइल फोटो: 📷 @voompla\n🎥 वीडियो सौजन्य: 📷 @voompla\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ImranKhan #GeneliaDSouza #JaaneTuYaJaaneNa #TrendingIndia",
+    "source_link": "https://www.instagram.com/reel/DhkAkUuz3G-/",
+    "category": "entertainment",
+    "headline": "इमरान खान और जेनेलिया डिसूजा 18 साल बाद साथ दिखे!",
+    "score": 44.42,
+    "rank": 7,
+    "rank_why": "पॉपुलर ऑन-स्क्रीन जोड़ी का 18 साल बाद रीयूनियन दर्शकों को रोकेगा।",
+    "gemini_calls": 8,
+    "photo": "Instagram @voompla video + Instagram @voompla",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @voompla",
+        "url": "https://www.instagram.com/reel/DhkAkUuz3G-/",
+        "credit": "📷 @voompla",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Instagram @voompla",
+        "url": "https://www.instagram.com/reel/DhkAkUuz3G-/",
+        "credit": "📷 @voompla",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "hindustantimes.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "indulgexpress.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "radiocity.in",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"इमरान-जेनेलिया फिर साथ? 😍\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "📸 voice Imran Khan के नाम से शुरू नहीं होती"
+    ],
+    "first_comment": "📌 यह सरप्राइज कैमियो नेटफ्लिक्स की फिल्म 'अधूरे हम अधूरे तुम' में देखने को मिला। क्या आपको 'जाने तू... या जाने ना' की जय-अदिति की जोड़ी याद है?",
+    "format": "reel",
+    "video": "output/2026-12-30_1501/c5ffc6dd1a7f.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "इमरान खान ने अठारह साल बाद ऐसा क्या किया कि फैंस खुशी से झूम उठे? | 2008 की फिल्म 'जाने तू... या जाने ना' के ये सितारे | नेटफ्लिक्स की फिल्म 'अधूरे हम अधूरे तुम' में | सरप्राइज कैमियो में साथ दिखे, | जहाँ जेनेलिया अदिति के रूप में दिखीं।",
+    "reel_secs": 22.4,
+    "hook_style": "name_suspense",
+    "celeb_post": "voompla",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.216858,
+    "tg_file": "BAACAgUAAxkDAAIHuWs00TnEO35WV5wkOLoBBmXBlJfzAAIPIgACypSoVXcX2GK6Z-SbPQQ"
   }
 ]

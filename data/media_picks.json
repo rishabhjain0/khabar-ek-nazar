@@ -1,32 +1,4 @@
 {
-  "0f946bce6d1f": {
-    "photos": [
-      "https://images.timesnownews.com/thumb/msid-156729544,thumbsize-230899,width-1280,height-720,resizemode-75/156729544.jpg",
-      "https://static.indiatvnews.com/ins-web/images/IndiaTV_500x500.png"
-    ],
-    "videos": [],
-    "at": "2026-12-27T14:20:19.726378+05:30"
-  },
-  "dd663f9e9f40": {
-    "photos": [
-      "https://cdn.images.express.co.uk/img/dynamic/78/1200x630/7289290.jpg",
-      "https://nilepost.co.ug/new_cms/wp-content/uploads/2026/12/d307bbd0-0144-11f2-a84a-8b8cbb0ee789.jpg.webp"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2016/10/18/6015-187893769_medium.jpg",
-      "https://cdn.pixabay.com/video/2022/12/11/142541-780232245_medium.jpg"
-    ],
-    "at": "2026-12-27T14:22:48.665793+05:30"
-  },
-  "fc0e04cbfebd": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b30b5eb83fcc-virat-kohli--anushka-sharma-275330810-16x9.jpeg",
-      "https://cf-img-a-in.tosshub.com/lingo/nwtak/images/story/202612/6b30bc4f4409c-virat-kohli-272046448-16x9.png#half0",
-      "https://img.naidunia.com/naidunia/ndnimg/27122026/27_12_2026-virat_kohli_slams_fans_car_stopped.jpg#half0"
-    ],
-    "videos": [],
-    "at": "2026-12-27T14:36:25.224420+05:30"
-  },
   "09ea26f0dc01": {
     "photos": [
       "https://cdn.zeenews.com/sites/default/files/2026/12/27/38689-virat-47.jpg",
@@ -604,5 +576,30 @@
     "videos": [],
     "at": "2026-12-30T12:33:06.564391+05:30",
     "focus": "Former cricket umpire SK Bansal"
+  },
+  "fd01a5aaa75d": {
+    "photos": [
+      "https://images.bhaskarassets.com/thumb/730x0/web2images/521/2026/12/30/cover_1798607777201.jpg",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Prime_Minister_Narendra_Modi_at_Parliament_House.jpg/1280px-Prime_Minister_Narendra_Modi_at_Parliament_House.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/DhhRB4aOpto/",
+      "https://www.instagram.com/reel/DhfKmzlOZpp/"
+    ],
+    "at": "2026-12-30T15:03:07.821866+05:30",
+    "focus": "Narendra Modi speaking in Parliament"
+  },
+  "c5ffc6dd1a7f": {
+    "photos": [
+      "https://www.instagram.com/reel/DhkAkUuz3G-/",
+      "https://www.hindustantimes.com/ht-img/img/2026/07/24/original/Monica-Photo_1784913972264_1784913977351_712c1c4a-3e7d-42ba-9bd5-30d217eaccc4.JPEG",
+      "https://cf-images.assettype.com/indulgexpress%2F2026-12-25%2F52xnt86c%2FLead-2026-12-25T171030.901.png?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100",
+      "https://images.radiocity.in/images/uploads/emraanhashmigunmaasterg9review2026_d.png"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/DhkAkUuz3G-/"
+    ],
+    "at": "2026-12-30T15:06:27.593445+05:30",
+    "focus": "Imran Khan and Genelia D'Souza chatting outdoors on red plastic chairs"
   }
 }
