@@ -25867,7 +25867,7 @@
   },
   {
     "id": "0b780bfda701",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-30T09:36:56.546697+05:30",
     "image": "output/2026-12-30_0936/0b780bfda701.jpg",
     "caption": "📱 हुंडई की नई 7-सीटर एसयूवी, फॉर्च्यूनर से मुकाबला\n📍 भारत\n\nहुंडई भारतीय बाजार के लिए नई 7-सीटर एसयूवी ला रही है जिसका मुकाबला टोयोटा फॉर्च्यूनर से होगा। Hyundai is testing a new 7-seater SUV in India to rival Toyota Fortuner by 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: aajtak.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HyundaiSUV #ToyotaFortuner #CarNews #TrendingIndia",
@@ -25915,7 +25915,13 @@
     ],
     "cost_usd": 0.055117,
     "tg_file": "BAACAgUAAxkDAAIHrms0hFl2a4XwwuG-UrjKVKw_HG6-AAK-IAACypSoVaU7udIxCoHyPQQ",
-    "tg_msg": 1966
+    "tg_msg": 1966,
+    "fb_post_id": "1756531116093539",
+    "posted": "2026-12-30T14:01:12.008588+05:30",
+    "commented": true,
+    "own_comments": [
+      "1756531116093539_1756359002507025"
+    ]
   },
   {
     "id": "acc148b4c650",
@@ -26076,7 +26082,10 @@
     "commented": true,
     "own_comments": [
       "1954642449067550_1173976225436536"
-    ]
+    ],
+    "story_at": "2026-12-30T14:01:30.412065+05:30",
+    "story_fb": "1724098959337473",
+    "story_ig": ""
   },
   {
     "id": "372557bb6c45",
