@@ -1223,32 +1223,32 @@
       "usd": 0.10347
     },
     "write": {
-      "calls": 15,
-      "in": 76853,
-      "out": 33375,
+      "calls": 17,
+      "in": 79880,
+      "out": 38820,
       "searches": 0,
-      "usd": 0.250741
+      "usd": 0.286438
     },
     "check": {
-      "calls": 6,
-      "in": 8458,
-      "out": 302,
+      "calls": 7,
+      "in": 8991,
+      "out": 361,
       "searches": 0,
-      "usd": 0.003293
+      "usd": 0.0036
     },
     "photo_check": {
-      "calls": 7,
-      "in": 98034,
-      "out": 1072,
+      "calls": 8,
+      "in": 101014,
+      "out": 1158,
       "searches": 0,
-      "usd": 0.03209
+      "usd": 0.033199
     },
     "voice": {
-      "calls": 14,
-      "in": 6070,
-      "out": 3842,
+      "calls": 16,
+      "in": 7000,
+      "out": 4453,
       "searches": 0,
-      "usd": 0.063316
+      "usd": 0.073512
     },
     "_previews": {
       "n": 6,

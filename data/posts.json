@@ -1,68 +1,4 @@
 {
-  "zaa6b54270d7": {
-    "at": "2026-12-26T10:32:15.333852+05:30",
-    "post": {
-      "headline": "दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?",
-      "highlight": "रेलवे आर्च ब्रिज",
-      "points": [
-        "जम्मू-कश्मीर में चिनाब नदी पर निर्मित",
-        "नदी तल से 359 मीटर ऊंचा",
-        "260 किमी प्रति घंटा आंधी रोधी"
-      ],
-      "description": "जम्मू-कश्मीर में बना चिनाब ब्रिज दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज है। यह नदी तल से 359 मीटर की ऊंचाई पर स्थित है। Chenab Rail Bridge is the world's highest railway arch bridge.",
-      "photo_topic": "train_railway",
-      "photo_search": "Chenab Rail Bridge",
-      "broll": "railway arch bridge mountains",
-      "visual_queries": [
-        "Chenab rail bridge",
-        "Chenab arch bridge Kashmir"
-      ],
-      "cta": {
-        "type": "follow",
-        "say": "ऐसे अनोखे तथ्यों के लिए फॉलो करें।"
-      },
-      "hashtags": [
-        "#ChenabBridge",
-        "#IndianRailways",
-        "#IncredibleIndia",
-        "#GKFacts"
-      ],
-      "first_comment": "📌 यह ब्रिज एफिल टॉवर से भी ऊंचा है! क्या आप कभी इस ट्रैक पर सफर करना चाहेंगे?",
-      "reel_format": "question",
-      "reel_format_2": "plain",
-      "hook_type": "question",
-      "hook_number": "",
-      "reel_hook": "दुनिया का सबसे ऊंचा रेलवे ब्रिज?",
-      "value": {
-        "what": "दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज",
-        "who": "भारतीय रेलवे",
-        "when_where": "जम्मू-कश्मीर, चिनाब नदी",
-        "number": "359 मीटर ऊंचाई, 260 किमी/घंटा हवा",
-        "why": "भारी भूकंप और तेज आंधी सहने में सक्षम"
-      },
-      "fact_tags": [
-        "🌉 चिनाब रेल ब्रिज",
-        "📏 359 मीटर ऊंचा",
-        "📚 Press Information Bureau (PIB)"
-      ],
-      "voice": "क्या आप जानते हैं सबसे ऊंचा रेलवे ब्रिज कहां है? | यह जम्मू-कश्मीर का चिनाब रेल ब्रिज है। | नदी से तीन सौ उनसठ मीटर ऊंचा यह ढांचा, | दो सौ साठ किलोमीटर प्रति घंटे की आंधी सह सकता है।",
-      "voice_tone": "warm, curious and lively",
-      "rank": 7,
-      "rank_why": "भारत की अद्वितीय इंजीनियरिंग उपलब्धि का रोचक तथ्य",
-      "sensitive": false,
-      "_photo_credit": "Konkan Railway Corporation Limited / Wikimedia Commons (GODL-India)",
-      "_facts": {}
-    },
-    "item": {
-      "id": "zaa6b54270d7",
-      "category": "india",
-      "title": "क्या आप जानते हैं दुनिया का सबसे ऊंचा रेलवे आर्च ब्रिज कहां है?",
-      "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1910926",
-      "source": "Press Information Bureau (PIB)",
-      "score": 20,
-      "fact": true
-    }
-  },
   "16b1bbfe25ce": {
     "at": "2026-12-26T12:01:18.927027+05:30",
     "post": {
@@ -9850,6 +9786,70 @@
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSFl0aVlCeXh0Wm5kZ1luZnRIc210VnNuZTczelNNU21CTy1iSFlRVjcxNVl3eE55VGd0Vmx4cmdSRXFWNk9JYWdZbGFsdXpJYi1oclJaY0w1R3QxaWJBNGtsSm1HbGhUMUFQZW5Xd3JHZVZYSzJMamZmdFJJN0c5TXlIRjdkUUdYS0sya3VMOGRUTmFoRWVJQkM5WmlhVjVpRTdxenNHNUsyeU5mZi1QSkgwN0VPTl9PZlRyV2xETERHMERoQllnREl6bW45MnJodlVlb2szZm81cXpuY2ZUbUt6dVJYck1TaUhQT20zZUl0clQ3WVE?oc=5",
       "source": "Jagran",
       "score": 21
+    }
+  },
+  "zead603aa3f2": {
+    "at": "2026-12-30T11:31:11.788624+05:30",
+    "post": {
+      "headline": "धरती पर सबसे ज़्यादा बारिश किस जगह होती है?",
+      "highlight": "सर्वाधिक वार्षिक वर्षा",
+      "points": [
+        "मेघालय का मासिनराम पृथ्वी पर सबसे नम स्थान",
+        "सालाना औसतन 11,873 मिलीमीटर वर्षा दर्ज",
+        "गिनीज वर्ल्ड रिकॉर्ड्स में दर्ज सर्वाधिक बारिश का रिकॉर्ड"
+      ],
+      "description": "गिनीज वर्ल्ड रिकॉर्ड्स के अनुसार मेघालय का मासिनराम पृथ्वी पर सबसे अधिक औसत वार्षिक वर्षा वाला स्थान है। यहाँ प्रतिवर्ष औसतन 11,873 मिलीमीटर बारिश दर्ज की जाती है।",
+      "photo_topic": "weather_rain",
+      "photo_search": "Mawsynram Meghalaya heavy rainfall",
+      "broll": "heavy rain green hills mawsynram",
+      "visual_queries": [
+        "Mawsynram Meghalaya rainfall",
+        "wettest place on earth Mawsynram"
+      ],
+      "cta": {
+        "type": "follow",
+        "say": "ऐसी रोचक जानकारियों के लिए फॉलो करें।"
+      },
+      "hashtags": [
+        "#Mawsynram",
+        "#Meghalaya",
+        "#Rainfall",
+        "#GuinnessWorldRecords",
+        "#GK"
+      ],
+      "first_comment": "📌 मेघालय का मासिनराम सालाना 11,873 मिमी बारिश के साथ दुनिया का सबसे नम स्थान है। क्या आपके इलाके में इस साल अच्छी बारिश हुई?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "धरती पर सबसे ज़्यादा बारिश कहां?",
+      "value": {
+        "what": "पृथ्वी पर सबसे अधिक औसत वार्षिक वर्षा का रिकॉर्ड",
+        "who": "मासिनराम",
+        "when_where": "मेघालय, भारत",
+        "number": "11,873 मिलीमीटर प्रतिवर्ष",
+        "why": "गिनीज वर्ल्ड रिकॉर्ड्स में पृथ्वी का सबसे अधिक वर्षा वाला स्थान दर्ज"
+      },
+      "fact_tags": [
+        "🌧️ मासिनराम मेघालय",
+        "📏 11,873 मिमी वर्षा",
+        "📚 Guinness World Records"
+      ],
+      "voice": "क्या आप जानते हैं कि धरती पर सबसे अधिक वार्षिक वर्षा कहाँ होती है? गिनीज़ वर्ल्ड रिकॉर्ड्स के अनुसार मेघालय का मासिनराम पृथ्वी पर सर्वाधिक औसत वार्षिक वर्षा वाला स्थान है। यहाँ प्रतिवर्ष औसतन ग्यारह हज़ार आठ सौ तिहत्तर मिलीमीटर बारिश दर्ज की जाती है।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "विश्व रिकॉर्ड और भारत के भूगोल से जुड़ा बेहद लोकप्रिय व ज्ञानवर्धक तथ्य",
+      "sensitive": false,
+      "_facts": {}
+    },
+    "item": {
+      "id": "zead603aa3f2",
+      "category": "india",
+      "title": "क्या आप जानते हैं कि धरती पर सबसे अधिक वार्षिक वर्षा किस जगह होती है?",
+      "link": "https://www.guinnessworldrecords.com/world-records/highest-rainfall-annually",
+      "source": "Guinness World Records",
+      "score": 20,
+      "fact": true
     }
   }
 }

@@ -25490,7 +25490,7 @@
   },
   {
     "id": "f22bcbb3b3ba",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-29T23:31:18.149224+05:30",
     "image": "output/2026-12-29_2331/f22bcbb3b3ba.jpg",
     "caption": "📱 गूगल पर साइबर हमला, दो एआई मॉडल का कोड लीक\n📍 सैन फ्रांसिस्को, अमेरिका\n\nगूगल पर साइबर हमले में दो जेमिनी एआई मॉडल का कोड लीक हुआ है।\nGoogle experienced a cyber attack with two Gemini AI models code leaked.\n\nस्रोत: Dainik Bhaskar\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Google #GeminiAI #CyberAttack #BreakingNews",
@@ -25549,7 +25549,16 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIHlmsz9gYk0wABnIaZAjLZ84Zq7m9LMAACeCsAAnq2oFUzedgM_-dFsj0E",
-    "tg_msg": 1942
+    "tg_msg": 1942,
+    "fb_post_id": "2050159905676958",
+    "posted": "2026-12-30T11:00:51.908756+05:30",
+    "commented": true,
+    "own_comments": [
+      "2050159905676958_2194946214464704"
+    ],
+    "story_at": "2026-12-30T11:01:11.624799+05:30",
+    "story_fb": "1184007247721234",
+    "story_ig": ""
   },
   {
     "id": "c696cddd6173",
@@ -25626,7 +25635,9 @@
     ],
     "story_at": "2026-12-30T07:04:05.748019+05:30",
     "story_fb": "",
-    "story_ig": "18235605526334143"
+    "story_ig": "18235605526334143",
+    "yt_id": "SGp866f3mGM",
+    "yt_at": "2026-12-30T11:01:06.880995+05:30"
   },
   {
     "id": "424baa990039",
@@ -25975,5 +25986,74 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIHsGs0kKpdeuRJI1KIfQGAVk9HML_SAALcIAACypSoVdb2VsawVMHQPQQ",
     "tg_msg": 1968
+  },
+  {
+    "id": "zead603aa3f2",
+    "status": "approved",
+    "created": "2026-12-30T11:31:11.788624+05:30",
+    "image": "output/2026-12-30_1131/zead603aa3f2.jpg",
+    "caption": "🗞️ धरती पर सबसे ज़्यादा बारिश किस जगह होती है?\n\nगिनीज वर्ल्ड रिकॉर्ड्स के अनुसार मेघालय का मासिनराम पृथ्वी पर सबसे अधिक औसत वार्षिक वर्षा वाला स्थान है। यहाँ प्रतिवर्ष औसतन 11,873 मिलीमीटर बारिश दर्ज की जाती है।\n\nस्रोत: Guinness World Records\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mawsynram #Meghalaya #Rainfall #GuinnessWorldRecords",
+    "source_link": "https://www.guinnessworldrecords.com/world-records/highest-rainfall-annually",
+    "category": "india",
+    "headline": "धरती पर सबसे ज़्यादा बारिश किस जगह होती है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "विश्व रिकॉर्ड और भारत के भूगोल से जुड़ा बेहद लोकप्रिय व ज्ञानवर्धक तथ्य",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + weather_rain",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-26369/",
+        "credit": "Hans",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-223788/",
+        "credit": "DancingSky",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-26369/",
+        "credit": "Hans",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "highlight के शब्द headline में अक्षरशः मौजूद नहीं हैं",
+      "description में पहले 2 छोटे वाक्य हिंदी में (। से ख़त्म) और फिर 1-2 छोटे वाक्य English में (. से ख़त्म) होने चाहिए",
+      "voice में 62 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 मेघालय का मासिनराम सालाना 11,873 मिमी बारिश के साथ दुनिया का सबसे नम स्थान है। क्या आपके इलाके में इस साल अच्छी बारिश हुई?",
+    "format": "reel",
+    "video": "output/2026-12-30_1131/zead603aa3f2.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या आप जानते हैं कि धरती पर सबसे अधिक वार्षिक वर्षा कहाँ होती है? गिनीज़ वर्ल्ड रिकॉर्ड्स के अनुसार मेघालय का मासिनराम पृथ्वी पर सर्वाधिक औसत वार्षिक वर्षा वाला स्थान है। यहाँ प्रतिवर्ष औसतन ग्यारह हज़ार आठ सौ तिहत्तर मिलीमीटर बारिश दर्ज की जाती है।",
+    "reel_secs": 19.6,
+    "fact": true,
+    "cost_usd": 0.047309,
+    "tg_file": "BAACAgUAAxkDAAIHs2s0nrlBxScJCScKwnjIqlXLO-K2AAIgIQACypSoVX7Y82HmrTbqPQQ"
   }
 ]
