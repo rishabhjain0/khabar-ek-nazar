@@ -25704,7 +25704,7 @@
   },
   {
     "id": "ff89629578a8",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-30T09:32:27.049846+05:30",
     "image": "output/2026-12-30_0932/ff89629578a8.jpg",
     "caption": "🎬 कास्टिंग काउच पर एक्ट्रेस निबेदिता पाल का बड़ा खुलासा!\n📍 मुंबई, महाराष्ट्र\n\nएक्ट्रेस निबेदिता पाल ने कास्टिंग काउच और शो से निकाले जाने का खुलासा किया।\nActress Nibedita Pal reveals casting couch experience and sudden replacement.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: grandpeoples.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NibeditaPal #CastingCouch #Splitsvilla10 #ViralNews",
@@ -25772,7 +25772,14 @@
     ],
     "cost_usd": 0.047275,
     "tg_file": "BAACAgUAAxkDAAIHoms0g1xjD-QTNA0Xes4r52tLQYBUAAK8IAACypSoVSHZmxOOE7Y0PQQ",
-    "tg_msg": 1954
+    "tg_msg": 1954,
+    "ig_id": "18446791879197359",
+    "ig_only": true,
+    "posted": "2026-12-30T10:01:12.736601+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17939789088422828"
+    ]
   },
   {
     "id": "8fc5f73eab67",
@@ -25891,5 +25898,82 @@
     "cost_usd": 0.055117,
     "tg_file": "BAACAgUAAxkDAAIHrms0hFl2a4XwwuG-UrjKVKw_HG6-AAK-IAACypSoVaU7udIxCoHyPQQ",
     "tg_msg": 1966
+  },
+  {
+    "id": "acc148b4c650",
+    "status": "approved",
+    "created": "2026-12-30T10:31:12.559285+05:30",
+    "image": "output/2026-12-30_1031/acc148b4c650.jpg",
+    "caption": "🗞️ कश्मीर में बर्फबारी से 24 लोगों की मौत, सेना ने बचाए 1000 लोग\n📍 श्रीनगर, जम्मू और कश्मीर\n\nकश्मीर में भारी बर्फबारी और हिमस्खलन से 24 मौतें, सेना ने बचाए 1000 लोग।\nHeavy snowfall in Kashmir causes 24 deaths, army rescues 1000 people.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KashmirSnowfall #IndianArmy #JammuKashmir #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSFl0aVlCeXh0Wm5kZ1luZnRIc210VnNuZTczelNNU21CTy1iSFlRVjcxNVl3eE55VGd0Vmx4cmdSRXFWNk9JYWdZbGFsdXpJYi1oclJaY0w1R3QxaWJBNGtsSm1HbGhUMUFQZW5Xd3JHZVZYSzJMamZmdFJJN0c5TXlIRjdkUUdYS0sya3VMOGRUTmFoRWVJQkM5WmlhVjVpRTdxenNHNUsyeU5mZi1QSkgwN0VPTl9PZlRyV2xETERHMERoQllnREl6bW45MnJodlVlb2szZm81cXpuY2ZUbUt6dVJYck1TaUhQT20zZUl0clQ3WVE?oc=5",
+    "category": "india",
+    "headline": "कश्मीर में बर्फबारी से 24 लोगों की मौत, सेना ने बचाए 1000 लोग",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "बड़ी आपदा और सेना के बचाव अभियान की खबर।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: jagran.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/jammu-and-kashmir/srinagar-kashmir-avalanche-24-people-dead-army-rescued-1000-people-amid-heavy-snow-check-operation-continues-40485805.html",
+        "credit": "फोटो: jagran.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-205617/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-205614/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-205617/",
+        "credit": "adege",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 बांडीपोरा की तुलैल घाटी में 90 से अधिक घर क्षतिग्रस्त हो गए हैं। क्या प्रशासन को इस आपदा से निपटने के लिए और कदम उठाने चाहिए?",
+    "format": "reel",
+    "video": "output/2026-12-30_1031/acc148b4c650.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कश्मीर में भारी बर्फबारी और हिमस्खलन से चौबीस लोगों की मौत हो गई है। | सोनमर्ग में पंद्रह फीट बर्फ के बीच | सेना ने एक हज़ार से अधिक लोगों को सुरक्षित बचाया। | वहीं बांडीपोरा की तुलैल घाटी में | नब्बे से ज़्यादा घर क्षतिग्रस्त हुए हैं।",
+    "reel_secs": 19.0,
+    "hook_style": "number",
+    "cost_usd": 0.03631,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 11:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIHsGs0kKpdeuRJI1KIfQGAVk9HML_SAALcIAACypSoVdb2VsawVMHQPQQ",
+    "tg_msg": 1968
   }
 ]
