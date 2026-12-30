@@ -26919,5 +26919,58 @@
     "own_comments": [
       "30381533704788054_1183484664473930"
     ]
+  },
+  {
+    "id": "e08e7764c1af",
+    "status": "approved",
+    "created": "2026-12-30T22:01:11.230640+05:30",
+    "image": "output/2026-12-30_2201/e08e7764c1af.jpg",
+    "caption": "🎬 दीपक तिजोरी ने रचाई दूसरी शादी!\n📍 मुंबई, महाराष्ट्र\n\nबॉलीवुड अभिनेता दीपक तिजोरी ने मंदीप कौर के साथ दूसरी शादी की घोषणा की।\nBollywood actor Deepak Tijori announced his second marriage with Mandeep Kaur.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DeepakTijori #BollywoodNews #EntertainmentNews #ViralNews",
+    "source_link": "https://hindi.news18.com/news/entertainment/viral-social-deepak-tijori-second-marriage-with-mandeep-kaur-first-wife-shivani-tomar-11096657.html",
+    "category": "entertainment",
+    "headline": "दीपक तिजोरी ने रचाई दूसरी शादी!",
+    "score": 17,
+    "rank": 6,
+    "rank_why": "बॉलीवुड के जाने-माने अभिनेता की दूसरी शादी की निजी खबर।",
+    "gemini_calls": 6,
+    "photo": "og_image: amarujala.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "url": "https://www.amarujala.com/entertainment/bollywood/deepak-tijori-announces-second-marriage-with-mandeep-kaur-tijori-shares-heartfelt-post-2026-12-30",
+        "credit": "फोटो: amarujala.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Shivani Tomar"
+    ],
+    "first_comment": "📌 दीपक तिजोरी की पहली शादी 1994 में फैशन डिजाइनर शिवानी तोमर से हुई थी। क्या आप उन्हें 'आशिकी' फिल्म से पहचानते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-30_2201/e08e7764c1af.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या दीपक तिजोरी ने रचाई दूसरी शादी? | जी हाँ, आशिकी फेम इस अभिनेता ने | मंदीप कौर से दूसरी शादी की है। | दोनों ने इंस्टाग्राम पर संयुक्त पोस्ट साझा की। | बता दें, दीपक की पहली शादी | उन्नीस सौ चौरानवे में शिवानी तोमर से हुई थी।",
+    "reel_secs": 19.2,
+    "hook_style": "question",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.114291,
+    "tg_file": "BAACAgUAAxkDAAIHyWs1Ml4eHwbdTAW5BcG4nePhpDL2AAIVIwACypSoVSn3W0Z2Hmi2PQQ"
   }
 ]
