@@ -232,7 +232,7 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
         return -1, -1
     has_official = any(video_cands[i].get("official") for i in v_map)
     people = [str(p) for p in people if str(p).strip()][:3]
-    people_rule = ("" if len(people) < 2 else
+    people_rule = ("" if len(people) < 1 else   # owner 2026-12-30: also 1 person — the first shot must show them
         f"\nPEOPLE in this story: {', '.join(people)}. For EVERY photo and video you list in good_photos / good_videos, "
         "say which of these people are clearly visible (recognisable face) in people_in, e.g. "
         '{"P0": ["' + people[0] + '"], "V2": ["' + people[0] + '", "' + people[1] + '"]}. '

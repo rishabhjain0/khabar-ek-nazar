@@ -154,7 +154,7 @@ def fit_words(text: str, limit: int = 24) -> str:
 
 
 MAX_VOICE = 24.0        # owner 2026-12-21: reels max 25 s, so the voice must end by then
-VOICE_SPEED = 1.10      # owner 2026-12-28: every voice is played 10% faster
+VOICE_SPEED = 1.15      # owner 2026-12-31: 1.15x (was 1.10 from 28 Dec) — crisper, chosen from a 3-speed test
 LAST_OUTRO_AT = 0.0     # second at which the last speak()'s outro (call to action) starts, roughly
 
 

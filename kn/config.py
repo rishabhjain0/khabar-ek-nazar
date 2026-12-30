@@ -147,16 +147,17 @@ BLOCKED_KEYWORDS = [
 # worst, evening 18-21 best), the BEST approved one at each of the 8 slots. Breaking news also counts.
 # Past 8, the Telegram bot asks for a second confirmation before anything is posted (worker/src/index.js).
 # (news lists still every hour, 06:30-23:30: approvals at night go out from 10:00 the next day)
-POST_SLOTS_IST = ["13:00", "14:00", "15:00", "16:00", "17:00", "18:00", "19:00"]   # owner 2026-12-30: 11 and 12 dropped (median 12-13 views)
+POST_SLOTS_IST = ["13:00", "14:00", "15:00", "16:00", "17:00"]   # owner 2026-12-31: 5 news (18 and 19 became the 2 fact reels, 18:30 + 19:30)
+# (30 Dec: 13:00-19:00; 11 and 12 dropped, median 12-13 views)
 # (was 11:00-19:00, owner 2026-12-28)   # owner 2026-12-28: Facebook works 13-19 (morning slots got 7-15 views, 20:30 got 30)
-DAILY_POST_LIMIT = 7    # one per Facebook slot (owner 2026-12-30, was 9)
+DAILY_POST_LIMIT = 5    # one per Facebook news slot (owner 2026-12-31; 30 Dec: 7, before: 9)
 # OWNER'S RULES (2026-12-12, FB 8 -> 10 on 2026-12-15): YouTube max 5 a day · Facebook max 10 a day · Instagram as many as we have · Stories often.
 # Instagram-only slots: the best approved post goes to Instagram only (no auto-fill there). At a Facebook slot after
 # Facebook's 8, and for 🚀 after 8, posts go to Instagram only as well.
 # owner 2026-12-28 (later): Instagram posts at most 8 reels a day, at these times only (best hours, no 09:00/14:00 dips)
 IG_TIMES = ["07:00", "10:00", "12:00", "15:00", "16:00", "18:00", "20:00", "22:00"]
 IG_DAILY_LIMIT = 8
-IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 12:00, 20:00, 22:00 (the rest are Facebook slots too)
+IG_ONLY_SLOTS_IST = [t for t in IG_TIMES if t not in POST_SLOTS_IST]   # 07:00, 10:00, 12:00, 18:00, 20:00, 22:00 (the rest are Facebook slots too)
 # owner 2026-12-28: Instagram gets only Bollywood/entertainment and sports (592 / 141 views vs politics 65, schemes 42).
 # At the Instagram-only slots the bot posts an approved one, or makes one itself and posts it (no Telegram message).
 IG_TOPICS = {"entertainment"}   # owner 2026-12-29: Bollywood/entertainment only (sports removed: not working on Instagram)
@@ -186,8 +187,8 @@ YT_MIN_GAP_HOURS = 1   # 19:30 and 20:30 are an hour apart; checked with 20 minu
 # owner 2026-12-23 (YouTube Analytics to 20 Dec): sports 40% / politics 37% of viewers stayed, jobs-schemes 11-16%,
 # business 21%, tech 17%; reels of 13 s or less got ~310 views vs ~1,000 for 14-20 s. So YouTube takes the first
 # group first, the last group only when nothing else was posted, and prefers reels of 14 s or more.
-YT_TOPIC_TIERS = [{"sports", "politics", "entertainment"}, {"business", "india"},   # owner 2026-12-28 re-order
-                  {"defence", "inspiring", "science", "tech", "jobs", "yojana"}]
+YT_TOPIC_TIERS = [{"entertainment"}, {"politics"}, {"india", "business", "sports"},   # owner 2026-12-31: the same Bollywood
+                  {"defence", "inspiring", "science", "tech", "jobs", "yojana"}]                  # reels as Instagram (median 961 vs sports 158)
 YT_MIX_EVERY = 5   # every 5th Short of the day ignores the topic order (keeps learning what else works)
 # owner 2026-12-28: Facebook — no Bollywood (16 views; it goes to Instagram/YouTube); India news, sports and politics
 # first (157 / 149 / 121), the rest as a mix (a bonus in the ranking, not a hard rule)
@@ -227,7 +228,7 @@ YT_COPY_MIN_RANK = 6   # owner 2026-12-20: reels ranked this or higher also get 
 # the stronger Flash model: research's last try. Its price here is a deliberately high estimate so /cost never
 # under-reports.
 SMART_MODEL = "gemini-flash-latest"
-SMART_PRICE = (1.00 / 1_000_000, 6.00 / 1_000_000)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
+SMART_PRICE = (1.50 / 1_000_000, 7.50 / 1_000_000)   # 3.8 Flash from 1 Jan 2027 (was 1.00/6.00)        # scheduled slots stop once this many posts went out today (🚀 Post now still works)
 
 KEEP_OUTPUT_DAYS = 7
 
@@ -241,4 +242,4 @@ HASHTAG_TEST_POOL_2 = ["#1mviews", "#creator", "#foryoupage", "#originalcreator"
 
 # owner 2026-12-31: fact reels paused for some time (cost: fact research + writing on the stronger model,
 # median 204 views vs 282 for news). True = the daily fact menu and the 2 fact reels come back.
-FACTS_ON = False
+FACTS_ON = True   # owner 2026-12-31: back on — 2 a day at 18:30 and 19:30 (Facebook), from the 98-fact line, no daily menu

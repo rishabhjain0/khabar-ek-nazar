@@ -189,7 +189,11 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             ogs = [{**c, "main_article": i == 0} for i, lst in enumerate(ex.map(
                 lambda l: media.article_images(l, item.get("source", "") if l == item.get("link") else ""), links[:8])) for c in lst]
         seen_og, hashes = set(), []
+        TV_SITES = re.compile(r"aajtak|abplive|abpnews|zeenews|zeebiz|ndtv|news18|tv9|indiatv|republicworld|timesnownews|"
+                              r"newsnationtv|news24online|indiatoday", re.I)
         for og_cand in ogs:
+            if TV_SITES.search(str(og_cand.get("page") or "")):
+                continue   # owner 2026-12-30: TV channels' article pictures are branded thumbnails (logo + headline text)
             try:   # owner 2026-12-28: the same photo on several websites counts once
                 hsh = media.image_hash(og_cand["bytes"])
                 if any(bin(hsh ^ h2).count("1") <= 6 for h2 in hashes):
@@ -220,6 +224,26 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 print(f"  real visuals offered: {len(vp)} photos, {len(vv)} videos (Instagram / Openverse)")
         except Exception as e:
             print(f"    real-visual search skipped: {str(e)[:120]}")
+    if reel and post.get("category", item.get("category")) == "entertainment" and not item.get("fact"):
+        try:   # owner 2026-12-30: Instagram only for well-known names (no Gemini: follower counts, cached)
+            names = [str(n) for n in ((post.get("_facts") or {}).get("people") or [])][:2]
+            try:
+                known = int(post.get("known") or 0)
+            except (TypeError, ValueError):
+                known = 0
+            if names:
+                post["_fame"] = visuals.fame(names)
+                post["_known"] = known
+                # owner 2026-12-31: well known to Hindi viewers (the writer's 1-10, no extra call) — Naseeruddin Shah has
+                # no Instagram; a Malayalam star with 7.5M followers is not known to our viewers
+                star = post["_fame"] >= visuals.FAMOUS and visuals.in_star_list(names)   # a 1M+ star of OUR list
+                famous = known >= 7 or (known >= 5 and star) or (not known and star)
+                post["_famous"] = famous
+                if not famous:
+                    post["_problems"] = list(post.get("_problems") or []) + [
+                        f"⭐ कम जाना-पहचाना नाम ({', '.join(names)}: जान-पहचान {known}/10, Instagram पर {post['_fame']:,} followers) — अपने-आप Instagram पर नहीं जाएगी"]
+        except Exception as e:
+            print(f"  fame check skipped: {str(e)[:80]}")
     if item.get("celeb_post") and reel and not post.get("_own_post_found"):   # owner 2026-12-29: never a 📸 reel without the post
         post["_problems"] = list(post.get("_problems") or []) + ["📸 सितारे की अपनी पोस्ट नहीं मिल पाई — reel ग़लत तस्वीरों से बन सकती है"]
         post["_no_own_post"] = True
@@ -304,6 +328,18 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 if missing:
                     post["_problems"] = list(post.get("_problems") or []) + [f"👤 इनकी फ़ोटो नहीं मिली: {', '.join(missing)}"]
                     print(f"  people: no picture of {', '.join(missing)}")
+            main = people[0] if people else ""
+            if reel and main and not item.get("celeb_post") and not post.get("_people_plan"):
+                # owner 2026-12-30: the first picture must show the person the hook names (Ananya reel showed only the Maharaja)
+                pin = commons.LAST_PEOPLE_IN
+                if pin:
+                    with_main = [i for i in commons.LAST_GOOD_PHOTOS if main in pin.get(("p", i), set())]
+                    vid_ok = best_v >= 0 and main in pin.get(("v", best_v), set())
+                    if with_main and not vid_ok:
+                        best_p = with_main[0]
+                        commons.LAST_GOOD_PHOTOS = with_main + [i for i in commons.LAST_GOOD_PHOTOS if i not in with_main]
+                        post["_lead_photo"] = True
+                        print(f"  first shot: a photo of {main}")
             if reel and (commons.LAST_GOOD_PHOTOS or commons.LAST_GOOD_VIDEOS or best_v >= 0):
                 vids = ([best_v] if best_v >= 0 else []) + [i for i in commons.LAST_GOOD_VIDEOS if i != best_v]
                 picks[item["id"]] = {"photos": [key(photo_cands[i]) for i in commons.LAST_GOOD_PHOTOS],
@@ -396,6 +432,14 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
         named_story = bool(str(post.get("photo_person") or "").strip()) or bool(post.get("instagram"))
         good = [("p", i) for i in commons.LAST_GOOD_PHOTOS if i != best_p] + \
                [("v", i) for i in commons.LAST_GOOD_VIDEOS if i != best_v and not video_cands[i].get("official")]
+        if len(good) < 2 and item.get("category") == "entertainment":
+            # owner 2026-12-30: a 1-picture reel is a still picture for 15 s — add the story people's own Instagram
+            # photos the check looked at and did not refuse (they show that person)
+            more = [i for i, c in enumerate(photo_cands) if c.get("vis") == "instagram" and i != best_p
+                    and i in commons.LAST_SEEN_PHOTOS and i not in commons.LAST_REJECTED_PHOTOS and ("p", i) not in good]
+            if more:
+                good += [("p", i) for i in more[:3 - len(good)]]
+                print(f"  few pictures: {len(more[:3])} more Instagram photos of the story's people added")
         plan = post.get("_people_plan") or {}
         got = {}   # ("p", index) -> downloaded file (to build the people picture)
         if bg and best_p >= 0:
@@ -446,6 +490,10 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                     used.append({**(xinfo or {}), "role": "extra shot"})
         if clip and bg and (found or bg_src == "PIB") and bg not in extras:   # the real photo joins the clip
             extras.insert(0, bg)
+        if post.get("_lead_photo") and bg and not item.get("celeb_post"):   # the photo of the named person opens the reel
+            if bg not in extras:
+                extras.insert(0, bg)
+            post["_first_shot"] = str(bg)
         if item.get("celeb_post") and bg:   # 📸: the post's cover (the star's face) opens the reel, then its video
             if bg not in extras:
                 extras.insert(0, bg)
@@ -533,6 +581,18 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                 print(f"  quality {qual['score']}/100: {qual['issues']}")
         except Exception as e:
             print(f"  quality check failed: {e}")
+    gate, vt = [], None
+    if video and reel:
+        try:   # owner 2026-12-31: the final gate — a reel the bot would post by itself must pass all of these
+            from kn import quality
+            gate = quality.gate(item, post, used, dict(commons.LAST_PEOPLE_IN))
+            if qual and qual["score"] < quality.PASS:
+                gate = [f"क्वालिटी {qual['score']}/100"] + gate
+            if gate:
+                print(f"  🚧 final gate: {gate}")
+        except Exception as e:
+            print(f"  final gate failed: {e}")
+        # (31 Dec) a Gemini 'viewer test' was tried and removed by the owner — kn/quality.viewer_test is unused
     if remember:   # owner 2026-12-23: Ken (the Telegram helper) rebuilds a story from what it was made of
         _save_story(item, post, now)
     return {"id": item["id"], "status": "pending", "created": now.isoformat(),
@@ -542,7 +602,8 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             "rank": post.get("rank", 5), "rank_why": post.get("rank_why", ""),
             "gemini_calls": post.get("_calls", 0), "photo": bg_src, "media": used,
             **({"quality": qual} if qual else {}),
-            "warnings": post.get("_problems", []) + ([f"🔍 क्वालिटी {qual['score']}/100: " + ", ".join(qual["issues"])]
+            **({"gate": gate} if gate else {}), **({"viewer_test": vt} if vt else {}),
+            "warnings": [f"🚧 अपने-आप पोस्ट नहीं होगी: {g}" for g in gate if not g.startswith("स्क्रिप्ट")] + post.get("_problems", []) + ([f"🔍 क्वालिटी {qual['score']}/100: " + ", ".join(qual["issues"])]
                                                      if qual and qual["score"] < 60 else []) + ([] if video or PHOTO_POSTS else
                         ["🖼 reel नहीं बन पाई — फोटो पोस्ट बंद हैं, यह पोस्ट नहीं होगी"]), "first_comment": (post.get("first_comment") or "").strip(),
             **({"format": "reel", "video": str(video.relative_to(OUTPUT.parent)).replace("\\", "/"), **main,
@@ -554,6 +615,7 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
             **({"hook_style": str(post.get("hook_style") or "")} if post.get("hook_style") else {}),   # for the weekly report
             **({"celeb_post": (item.get("celeb_post") or {}).get("handle", "")} if item.get("celeb_post") else {}),   # 📸 (29 Dec)
             **({"no_own_post": True} if post.get("_no_own_post") else {}),
+            **({"fame": post["_fame"], "known": post.get("_known"), "famous": post.get("_famous")} if "_fame" in post else {}),
             **footage,
             **({"tip": item["tip"]} if item.get("tip") else {})}
 
@@ -1403,8 +1465,10 @@ def _auto_due(now, dry_run=False):
             print(f"  auto-fill ❌ by you: {e['headline']}")
             if not dry_run:
                 store.log_post(e["id"], status="rejected")
-        elif e["status"] != "approved" and late and (e.get("quality") or {}).get("score", 100) < 60:
-            print(f"  auto-fill: not posted by itself — quality {e['quality']['score']}/100 (needs your ✅): {e['headline']}")
+        elif e["status"] != "approved" and late and (e.get("gate") or (e.get("quality") or {}).get("score", 100) < 60):
+            print(f"  auto-fill: not posted by itself — {e.get('gate') or e['quality']} (needs your ✅): {e['headline']}")
+            if not dry_run:
+                _blocked(e, now)
             if not dry_run:
                 store.log_post(e["id"], auto_wait=False)
             continue
@@ -1439,6 +1503,26 @@ def _autofill(now, dry_run=False):
     early = now.strftime("%H:%M") in EARLY_AUTO_SLOTS
     if early:   # owner 2026-12-15: early-morning slots post a reel, the best of up to 3 safe stories, no waiting
         want_reel = True
+    ready = _ready_reel(now, q, lambda e: e.get("category") not in FB_SKIP and e.get("category") not in AUTO_SKIP) if want_reel else None
+    if ready:   # owner 2026-12-31: an already-made reel, no new Gemini
+        print(f"  auto: a ready reel is used (no new story written): {ready['headline']}")
+        if dry_run:
+            return
+        if early:
+            ready.update(status="approved", auto=True)
+            store.save_queue(q)
+            _publish(ready, now, False)
+            return
+        due = now + timedelta(minutes=AUTO_WAIT_MIN)
+        ready.update(auto_wait=True, auto_deadline=due.isoformat(), auto=True)
+        store.save_queue(q)
+        try:
+            telegram.send_text(f"🤖 इस slot ({now.strftime('%H:%M')}) पर ऊपर बनी यह reel अपने-आप जाएगी: {ready['headline'][:60]}\n"
+                               f"⏰ {due.strftime('%H:%M')} तक उस reel पर ❌ दबाएँ तो नहीं जाएगी।",
+                               reply_to=ready.get("tg_msg"), silent=True)
+        except Exception as e:
+            print(f"  ready-reel note failed: {e}")
+        return
     picked = []   # (item, post) — normal slots stop at the first safe story; early slots compare up to 3
     for item in cands[:3]:
         usage.start_item()
@@ -1461,8 +1545,39 @@ def _autofill(now, dry_run=False):
     if early and len(picked) > 1:
         picked.sort(key=lambda ip: int(str(ip[1].get("rank") or 5)) if str(ip[1].get("rank") or 5).isdigit() else 5, reverse=True)
         print("  auto (early): ranks " + ", ".join(f"{p.get('rank')}/10 {p['headline'][:30]}" for _, p in picked))
-    for item, post in picked[:1]:
+    chosen = []
+
+    def _try(item, post):
         entry = _build(item, post, 0, folder, now, reel=want_reel, remember=not dry_run)
+        if entry.get("gate"):
+            print(f"  auto: blocked by the final gate {entry['gate']}: {entry['headline']}")
+            if not dry_run:
+                _blocked(entry, now)
+            return False
+        chosen.append((item, post, entry))
+        return True
+
+    for item, post in picked[:3]:   # owner 2026-12-31: a reel the final gate blocks is not posted — try the next story
+        if _try(item, post):
+            break
+    if not chosen and not early:   # the next stories are written only now (no extra Gemini when the first passes)
+        tried = {it["id"] for it, _ in picked}
+        for item in [c for c in cands[:6] if c["id"] not in tried][:2]:
+            usage.start_item()
+            try:
+                post = rewrite.rewrite(item)
+            except Exception as e:
+                print(f"  auto: rewrite failed ({e})")
+                continue
+            unsure = any(("🔎" in f) or ("🕰️" in f) for f in (post.get("_flags") or []))
+            if post.get("sensitive") or unsure:
+                continue
+            post["_cost"] = usage.item_cost()
+            if _try(item, post):
+                break
+    if not chosen and picked:
+        print("  auto: every story was blocked — this slot stays empty (better than a weak reel)")
+    for item, post, entry in chosen[:1]:
         entry.update(status="approved", auto=True, cost_usd=post["_cost"] + usage.item_cost())
         usage.count("previews", usd=entry["cost_usd"])
         print(f"  🤖 auto-post: {entry['headline']} ({entry.get('format', 'photo')})")
@@ -1541,6 +1656,13 @@ def cmd_summary(a):
     if yt_ids and youtube.enabled():
         yv = [youtube.views(i) for i in yt_ids]
         lines.append(f"▶️ YouTube: {len(yt_ids)} Shorts · {sum(x or 0 for x in yv):,} views")
+    try:   # owner 2026-12-31: what the final gate stopped today
+        blk = [e for e in (store.load("events", {}).get(now.strftime("%Y-%m-%d")) or []) if e.get("kind") == "blocked"]
+        if blk:
+            lines.append(f"🚧 आज {len(blk)} reel अपने-आप पोस्ट होने से रोकी गईं (✅ दबाकर आप भेज सकते हैं):")
+            lines += [f"   • {e['t']} {e['detail'][:110]}" for e in blk[-6:]]
+    except Exception as e:
+        print(f"  blocked list skipped: {e}")
     lines.append(f"💰 आज का ख़र्च: ₹{usd * USD_INR:.2f}")
     text = "\n".join(lines)
     print(text)
@@ -1553,6 +1675,36 @@ def _fb_done_today(now):
     return sum(1 for k, v in store.load("posts_log", {}).items()
                if v.get("status") == "posted" and v.get("fb_post_id") and (v.get("posted") or "").startswith(today)
                and not k.startswith("z"))   # "z…" = daily fact reels (extra, owner 2026-12-22)
+
+
+def _ready_reel(now, q, allow):
+    """Owner 2026-12-31 (cost): a reel that is already made and waiting on Telegram (a 🔥 trending reel, a list reel
+    you made but did not ✅) is used before a NEW story is written — 26% of the money went on reels nobody posted.
+    Same safety as a new auto-post: the final gate, quality, no unverified/old/sensitive flags, no repeat story."""
+    log = store.load("posts_log", {})
+    done = [news.tokens(t) for t, _ in news._recent_titles()] + \
+           [news.tokens(e.get("headline", "")) for e in q if (log.get(e["id"]) or {}).get("status") == "posted"]
+    bad_flag = ("🔎", "🕰️", "जाँच में दिक्कत")
+    out = []
+    for e in q:
+        try:
+            age_h = (now - datetime.fromisoformat(e["created"])).total_seconds() / 3600
+        except (KeyError, ValueError):
+            continue
+        if (e.get("status") != "pending" or e.get("format") != "reel" or not e.get("tg_file") or e.get("auto_wait")
+                or e.get("gate") or e.get("tip") or age_h > 6 or (e.get("quality") or {}).get("score", 100) < 60
+                or any(f in str(x) for x in (e.get("flags") or []) for f in bad_flag) or not allow(e)
+                or any(news.same_story(news.tokens(e.get("headline", "")), d) for d in done)):
+            continue
+        out.append(e)
+    out.sort(key=lambda e: (int(str(e.get("rank") or 5)) if str(e.get("rank") or 5).isdigit() else 5, e.get("created", "")), reverse=True)
+    return out[0] if out else None
+
+
+def _blocked(entry, now):
+    """Owner 2026-12-31: every reel the final gate stopped is listed in the evening summary."""
+    from kn import health
+    health.record("blocked", "", False, f"{entry.get('headline', '')[:50]} — {'; '.join(entry.get('gate') or [])}"[:200], entry.get("id", ""))
 
 
 def _tg_copy(entry):
@@ -1582,8 +1734,18 @@ def _ig_autofill(now, dry_run=False):
     cands = sorted(pool(store.load("offered", {}).values()), key=rank, reverse=True)
     if not cands:
         cands = sorted(pool(news.fetch_all()), key=rank, reverse=True)
+    ready = _ready_reel(now, q, lambda e: e.get("category") in IG_TOPICS and e.get("famous") is not False
+                        and not e.get("no_own_post"))
+    if ready:   # owner 2026-12-31: an already-made Bollywood reel, no new Gemini
+        print(f"  📸 Instagram auto: a ready reel is used (no new story written): {ready['headline']}")
+        if dry_run:
+            return
+        ready.update(status="approved", auto=True, ig_auto=True)
+        store.save_queue(q)
+        _publish(ready, now, False, fb=False)
+        return
     folder = OUTPUT / now.strftime("%Y-%m-%d_%H%M")
-    for item in cands[:3]:
+    for item in cands[:4]:   # one more try: the final gate may block one (31 Dec)
         usage.start_item()
         try:
             post = rewrite.rewrite(item)
@@ -1601,8 +1763,17 @@ def _ig_autofill(now, dry_run=False):
         if entry.get("format") != "reel" or not entry.get("video") or entry.get("category") not in IG_TOPICS:
             print(f"  Instagram auto: no reel made for {item['title'][:50]}")
             continue
+        if entry.get("gate"):
+            print(f"  Instagram auto: blocked by the final gate {entry['gate']}")
+            if not dry_run:
+                _blocked(entry, now)
+            continue
         if entry.get("no_own_post"):
             print("  Instagram auto: skipped — the star's own post could not be fetched")
+            continue
+        if entry.get("famous") is False:
+            print(f"  Instagram auto: skipped — not well known to our viewers ({entry.get('known')}/10, {entry['fame']:,} followers)")
+            news.mark_seen([item["id"]])
             continue
         if (entry.get("quality") or {}).get("score", 100) < 60:
             print(f"  Instagram auto: skipped — quality {entry['quality']['score']}/100 {entry['quality']['issues']}")

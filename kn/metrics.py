@@ -106,7 +106,7 @@ def attrs(e, logged):
             "real_pics": any(m.get("source") and "pixabay" not in str(m.get("source")).lower() for m in media),
             "ig_auto": bool(e.get("ig_auto")), "breaking": bool(e.get("breaking")), "auto": bool(e.get("auto")),
             "fact": str(e.get("id", "")).startswith("z"), "quality": (e.get("quality") or {}).get("score"),
-            "celeb": bool(e.get("celeb_post"))}
+            "celeb": bool(e.get("celeb_post")), "vt": (e.get("viewer_test") or {}).get("total")}
 
 
 def collect(now=None, ads=None):

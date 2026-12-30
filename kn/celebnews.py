@@ -62,6 +62,7 @@ def candidates(now=None):
     now = now or store.now_ist()
     acc = footage.accounts()
     used = set(store.load("celeb_used", []))
+    seen = store.load("celeb_seen", {})   # owner 2026-12-31 (cost): looked at, not picked -> only again if it grew a lot
     out = []
     for p in store.load("footage_index", {}).get("posts", {}).values():
         age_h = (now - datetime.fromisoformat(p["t"])).total_seconds() / 3600
@@ -70,11 +71,13 @@ def candidates(now=None):
         a = acc.get(p["handle"], {})
         if a.get("group") == "media":   # owner 2026-12-30: paparazzi / media pages are backup footage only, never 📸 news
             continue
+        if a.get("followers") and a["followers"] < 1_000_000 and a.get("group") != "studios":   # well-known names only
+            continue
         usual = footage.usual_likes(p["handle"]) or max(1, a.get("followers", 0) * 0.01)
         # a young post has had less time: compare with what the usual post has by now (~ half after 2 h)
         expected = usual * min(1.0, 0.35 + age_h / 3)
         lift = (p.get("likes", 0) + 8 * p.get("comments", 0)) / max(expected, 1)
-        if lift < 1.2:
+        if lift < 1.2 or (p["id"] in seen and lift < seen[p["id"]] * 1.5):
             continue
         score = lift * math.log10(max(a.get("followers", 10_000), 10_000))
         out.append({**p, "lift": round(lift, 2), "score": round(score, 2), "group": a.get("group", ""),
@@ -161,6 +164,10 @@ def run(now=None, dry_run=False):
         print("celebrity posts: nothing doing better than usual right now")
         return []
     picks = pick(cands)
+    if not dry_run:   # every post Gemini looked at is remembered, picked or not (it was re-sent every hour)
+        seen = store.load("celeb_seen", {})
+        seen.update({c["id"]: c["lift"] for c in cands})
+        store.save("celeb_seen", dict(list(seen.items())[-800:]))
     items = []
     from . import news
     recent = [news.tokens(x) for x, _ in news._recent_titles()]   # what we covered in the last 48 h

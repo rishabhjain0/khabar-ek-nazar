@@ -154,18 +154,22 @@ def find_handles(names):
         joined = "".join(parts)
         mine = [h for h in acc if all(p in h.replace(".", "").replace("_", "") for p in parts)]
         found = mine[0] if mine else None
+        followers = (acc.get(found) or {}).get("followers", 0) if found else 0
+        if found and not followers:
+            followers = _check_handle(found, key) or 0
         if not found:
             f, l = parts[0], parts[-1]
             for h in dict.fromkeys([joined, f"{f}.{l}" if len(parts) == 2 else ".".join(parts), f"{f}_{l}",
                                     f"{joined}official", f"iam{f}", f"{joined}_", f"the{joined}", f"real{joined}"]):
                 if not re.fullmatch(r"[a-z0-9._]{2,30}", h):
                     continue
-                if _check_handle(h, key):
-                    found = h
+                fl = _check_handle(h, key)
+                if fl:
+                    found, followers = h, fl
                     break
                 if h == f"{joined}_":   # at most 4 tries a name (the Instagram limit)
                     break
-        cache[key] = {"handle": found or "", "at": store.now_ist().isoformat()[:10]}
+        cache[key] = {"handle": found or "", "at": store.now_ist().isoformat()[:10], "followers": followers}
         if found:
             out.append(found)
             if found not in acc:
@@ -175,6 +179,39 @@ def find_handles(names):
                 print(f"  Instagram account found for {name}: @{found} (added to the Bollywood list)")
     store.save("ig_handles", cache)
     return out
+
+
+FAMOUS = 1_000_000   # owner 2026-12-30: Instagram only for names most viewers know (every weak Bollywood reel was a lesser-known name)
+
+
+def fame(names):
+    """The most Instagram followers among these people (0 = no public account found). Cached; no Gemini."""
+    cache = store.load("ig_handles", {})
+    best = 0
+    for name in names[:2]:
+        key = " ".join(re.findall(r"[a-z]{2,}", str(name).lower()))
+        hit = cache.get(key)
+        if hit is None or (hit.get("handle") and "followers" not in hit):
+            find_handles([name])
+            hit = store.load("ig_handles", {}).get(key) or {}
+        best = max(best, int(hit.get("followers") or 0))
+    return best
+
+
+def in_star_list(names):
+    """Is one of these people in our hand-picked Bollywood list (not an account the bot found by itself)?"""
+    from . import footage
+    try:
+        curated = json.loads(footage.ACCOUNTS_FILE.read_text(encoding="utf-8"))
+    except Exception:
+        return False
+    cache = store.load("ig_handles", {})
+    for name in names[:2]:
+        key = " ".join(re.findall(r"[a-z]{2,}", str(name).lower()))
+        h = (cache.get(key) or {}).get("handle")
+        if h and h in curated and curated[h].get("group") not in ("media",):
+            return True
+    return False
 
 
 def _alive(url):

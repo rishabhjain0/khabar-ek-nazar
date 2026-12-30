@@ -61,11 +61,8 @@ with a fresh date. If the same thing was already reported earlier, IS_NEW is no,
 new, confirmed fact (a new tournament, a new number, a new decision)."""
 
 WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पेज के मुख्य संपादक हो। पेज आम भारतीय परिवारों के लिए सरल हिंदी में ख़बरें देता है।
-काम: नीचे दिए गए तथ्यों से एक पोस्ट लिखो। केवल इन्हीं तथ्यों का उपयोग करो — कोई नई संख्या, नाम, तारीख़ या दावा मत जोड़ो।
+काम: सबसे नीचे दी गई ख़बर और तथ्यों से एक पोस्ट लिखो। केवल इन्हीं तथ्यों का उपयोग करो — कोई नई संख्या, नाम, तारीख़ या दावा मत जोड़ो।
 
-मूल शीर्षक: {title}
-स्रोत: {source}
-तथ्य (JSON): {facts}
 
 नियम:
 0. राजनीति, बयानबाज़ी, टकराव, अपराध और हादसे की ख़बरें चलेंगी — पर पेज की अपनी आवाज़ पूरी तरह निष्पक्ष:
@@ -138,6 +135,8 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    स्मृति मंधाना नंबर-1 → ["Smriti Mandhana", "India women cricket team"]। "stock market chart falling" जैसे धुंधले शब्द नहीं।
    instagram — ख़बर के मुख्य व्यक्ति/संस्था के असली Instagram username (बिना @), ज़्यादा से ज़्यादा 3 — सिर्फ़ जो पक्का पता हो
    (जैसे "smriti_mandhana", "iamsrk", "mumbaipolice", "hyundaiindia"); TV चैनल, न्यूज़ पेज, BCCI/ICC/IPL कभी नहीं; पता न हो तो []।
+9ख. known — ख़बर का मुख्य व्यक्ति (या फ़िल्म/शो) आम हिंदी-भाषी भारतीय दर्शक कितना जानता है, 1-10 (10 = शाहरुख़/सलमान/आलिया जितना,
+   5 = कुछ लोग जानते हैं, 1-3 = ज़्यादातर नहीं जानते — छोटे टीवी/क्षेत्रीय/विदेशी चेहरे)। ईमानदारी से।
 9क. cta — reel की आख़िरी बोली जाने वाली लाइन (एंकर voice के बाद बोलेगी), इसी ख़बर के हिसाब से:
    {{"type": "follow" | "comment" | "share", "say": "..."}} — say 3-9 शब्द (ज़्यादा से ज़्यादा 10), आसान हिंदी, "।" या "?" पर ख़त्म।
    comment (owner 2026-12-28: बहस छेड़ने वाला) — खेल, फ़िल्म/टीवी/सितारे, विवाद, बयानबाज़ी और राजनीतिक तकरार वाली ख़बरों में
@@ -219,6 +218,7 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
      गाड़ी हटाने को कहा था", "ज़्यादातर महिलाएं थीं", "एक दिन पहले भी ऐसे ही 19 मौतें")। ख़बर से जुड़े हर बड़े नाम (जैसे
      रावण बने यश, होस्ट सोनाली बेंद्रे) — जगह हो तो बोलो।
    ④ आगे क्या / असर (आख़िरी वाक्य) — सबसे मज़बूत तथ्य या अगला कदम (केस दर्ज, कब रिलीज़, कब सुनवाई)। नीति-वचन/सीख कभी नहीं।
+      भराव वाली आख़िरी लाइन कभी नहीं: "फ़ैन्स ने ख़ूब प्यार दिया", "सोशल मीडिया पर चर्चा तेज़", "देखना दिलचस्प होगा", "प्यार की कोई उम्र नहीं" — यहीं लोग reel छोड़ते हैं।
    एंकर वाली भाषा (बोलकर लिखो, अख़बार की तरह नहीं):
    • हर वाक्य 6-10 शब्द, एक वाक्य में एक बात। कर्ता-वाला वाक्य ("कोर्ट ने पैरोल रद्द की", न कि "पैरोल रद्द की गई")।
    • जुड़ाव के आसान शब्द: "और अब", "लेकिन", "यानी", "सबसे बड़ी बात"। ज़्यादा से ज़्यादा एक "!"।
@@ -275,9 +275,15 @@ WRITE_PROMPT = """तुम "ख़बर एक नज़र" Facebook पे�
    संख्याएँ: voice, reel_hook, hook_number, headline और three में हर संख्या बिल्कुल एक ही हो (voice में सिर्फ़ शब्दों में लिखी)
    — "₹41 करोड़" है तो voice में "इकतालीस करोड़", "चालीस" नहीं; "51 हज़ार" है तो "इक्यावन हज़ार"।
 
-{caution}
 केवल JSON लौटाओ:
-{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "must_say": [], "hook_style": "", "category": "", "visual_focus": {{"what": "", "show": "", "keywords": []}}, "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}"""
+{{"headline": "", "highlight": "", "points": [], "subline": "", "description": "", "photo_topic": "", "hashtags": [], "location": "", "photo_search": "", "photo_person": "", "visual_queries": [], "instagram": [], "cta": {{"type": "", "say": ""}}, "must_say": [], "hook_style": "", "category": "", "visual_focus": {{"what": "", "show": "", "keywords": []}}, "known": 5, "first_comment": "", "reel_format": "", "reel_format_2": "", "three_title": "", "three": [], "reel_hook": "", "hook_hide": "", "hide_said": "", "hook_type": "", "hook_number": "", "compare": {{}}, "reel_lines": [], "broll": "", "rank": 5, "rank_why": "", "value": {{"what": "", "who": "", "when_where": "", "number": "", "why": ""}}, "fact_tags": [], "voice": "", "voice_tone": ""}}
+
+━━ आज की ख़बर (ऊपर के सब नियम इस पर लागू) ━━
+मूल शीर्षक: {title}
+स्रोत: {source}
+तथ्य (JSON): {facts}
+{caution}
+"""
 
 CAUTION = """ज़रूरी: इस ख़बर की पुष्टि भरोसेमंद स्रोतों से नहीं हुई है। इसे पक्की ख़बर की तरह मत लिखो —
 "दावा किया जा रहा है", "रिपोर्ट्स/सोशल मीडिया के मुताबिक", "अभी आधिकारिक पुष्टि नहीं" जैसे शब्दों से सावधानी से लिखो,
@@ -430,9 +436,19 @@ BANNED_VOICE = ["द्वारा", "उक्त", "याचिका", "प
                 "हाल ही में", "एक इवेंट के दौरान", "खूब प्यार मिला", "कोई तय उम्र नहीं"]
 
 
+FILLER_END = re.compile(r"(खूब|ख़ूब|काफ़ी|काफी|बहुत) (प्यार|पसंद)|फ़ैन्स (बेहद|काफ़ी|काफी) (ख़ुश|खुश|उत्साहित)|फैंस (बेहद|काफ़ी|काफी) (ख़ुश|खुश|उत्साहित)|"
+                        r"सोशल मीडिया पर (छा|चर्चा|तारीफ़|तारीफ)|चर्चा (तेज़|तेज)|"
+                        r"देखना (होगा|दिलचस्प)|बेसब्री|इंतज़ार है|इंतजार है|तय उम्र|कोई उम्र नहीं|दिल जीत|सुर्ख़ियों|सुर्खियों")
+
+
 def check(post: dict) -> list[str]:
     """Code-side quality checks. Returns a list of problems (empty = good)."""
     problems = []
+    pieces = [x.strip() for x in str(post.get("voice") or "").split("|") if x.strip()]
+    last = " ".join(pieces[-2:]) if len(pieces) >= 2 else ""
+    if last and FILLER_END.search(last):   # owner 2026-12-30: people leave at a filler ending
+        problems.append(f"voice का आख़िरी वाक्य भराव है (\"{last[:60]}\") — आख़िर में सबसे दिलचस्प तथ्य या खुलासा रखो, "
+                        "फ़ैन्स/प्यार/चर्चा/इंतज़ार जैसी आम बात नहीं")
     for k in ("headline", "highlight", "description", "reel_hook", "hook_hide", "hide_said"):   # Gemini sometimes sends a list
         if isinstance(post.get(k), list):
             post[k] = " ".join(str(x) for x in post[k] if str(x).strip())
@@ -675,7 +691,7 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         problems = check(post)
         hard = [p for p in problems if not p.startswith(HIDE_TAG)]
         if hard:   # owner 2026-12-28: still breaking the rules (length, newspaper words, hook) -> one more try, smarter model
-            for k in ("must_say", "hook_style", "category", "cta", "visual_queries", "instagram"):
+            for k in ("must_say", "hook_style", "category", "cta", "visual_queries", "instagram", "known"):
                 post.setdefault(k, first.get(k, ""))
             post = _json_call(FIX_PROMPT.format(problems="\n".join(f"- {p}" for p in hard),
                                                 previous=json.dumps(post, ensure_ascii=False), facts=facts_json)
@@ -685,7 +701,7 @@ def rewrite(item, tip=False, picked=False, facts=None) -> dict:
         if not edited and post.get("voice"):                 # the rewritten script still gets the editor's check
             problems += value_check(post, facts, final=True)   # after the rewrite: only a real error is a warning
             calls += 1
-        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category", "visual_focus"):                # the fix call sometimes drops extra fields
+        for k in ("points", "photo_search", "photo_person", "location", "first_comment", "reel_hook", "hook_hide", "hide_said", "hook_type", "hook_number", "compare", "reel_lines", "broll", "rank", "rank_why", "voice", "voice_tone", "reel_format", "reel_format_2", "three_title", "three", "value", "fact_tags", "visual_queries", "instagram", "cta", "must_say", "hook_style", "category", "visual_focus", "known"):                # the fix call sometimes drops extra fields
             post.setdefault(k, first.get(k, ""))
 
     if cp and post.get("voice"):   # owner 2026-12-29: a 📸 script must open with the star (Gemini forgets 1 time in 3)

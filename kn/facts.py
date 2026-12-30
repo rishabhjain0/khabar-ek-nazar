@@ -20,10 +20,10 @@ from . import store
 from .config import GEMINI_API_KEY
 
 MENU_SIZE = 8                 # owner: around 8 facts a day
-POSTS_PER_DAY = 2             # owner: 2 fact reels a day, at random times
+POSTS_PER_DAY = 2             # owner: 2 fact reels a day — 31 Dec: at fixed times, Facebook's 18:30 and 19:30
 MENU_FROM_HOUR = 8            # the menu comes with the first news run after 08:00
-POST_TIMES = [f"{h:02d}:30" for h in range(9, 22)]   # the half-hourly news runs between 09:30 and 21:30
-MIN_GAP_H = 3
+POST_TIMES = ["18:30", "19:30"]   # owner 2026-12-31 (was: random half-hours 09:30-21:30)
+MIN_GAP_H = 1
 
 FIND_PROMPT = """You curate "क्या आप जानते हैं?" facts for a Hindi Instagram/Facebook news page in India.
 Use Google Search. Find {n} facts that are TRUE, SURPRISING (most people in India do not know them), and EASY to
@@ -219,7 +219,12 @@ def mark_done(now, fid):
     _save_state(s)
 
 
+MENU_ON = False   # owner 2026-12-31: no daily fact research — 98 verified facts are lined up (≈ 49 days)
+
+
 def menu_due(now):
+    if not MENU_ON and len(line()) >= 6:   # the menu comes back by itself only when the line is almost empty
+        return False
     return now.hour >= MENU_FROM_HOUR and _state().get("menu_day") != now.strftime("%Y-%m-%d")
 
 

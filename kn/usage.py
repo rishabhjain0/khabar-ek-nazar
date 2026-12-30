@@ -13,6 +13,7 @@ from .config import (GEMINI_PRICE_IN, GEMINI_PRICE_OUT, SEARCH_PRICE, USD_INR)
 KINDS = ("research", "write", "photo_check", "tip_read", "quiz", "reply", "voice", "facts", "check")
 _day: dict = {}          # this run's totals, merged into the file by save()
 _item = {"usd": 0.0}     # cost of the story being worked on right now
+CACHED_SHARE = 0.10      # cached input tokens cost about a tenth (Google's implicit caching, Gemini 3 family)
 
 
 def _blank():
@@ -26,11 +27,16 @@ def add(kind: str, resp: dict, searches: int = 0, price=None):
         tin = u.get("promptTokenCount", 0) + u.get("toolUsePromptTokenCount", 0)   # search results are input too
         tout = u.get("candidatesTokenCount", 0) + u.get("thoughtsTokenCount", 0)    # thinking is billed as output
         p_in, p_out = price or (GEMINI_PRICE_IN, GEMINI_PRICE_OUT)
-        usd = tin * p_in + tout * p_out
+        # owner 2026-12-31: Gemini's automatic cache — repeated prompt beginnings are billed at ~10% (our estimate)
+        cached = min(tin, u.get("cachedContentTokenCount", 0))
+        thoughts = u.get("thoughtsTokenCount", 0)
+        usd = (tin - cached) * p_in + cached * p_in * CACHED_SHARE + tout * p_out
         k = _day.setdefault(kind, _blank())
         k["calls"] += 1
         k["in"] += tin
         k["out"] += tout
+        k["cached"] = k.get("cached", 0) + cached
+        k["thoughts"] = k.get("thoughts", 0) + thoughts
         k["searches"] += searches
         k["usd"] += usd
         _item["usd"] += usd

@@ -27,6 +27,7 @@ from .render import _font_css, _chrome, _emoji_spans
 
 W, H, FPS, SECONDS = 1080, 1920, 25, 12.0
 HOOK = 2.0   # seconds of the stop-scrolling hook before the story
+FIRST_CUT = 1.3   # the first change of picture (owner 2026-12-30: no still picture for the first 3 s)
 MUSIC = ROOT / "assets" / "music"
 SFX = ROOT / "assets" / "sfx"   # Mixkit sound effects (free licence, see assets/sfx/LICENSE.txt)
 # Dec 2026 redesign: the video tells the actual story — 3 full sentences (Gemini's reel_lines) shown big, one by one.
@@ -1139,6 +1140,8 @@ def cut_times(caps, total, min_len=2.8, max_len=5.5):
     """Where the background cuts to the next shot: at the start of a caption phrase (after the 2 s hook), never
     sooner than min_len after the last cut; a long phrase gets a cut in its middle too. Returns [0, c1, …, total]."""
     marks, last = [0.0], 0.0
+    if total > 8:   # owner 2026-12-30: something moves in the first 1.5 s (40-60% of viewers leave in the first 3 s)
+        marks, last = [0.0, FIRST_CUT], FIRST_CUT
     starts = [c[0] for c in caps if c[0] >= HOOK - 0.05] or [HOOK]
     for s in starts + [total]:
         while s - last > max_len:          # nothing new for a long time: cut anyway
