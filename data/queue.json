@@ -26318,7 +26318,7 @@
   },
   {
     "id": "429d2d322938",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-30T15:31:28.169589+05:30",
     "image": "output/2026-12-30_1531/429d2d322938.jpg",
     "caption": "💰 क्यूपिड लिमिटेड के शेयर 28% गिरे, निवेशकों को नुकसान\n📍 भारत\n\nक्यूपिड लिमिटेड के शेयरों में भारी गिरावट से निवेशकों को प्रति शेयर 106 रुपये का नुकसान हुआ।\nCupid Ltd shares crashed 28 percent causing heavy losses to investors.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CupidLtd #ShareMarket #StockCrash #BreakingNews",
@@ -26382,6 +26382,65 @@
       "🚨 BREAKING — अपने-आप 16:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIHums01vtXw_R_zvXtQlPR4Zl0EnWUAAIkIgACypSoVcDrKeH2m36VPQQ",
-    "tg_msg": 1978
+    "tg_msg": 1978,
+    "fb_post_id": "2229443510995464",
+    "posted": "2026-12-30T16:01:06.214844+05:30",
+    "commented": true,
+    "own_comments": [
+      "2229443510995464_1224900763306436"
+    ]
+  },
+  {
+    "id": "cdf62fe1cc0c",
+    "status": "approved",
+    "created": "2026-12-30T16:01:06.214844+05:30",
+    "image": "output/2026-12-30_1601/cdf62fe1cc0c.jpg",
+    "caption": "🎬 इमरान खान और जेनेलिया फिर साथ, बोलीं 'रैट्स'!\n\nइमरान खान और जेनेलिया देशमुख शूटिंग सेट पर मिले, पुरानी यादें ताजा हुईं।\nImran Khan and Genelia Deshmukh reunited on set recalling Jaane Tu characters.\n\nस्रोत: Instagram @varindertchawla\n📷 फ़ाइल फोटो: 📷 @varindertchawla\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ImranKhan #GeneliaDeshmukh #JaaneTuYaJaaneNa #ViralNews",
+    "source_link": "https://www.instagram.com/reel/Dhj-pybTCqr/",
+    "category": "entertainment",
+    "headline": "इमरान खान और जेनेलिया फिर साथ, बोलीं 'रैट्स'!",
+    "score": 33.8,
+    "rank": 7,
+    "rank_why": "पॉपुलर फिल्म 'जाने तू' की पुरानी यादें और दोनों सितारों का रीयूनियन।",
+    "gemini_calls": 6,
+    "photo": "Instagram @varindertchawla",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @varindertchawla",
+        "url": "https://www.instagram.com/reel/Dhj-pybTCqr/",
+        "credit": "📷 @varindertchawla",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      }
+    ],
+    "quality": {
+      "score": 80,
+      "issues": [
+        "तस्वीरें बहुत अँधेरी",
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice का पहला टुकड़ा अधूरा है (\"क्या अभिनेता इमरान खान को\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो"
+    ],
+    "first_comment": "📌 साल 2008 की फिल्म 'जाने तू... या जाने ना' में इमरान खान और जेनेलिया की जोड़ी सुपरहिट रही थी। क्या आप इन्हें फिर किसी फिल्म में देखना चाहते हैं?",
+    "format": "reel",
+    "video": "output/2026-12-30_1601/cdf62fe1cc0c.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या अभिनेता इमरान खान को | फिर अपना पुराना नाम 'रैट्स' मिल गया है? | दरअसल एक शूटिंग सेट पर | जेनेलिया ने मॉनिटर के पीछे से | उन्हें 'रैट्स' पुकारा। | दोनों साल दो हज़ार आठ की फिल्म | 'जाने तू... या जाने ना' में | साथ दिखे थे।",
+    "reel_secs": 17.4,
+    "hook_style": "name_suspense",
+    "celeb_post": "varindertchawla",
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.108813,
+    "tg_file": "BAACAgUAAxkDAAIHvGs03g2xcKt3UlLgxKjSrC7VW6mwAAJNIgACypSoVeBXEa4O0T3xPQQ"
   }
 ]
