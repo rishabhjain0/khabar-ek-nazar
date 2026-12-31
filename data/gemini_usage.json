@@ -1337,13 +1337,13 @@
       "thoughts": 0
     },
     "celeb_pick": {
-      "calls": 3,
-      "in": 8508,
-      "out": 1210,
+      "calls": 4,
+      "in": 10117,
+      "out": 1597,
       "searches": 0,
-      "usd": 0.021837,
+      "usd": 0.027153,
       "cached": 0,
-      "thoughts": 1191
+      "thoughts": 1569
     }
   }
 }
