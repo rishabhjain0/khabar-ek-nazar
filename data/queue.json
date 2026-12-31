@@ -27662,5 +27662,55 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIH6Gs2KJtC8sgbZRoMt9QFvSTf69leAALqJwACBY2wVeHgdIMqLcBaPQQ",
     "tg_msg": 2024
+  },
+  {
+    "id": "c3ae085282cc",
+    "status": "pending",
+    "created": "2026-12-31T15:50:20.738099+05:30",
+    "image": "output/2026-12-31_1550/c3ae085282cc.jpg",
+    "caption": "🏏 तिरंगे पर ऑटोग्राफ देने से वैभव सूर्यवंशी का इनकार!\n📍 भारत\n\nक्रिकेटर वैभव सूर्यवंशी ने तिरंगे पर ऑटोग्राफ देने से इनकार कर दिल जीत लिया।\nVaibhav Suryavanshi refused fan request to autograph Indian national flag.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: thejbt.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#VaibhavSuryavanshi #IndianCricket #TirangaRespect #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeW40bDItbFRqek5XU09vRHZMYnNjNVBYamVCYWc4blZGYWxjb05BXzlka0xHRWhuRUtudFIzcG9MdWxlNUlRZXpmbU8xV2plNVBzaXgzVWtSbk9VTTY5QTVOZmdpOEt0SVh5OXRyUjBLZXhBZUxPTFVmTlZ4Q3FldS16eFVmampNeGhsZ2NfSUpCQVY2MUpjcVlhUU1WZnFMRjZJOHFFZk4wSXRQVl9HUEZ6OG42dG5mS2pXcTZnOWtOeWlySTIyTEFB0gHPAUFVX3lxTE1QY1lsMVZyUTloeVFrOU91MFQ0VV9saUNPd2hGeFE5eDI4RGQybXpxUVIxMGU5cXNLbGlGNmNkZ1EzZWQzRGo2ZERqdWExWHZwdTlMMHZCUDR4TkdGRVlKbjZCUF9kal9mZG1pdFhDaUxrSVJiZWxmT0lGWWpzdV9KNmhOU0FkNGJkdXV4QjY1NjRxWU9aUUk2dTctY280NmhFc0FPdVdyYWFaUGVKRVFhWEtWVGluSXhPVlNseGs2MUdzY1oxYTdRY0Njay1GVQ?oc=5",
+    "category": "sports",
+    "headline": "तिरंगे पर ऑटोग्राफ देने से वैभव सूर्यवंशी का इनकार!",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "युवा क्रिकेटर द्वारा राष्ट्रीय ध्वज के सम्मान का वायरल वीडियो।",
+    "gemini_calls": 4,
+    "photo": "og_image: thejbt.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "thejbt.com",
+        "url": "https://www.thejbt.com/viral/vaibhav-suryavanshi-refuses-to-sign-tricolour-earns-widespread-praise-from-users-video-goes-viral-news-324949",
+        "credit": "फोटो: thejbt.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "thejbt.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 तिरंगे पर मना करने के बाद वैभव ने फैंस के बैट और बॉल पर खुशी-खुशी ऑटोग्राफ दिए। वैभव के इस कदम पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-31_1550/c3ae085282cc.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "फैंस ने तिरंगे पर ऑटोग्राफ मांगा, | तो क्रिकेटर वैभव सूर्यवंशी ने क्या किया? | मैदान से ड्रेसिंग रूम लौटते वक्त | वैभव ने तिरंगे पर दस्तखत करने से साफ़ मना कर दिया। | उन्होंने राष्ट्रीय ध्वज का सम्मान रखा, | और फैंस के बैट-बॉल पर खुशी-खुशी ऑटोग्राफ दिए।",
+    "reel_secs": 19.4,
+    "hook_style": "question",
+    "cost_usd": 0.070134,
+    "tg_file": "BAACAgUAAxkDAAIH6ms2LQP91InVg2FT3XaZ1UDHYe7cAAIEKAACBY2wVUED2areiMKzPQQ",
+    "tg_msg": 2026
   }
 ]
