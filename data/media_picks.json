@@ -1,21 +1,4 @@
 {
-  "19dc8d98ff79": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b316ad89f093-amritpal-singh-274527836-16x9.jpeg",
-      "https://www.livehindustan.com/lh-img/smart/img/2026/12/27/1600x900/amirtpal_1798398064046_AeYl_1798398064439_KWH4_0947452e-af03-4157-a5d5-f8e50bcddabb_2VyF.jpg",
-      "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/amritpal-singh-271758190-16x9_0.jpeg?VersionId=ZtR_tw2_JJA8jS_V28M7gCcEWT_k896X"
-    ],
-    "videos": [],
-    "at": "2026-12-28T07:32:47.713828+05:30"
-  },
-  "2b4cdfe20abd": {
-    "photos": [
-      "https://api.openverse.org/v1/images/b8d89cf7-5c87-455d-8954-b9e08fbb84c4/thumb/",
-      "https://api.openverse.org/v1/images/b8d89cf7-5c87-455d-8954-b9e08fbb84c4/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-28T10:02:11.625569+05:30"
-  },
   "1f2c0ea0cb1d": {
     "photos": [
       "https://www.jagranimages.com/images/2026/12/28/template/image/jagran---2026-12-28T081049.338-1798425656720_v.webp"
@@ -617,5 +600,26 @@
     "videos": [],
     "at": "2026-12-31T07:03:23.305427+05:30",
     "focus": "Shraddha Kapoor attending film event or in a movie still"
+  },
+  "cb8f6ed443ce": {
+    "photos": [
+      "https://staticimg.amarujala.com/assets/images/2026/12/31/yaga_1108fe2fe7a7f614d6a1be1bfd8027fe.jpeg?w=1200&amp;dpr=1.0#half0"
+    ],
+    "videos": [],
+    "at": "2026-12-31T10:03:42.905268+05:30",
+    "focus": "Bigg Boss 20 trophy placed on the fridge at Yung DSA's home"
+  },
+  "187954bb9265": {
+    "photos": [
+      "https://www.jagranimages.com/images/2026/12/30/template/image/Prabhas-Spirit-Pre-Release-Teaser-1798614097507_v.webp#half1",
+      "https://www.jagranimages.com/images/2026/12/30/template/image/Prabhas-Spirit-Pre-Release-Teaser-1798614097507_v.webp#half1",
+      "https://mxp-media.ilnmedia.com/media/content/2026/Dec/sociaI-image---2026-12-30T101211089_6b3492024246f.jpg#half0",
+      "https://mxp-media.ilnmedia.com/media/content/2026/Dec/sociaI-image---2026-12-30T101211089_6b3492024246f.jpg#half1"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/DeoEuwYSxY7/"
+    ],
+    "at": "2026-12-31T10:06:08.439439+05:30",
+    "focus": "actor Prabhas looking intense or film announcement poster"
   }
 }

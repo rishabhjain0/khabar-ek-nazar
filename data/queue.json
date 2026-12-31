@@ -27057,5 +27057,74 @@
     "story_at": "2026-12-31T07:06:48.362465+05:30",
     "story_fb": "",
     "story_ig": "18115414088339842"
+  },
+  {
+    "id": "187954bb9265",
+    "status": "approved",
+    "created": "2026-12-31T10:00:51.358664+05:30",
+    "image": "output/2026-12-31_1000/187954bb9265.jpg",
+    "caption": "🎬 प्रभास की 'स्पिरिट': 3 मिनट का प्री-टीज़र पास!\n\nप्रभास की फिल्म स्पिरिट के प्री-टीज़र को सेंसर बोर्ड से यूए सर्टिफिकेट मिला।\nPrabhas starrer Spirit pre teaser receives UA certificate from CBFC board.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: फोटो: jagran.com\n🎥 वीडियो सौजन्य: 📷 @actorprabhas\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Prabhas #Spirit #SandeepReddyVanga #TrendingIndia",
+    "source_link": "https://hindi.news18.com/news/entertainment/bollywood-animal-se-lamba-hoga-prabhas-ki-spirit-ka-pri-teaser-cbfc-granted-ua-13-plus-certificate-will-make-massive-impact-in-2027-11097257.html",
+    "category": "entertainment",
+    "headline": "प्रभास की 'स्पिरिट': 3 मिनट का प्री-टीज़र पास!",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "प्रभास और वांगा की बड़ी एक्शन फ़िल्म का अहम अपडेट।",
+    "gemini_calls": 6,
+    "photo": "Instagram @actorprabhas video + og_image: jagran.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/entertainment/bollywood-prabhas-upcoming-film-spirit-pre-teaser-is-passed-by-censor-board-will-be-out-on-new-year-2027-40486025.html",
+        "credit": "फोटो: jagran.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @actorprabhas",
+        "url": "https://www.instagram.com/reel/DeoEuwYSxY7/",
+        "credit": "📷 @actorprabhas",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "mensxp.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "mensxp.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Sandeep Reddy Vanga"
+    ],
+    "first_comment": "📌 रिपोर्ट्स के मुताबिक, यह 3 मिनट लंबा प्री-टीज़र 1 जनवरी को रिलीज़ हो सकता है। क्या आप प्रभास के इस नए अवतार के लिए तैयार हैं?",
+    "format": "reel",
+    "video": "output/2026-12-31_1000/187954bb9265.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "प्रभास क्या नया धमाका करने वाले हैं? | संदीप रेड्डी वांगा निर्देशित स्पिरिट का प्री-टीज़र | सेंसर बोर्ड से पास हो चुका है। | लगभग तीन मिनट लंबे टीज़र को | यूए तेरह प्लस का सर्टिफिकेट मिला है। | प्रभास की यह फ़िल्म अक्टूबर दो हज़ार सत्ताईस में आएगी।",
+    "reel_secs": 17.6,
+    "hook_style": "question",
+    "fame": 0,
+    "known": 10,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.207625,
+    "tg_file": "BAACAgUAAxkDAAIH2ms13AnrqoZRu0GvEoEDOUNCCCcjAAJWKQACypSwVcUqfNZAb6RXPQQ"
   }
 ]
