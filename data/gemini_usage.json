@@ -1275,17 +1275,17 @@
   },
   "2026-12-31": {
     "research": {
-      "calls": 31,
-      "in": 31093,
-      "out": 19021,
-      "searches": 37,
-      "usd": 0.112659,
+      "calls": 33,
+      "in": 32849,
+      "out": 19656,
+      "searches": 40,
+      "usd": 0.114773,
       "cached": 4984,
       "thoughts": 6846
     },
     "_skipped": {
-      "n": 7,
-      "usd": 0.036919
+      "n": 9,
+      "usd": 0.039034
     },
     "write": {
       "calls": 22,
@@ -1337,13 +1337,13 @@
       "thoughts": 0
     },
     "celeb_pick": {
-      "calls": 1,
-      "in": 1629,
-      "out": 305,
+      "calls": 2,
+      "in": 4515,
+      "out": 721,
       "searches": 0,
-      "usd": 0.004731,
+      "usd": 0.01218,
       "cached": 0,
-      "thoughts": 300
+      "thoughts": 711
     }
   }
 }
