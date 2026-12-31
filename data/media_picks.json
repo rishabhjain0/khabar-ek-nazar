@@ -1,16 +1,4 @@
 {
-  "fdba04c53169": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b321c388ef33-tvs-apache-282215240-16x9.png",
-      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/27/1798373818878/sizes/tvs-apache-tentative-image-c311ad-hero.webp"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2015/08/25/569-137189528_medium.jpg",
-      "https://cdn.pixabay.com/video/2024/11/11/240900_medium.jpg"
-    ],
-    "at": "2026-12-28T16:02:17.716929+05:30",
-    "focus": "TVS Apache motorcycle"
-  },
   "eb3dd289faa4": {
     "photos": [
       "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798010271765/sizes/indian-team-c7f483-hero.webp",
@@ -580,5 +568,16 @@
     "videos": [],
     "at": "2026-12-31T15:51:54.904379+05:30",
     "focus": "Vaibhav Suryavanshi interacting with fans near dressing room"
+  },
+  "82e1469038a0": {
+    "photos": [
+      "https://www.jagranimages.com/images/2026/12/31/template/image/ICICI-Bank-issues-1798708397212_v.webp",
+      "https://www.jagranimages.com/images/2026/12/31/template/image/ICICI-Bank-News-1798711397951_v.webp"
+    ],
+    "videos": [
+      "https://cdn.pixabay.com/video/2015/08/08/90-135735293_medium.jpg"
+    ],
+    "at": "2026-12-31T16:03:48.973087+05:30",
+    "focus": "ICICI Bank logo and mobile app screen showing error"
   }
 }

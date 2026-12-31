@@ -27604,7 +27604,7 @@
   },
   {
     "id": "f142b28d46bd",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-31T15:31:39.712418+05:30",
     "image": "output/2026-12-31_1531/f142b28d46bd.jpg",
     "caption": "🗞️ बांदीपोरा में हिमस्खलन से गांव दबा, 60 लोगों की मौत की आशंका\n📍 बांदीपोरा, जम्मू-कश्मीर\n\nजम्मू-कश्मीर के बांदीपोरा में हिमस्खलन से गांव दबा, 60 लोगों की आशंका। Bandipora avalanche Kashmir Gurez valley Omar Abdullah.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Bandipora #JammuKashmir #Avalanche #BreakingNews",
@@ -27661,7 +27661,13 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIH6Gs2KJtC8sgbZRoMt9QFvSTf69leAALqJwACBY2wVeHgdIMqLcBaPQQ",
-    "tg_msg": 2024
+    "tg_msg": 2024,
+    "fb_post_id": "1488405126838751",
+    "posted": "2026-12-31T15:54:31.312052+05:30",
+    "commented": true,
+    "own_comments": [
+      "1488405126838751_1573074978002494"
+    ]
   },
   {
     "id": "c3ae085282cc",
@@ -27712,5 +27718,66 @@
     "cost_usd": 0.070134,
     "tg_file": "BAACAgUAAxkDAAIH6ms2LQP91InVg2FT3XaZ1UDHYe7cAAIEKAACBY2wVUED2areiMKzPQQ",
     "tg_msg": 2026
+  },
+  {
+    "id": "82e1469038a0",
+    "status": "pending",
+    "created": "2026-12-31T16:02:09.276056+05:30",
+    "image": "output/2026-12-31_1602/82e1469038a0.jpg",
+    "caption": "💰 ICICI बैंक की सर्विस ठप, ऐप काम नहीं कर रहा\n📍 भारत\n\nICICI बैंक का iMobile ऐप और नेट बैंकिंग तकनीकी खराबी से ठप हुआ।\nICICI Bank digital banking services and iMobile app went down due to technical glitch.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ICICIBank #BankingServices #TechOutage #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQYnBxcUdJUGI1bklSOGs4OEEzRzI5ZnZZV1BUSnF3bWVDRWFwQUZxcDJjMTluZW41WFd1VEJtb3p3U25tbDVjMkUwODM5NzBfcXpuQm5rMGtrZjFJbkRNbkJOalN5VkhkVWEyTWZjSG1LUjJMZGxaallGZFdHMDRKOWctSEphQldOcWpVOEs5SjlSV2Jmd0F4elEzWVc5RGtINlNYLUpJcVRJeTBkdFFIZVRkaUhUVVVB0gG-AUFVX3lxTE5qc2puaHA1Z2tGb3ZrUzB4VkxSS0lRdzViUTgtWjd0ZjRTNThSdExEcHdZSWNxOThmaUxfWGNfN3dlemV0eW9rNjJDWHJlN3lORGtMMHJ0N2hXc0hoWlhEX3BTeVFTelZKVnN5MVk2MzRJM0V4NUtmeXdDdlo4d0tGV1FCUmJOZE14RDU5TE9reElPOG94VWNrWHhPcWtFUTNta01YMjZvVzNGN3o1U19udnRUM0ppbnlwejRzLUE?oc=5",
+    "category": "business",
+    "headline": "ICICI बैंक की सर्विस ठप, ऐप काम नहीं कर रहा",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "लाखों ग्राहकों पर सीधा असर और साल के आखिरी दिन बड़ी तकनीकी खराबी।",
+    "gemini_calls": 5,
+    "photo": "Pixabay video + og_image: jagran.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "url": "https://www.jagran.com/news/national-icici-bank-digital-services-down-app-and-login-issues-frustrate-customers-40487147.html",
+        "credit": "फोटो: jagran.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-90/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "jagran.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 डाउनडिटेक्टर पर एक हज़ार से अधिक शिकायतें दर्ज की गईं। क्या आपको भी ऐप चलाने में परेशानी आई?",
+    "format": "reel",
+    "video": "output/2026-12-31_1602/82e1469038a0.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "आईसीआईसीआई बैंक यूज़ करते हैं? | तकनीकी खराबी के कारण | बैंक की डिजिटल सेवाएं अचानक ठप हो गईं। | आईमोबाइल ऐप और नेट बैंकिंग प्रभावित हुआ। | साल और महीने के आखिरी दिन यह परेशानी हुई। | डाउनडिटेक्टर पर एक हज़ार से अधिक शिकायतें दर्ज हुईं।",
+    "reel_secs": 17.6,
+    "hook_style": "you",
+    "auto": true,
+    "cost_usd": 0.09598899999999999,
+    "auto_wait": true,
+    "auto_deadline": "2026-12-31T16:22:09.276056+05:30",
+    "tg_file": "BAACAgUAAxkDAAIH62s2L9HLU4MuLBzfm2rDt0zbqVOWAAIKKAACBY2wVeL-p-Dkio6cPQQ",
+    "tg_msg": 2027
   }
 ]
