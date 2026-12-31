@@ -1,50 +1,4 @@
 {
-  "b26d33b9c4dc": {
-    "photos": [
-      "https://cms.patrika.com/wp-content/uploads/2026/12/king-movie-controversy-1.webp",
-      "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/srk-king-185318701-original_1-sixteen-to-nine.jpg?VersionId=ctOK8QZl7ngKEa3iEDpNrCY9YrG9Xy5F",
-      "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/srk-king-185318701-original_1-one_to_one.jpg?VersionId=JKdkUXia3ZwN9sqr6jLnRSbQ1P6ygIoG&amp;size=80:80"
-    ],
-    "videos": [
-      "https://www.instagram.com/reel/DhaQ0D1OhLh/",
-      "https://www.instagram.com/reel/DhaSpzjN5IM/",
-      "https://www.instagram.com/reel/Dhe2ycToC2d/",
-      "https://www.instagram.com/reel/Dhe382RNiZ-/",
-      "https://www.instagram.com/reel/Dhct1KdK7uU/"
-    ],
-    "at": "2026-12-28T13:36:24.681630+05:30",
-    "focus": "Shah Rukh Khan in film King"
-  },
-  "817103cc257d": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/indiatoday/images/story/202612/gautam-gambhir-284911462-16x9_0.jpg?VersionId=PFh9lOuUhkNBluKOtc_tZ89fGpbO4vuJ",
-      "https://www.instagram.com/p/DhenOecT6rw/",
-      "https://www.instagram.com/p/DhKBEVezm70/",
-      "https://www.instagram.com/p/DgZyGMjz3gb/"
-    ],
-    "videos": [],
-    "at": "2026-12-28T13:39:58.521004+05:30",
-    "focus": "Gautam Gambhir posing with the trophy or celebrating victory"
-  },
-  "9a046efe8388": {
-    "photos": [
-      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/28/5eb068788f619ccf7dd7115269f87fcb1798435736253975_original.jpg?impolicy=abp_cdn&imwidth=1200#half0",
-      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/28/5eb068788f619ccf7dd7115269f87fcb1798435736253975_original.jpg?impolicy=abp_cdn&imwidth=1200#half1",
-      "https://th-i.thgim.com/public/news/international/j8r6x4/article71863888.ece/alternates/LANDSCAPE_1200/SUVaccident.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-28T14:02:18.652809+05:30",
-    "focus": "road accident site near Kurnool"
-  },
-  "ee99f9fcfc71": {
-    "photos": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Cuban_military_truck_in_Havanna.jpg/1280px-Cuban_military_truck_in_Havanna.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Um_carro_blindado_M8_Greyhound_avan%C3%A7a_em_dire%C3%A7%C3%A3o_ao_Pal%C3%A1cio_Presidencial_em_Havana_1957.jpg/1280px-Um_carro_blindado_M8_Greyhound_avan%C3%A7a_em_dire%C3%A7%C3%A3o_ao_Pal%C3%A1cio_Presidencial_em_Havana_1957.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-    ],
-    "videos": [],
-    "at": "2026-12-28T15:03:06.951739+05:30",
-    "focus": "Havana Cuba military location view"
-  },
   "fdba04c53169": {
     "photos": [
       "https://akm-img-a-in.tosshub.com/aajtak/images/photo_gallery/202612/6b321c388ef33-tvs-apache-282215240-16x9.png",
@@ -597,5 +551,15 @@
     "videos": [],
     "at": "2026-12-31T13:32:06.185392+05:30",
     "focus": "stock market trading screen showing falling shares"
+  },
+  "aecef180f4f9": {
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Australia_bowler_Nathan_Lyon_fielding.jpg/1280px-Australia_bowler_Nathan_Lyon_fielding.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Nathan_Lyon_fielding_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_02.jpg/1280px-Nathan_Lyon_fielding_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Nathan_Lyon_fielding_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_05.jpg/1280px-Nathan_Lyon_fielding_at_Perth_Stadium%2C_First_Test_Australia_versus_West_Indies%2C_2_December_2022_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "videos": [],
+    "at": "2026-12-31T15:03:41.769369+05:30",
+    "focus": "Nathan Lyon bowling in cricket test match"
   }
 }
