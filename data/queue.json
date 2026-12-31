@@ -27141,7 +27141,7 @@
   },
   {
     "id": "8e91fd2ac42f",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-31T10:30:53.007809+05:30",
     "image": "output/2026-12-31_1030/8e91fd2ac42f.jpg",
     "caption": "🗞️ JNU मर्डर केस: रूममेट ने कबूला जुर्म\n📍 नई दिल्ली, दिल्ली\n\nJNU के बराक हॉस्टल में छात्र रवि तेजा की हत्या के मामले में रूममेट गिरफ्तार। Roommate arrested in JNU student murder case.\n\nस्रोत: India TV Hindi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#JNUNews #DelhiPolice #CrimeNews #BreakingNews",
@@ -27187,7 +27187,13 @@
       "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIH22s14jO3iht-WmCYCCzIENHxAsmUAAJvKQACypSwVdrkC5ODuaWGPQQ",
-    "tg_msg": 2011
+    "tg_msg": 2011,
+    "fb_post_id": "1681576707080037",
+    "posted": "2026-12-31T13:01:23.316148+05:30",
+    "commented": true,
+    "own_comments": [
+      "1681576707080037_1392317289582374"
+    ]
   },
   {
     "id": "6e19a997e3e0",
@@ -27256,7 +27262,9 @@
     ],
     "story_at": "2026-12-31T12:05:28.313807+05:30",
     "story_fb": "",
-    "story_ig": "18124158032087167"
+    "story_ig": "18124158032087167",
+    "yt_id": "zcQRR5-C1SU",
+    "yt_at": "2026-12-31T13:01:46.370355+05:30"
   },
   {
     "id": "c6da7d9da32e",
@@ -27440,5 +27448,71 @@
     "cost_usd": 0.012725,
     "tg_file": "BAACAgUAAxkDAAIH42s1_gABrxT9CxTwvP7x7vOecyamSwACOicAAgWNsFXljV6o19mmDz0E",
     "tg_msg": 2019
+  },
+  {
+    "id": "d9301eb99321",
+    "status": "approved",
+    "created": "2026-12-31T13:30:51.598854+05:30",
+    "image": "output/2026-12-31_1330/d9301eb99321.jpg",
+    "caption": "💰 क्यूपिड लिमिटेड के शेयर धड़ाम, दो दिन में भारी गिरावट!\n📍 भारत\n\nक्यूपिड लिमिटेड के शेयरों में भारी गिरावट से निवेशकों में हड़कंप मच गया है।\nCupid Limited shares crash heavily leaving investors worried over major losses.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: upstox.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CupidLimited #ShareMarket #StockCrash #BusinessNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdUVZTUt2Q3F6WXkzNjNHMGNvcE14TEFGSXF5dGEzRXFLUnZGMkNQUjZUcUt3UFRmb1RIdkxVMXJvTy16bU4weXlJN1Rkd2lUMVBVRUt5Ukx3Tkg4Mno5WlNkMmVsUjFRejcyRVA3TDQ1SzBfRDFweThBQk1BUGFkMldoS1FyMWVaVXk0dXR2dE9jTml6ZkY5bi0xaGhXa1pfbk93OGI2MGlFQTFRWVpnclhnMHlHZHJUUkI3UHZtOWtrdktIYkNtZTl2NG80YngtZjZIYjZCTWxVR0pJUEplZ0FRS0d4LURGRFHSAe8BQVVfeXFMUFJGaVQwTi1ud1Rua2xBc1FibVNSQVNCYVV2VEtPM0JhQ3Y0dzYwbXZUcE5Hb2ctdWFmWk54UnpEcjJheXlsei1UZmN3ZFhJWHBYZkpGT0dIMUkySG9aUUVTUERpY25PRE9DVUVVcmdMVnFRdTlLRExyZ3k2ME9EQV96Q3VPTE5RM01vaHdfcjFWOVZxaHRPT0dnM3pYVWt5TWdXQm1mc0ZGaDNmSDQ5bUF4NXlLZUVfRkQxVGNybk9HT2s3anY0eUVKS3Nxc2VWVW1kcVkxRDBwakU1UkJKT2VNTFJNOGVqNVZhb2x2OFU?oc=5",
+    "category": "business",
+    "headline": "क्यूपिड लिमिटेड के शेयर धड़ाम, दो दिन में भारी गिरावट!",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "शेयर बाज़ार और निवेशकों से जुड़ी बड़ी हलचल।",
+    "gemini_calls": 6,
+    "photo": "og_image: upstox.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "upstox.com",
+        "url": "https://upstox.com/news/market-news/stocks/cupid-shares-crash-23-to-their-lowest-level-in-3-months-on-december-30-what-s-behind-the-fall/article-205811/",
+        "credit": "फोटो: upstox.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "upstox.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-214990/",
+        "credit": "livemedia_7",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "तस्वीरें बहुत अँधेरी"
+      ]
+    },
+    "warnings": [],
+    "first_comment": "📌 क्यूपिड लिमिटेड के शेयरों में पिछले दो दिनों में भारी बिकवाली देखी गई है। क्या आपके पास भी इस कंपनी के शेयर हैं?",
+    "format": "reel",
+    "video": "output/2026-12-31_1330/d9301eb99321.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्यूपिड लिमिटेड के शेयर अचानक धड़ाम क्यों हो गए? | पिछले दो दिनों में | यह शेयर अठ्ठाईस प्रतिशत | और बीस प्रतिशत तक टूट चुका है | फ्यूचर्स एंड ऑप्शंस सेगमेंट में एंट्री | और भारी बिकवाली के चलते | निवेशकों को दो दिनों में ही | तगड़ा नुकसान उठाना पड़ा है",
+    "reel_secs": 16.9,
+    "hook_style": "question",
+    "cost_usd": 0.04898,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 14:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIH5Gs2DE6e9Vj8lS2PVaRLDuPA3q2BAAJnJwACBY2wVSLQ9w1LSno1PQQ",
+    "tg_msg": 2020
   }
 ]
