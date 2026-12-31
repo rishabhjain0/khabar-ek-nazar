@@ -26982,5 +26982,70 @@
     "own_comments": [
       "18110005757530233"
     ]
+  },
+  {
+    "id": "26e9e918ba41",
+    "status": "approved",
+    "created": "2026-12-31T07:00:50.086601+05:30",
+    "image": "output/2026-12-31_0700/26e9e918ba41.jpg",
+    "caption": "🎬 श्रद्धा की ईठा: ₹184 करोड़, अल्फा ₹98 करोड़ पर सिमटी\n\n2026 में श्रद्धा कपूर की ईठा ने ₹184 करोड़ कमाए, जबकि अल्फा ₹98 करोड़ पर सिमट गई।\nShraddha Kapoor movie Eetha earned 184 crore, Alpha stalled at 98 crore in 2026.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: 📷 @shraddhakapoor\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShraddhaKapoor #Eetha #Alpha #BollywoodNews",
+    "source_link": "https://hindi.news18.com/photogallery/entertainment/bollywood-journey-of-female-centric-films-in-bollywood-expectations-from-2027-eetha-superhit-alia-bhatt-alfa-big-flop-ws-l-11096066.html",
+    "category": "entertainment",
+    "headline": "श्रद्धा की ईठा: ₹184 करोड़, अल्फा ₹98 करोड़ पर सिमटी",
+    "score": 13,
+    "rank": 6,
+    "rank_why": "बॉलीवुड और महिला प्रतिनिधित्व का दिलचस्प विश्लेषण",
+    "gemini_calls": 6,
+    "photo": "Instagram @shraddhakapoor",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @shraddhakapoor",
+        "url": "https://www.instagram.com/p/DgcVfewmrhy/",
+        "credit": "📷 @shraddhakapoor",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @shraddhakapoor",
+        "url": "https://www.instagram.com/p/DgcVfewmrhy/",
+        "credit": "📷 @shraddhakapoor",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"क्या महिला फिल्में चलना मुश्किल है?\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "voice का पहला टुकड़ा अधूरा है (\"श्रद्धा कपूर की फिल्म ईठा ने\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो",
+      "👤 इनकी फ़ोटो नहीं मिली: Laxman Utekar, Alia Bhatt"
+    ],
+    "first_comment": "📌 जहां श्रद्धा कपूर की 'ईठा' ने ₹184 करोड़ बटोरे, वहीं 'अल्फा' ₹98 करोड़ पर सिमट गई। क्या 2027 में महिला-प्रधान फिल्मों का दौर बदलेगा?",
+    "format": "reel",
+    "video": "output/2026-12-31_0700/26e9e918ba41.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "श्रद्धा कपूर की फिल्म ईठा ने | एक सौ चौरासी करोड़ रुपये कमाए, | जबकि फिल्म अल्फा | अट्ठानवे करोड़ पर सिमट गई। | सिनेमा में महिला निर्देशकों की हिस्सेदारी | सिर्फ आठ प्रतिशत रही। | थिएटर्स में मजबूत फीमेल रोल उन्नीस प्रतिशत, | तो ओटीटी पर महिला किरदार | सैंतालीस प्रतिशत रहे।",
+    "reel_secs": 21.9,
+    "hook_style": "question",
+    "fame": 93002756,
+    "known": 9,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.240437,
+    "tg_file": "BAACAgUAAxkDAAIH1ms1sW-XccaTxKkL9R53U3Dm7P18AALHKAACypSwVQgVdzbbjKOJPQQ"
   }
 ]
