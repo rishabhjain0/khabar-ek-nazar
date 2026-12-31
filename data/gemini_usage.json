@@ -1306,20 +1306,20 @@
       "thoughts": 0
     },
     "photo_check": {
-      "calls": 6,
-      "in": 104720,
-      "out": 1077,
+      "calls": 8,
+      "in": 131346,
+      "out": 1692,
       "searches": 0,
-      "usd": 0.034109,
+      "usd": 0.043634,
       "cached": 0,
       "thoughts": 0
     },
     "voice": {
-      "calls": 16,
-      "in": 7068,
-      "out": 7012,
+      "calls": 20,
+      "in": 8876,
+      "out": 8167,
       "searches": 0,
-      "usd": 0.080603,
+      "usd": 0.09946,
       "cached": 0,
       "thoughts": 0
     },

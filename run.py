@@ -278,6 +278,19 @@ def _build(item, post, tpl, folder, now, remember=True, reel=False):
                                                 focus=str((post.get("visual_focus") or {}).get("show") or "")
                                                 if isinstance(post.get("visual_focus"), dict) else "")
             post["_calls"] = post.get("_calls", 0) + 1
+            if best_p < 0 and best_v < 0 and not commons.LAST_GOOD_PHOTOS and not commons.LAST_GOOD_VIDEOS:
+                # owner 2026-12-31 safety net: the check refused everything (Kangana-Karan: "not together") — the story
+                # people's OWN Instagram posts show that person, so they are used rather than a black screen
+                handles = {str(h).lower().lstrip("@") for h in list((post.get("_facts") or {}).get("instagram") or []) + list(post.get("instagram") or [])}
+                names = [str(n).lower() for n in ((post.get("_facts") or {}).get("people") or []) if str(n).strip()]
+                def _mine(c):
+                    src = str(c.get("source", "")).lower().replace("instagram @", "")
+                    return src in handles or any(all(t in src for t in n.split() if len(t) >= 4) for n in names)
+                own_ig = [k for k, c in enumerate(photo_cands) if c.get("vis") == "instagram" and _mine(c)]
+                if own_ig:
+                    commons.LAST_GOOD_PHOTOS = own_ig[:4]
+                    best_p = own_ig[0]
+                    print(f"  pictures: the check refused all — using {len(own_ig[:4])} photos from the people's own Instagram")
             # real pictures always first: every article photo the check looked at and did not reject
             real = [i for i, c in enumerate(photo_cands) if c.get("is_og") and i in commons.LAST_SEEN_PHOTOS
                     and i not in commons.LAST_REJECTED_PHOTOS]

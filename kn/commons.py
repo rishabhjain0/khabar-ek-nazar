@@ -235,12 +235,16 @@ def pick_media(headline: str, photo_query: str = "", photo_cands: list[dict] = (
     people_rule = ("" if len(people) < 1 else   # owner 2026-12-30: also 1 person — the first shot must show them
         f"\nPEOPLE in this story: {', '.join(people)}. For EVERY photo and video you list in good_photos / good_videos, "
         "say which of these people are clearly visible (recognisable face) in people_in, e.g. "
-        '{"P0": ["' + people[0] + '"], "V2": ["' + people[0] + '", "' + people[1] + '"]}. '
-        "A photo showing them TOGETHER is the best best_photo. Never name a person who is not clearly visible.\n")
+        '{"P0": ["' + people[0] + '"], "V2": ["' + '", "'.join(people[:2]) + '"]}. '   # 31 Dec: 1 person crashed here
+        + ("A photo showing them TOGETHER is the best best_photo — but that is a preference, not a requirement: if no "
+           "photo shows them together, still list every clear photo of EACH person on their own in good_photos. "
+           if len(people) > 1 else "")
+        + "Never reject a photo only because another person is missing. Never name a person who is not clearly visible.\n")
     if focus:   # owner 2026-12-28: what the viewer must SEE (the new home, the derailed train…), not just who is in the news
         parts.append({"text": f"WHAT THE PICTURES MUST SHOW: {focus}. Pick (and rank first in good_photos/good_videos) the "
                               "photos/videos that show exactly this. A plain portrait of the person is only a backup when "
-                              "nothing shows it; never pick unrelated posts (other events, ads, other people)."})
+                              "nothing shows it — but then DO pick it: a clear photo of the story's person is always better "
+                              "than no picture. Never pick unrelated posts (other events, ads, other people)."})
     parts.append({"text": MEDIA_CHECK_PROMPT.format(
         headline=headline, sections="\n\n".join(sections), official_rule=OFFICIAL_RULE if has_official else "",
         backup_field='"backup_video": index or -1, ' if has_official else "")
