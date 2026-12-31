@@ -27968,7 +27968,7 @@
   },
   {
     "id": "z77657f158ff",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-31T18:31:14.621750+05:30",
     "image": "output/2026-12-31_1831/z77657f158ff.jpg",
     "caption": "🗞️ मंगलयान ने रचा था पहला ऐतिहासिक रिकॉर्ड\n\nइसरो का मंगलयान 24 सितंबर 2014 को मंगल पहुंचा था। यह मिशन पहले ही प्रयास में पूरी तरह सफल रहा। ISRO's Mangalyaan successfully entered Mars orbit on September 24, 2014.\n\nस्रोत: ISRO\n📷 फ़ाइल फोटो: 📷 NASA\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mangalyaan #ISRO #SpaceMission #Bharat",
@@ -28026,6 +28026,75 @@
     "reel_secs": 16.3,
     "fact": true,
     "cost_usd": 0.054485,
-    "tg_file": "BAACAgUAAxkDAAIH8Ws2UsWzNS0kniYtFtXcSaTH_WkjAAJ_KAACBY2wVVrGrpEZ1idzPQQ"
+    "tg_file": "BAACAgUAAxkDAAIH8Ws2UsWzNS0kniYtFtXcSaTH_WkjAAJ_KAACBY2wVVrGrpEZ1idzPQQ",
+    "fb_post_id": "2609267859553596",
+    "posted": "2026-12-31T18:31:14.621750+05:30",
+    "commented": true,
+    "own_comments": [
+      "2609267859553596_1847518689695342"
+    ]
+  },
+  {
+    "id": "ze315c5e8f67",
+    "status": "approved",
+    "created": "2026-12-31T19:31:13.583934+05:30",
+    "image": "output/2026-12-31_1931/ze315c5e8f67.jpg",
+    "caption": "🗞️ जानिए दुनिया की सबसे ऊंची सड़क कहां है?\n\nलद्दाख का उमलिंग ला दर्रा दुनिया की सबसे ऊंची मोटरेबल सड़क का घर है। इसे सीमा सड़क संगठन ने बेहद दुर्गम ऊंचाई पर तैयार किया है। The road holds the official Guinness World Record.\n\nस्रोत: Guinness World Records\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#UmlingLa #LadakhRoad #GuinnessRecord #IncredibleIndia",
+    "source_link": "https://www.guinnessworldrecords.com/world-records/highest-altitude-road",
+    "category": "india",
+    "headline": "जानिए दुनिया की सबसे ऊंची सड़क कहां है?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "विश्व रिकॉर्ड वाली भारत की सबसे ऊंची सड़क।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + road_traffic",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-57993/",
+        "credit": "mariancroitoru",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-171009/",
+        "credit": "NVKEXPLORE",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-57993/",
+        "credit": "mariancroitoru",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 यह सड़क एवरेस्ट बेस कैंप की ऊंचाई से भी ऊपर बनी है। क्या आप कभी इस सड़क पर ड्राइविंग करना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2026-12-31_1931/ze315c5e8f67.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं दुनिया की सबसे ऊंची सड़क कहां है? | यह लद्दाख के उमलिंग ला दर्रे पर है। | इसे बीआरओ ने उन्नीस हज़ार चौबीस फीट की ऊंचाई पर बनाया है | और यह गिनीज़ वर्ल्ड रिकॉर्ड्स में दर्ज है।",
+    "reel_secs": 14.2,
+    "fact": true,
+    "cost_usd": 0.046213,
+    "tg_file": "BAACAgUAAxkDAAIH82s2YKpelfpcuVN_zJzIOaK8umJIAAKvKAACBY2wVUaOf75nUe8OPQQ"
   }
 ]
