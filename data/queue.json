@@ -27365,7 +27365,7 @@
   },
   {
     "id": "2287438ab559",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-31T12:28:29.890874+05:30",
     "image": "output/2026-12-31_1228/2287438ab559.jpg",
     "caption": "🎬 'लोगों ने आंटी कहा': एक्ट्रेस रूहानी का छलका दर्द\n\nएक्ट्रेस रूहानी शर्मा ने करियर के शुरुआती संघर्ष और बॉडी शेमिंग पर दर्द साझा किया।\nActress Ruhani Sharma opens up about body shaming and early career rejection.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @ruhanisharma94\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RuhaniSharma #Tollywood #BodyShaming #TrendingIndia",
@@ -27450,7 +27450,16 @@
     "famous": false,
     "cost_usd": 0.012725,
     "tg_file": "BAACAgUAAxkDAAIH42s1_gABrxT9CxTwvP7x7vOecyamSwACOicAAgWNsFXljV6o19mmDz0E",
-    "tg_msg": 2019
+    "tg_msg": 2019,
+    "ig_id": "18434775115157049",
+    "ig_only": true,
+    "posted": "2026-12-31T15:02:13.684126+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18107536988680441"
+    ],
+    "yt_id": "tx9h368wUgc",
+    "yt_at": "2026-12-31T15:06:14.280413+05:30"
   },
   {
     "id": "d9301eb99321",
@@ -27526,7 +27535,7 @@
   },
   {
     "id": "aecef180f4f9",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-31T15:02:13.684126+05:30",
     "image": "output/2026-12-31_1502/aecef180f4f9.jpg",
     "caption": "🏏 बॉर्डर-गावस्कर ट्रॉफी: नाथन लियोन की वापसी संभव\n📍 भारत\n\nबॉर्डर-गावस्कर ट्रॉफी में नाथन लियोन की वापसी और स्टीव स्मिथ पर बड़ा अपडेट।\nNathan Lyon likely to return for Border Gavaskar Trophy against India.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: Ben Sutherland / Wikimedia Commons (CC BY 2.0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#BorderGavaskarTrophy #NathanLyon #TeamIndia #CricketNews",
@@ -27582,9 +27591,76 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.166534,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-31T15:22:13.684126+05:30",
     "tg_file": "BAACAgUAAxkDAAIH52s2IbmqGzThlO7SODqVE-16t59YAALEJwACBY2wVaSoHk6w5vbUPQQ",
-    "tg_msg": 2023
+    "tg_msg": 2023,
+    "fb_post_id": "1572131108296577",
+    "posted": "2026-12-31T15:31:16.032410+05:30",
+    "commented": true,
+    "own_comments": [
+      "1572131108296577_1190146803468976"
+    ]
+  },
+  {
+    "id": "f142b28d46bd",
+    "status": "approved",
+    "created": "2026-12-31T15:31:39.712418+05:30",
+    "image": "output/2026-12-31_1531/f142b28d46bd.jpg",
+    "caption": "🗞️ बांदीपोरा में हिमस्खलन से गांव दबा, 60 लोगों की मौत की आशंका\n📍 बांदीपोरा, जम्मू-कश्मीर\n\nजम्मू-कश्मीर के बांदीपोरा में हिमस्खलन से गांव दबा, 60 लोगों की आशंका। Bandipora avalanche Kashmir Gurez valley Omar Abdullah.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Bandipora #JammuKashmir #Avalanche #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQN2t2TEFPN2lEbnVlS0VWVUVZd3BPVWpEUXVUS0l4REFEb2V3THo4S2M2eHlOdjdvVEVWV0FueXY1UmRuRVJPY1JJeWlvdlo5X3NOTkNKXzA5aXpzV0NDR0JYTmJHNDhiTHl1bC1Sa253dTVGU2lZX29IbXVQQy1qUi1iNTBFOXZVVldzanB4VmxHNm12M21IU1NBTWZadHgxaEFReXFTZDhkR1JIb0RtVi12YVdYbzc0RFk2NHhLUS1HSUFtbC12MG5tMnRMbzk0Z3FqWUZTTG1CRVpUX2dqalZ4UTNUNHliU0hJ?oc=5",
+    "category": "india",
+    "headline": "बांदीपोरा में हिमस्खलन से गांव दबा, 60 लोगों की मौत की आशंका",
+    "score": 21,
+    "rank": 9,
+    "rank_why": "बड़ी प्राकृतिक आपदा और साठ लोगों की जान की आशंका।",
+    "gemini_calls": 5,
+    "photo": "og_image: amarujala.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "url": "https://www.amarujala.com/live/jammu/kashmir-gurez-snow-avalanche-live-dozens-feared-trapped-after-massive-avalanche-hits-bandipora-2026-12-31",
+        "credit": "फोटो: amarujala.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "patrika.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "navbharattimes.indiatimes.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 जम्मू-कश्मीर के बांदीपोरा की गुरेज घाटी में हुए इस हादसे के बाद सेना और राहत दल लगातार बचाव अभियान चला रहे हैं।",
+    "format": "reel",
+    "video": "output/2026-12-31_1531/f142b28d46bd.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "बांदीपोरा की गुरेज घाटी में भीषण हिमस्खलन हुआ है | जहां जीजी शेख गांव का बड़ा हिस्सा | बर्फ के नीचे दब गया | मुख्यमंत्री उमर अब्दुल्ला ने | साठ लोगों के मरने की आशंका जताई है | इलाके में सेना और राहत दल | बचाव अभियान चला रहे हैं।",
+    "reel_secs": 16.1,
+    "hook_style": "breaking",
+    "cost_usd": 0.04753,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 16:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIH6Gs2KJtC8sgbZRoMt9QFvSTf69leAALqJwACBY2wVeHgdIMqLcBaPQQ",
+    "tg_msg": 2024
   }
 ]

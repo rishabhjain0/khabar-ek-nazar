@@ -5104,5 +5104,16 @@
     ],
     "yt_id": "tx9h368wUgc",
     "yt_at": "2026-12-31T15:06:14.280413+05:30"
+  },
+  "aecef180f4f9": {
+    "status": "posted",
+    "fb_post_id": "1572131108296577",
+    "posted": "2026-12-31T15:31:16.032410+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1572131108296577_1190146803468976"
+    ],
+    "auto_wait": false
   }
 }
