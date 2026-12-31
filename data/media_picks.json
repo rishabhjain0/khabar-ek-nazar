@@ -1,13 +1,4 @@
 {
-  "5ac0af5dddab": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b320b1843ede-actor-imran-khan-emotional-280910977-16x9.jpg",
-      "https://www.jagranimages.com/images/2026/12/28/template/image/Imran-1798454994275_v.webp#half0"
-    ],
-    "videos": [],
-    "at": "2026-12-28T18:02:29.234271+05:30",
-    "focus": "Actor Imran Khan speaking during an interview"
-  },
   "5ab37bfe0bb7": {
     "photos": [
       "https://www.jagranimages.com/images/2026/12/28/template/image/à¥Sanjay-1798463456195_v.webp#half0",
@@ -579,5 +570,19 @@
     "videos": [],
     "at": "2026-12-31T16:33:30.653727+05:30",
     "focus": "Gulab Chand Kataria"
+  },
+  "eaf643d82a5d": {
+    "photos": [
+      "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/",
+      "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/",
+      "https://api.openverse.org/v1/images/2e930d1b-acdc-44f0-89c6-34b2e508039e/thumb/"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/Dhe2ycToC2d/",
+      "https://www.instagram.com/reel/DhaQ0D1OhLh/",
+      "https://www.instagram.com/reel/DhPuVn8o7My/"
+    ],
+    "at": "2026-12-31T18:05:07.890419+05:30",
+    "focus": "Shah Rukh Khan smiling or celebrating"
   }
 }

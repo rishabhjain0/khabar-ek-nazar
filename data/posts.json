@@ -1,67 +1,4 @@
 {
-  "z94c01b06377": {
-    "at": "2026-12-27T16:34:51.412438+05:30",
-    "post": {
-      "headline": "चौकोर मल त्यागने वाला अनोखा जीव",
-      "highlight": "चौकोर मल",
-      "points": [
-        "वॉम्बैट का मल चौकोर निकलता है",
-        "ऑस्ट्रेलिया का अनोखा मार्सुपियल प्राणी",
-        "ढलानों से लुढ़के बिना सीमा चिह्नित"
-      ],
-      "description": "ऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट चौकोर मल त्यागता है। यह मल ढलानों से लुढ़कता नहीं और इलाक़ा चिह्नित करता है। Wombats are known for producing cube-shaped feces.",
-      "photo_topic": "nature_wildlife",
-      "photo_search": "Wombat Australia",
-      "broll": "wombat wildlife animal",
-      "visual_queries": [
-        "Australian wombat",
-        "Wombat cube feces"
-      ],
-      "cta": {
-        "type": "follow",
-        "say": "ऐसे अनोखे फ़ैक्ट्स के लिए फ़ॉलो करें।"
-      },
-      "hashtags": [
-        "#Wombat",
-        "#WildlifeFacts",
-        "#NatureFacts",
-        "#KhabarEkNazar"
-      ],
-      "first_comment": "📌 वॉम्बैट ही दुनिया का इकलौता ऐसा जीव है। क्या आपने कभी वॉम्बैट देखा है?",
-      "reel_format": "question",
-      "reel_format_2": "plain",
-      "hook_type": "question",
-      "hook_number": "",
-      "reel_hook": "किस जानवर का मल चौकोर?",
-      "value": {
-        "what": "घन (Cube) आकार का मल",
-        "who": "वॉम्बैट (मार्सुपियल जीव)",
-        "when_where": "ऑस्ट्रेलिया",
-        "number": "इकलौता ज्ञात प्राणी",
-        "why": "ढलानों से लुढ़के बिना इलाक़े की सीमा चिह्नित करना"
-      },
-      "fact_tags": [
-        "🐾 वॉम्बैट",
-        "🇦🇺 ऑस्ट्रेलिया",
-        "📚 Encyclopaedia Britannica"
-      ],
-      "voice": "ऑस्ट्रेलिया का मार्सुपियल जीव वॉम्बैट दुनिया का इकलौता प्राणी है, जिसका मल चौकोर आकार का निकलता है। | यह मल ढलानों से लुढ़के बिना इलाक़े की सीमा चिह्नित करने में मदद करता है।",
-      "voice_tone": "warm, curious and lively",
-      "rank": 7,
-      "rank_why": "अनोखा और हैरान करने वाला जैविक तथ्य",
-      "sensitive": false,
-      "_facts": {}
-    },
-    "item": {
-      "id": "z94c01b06377",
-      "category": "science",
-      "title": "क्या आप जानते हैं किस जानवर का मल चौकोर आकार का होता है?",
-      "link": "https://www.britannica.com/one-good-fact/what-is-unique-about-wombat-poop",
-      "source": "Encyclopaedia Britannica",
-      "score": 20,
-      "fact": true
-    }
-  },
   "0b12e527f635": {
     "at": "2026-12-27T18:30:53.772742+05:30",
     "post": {
@@ -10366,6 +10303,145 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMEFUejdHR3lEdTNVSWY1cUVObjIzOU1OVkswMHNiU25zOEwxTlJUU1lDMHRYYVlhYzFHTTNoNkhsQzZQemtrMjliNXU4aGd3dGw4YWxMNkNXTG03NFRtT3V3QS1SMk83eHFzZ3lROEhpc2ZJSmFYRklEUWstbzdGZm9NaC1xRUhLN1dDNzIxaUtkWmt6YjBuNUx1aWQwMHhRam5SM0JIa0lWNHpqR0d0RFFoRGpILTEwSEF1VVFnMnQ2YlhXLUk0Ui1n?oc=5",
       "source": "India TV Hindi",
       "score": 20
+    }
+  },
+  "eaf643d82a5d": {
+    "at": "2026-12-31T18:01:17.082544+05:30",
+    "post": {
+      "headline": "रणबीर को पछाड़ टॉप-3 में पहुंचे शाहरुख खान!",
+      "highlight": "शाहरुख खान",
+      "points": [
+        "फिल्म 'किंग' ₹200 करोड़ क्लब में शामिल",
+        "कोइमोई रैंकिंग में शाहरुख के 2500 अंक",
+        "2450 अंक वाले रणबीर कपूर को पछाड़ा"
+      ],
+      "subline": "",
+      "description": "फिल्म किंग की 200 करोड़ कमाई से शाहरुख खान स्टार रैंकिंग टॉप 3 में।\nShah Rukh Khan enters top 3 box office star ranking overtaking Ranbir Kapoor.",
+      "photo_topic": "cinema_movie",
+      "hashtags": [
+        "#ShahRukhKhan",
+        "#RanbirKapoor",
+        "#KingMovie",
+        "#TrendingIndia"
+      ],
+      "location": "",
+      "photo_search": "Shah Rukh Khan",
+      "photo_person": "Shah Rukh Khan",
+      "visual_queries": [
+        "Shah Rukh Khan",
+        "Ranbir Kapoor",
+        "Bollywood box office"
+      ],
+      "instagram": [
+        "iamsrk"
+      ],
+      "cta": {
+        "type": "comment",
+        "say": "शाहरुख खान या रणबीर कपूर, आपकी पसंद कौन?"
+      },
+      "must_say": [
+        "शाहरुख रैंकिंग के टॉप 3 में पहुंचे",
+        "फिल्म किंग 200 करोड़ क्लब में शामिल",
+        "रणबीर कपूर को पीछे छोड़ा",
+        "शाहरुख के 2500 और रणबीर के 2450 अंक",
+        "रणबीर कपूर"
+      ],
+      "hook_style": "name_suspense",
+      "category": "entertainment",
+      "visual_focus": {
+        "what": "person",
+        "show": "Shah Rukh Khan smiling or celebrating",
+        "keywords": [
+          "Shah Rukh Khan",
+          "actor",
+          "Bollywood",
+          "star"
+        ]
+      },
+      "known": 10,
+      "first_comment": "📌 कोइमोई स्टार रैंकिंग में शाहरुख खान के 2500 अंक हो गए हैं, जबकि रणबीर कपूर 2450 अंकों पर हैं। आपकी पसंदीदा फिल्म कौन सी है?",
+      "reel_format": "question",
+      "reel_format_2": "number",
+      "three_title": "",
+      "three": [],
+      "reel_hook": "शाहरुख ने किसको पछाड़ा? 💥",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "question",
+      "hook_number": "",
+      "compare": {
+        "before_label": "रणबीर कपूर",
+        "before": "2,450",
+        "after_label": "शाहरुख खान",
+        "after": "2,500",
+        "change": "▲ 50 अंक आगे",
+        "unit": "स्टार रैंकिंग अंक"
+      },
+      "reel_lines": [
+        "शाहरुख खान स्टार रैंकिंग के टॉप-3 में शामिल हुए।",
+        "फिल्म 'किंग' ने 200 करोड़ क्लब में एंट्री ली।",
+        "शाहरुख ने 2500 अंकों के साथ रणबीर कपूर को पछाड़ा।"
+      ],
+      "broll": "",
+      "rank": 7,
+      "rank_why": "शाहरुख और रणबीर की बॉक्स ऑफिस टक्कर से जुड़ा बड़ा अपडेट।",
+      "value": {
+        "what": "टॉप 3 रैंकिंग में एंट्री",
+        "who": "शाहरुख खान",
+        "when_where": "भारतीय बॉक्स ऑफिस",
+        "number": "₹200 करोड़",
+        "why": "रणबीर कपूर को पछाड़ा"
+      },
+      "fact_tags": [
+        "⭐ टॉप-3 में एंट्री",
+        "💰 ₹200 करोड़ क्लब",
+        "🎬 फिल्म किंग"
+      ],
+      "voice": "शाहरुख खान ने | बॉक्स ऑफिस पर किसे पछाड़ दिया? | फिल्म किंग के | दो सौ करोड़ क्लब में पहुंचते ही, | शाहरुख रैंकिंग के टॉप तीन में आ गए हैं। | उन्होंने पच्चीस सौ अंक लेकर, | चौबीस सौ पचास अंक वाले | रणबीर कपूर को पीछे छोड़ दिया है।",
+      "voice_tone": "excited and energetic",
+      "sensitive": false,
+      "_photo_credit": "📷 jurvetson / flickr (BY)",
+      "_video_credit": "📷 @iamsrk",
+      "_facts": {
+        "what_happened": "अभिनेता शाहरुख खान की फिल्म 'किंग' के भारतीय बॉक्स ऑफिस पर 200 करोड़ रुपये के क्लब में शामिल होने के बाद, उन्होंने कोइमोई स्टार रैंकिंग में शीर्ष 3 में प्रवेश कर लिया है। इस बढ़ोतरी के चलते शाहरुख खान ने रणबीर कपूर को पीछे छोड़ दिया है।",
+        "key_facts": [
+          "शाहरुख खान",
+          "रणबीर कपूर",
+          "कोइमोई स्टार रैंकिंग",
+          "200 करोड़ क्लब",
+          "2500 अंक (शाहरुख खान)",
+          "2450 अंक (रणबीर कपूर)"
+        ],
+        "why_it_matters": "यह खबर मनोरंजन जगत और बॉक्स ऑफिस पर कलाकारों की लोकप्रियता व स्टार पावर की स्थिति को दर्शाती है, जिसे आम दर्शक और फैंस दिलचस्पी के साथ देखते हैं।",
+        "what_next": "",
+        "location": "",
+        "main_source": "Koimoi",
+        "instagram": [
+          "iamsrk",
+          "ranbirkapoor"
+        ],
+        "people": [
+          "Shah Rukh Khan",
+          "Ranbir Kapoor"
+        ],
+        "sensitive": false,
+        "politics": false,
+        "crime": false,
+        "breaking": false,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFInOzarCef1IN-XjUG-mXyd_kl583eBSl-1q0FFPfDYfDtu94_f1MUmLzMwtKfhLoVssRpVOn8xc4_bI2avtziVjNOitzpXQ-3gsinB2g1SemYQhH0s2FrCE4raVUj00yfKv1-lQ7i-dJnFYt3swM5ovv5HV4UsMTzXstGY6M1EPh72o0YNUyaG7uw--JdfyNAjHafrJJOhwQ9QgzE9FJ5CwWFyw8NqRfSnV0l"
+        ]
+      }
+    },
+    "item": {
+      "id": "eaf643d82a5d",
+      "category": "entertainment",
+      "title": "Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor!",
+      "summary": "With King entering the 200 crore club at the Indian box office, Shah Rukh Khan has made healthy gains in the Koimoi Star Ranking. The post Box Office: Shah Rukh Khan Enters Koimoi Star Ranking’s Top 3, Overtaking Ranbir Kapoor! appeared first on Koimoi .",
+      "link": "https://www.koimoi.com/box-office/box-office-shah-rukh-khan-enters-koimoi-star-rankings-top-3-overtaking-ranbir-kapoor/",
+      "source": "Koimoi",
+      "score": 14
     }
   }
 }
