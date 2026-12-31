@@ -1275,17 +1275,17 @@
   },
   "2026-12-31": {
     "research": {
-      "calls": 22,
-      "in": 22625,
-      "out": 13554,
-      "searches": 24,
-      "usd": 0.079367,
+      "calls": 23,
+      "in": 23507,
+      "out": 13951,
+      "searches": 26,
+      "usd": 0.080624,
       "cached": 4057,
       "thoughts": 5055
     },
     "_skipped": {
-      "n": 3,
-      "usd": 0.004804
+      "n": 4,
+      "usd": 0.006061
     },
     "write": {
       "calls": 19,
