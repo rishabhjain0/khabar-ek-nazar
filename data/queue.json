@@ -28109,5 +28109,71 @@
     "story_at": "2026-12-31T20:09:13.767284+05:30",
     "story_fb": "2287038818528562",
     "story_ig": ""
+  },
+  {
+    "id": "86c90d0ecc3d",
+    "status": "approved",
+    "created": "2026-12-31T22:01:06.610949+05:30",
+    "image": "output/2026-12-31_2201/86c90d0ecc3d.jpg",
+    "caption": "🎬 सैफ अली खान ने शेयर किया 2026 का अनदेखा वीडियो!\n\nसैफ अली खान ने इंस्टाग्राम पर साल 2026 का वीडियो शेयर किया।\nSaif Ali Khan shared candid video on Instagram bidding goodbye to 2026.\n\nस्रोत: Bollywood Hungama\n📷 फ़ाइल फोटो: फोटो: theprint.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SaifAliKhan #KareenaKapoorKhan #BollywoodNews #TrendingIndia",
+    "source_link": "https://www.bollywoodhungama.com/news/features/saif-ali-khan-bids-goodbye-to-2026-with-candid-instagram-video-admits-he-enjoyed-social-media-possibly-a-little-too-much-watch/",
+    "category": "entertainment",
+    "headline": "सैफ अली खान ने शेयर किया 2026 का अनदेखा वीडियो!",
+    "score": 14,
+    "rank": 5,
+    "rank_why": "सैफ अली खान का सोशल मीडिया वीडियो और निजी पल।",
+    "gemini_calls": 6,
+    "photo": "og_image: theprint.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "theprint.in",
+        "url": "https://theprint.in/entertainment/saif-ali-khan-joins-instagram-follows-one-person-only/3069075/",
+        "credit": "फोटो: theprint.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "theprint.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 80,
+      "issues": [
+        "तस्वीरें बहुत अँधेरी",
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 52 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "📰 voice का पहला वाक्य reel_hook (\"सैफ के विदाई वीडियो में क्या दिखा? 🤔\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "voice का पहला टुकड़ा अधूरा है (\"सैफ अली खान ने साल दो हज़ार छब्बीस के\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो"
+    ],
+    "first_comment": "📌 सैफ अली खान ने अक्टूबर 2026 में इंस्टाग्राम डेब्यू किया था। क्या आपने उनका KBC घी वाला किस्सा देखा था?",
+    "format": "reel",
+    "video": "output/2026-12-31_2201/86c90d0ecc3d.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सैफ अली खान ने साल दो हज़ार छब्बीस के अपने विदाई वीडियो में कुछ अनदेखे पल साझा किए हैं।",
+    "reel_secs": 12.0,
+    "hook_style": "question",
+    "fame": 0,
+    "known": 10,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.223044,
+    "tg_file": "BAACAgUAAxkDAAIH9ms2hJAOuqUc8I1IaGNXg7a_ENxGAAI4JgACBY24VelUBCKMZoJlPQQ"
   }
 ]
