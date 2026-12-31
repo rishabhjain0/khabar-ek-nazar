@@ -27271,7 +27271,7 @@
   },
   {
     "id": "c6da7d9da32e",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-31T12:28:29.890874+05:30",
     "image": "output/2026-12-31_1228/c6da7d9da32e.jpg",
     "caption": "🎬 कंगना ने करण जौहर को कहा 'जोकर', नया विवाद!\n📍 मुंबई, महाराष्ट्र\n\nकंगना रनौत ने करण जौहर के दावे को झूठा बताते हुए उन्हें जोकर कहा।\nKangana Ranaut calls Karan Johar a joker over Koffee with Karan claim.\n\nस्रोत: Amar Ujala\n📷 फ़ाइल फोटो: 📷 @kanganaranaut\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KanganaRanaut #KaranJohar #KoffeeWithKaran #BollywoodNews",
@@ -27361,7 +27361,14 @@
     "famous": true,
     "cost_usd": 0.015658,
     "tg_file": "BAACAgUAAxkDAAIH4Ws1_ZQF6_8O_iheV9102cF4WdSSAAI3JwACBY2wVVZ-3Vyw6BZIPQQ",
-    "tg_msg": 2017
+    "tg_msg": 2017,
+    "ig_id": "18125950894971379",
+    "ig_only": true,
+    "posted": "2026-12-31T16:02:09.276056+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18147924649724602"
+    ]
   },
   {
     "id": "2287438ab559",
@@ -27667,7 +27674,10 @@
     "commented": true,
     "own_comments": [
       "1488405126838751_1573074978002494"
-    ]
+    ],
+    "story_at": "2026-12-31T16:05:42.362039+05:30",
+    "story_fb": "2287409155452333",
+    "story_ig": ""
   },
   {
     "id": "c3ae085282cc",
@@ -27721,7 +27731,7 @@
   },
   {
     "id": "82e1469038a0",
-    "status": "pending",
+    "status": "posted",
     "created": "2026-12-31T16:02:09.276056+05:30",
     "image": "output/2026-12-31_1602/82e1469038a0.jpg",
     "caption": "💰 ICICI बैंक की सर्विस ठप, ऐप काम नहीं कर रहा\n📍 भारत\n\nICICI बैंक का iMobile ऐप और नेट बैंकिंग तकनीकी खराबी से ठप हुआ।\nICICI Bank digital banking services and iMobile app went down due to technical glitch.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: jagran.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ICICIBank #BankingServices #TechOutage #TrendingIndia",
@@ -27775,9 +27785,71 @@
     "hook_style": "you",
     "auto": true,
     "cost_usd": 0.09598899999999999,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2026-12-31T16:22:09.276056+05:30",
     "tg_file": "BAACAgUAAxkDAAIH62s2L9HLU4MuLBzfm2rDt0zbqVOWAAIKKAACBY2wVeL-p-Dkio6cPQQ",
-    "tg_msg": 2027
+    "tg_msg": 2027,
+    "fb_post_id": "1167553762946941",
+    "posted": "2026-12-31T16:32:00.090656+05:30",
+    "commented": true,
+    "own_comments": [
+      "1167553762946941_1851396139277495"
+    ]
+  },
+  {
+    "id": "3c367045598f",
+    "status": "pending",
+    "created": "2026-12-31T16:32:18.503372+05:30",
+    "image": "output/2026-12-31_1632/3c367045598f.jpg",
+    "caption": "🏛️ हरियाणा के राज्यपाल असीम कुमार घोष पद से हटाए गए\n📍 चंडीगढ़, हरियाणा\n\nहरियाणा के राज्यपाल असीम कुमार घोष को हटाया गया, गुलाब चंद कटारिया को मिला अतिरिक्त प्रभार।\nHaryana Governor Ashim Kumar Ghosh removed, Gulab Chand Kataria gets additional charge.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: फोटो: indianexpress.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Haryana #Governor #GulabChandKataria #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMEFUejdHR3lEdTNVSWY1cUVObjIzOU1OVkswMHNiU25zOEwxTlJUU1lDMHRYYVlhYzFHTTNoNkhsQzZQemtrMjliNXU4aGd3dGw4YWxMNkNXTG03NFRtT3V3QS1SMk83eHFzZ3lROEhpc2ZJSmFYRklEUWstbzdGZm9NaC1xRUhLN1dDNzIxaUtkWmt6YjBuNUx1aWQwMHhRam5SM0JIa0lWNHpqR0d0RFFoRGpILTEwSEF1VVFnMnQ2YlhXLUk0Ui1n?oc=5",
+    "category": "politics",
+    "headline": "हरियाणा के राज्यपाल असीम कुमार घोष पद से हटाए गए",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "राज्य के राज्यपाल को हटाए जाने का बड़ा प्रशासनिक फ़ैसला।",
+    "gemini_calls": 5,
+    "photo": "og_image: indianexpress.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "indianexpress.com",
+        "url": "https://indianexpress.com/article/cities/chandigarh/haryana-governor-ashim-kumar-ghosh-ceases-to-hold-officegulab-chand-kataria-rashtrapati-bhavan-11028196/",
+        "credit": "फोटो: indianexpress.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Gulab Chand Kataria, Droupadi Murmu"
+    ],
+    "first_comment": "📌 राष्ट्रपति भवन के आदेश के मुताबिक, असीम कुमार घोष को तत्काल प्रभाव से पद से हटा दिया गया है।",
+    "format": "reel",
+    "video": "output/2026-12-31_1632/3c367045598f.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "हरियाणा के राज्यपाल | असीम कुमार घोष को | तत्काल प्रभाव से | पद से हटा दिया गया है। | राष्ट्रपति द्रौपदी मुर्मू ने | इस संबंध में आदेश जारी किया है। | और अब पंजाब के राज्यपाल | गुलाब चंद कटारिया को | हरियाणा का अतिरिक्त प्रभार | सौंप दिया गया है।",
+    "reel_secs": 16.3,
+    "hook_style": "name_suspense",
+    "cost_usd": 0.019684,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIH7Gs2NrucyqoVf9yVg7rbmFYHhif-AAIWKAACBY2wVfEY_OXvAv6UPQQ",
+    "tg_msg": 2028
   }
 ]

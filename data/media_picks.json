@@ -1,13 +1,4 @@
 {
-  "eb3dd289faa4": {
-    "photos": [
-      "https://wpmedia.prabhatkhabar.com/uploads/2026/12/23/1798010271765/sizes/indian-team-c7f483-hero.webp",
-      "https://cityblast.in/wp-content/uploads/2026/10/cbs-fallback-khel-v3-1200x675.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-28T16:05:24.951509+05:30",
-    "focus": "Indian cricket team celebrating victory on ground"
-  },
   "5ac0af5dddab": {
     "photos": [
       "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b320b1843ede-actor-imran-khan-emotional-280910977-16x9.jpg",
@@ -579,5 +570,14 @@
     ],
     "at": "2026-12-31T16:03:48.973087+05:30",
     "focus": "ICICI Bank logo and mobile app screen showing error"
+  },
+  "3c367045598f": {
+    "photos": [
+      "https://images.indianexpress.com/2026/12/Ashim-Kumar-Ghosh.jpg",
+      "https://staticimg.amarujala.com/assets/images/2026/12/31/haryana_836f9c1239cbda940b201beef1acbcff.jpeg?w=1200&amp;dpr=1.0"
+    ],
+    "videos": [],
+    "at": "2026-12-31T16:33:30.653727+05:30",
+    "focus": "Gulab Chand Kataria"
   }
 }
