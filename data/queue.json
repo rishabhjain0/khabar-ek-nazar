@@ -27188,5 +27188,64 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIH22s14jO3iht-WmCYCCzIENHxAsmUAAJvKQACypSwVdrkC5ODuaWGPQQ",
     "tg_msg": 2011
+  },
+  {
+    "id": "6e19a997e3e0",
+    "status": "approved",
+    "created": "2026-12-31T12:00:48.702794+05:30",
+    "image": "output/2026-12-31_1200/6e19a997e3e0.jpg",
+    "caption": "🎬 निरहुआ संग अफेयर पर बोलीं आम्रपाली दुबे!\n\nआम्रपाली दुबे ने निरहुआ संग अफेयर की चर्चाओं को नकारते हुए स्थिति स्पष्ट की।\nAamrapali Dubey clarifies relationship rumors with Nirahua after Bigg Boss.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: freepressjournal.in\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AamrapaliDubey #Nirahua #BhojpuriCinema #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQVVo2cVg5WDktS1ZSMGlLLTVvOWRJNU5XWllKMk9NWWNDeHRoRnlEcmpXeFJtbFE5a3NwamZHa3ZIOHdmZDBDVm5IRHEtLXVfZ05XUUsxSnJkVDFEX3BvWGJLdU1tSUlzN2JPRnRFNWNnYnNFcm1ZcEU2Nzk5akVfdmthUjJPVDdtV2pRUW5MclRkN0hYdFFfSkpqX0YtSHRPNjMtVmJOWDhhTWZyUEF5cDNPSTVQd0kxckx2Nk1kdXRUeG5sdXJhU0ZnX2ZBWGlBQjFYZzNWNzVIZlhnWEdQRnZ4WlZkSzJiRm1KdmdZTXEyZ0HSAfgBQVVfeXFMTkdfMm03dzN3aE42OTNMRnZMY2hzSFF1NGdWdWtEY1gyS1A5UkxWUkZhTENNM2ttRE0xRldtZUo4cHl2OHc2NlRSbWlOQUpTVk9PMjFOT3Z5QlNGM3psa1N4d21MVUNtNmxwOVhsdGJPMWd6TW1WV2UyRUh4VlByQnlmbUg5WWhmbzBqS25QcjBRZm9yWHJjZ3dHOHpoSGU5S0VvYTN5ZHBrRUY4aTduYk5wOHV6Yzk1UTFTeEV0elZvckhVWHpOWHlOcE0xTGJkTVdsdU5fQlp6eWpuSUtGLW9vM0Z3SWdaZWhOWkZHdEw5eFFpeWtQV20?oc=5",
+    "category": "entertainment",
+    "headline": "निरहुआ संग अफेयर पर बोलीं आम्रपाली दुबे!",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "भोजपुरी स्टार्स के रिश्तों पर बड़ा स्पष्टीकरण और गॉसिप।",
+    "gemini_calls": 6,
+    "photo": "og_image: freepressjournal.in",
+    "media": [
+      {
+        "type": "photo",
+        "source": "freepressjournal.in",
+        "url": "https://www.freepressjournal.in/entertainment/aamrapali-dubey-addresses-dating-rumours-with-nirahua-poor-dinesh-ji-has-gone-crazy-telling-me-to-get-married",
+        "credit": "फोटो: freepressjournal.in",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "timesofindia.indiatimes.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 54 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "👤 इनकी फ़ोटो नहीं मिली: Aamrapali Dubey, Dinesh Lal Yadav"
+    ],
+    "first_comment": "📌 आम्रपाली दुबे ने यह भी साफ़ किया है कि वह शादी से पहले एक बच्ची को गोद लेकर माँ बनने जा रही हैं। इस फ़ैसले पर आपकी क्या राय है?",
+    "format": "reel",
+    "video": "output/2026-12-31_1200/6e19a997e3e0.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "दिनेश लाल यादव निरहुआ संग अफेयर की खबरों पर आम्रपाली दुबे ने चुप्पी तोड़ी है। बिग बॉस से बाहर आकर उन्होंने साफ किया कि ये बातें महज अफवाह हैं और उनका ऐसा कोई रिश्ता नहीं है।",
+    "reel_secs": 14.0,
+    "hook_style": "question",
+    "fame": 2468673,
+    "known": 7,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.192816,
+    "tg_file": "BAACAgUAAxkDAAIH3ms19yj_rLGXuELymrK9oswza3YFAAIbJwACBY2wVdId_6kGo2-SPQQ"
   }
 ]
