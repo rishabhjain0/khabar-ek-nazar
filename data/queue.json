@@ -27679,7 +27679,9 @@
     ],
     "story_at": "2026-12-31T16:05:42.362039+05:30",
     "story_fb": "2287409155452333",
-    "story_ig": ""
+    "story_ig": "",
+    "yt_id": "KB1W_abDPm4",
+    "yt_at": "2026-12-31T18:31:14.621750+05:30"
   },
   {
     "id": "c3ae085282cc",
@@ -27796,7 +27798,10 @@
     "commented": true,
     "own_comments": [
       "1167553762946941_1851396139277495"
-    ]
+    ],
+    "story_at": "2026-12-31T18:06:56.658114+05:30",
+    "story_fb": "1781732450232113",
+    "story_ig": ""
   },
   {
     "id": "3c367045598f",
@@ -27856,7 +27861,7 @@
   },
   {
     "id": "eaf643d82a5d",
-    "status": "approved",
+    "status": "posted",
     "created": "2026-12-31T18:01:17.082544+05:30",
     "image": "output/2026-12-31_1801/eaf643d82a5d.jpg",
     "caption": "🎬 रणबीर को पछाड़ टॉप-3 में पहुंचे शाहरुख खान!\n\nफिल्म किंग की 200 करोड़ कमाई से शाहरुख खान स्टार रैंकिंग टॉप 3 में।\nShah Rukh Khan enters top 3 box office star ranking overtaking Ranbir Kapoor.\n\nस्रोत: Koimoi\n📷 फ़ाइल फोटो: 📷 jurvetson / flickr (BY)\n🎥 वीडियो सौजन्य: 📷 @iamsrk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #RanbirKapoor #KingMovie #TrendingIndia",
@@ -27952,6 +27957,75 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.142852,
-    "tg_file": "BAACAgUAAxkDAAIH72s2TEFA5m1AgmrktPSCaRmWvg9ZAAJxKAACBY2wVclcSR3Q5-PePQQ"
+    "tg_file": "BAACAgUAAxkDAAIH72s2TEFA5m1AgmrktPSCaRmWvg9ZAAJxKAACBY2wVclcSR3Q5-PePQQ",
+    "ig_id": "18125722103470478",
+    "ig_only": true,
+    "posted": "2026-12-31T18:01:17.082544+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17928496128226177"
+    ]
+  },
+  {
+    "id": "z77657f158ff",
+    "status": "approved",
+    "created": "2026-12-31T18:31:14.621750+05:30",
+    "image": "output/2026-12-31_1831/z77657f158ff.jpg",
+    "caption": "🗞️ मंगलयान ने रचा था पहला ऐतिहासिक रिकॉर्ड\n\nइसरो का मंगलयान 24 सितंबर 2014 को मंगल पहुंचा था। यह मिशन पहले ही प्रयास में पूरी तरह सफल रहा। ISRO's Mangalyaan successfully entered Mars orbit on September 24, 2014.\n\nस्रोत: ISRO\n📷 फ़ाइल फोटो: 📷 NASA\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mangalyaan #ISRO #SpaceMission #Bharat",
+    "source_link": "https://www.isro.gov.in/MarsOrbiterMissionSpacecraft.html",
+    "category": "india",
+    "headline": "मंगलयान ने रचा था पहला ऐतिहासिक रिकॉर्ड",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "भारत के ऐतिहासिक अंतरिक्ष मिशन की गौरवशाली उपलब्धि।",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + NASA",
+    "media": [
+      {
+        "type": "photo",
+        "source": "NASA",
+        "url": "https://images.nasa.gov/details/GSFC_20171208_Archive_e000019",
+        "credit": "📷 NASA",
+        "license": "NASA public domain",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-127432/",
+        "credit": "samirsmier",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-127432/",
+        "credit": "samirsmier",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 भारत पहले ही प्रयास में मंगल की कक्षा में पहुंचने वाला देश बना। क्या आपको यह तारीख याद थी?",
+    "format": "reel",
+    "video": "output/2026-12-31_1831/z77657f158ff.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या आप जानते हैं मंगलयान कब मंगल पहुंचा था? | इसरो का मंगलयान चौबीस सितंबर दो हज़ार चौदह को मंगल पहुंचा था। | इसे श्रीहरिकोटा से पीएसएलवी रॉकेट से लॉन्च किया गया था। | भारत पहले ही प्रयास में सफल रहा।",
+    "reel_secs": 16.3,
+    "fact": true,
+    "cost_usd": 0.054485,
+    "tg_file": "BAACAgUAAxkDAAIH8Ws2UsWzNS0kniYtFtXcSaTH_WkjAAJ_KAACBY2wVVrGrpEZ1idzPQQ"
   }
 ]
