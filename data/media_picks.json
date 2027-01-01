@@ -1,21 +1,4 @@
 {
-  "45cb3b690308": {
-    "photos": [
-      "https://media.assettype.com/freepressjournal/2026-12-28/2t2qxs6o/20261228168L.jpg",
-      "https://media.assettype.com/freepressjournal/2026-12-28/xiuoefca/hasina.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-29T12:02:07.389348+05:30",
-    "focus": "Sheikh Hasina speaking or political news coverage"
-  },
-  "ebf03e6689b7": {
-    "photos": [
-      "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/28/3bd95f3622495bbdc7175ba8a37db48d1798469378260209_original.jpg?impolicy=abp_cdn&imwidth=1200"
-    ],
-    "videos": [],
-    "at": "2026-12-29T12:04:15.976840+05:30",
-    "focus": "Shah Rukh Khan in his latest movie look or promotional event"
-  },
   "dd397e2346de": {
     "photos": [
       "https://imgs.etvbharat.com/etvbharat/prod-images/29-12-2026/28459605_gurugramneelamsuccessstory4_aspera.jpg",
@@ -632,5 +615,13 @@
     "videos": [],
     "at": "2027-01-01T12:01:52.123334+05:30",
     "focus": "Pawan Singh on stage speaking into microphone at Lucknow event"
+  },
+  "5d56f1d4a44d": {
+    "photos": [
+      "https://wpmedia.prabhatkhabar.com/uploads/2027/01/01/1798770178310/sizes/kashi-vishwanath-mangala-aarti-558207-hero.webp"
+    ],
+    "videos": [],
+    "at": "2027-01-01T12:29:11.636697+05:30",
+    "focus": "Kashi Vishwanath temple during aarti"
   }
 }

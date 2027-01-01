@@ -28436,7 +28436,7 @@
   },
   {
     "id": "13b153b7505f",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T12:00:47.681365+05:30",
     "image": "output/2027-01-01_1200/13b153b7505f.jpg",
     "caption": "🎬 'बॉडी में लय लाओ'... पवन सिंह पर भड़के लोग!\n📍 लखनऊ, उत्तर प्रदेश\n\nभोजपुरी गायक पवन सिंह लखनऊ कार्यक्रम में महिला पर टिप्पणी कर ट्रोल हुए।\nBhojpuri singer Pawan Singh trolled over comment on woman in Lucknow.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @singhpawan999\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#PawanSingh #Bhojpuri #Lucknow #TrendingIndia",
@@ -28518,6 +28518,79 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.112219,
-    "tg_file": "BAACAgUAAxkDAAIIBGs3SLrwR4lb7_ZZSqZdvIpzLETeAAIsJwACBY24VaPWhsOyPswtPQQ"
+    "tg_file": "BAACAgUAAxkDAAIIBGs3SLrwR4lb7_ZZSqZdvIpzLETeAAIsJwACBY24VaPWhsOyPswtPQQ",
+    "ig_id": "17929017663224555",
+    "ig_only": true,
+    "posted": "2027-01-01T12:00:47.681365+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18362236210220063"
+    ],
+    "story_at": "2027-01-01T12:04:14.141782+05:30",
+    "story_fb": "",
+    "story_ig": "18137913067689600"
+  },
+  {
+    "id": "5d56f1d4a44d",
+    "status": "pending",
+    "created": "2027-01-01T12:28:31.338686+05:30",
+    "image": "output/2027-01-01_1228/5d56f1d4a44d.jpg",
+    "caption": "🗞️ काशी विश्वनाथ मंदिर में नए साल की मंगला आरती!\n📍 वाराणसी, उत्तर प्रदेश\n\nवाराणसी के श्री काशी विश्वनाथ मंदिर में नए साल 2027 की पहली सुबह मंगला आरती हुई।\nKashi Vishwanath temple in Varanasi held special mangala aarti on the first morning of new year 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KashiVishwanath #Varanasi #HappyNewYear2027 #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZzNPbXRYLTBFbWRuUVJraDR2VkFEOXd4M1EzWkhmeUZNQnFxRDNTMzEya3NKRkZkRkVTMVhkODdSelFoSWF4T2RzbVh4am1hNTlFcU9lNVlKMGlwRWZlQ2JLT2gyNE5paUJkMFk0aHRLTHZTa05ka2N4WE9tZjFfVHdqMU9nNFNqTHRwampQRUprQ2tNc1pkTXpBNWstMkNJWjFfdW1KeUlZT2RPNFBBa2txckZJV2xHREJJcmdIMURQaGtIdWN2aGRpOEdaRHVTVXRqNnJXSm4wWTFELUhIN1MzNERwNl9PbGFBdEdn0gHzAUFVX3lxTE1rTUVTNTdwOTdYVXlZSTc1N2w3MTVCQUZ0Ti1OZ2trSmM3MUtfalVuZGtVYm00OE40NE9kV19BR0FmQ3Q1cnQtWHB6WG94dmM1V054LVhHUmhCRlpBX0l1UHBEV3lzU1l5Y2huTDR2SzhMZHNlWDZUT3hMZVNjaUdFanFfdDQtNl80eG93RW5XWkUxelg5U2NsSG5FNXdiTDVrbVZMU2psdnd2c1IzYjlaNXRtQUlJc1RWSWtsUXgzZXdYdjdSd01ObVEzUkhqdy03WW9FUW5Ld015ZHpNM0R1YkdJQTJic0RrV3hvYnd6bnJDOA?oc=5",
+    "category": "india",
+    "headline": "काशी विश्वनाथ मंदिर में नए साल की मंगला आरती!",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "नए साल की शुरुआत और काशी विश्वनाथ से जुड़ी बड़ी आस्था की ख़बर।",
+    "gemini_calls": 5,
+    "photo": "og_image: prabhatkhabar.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "url": "https://www.prabhatkhabar.com/state/uttar-pradesh/kashi-vishwanath-temple-new-year-2027-mangala-aarti-varanasi-up-news",
+        "credit": "फोटो: prabhatkhabar.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-298643/",
+        "credit": "Kanenori",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-214940/",
+        "credit": "Kanenori",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 नए साल की शुरुआत पर वाराणसी के काशी विश्वनाथ मंदिर में भारी भीड़ पहुँची है। क्या आपने साल के पहले दिन दर्शन किए?",
+    "format": "reel",
+    "video": "output/2027-01-01_1228/5d56f1d4a44d.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "काशी में नए साल की शुरुआत कैसे हुई? | वाराणसी के श्री काशी विश्वनाथ मंदिर में | विशेष मंगला आरती हुई। | पुजारियों ने बाबा विश्वनाथ का पूजन कर | शिवलिंग पर फूल और बेलपत्र चढ़ाए। | श्रद्धालुओं के भारी जनसैलाब के चलते | सुरक्षा के कड़े इंतज़ाम हैं।",
+    "reel_secs": 19.5,
+    "hook_style": "question",
+    "cost_usd": 0.047491,
+    "tg_file": "BAACAgUAAxkDAAIIBWs3Tx0lVouviU3cmfxbpQrY_E4yAAIwJwACBY24VU_zFXCggpOsPQQ",
+    "tg_msg": 2053
   }
 ]
