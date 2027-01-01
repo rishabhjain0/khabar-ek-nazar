@@ -1,25 +1,4 @@
 {
-  "a80bf0d758ff": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b338a10aef08-samajwadi-party-akhilesh-yadav-alliance-politics-292311563-16x9.png"
-    ],
-    "videos": [],
-    "at": "2026-12-29T18:01:49.812996+05:30",
-    "focus": "Akhilesh Yadav speaking"
-  },
-  "102b0dea0851": {
-    "photos": [
-      "https://media.assettype.com/navbharatlive%2F2026-12-29%2Fv6fveckd%2FAbhijeet-Bhattacharya-Slams-Shah-Rukh-Khan.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100#half0",
-      "https://api.openverse.org/v1/images/1c8f5830-270b-434c-be08-5cbdad190352/thumb/",
-      "https://api.openverse.org/v1/images/276e8616-00ad-480d-854c-8ae60934f6ff/thumb/",
-      "https://api.openverse.org/v1/images/1c8f5830-270b-434c-be08-5cbdad190352/thumb/",
-      "https://api.openverse.org/v1/images/276e8616-00ad-480d-854c-8ae60934f6ff/thumb/",
-      "https://api.openverse.org/v1/images/35bd39e3-53c7-4db5-8781-ce52dac34968/thumb/"
-    ],
-    "videos": [],
-    "at": "2026-12-29T18:04:49.196829+05:30",
-    "focus": "Singer Abhijeet Bhattacharya speaking at a concert stage"
-  },
   "a5c1966ed813": {
     "photos": [
       "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b334e39b5cd6-rahul-gandhi-priyanka-gandhi-290752751-16x9.jpg#half1"
@@ -648,5 +627,26 @@
     "videos": [],
     "at": "2027-01-01T18:01:48.208009+05:30",
     "focus": "Salman Khan and Iulia Vantur"
+  },
+  "0ee6e8f439b2": {
+    "photos": [
+      "https://im.rediff.com/1200-630/news/2026/sep/homicide-cordon-tape-murder-tape-across-a-building-stairwell-entrance-03.png"
+    ],
+    "videos": [],
+    "at": "2027-01-01T18:31:46.879096+05:30",
+    "focus": "Nanded district court building exterior"
+  },
+  "z440a5bb1391": {
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Corl0207_%2828225976491%29.jpg/1280px-Corl0207_%2828225976491%29.jpg?utm_source=en.wikipedia.org&amp;utm_campaign=index&amp;utm_content=thumbnail",
+      "https://api.openverse.org/v1/images/cd5a12cf-9a93-4fe5-a3c6-d2ac6cc601bf/thumb/",
+      "https://api.openverse.org/v1/images/b68d36f6-ef63-4dea-adb2-1badcb213e64/thumb/",
+      "https://api.openverse.org/v1/images/458f6530-8888-43a4-a7dd-eceda3a5fd76/thumb/"
+    ],
+    "videos": [
+      "https://cdn.pixabay.com/video/2016/12/06/6681-194868557_medium.jpg"
+    ],
+    "at": "2027-01-01T18:33:36.942317+05:30",
+    "focus": ""
   }
 }

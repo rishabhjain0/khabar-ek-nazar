@@ -29322,7 +29322,7 @@
   },
   {
     "id": "4461e06fe7f1",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T18:00:49.966806+05:30",
     "image": "output/2027-01-01_1800/4461e06fe7f1.jpg",
     "caption": "🎬 सलमान खान की नई तस्वीर से इंटरनेट पर हलचल!\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान ने इंस्टाग्राम पर यूलिया वंतूर के साथ तस्वीर शेयर की।\nSalman Khan shared photo with Iulia Vantur on Instagram.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #IuliaVantur #BollywoodNews #TrendingIndia",
@@ -29386,6 +29386,163 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.12841,
-    "tg_file": "BAACAgUAAxkDAAIIFWs3nRJJvYMTz0Idh6odtjsJRpn8AALaJAACBY3AVUBb1f2y1dmGPQQ"
+    "tg_file": "BAACAgUAAxkDAAIIFWs3nRJJvYMTz0Idh6odtjsJRpn8AALaJAACBY3AVUBb1f2y1dmGPQQ",
+    "ig_id": "18134423651484171",
+    "ig_only": true,
+    "posted": "2027-01-01T18:00:49.966806+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18133299326310315"
+    ],
+    "yt_id": "NqetMBHpxI0",
+    "yt_at": "2027-01-01T18:30:47.373818+05:30"
+  },
+  {
+    "id": "0ee6e8f439b2",
+    "status": "approved",
+    "created": "2027-01-01T18:30:47.373818+05:30",
+    "image": "output/2027-01-01_1830/0ee6e8f439b2.jpg",
+    "caption": "🗞️ नांदेड़ कोर्ट में पेशी पर आए आरोपी की हत्या\n📍 नांदेड़, महाराष्ट्र\n\nनांदेड़ जिला अदालत में सुनवाई के दौरान आरोपी दिलीप डाकोरे की हत्या। Dilip Dakore killed by attackers inside Nanded court.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: m.rediff.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Nanded #CrimeNews #Maharashtra #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdVBFUmQwQVVIWjVhNE8tVmNNek5fa2k2MmVaMHphbUJkdHMteFhPV0g1TVJ0SFVSUVVQRTBOWDVOVkpjUGszaW83bkNQTWhzMUl1VnhjcGlkRXpEZmo0M1JLdi1COWk5cTJON3dXbmdRc1dyMVRRZ3pLU01HR3NVa2FWVHN4N3pZR3VnU2JYQ2ZrUUJkV19vTk9sWkdrcTZXaHNQVmZjbFBQLXRmenpfdU0zcEVVcTBXdlEycDJHTlV6dVhtZDQ1N3RXLVFtY1JVZDRGdEhR0gHbAUFVX3lxTE5DZ3EybkozcURYeHJvYkd5Q3lOelZYM3NnMS0za1VaQjI4MTczR1NtRm5mY0doak5xTm51akRxUHRBS2p1eGZYY0dWZzVROE1Yajl4QzRXak1SWWQyWS16REFyVHNIeDJtRTJzaFBkWDB6cWpEWEtjN2hQZnQxem1RY0htb1JSTElJQmdRMVFWYnUyelZpMDQ2X1hiaFZnRmstZDBKZkVZbWRxZHNpSWlDWmZaLW1xV3RhU19RYjdaSjl4dWc3cTJLckNfTDBINWpYMmwtWGo2cGt6bw?oc=5",
+    "category": "india",
+    "headline": "नांदेड़ कोर्ट में पेशी पर आए आरोपी की हत्या",
+    "score": 22,
+    "rank": 7,
+    "rank_why": "अदालत के भीतर पुलिस के सामने हत्या की बड़ी घटना।",
+    "gemini_calls": 5,
+    "photo": "og_image: m.rediff.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "m.rediff.com",
+        "url": "https://m.rediff.com/news/report/murder-accused-hacked-to-death-on-court-premises-in-maharashtras-nanded/20270101.htm",
+        "credit": "फोटो: m.rediff.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-189941/",
+        "credit": "Valentin_Aleksandrov",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-32848/",
+        "credit": "Preditorcuts",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 नांदेड़ जिला अदालत परिसर में हुई इस सनसनीखेज वारदात के बाद हमलावरों की तलाश जारी है। क्या अदालतों की सुरक्षा बढ़ाई जानी चाहिए?",
+    "format": "reel",
+    "video": "output/2027-01-01_1830/0ee6e8f439b2.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "नांदेड़ कोर्ट के अंदर | दिनदहाड़े ऐसा खूनी खेल हुआ | जिसने सबको हिला कर रख दिया | पहली जनवरी को पेशी पर आए | आरोपी दिलीप डाकोरे की | तलवारों से हत्या कर दी गई | बचाने में दो पुलिसकर्मी घायल हुए | और पुलिस गैंगवार की आशंका जता रही है",
+    "reel_secs": 18.0,
+    "hook_style": "breaking",
+    "cost_usd": 0.044647,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप कल 13:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIFms3pBcqV8nMLodW0Ec8tnyaZjsVAAIFJQACBY3AVfGN6Gplb-jHPQQ",
+    "tg_msg": 2070
+  },
+  {
+    "id": "z440a5bb1391",
+    "status": "approved",
+    "created": "2027-01-01T18:30:47.373818+05:30",
+    "image": "output/2027-01-01_1830/z440a5bb1391.jpg",
+    "caption": "🚀 पेड़ों से भी पुरानी हैं शार्क?\n\nधरती पर शार्क पेड़ों से भी बहुत पहले आ चुकी थीं। शार्क क़रीब 45 करोड़ साल पुरानी हैं जबकि पेड़ 38.5 करोड़ साल पहले आए। Sharks existed on Earth long before trees appeared.\n\nस्रोत: Google-verified\n📷 फ़ाइल फोटो: फोटो: Google-verified\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#sharkfacts #naturewonders #didyouknow #sciencefacts",
+    "source_link": "https://en.wikipedia.org/wiki/Shark",
+    "category": "science",
+    "headline": "पेड़ों से भी पुरानी हैं शार्क?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "पेड़ों से पुरानी शार्क का फ़ैक्ट काफ़ी चौंकाने वाला है",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + og_image: Google-verified",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Google-verified",
+        "url": "https://en.wikipedia.org/wiki/Shark",
+        "credit": "फोटो: Google-verified",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-6681/",
+        "credit": "oadtz",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/59811447@N03/5758688307",
+        "credit": "📷 Kazz.0 / flickr (BY-ND)",
+        "license": "by-nd 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/32184789@N00/134610871",
+        "credit": "📷 StormyDog / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/67374204@N00/14914314711",
+        "credit": "📷 Elias Levy / flickr (BY)",
+        "license": "by 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 शार्क डायनासोर से भी बहुत पुरानी हैं! क्या आप यह फ़ैक्ट पहले से जानते थे?",
+    "format": "reel",
+    "video": "output/2027-01-01_1830/z440a5bb1391.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या आप जानते हैं शार्क पेड़ों से भी पुरानी हैं? | जी हाँ, शार्क क़रीब पैंतालीस करोड़ साल पहले आईं। | जबकि पेड़ साढ़े अड़तीस करोड़ साल पहले आए। | यानी शार्क डायनासोर से भी बहुत पहले की हैं!",
+    "reel_secs": 15.0,
+    "fact": true,
+    "cost_usd": 0.018949,
+    "tg_file": "BAACAgUAAxkDAAIIGGs3pGryiQG0jmnOzslHUmfnxIdvAAIGJQACBY3AVR-hSM44s0MAAT0E"
   }
 ]
