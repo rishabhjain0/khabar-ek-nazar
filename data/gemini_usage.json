@@ -1357,17 +1357,17 @@
       "thoughts": 0
     },
     "research": {
-      "calls": 30,
-      "in": 28606,
-      "out": 16434,
-      "searches": 38,
-      "usd": 0.088329,
+      "calls": 31,
+      "in": 29478,
+      "out": 16685,
+      "searches": 39,
+      "usd": 0.089218,
       "cached": 4318,
       "thoughts": 4961
     },
     "_skipped": {
-      "n": 11,
-      "usd": 0.063606
+      "n": 12,
+      "usd": 0.064495
     },
     "write": {
       "calls": 15,
