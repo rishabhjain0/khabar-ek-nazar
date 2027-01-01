@@ -29729,5 +29729,96 @@
     ],
     "yt_id": "KU4dmZbBnx0",
     "yt_at": "2027-01-01T20:08:35.287967+05:30"
+  },
+  {
+    "id": "cc6b21b814da",
+    "status": "approved",
+    "created": "2027-01-01T22:00:46.354370+05:30",
+    "image": "output/2027-01-01_2200/cc6b21b814da.jpg",
+    "caption": "🎬 शाहरुख की 'किंग' की छलांग, 9वें दिन ₹16 करोड़!\n\nशाहरुख खान की फिल्म किंग ने 9वें दिन करीब 16 करोड़ रुपये बटोरे।\nShah Rukh Khan starrer King collected around Rs 16 crore on day nine.\n\nस्रोत: Bollywood Hungama\n📷 फ़ाइल फोटो: फोटो: bollywoodhungama.com\n🎥 वीडियो सौजन्य: 📷 @iamsrk\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShahRukhKhan #KingMovie #BoxOfficeIndia #TrendingIndia",
+    "source_link": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-estimate-day-9-shah-rukh-khan-starrer-witnesses-51-growth-on-new-years-day-set-to-collect-rs-16-crores/",
+    "category": "entertainment",
+    "headline": "शाहरुख की 'किंग' की छलांग, 9वें दिन ₹16 करोड़!",
+    "score": 14,
+    "rank": 7,
+    "rank_why": "शाहरुख खान की फिल्म और न्यू ईयर बॉक्स ऑफिस उछाल",
+    "gemini_calls": 5,
+    "photo": "Instagram @iamsrk video + og_image: bollywoodhungama.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "bollywoodhungama.com",
+        "url": "https://www.bollywoodhungama.com/news/box-office-special-features/king-box-office-day-8-shah-rukh-khan-starrer-collects-rs-10-57-crores-on-new-years-eve-drops-10-despite-festive-period/",
+        "credit": "फोटो: bollywoodhungama.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhiEtxPu09G/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "bollywoodhungama.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhnQtaTOKn_/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/Dhe2ycToC2d/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @iamsrk",
+        "url": "https://www.instagram.com/reel/DhaQ0D1OhLh/",
+        "credit": "📷 @iamsrk",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Siddharth Anand"
+    ],
+    "first_comment": "📌 8वें दिन फिल्म ने 10.57 करोड़ रुपये कमाए थे। क्या आपने 'किंग' फिल्म देख ली?",
+    "format": "reel",
+    "video": "output/2027-01-01_2200/cc6b21b814da.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "नए साल पर शाहरुख की 'किंग' ने कितनी कमाई की? | शुरुआती अनुमान के मुताबिक | नौवें दिन फिल्म ने | करीब सोलह करोड़ रुपये बटोरे हैं। | यानी कलेक्शन में सीधे | इक्यावन प्रतिशत की छलांग लगी है। | गुरुवार को आठवें दिन | कमाई दस करोड़ सत्तावन लाख रुपये थी।",
+    "reel_secs": 17.9,
+    "hook_style": "question",
+    "fame": 0,
+    "known": 10,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.187861,
+    "tg_file": "BAACAgUAAxkDAAIIHms31XxjhqwSw16fts_d9KhI5XBzAAJbJQACBY3AVR34gauErtm0PQQ"
   }
 ]
