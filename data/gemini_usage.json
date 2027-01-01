@@ -1355,6 +1355,19 @@
       "usd": 0.000511,
       "cached": 0,
       "thoughts": 0
+    },
+    "research": {
+      "calls": 3,
+      "in": 2672,
+      "out": 1194,
+      "searches": 5,
+      "usd": 0.003787,
+      "cached": 0,
+      "thoughts": 0
+    },
+    "_skipped": {
+      "n": 3,
+      "usd": 0.003787
     }
   }
 }
