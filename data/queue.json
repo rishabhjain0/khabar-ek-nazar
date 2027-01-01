@@ -28599,7 +28599,10 @@
     "commented": true,
     "own_comments": [
       "2294026048196814_2642791382900130"
-    ]
+    ],
+    "story_at": "2027-01-01T15:06:41.563734+05:30",
+    "story_fb": "1744243370454427",
+    "story_ig": ""
   },
   {
     "id": "e890383e9f1b",
@@ -28800,7 +28803,7 @@
   },
   {
     "id": "8c3e7f935e9b",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-01T15:01:01.454366+05:30",
     "image": "output/2027-01-01_1501/8c3e7f935e9b.jpg",
     "caption": "🗞️ लखनऊ में बंद कार में रोता मिला बच्चा, माता-पिता मेला घूमने गए\n📍 लखनऊ, उत्तर प्रदेश\n\nलखनऊ के मेले में माता-पिता बच्चे को बंद कार में छोड़ गए, राहगीर ने बचाया।\nParents left child in locked car at Lucknow fair, rescued by passerby.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: agniban.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Lucknow #ViralVideo #ChildSafety #BreakingNews",
@@ -28855,14 +28858,20 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.105855,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-01T15:21:01.454366+05:30",
     "tg_file": "BAACAgUAAxkDAAIIC2s3cuQ-YALQRnCetUWOSM-q0qNAAAJYJAACBY3AVXZP82aSR-UGPQQ",
-    "tg_msg": 2059
+    "tg_msg": 2059,
+    "fb_post_id": "1182193051343062",
+    "posted": "2027-01-01T15:30:44.670140+05:30",
+    "commented": true,
+    "own_comments": [
+      "1182193051343062_2413434602394821"
+    ]
   },
   {
     "id": "af7e46fd2419",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T15:01:01.454366+05:30",
     "image": "output/2027-01-01_1501/af7e46fd2419.jpg",
     "caption": "🎬 75 की उम्र में मामूटी का खूंखार लुक!\n📍 कोच्चि, केरल\n\nमलयालम सुपरस्टार मामूटी की आगामी फिल्म मट्टनचेरी माफिया का फर्स्ट लुक पोस्टर जारी हुआ।\nSuperstar Mammootty rugged first look poster from Mattancherry Mafia movie released.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: kerala9.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Mammootty #MattancherryMafia #MalayalamCinema #TrendingIndia",
@@ -28926,6 +28935,15 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.203581,
-    "tg_file": "BAACAgUAAxkDAAIIDGs3c3zUy5lckyhujGJ04P0TDFXVAAJbJAACBY3AVR0SIt8UCr90PQQ"
+    "tg_file": "BAACAgUAAxkDAAIIDGs3c3zUy5lckyhujGJ04P0TDFXVAAJbJAACBY3AVR0SIt8UCr90PQQ",
+    "ig_id": "17956673211362799",
+    "ig_only": true,
+    "posted": "2027-01-01T15:01:01.454366+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18006190086045216"
+    ],
+    "yt_id": "nyRgLIAFcM8",
+    "yt_at": "2027-01-01T15:06:39.212438+05:30"
   }
 ]

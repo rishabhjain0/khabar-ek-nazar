@@ -5280,5 +5280,16 @@
     ],
     "yt_id": "nyRgLIAFcM8",
     "yt_at": "2027-01-01T15:06:39.212438+05:30"
+  },
+  "8c3e7f935e9b": {
+    "status": "posted",
+    "fb_post_id": "1182193051343062",
+    "posted": "2027-01-01T15:30:44.670140+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1182193051343062_2413434602394821"
+    ],
+    "auto_wait": false
   }
 }
