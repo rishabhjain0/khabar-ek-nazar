@@ -1410,13 +1410,13 @@
       "usd": 1.35371
     },
     "celeb_pick": {
-      "calls": 2,
-      "in": 4526,
-      "out": 1618,
+      "calls": 3,
+      "in": 7342,
+      "out": 2064,
       "searches": 0,
-      "usd": 0.018924,
+      "usd": 0.026493,
       "cached": 0,
-      "thoughts": 1434
+      "thoughts": 1871
     }
   }
 }

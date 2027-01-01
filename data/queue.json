@@ -28948,7 +28948,7 @@
   },
   {
     "id": "dc31e6c30601",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-01T16:00:45.384154+05:30",
     "image": "output/2027-01-01_1600/dc31e6c30601.jpg",
     "caption": "🏛️ सपा से समझौता या ब्रेकअप? आज फ़ैसला करेगी कांग्रेस!\n📍 नई दिल्ली, भारत\n\nयूपी चुनाव में सीट बंटवारे को लेकर सपा और कांग्रेस में खींचतान जारी।\nSeat sharing dispute between SP and Congress continues in UP elections.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AkhileshYadav #RahulGandhi #UPElections #BreakingNews",
@@ -29012,14 +29012,20 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.116019,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-01T16:20:45.384154+05:30",
     "tg_file": "BAACAgUAAxkDAAIIDms3gL9ZaduffLF9E6sSY9iJK7_pAAKRJAACBY3AVf6zssTK4t7jPQQ",
-    "tg_msg": 2062
+    "tg_msg": 2062,
+    "fb_post_id": "2134254840596108",
+    "posted": "2027-01-01T16:30:50.292569+05:30",
+    "commented": true,
+    "own_comments": [
+      "2134254840596108_2062188491080981"
+    ]
   },
   {
     "id": "743f01052806",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T16:00:45.384154+05:30",
     "image": "output/2027-01-01_1600/743f01052806.jpg",
     "caption": "🎬 Jr NTR की 'ड्रैगन' का पोस्टर रिलीज, खूंखार लुक!\n📍 हैदराबाद, तेलंगाना\n\nजूनियर एनटीआर की फिल्म 'ड्रैगन' का पहला पोस्टर रिलीज हुआ, प्रशांत नील निर्देशक हैं।\nJr NTR movie Dragon first look poster released directed by Prashanth Neel.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: pinkvilla.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DragonMovie #JrNTR #PrashanthNeel #TrendingIndia",
@@ -29091,6 +29097,13 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.197123,
-    "tg_file": "BAACAgUAAxkDAAIID2s3gU2jVSGIzmIwGoIV3X50y4OxAAKUJAACBY3AVb47P3qWGJpmPQQ"
+    "tg_file": "BAACAgUAAxkDAAIID2s3gU2jVSGIzmIwGoIV3X50y4OxAAKUJAACBY3AVb47P3qWGJpmPQQ",
+    "ig_id": "18124951180974767",
+    "ig_only": true,
+    "posted": "2027-01-01T16:00:45.384154+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18383540194213119"
+    ]
   }
 ]
