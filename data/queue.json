@@ -29319,5 +29319,73 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIIE2s3lqlBJPtGmgQ8HTMoSi8-xyknAALJJAACBY3AVbXyLFurr4xzPQQ",
     "tg_msg": 2067
+  },
+  {
+    "id": "4461e06fe7f1",
+    "status": "approved",
+    "created": "2027-01-01T18:00:49.966806+05:30",
+    "image": "output/2027-01-01_1800/4461e06fe7f1.jpg",
+    "caption": "🎬 सलमान खान की नई तस्वीर से इंटरनेट पर हलचल!\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान ने इंस्टाग्राम पर यूलिया वंतूर के साथ तस्वीर शेयर की।\nSalman Khan shared photo with Iulia Vantur on Instagram.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #IuliaVantur #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZHRCWlo5aU9SdGdzQUNWMGU1LVI5NXRJRTNxd1FUblk1N3VTOUZFZ242WDdmQmRZOE9hV3cyQ0JOUXN0aTJYaW44UGIzMVFHbzNaajBjR3Q3WDY0R2lJQXA3ZjJUNWJneTJaYVdsQ2E2alptdkF6c19maWdCTlBTWEs4WVdyTzZfcDVPSVVNYi02NUN1b3IwdTEzRTRhZXU2X2tGMDNZN0lKZUhjT0Rnck51U3NxcTg4Z2FnOVhXcTREellkTGZYQnoxSnlIN3fSAdQBQVVfeXFMTmh5ZHZ3elhsbkE1ajI3MlkyMmoxSkdLU18tZzIwS3FQUDVXRjZVMDZTMGp3N2tTcTdPR1N1NHVmNU5GbkhnQ3hyX0JKMllBYUhmM1BMdmNpb2s0bVdYRFV2bjFneGRMdlgtb2xtUHFqR0FkUWRqMjNxeUw1a1B5Q3phQ0R2RWp0eHVkMVR3VDNvNC04aUtPZjFIU0dTWEhtTUU2MVJNbFFNdnJiTjgyOVR5RFNlOWxZQmR2aGpsWjdCWHJYYTMzZ0p2QWFTdmtZbmxzTjk?oc=5",
+    "category": "entertainment",
+    "headline": "सलमान खान की नई तस्वीर से इंटरनेट पर हलचल!",
+    "score": 24,
+    "rank": 7,
+    "rank_why": "सलमान खान की निजी जिंदगी पर फैन्स की भारी दिलचस्पी रहती है।",
+    "gemini_calls": 6,
+    "photo": "Instagram @beingsalmankhan",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhplPzihAuL/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhplPzihAuL/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DgfjV-DzzWd/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 सलमान खान ने 1 जनवरी को बिना किसी कैप्शन के यह तस्वीर शेयर की थी। आपको क्या लगता है?",
+    "format": "reel",
+    "video": "output/2027-01-01_1800/4461e06fe7f1.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "सलमान खान की इस फोटो ने इंटरनेट पर हलचल क्यों मचाई? | नए साल के मौक़े पर | सलमान खान ने | इंस्टाग्राम पर | गले लगाते हुए | तस्वीर शेयर की। | रिपोर्ट्स के मुताबिक | यह महिला यूलिया वंतूर हैं। | पोस्ट पर कोई भी कैप्शन नहीं लिखा गया है।",
+    "reel_secs": 16.9,
+    "hook_style": "name_suspense",
+    "fame": 72883747,
+    "known": 10,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.12841,
+    "tg_file": "BAACAgUAAxkDAAIIFWs3nRJJvYMTz0Idh6odtjsJRpn8AALaJAACBY3AVUBb1f2y1dmGPQQ"
   }
 ]
