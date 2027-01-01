@@ -28945,5 +28945,152 @@
     ],
     "yt_id": "nyRgLIAFcM8",
     "yt_at": "2027-01-01T15:06:39.212438+05:30"
+  },
+  {
+    "id": "dc31e6c30601",
+    "status": "pending",
+    "created": "2027-01-01T16:00:45.384154+05:30",
+    "image": "output/2027-01-01_1600/dc31e6c30601.jpg",
+    "caption": "🏛️ सपा से समझौता या ब्रेकअप? आज फ़ैसला करेगी कांग्रेस!\n📍 नई दिल्ली, भारत\n\nयूपी चुनाव में सीट बंटवारे को लेकर सपा और कांग्रेस में खींचतान जारी।\nSeat sharing dispute between SP and Congress continues in UP elections.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 theglobalpanorama / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#AkhileshYadav #RahulGandhi #UPElections #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOVDMwUjBXVkYwZFYyYVJZQ1lmRlVVRFF4RURJd090YUUtdnhLN0dub1hoLVBnNkxnUWoxZDlNR0o3djlVbE8xZHRheDVUUnU0RnE0bG5qai0zMWVKenl1LUh6eGNQeldMUDFwUGowdjBaZzNhNFRCb0xvMERMOU5fNC1YRFVUTmlFZFpORllMalBqalpGbnk4TVJrTjVaNFNFTFc5eHVkb2x2U1F2eTNiM3QxNG5MZFV0ZnhnY05ZaTBTZzJYT3dEd0c4dmVXQzR3OVFyd004eDZ1SHg0VlNtbjJ2dFgzLThMNVZMTm8zY2d6eklGWDdKUHln0gH_AUFVX3lxTE1KWDZ1THNRbVl6MjhDS2hxMVpLT3hoWmJ5NEtFOGNQXzlVajAtczI4ejIyXzkwZTNHUTJBS0RSXzB0S3dwVXpDOXQ3UXVMX3B1ejdmVklQcGsyLURBbWFucThUNi1aNmRXZmRMbnVRdzBFSTBmNERfcEpJdU5EUkYzcVBncDBUcDIyTFdfWGxOWHl6QVJmS19saDEwZzhHRVlzaG56cldOclBnZmF0ZC13ZkxHcVVjc1JnUlp1X2JqaHJ4cHJkaEhCWTRPOXVTR3NnQ0JWamhsNmstRzhuVTZTZWVuSnNSaVEwQ0tRUHhZOFQ3d0tSX1AzZXJNNHl0QQ?oc=5",
+    "category": "politics",
+    "headline": "सपा से समझौता या ब्रेकअप? आज फ़ैसला करेगी कांग्रेस!",
+    "score": 22,
+    "rank": 7,
+    "rank_why": "यूपी चुनाव और कांग्रेस-सपा गठबंधन पर बड़ा राजनीतिक फैसला।",
+    "gemini_calls": 7,
+    "photo": "Pixabay video + Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/13904226857",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-8252/",
+        "credit": "Coverr-Free-Footage",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/121483302@N02/13904226857",
+        "credit": "📷 theglobalpanorama / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 51 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "👤 इनकी फ़ोटो नहीं मिली: Priyanka Gandhi"
+    ],
+    "first_comment": "📌 सपा के इस प्रस्ताव पर आपकी क्या राय है? क्या कांग्रेस को गठबंधन करना चाहिए?",
+    "format": "reel",
+    "video": "output/2027-01-01_1600/dc31e6c30601.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या सपा और कांग्रेस का गठबंधन टूटने वाला है? राहुल गांधी आज इस पर बड़ा फैसला ले सकते हैं। दरअसल सपा के चवालीस सीटों के प्रस्ताव से कांग्रेस नाखुश है, क्योंकि चालीस सीटों पर भाजपा का कब्जा है।",
+    "reel_secs": 14.1,
+    "hook_style": "question",
+    "auto": true,
+    "cost_usd": 0.116019,
+    "auto_wait": true,
+    "auto_deadline": "2027-01-01T16:20:45.384154+05:30",
+    "tg_file": "BAACAgUAAxkDAAIIDms3gL9ZaduffLF9E6sSY9iJK7_pAAKRJAACBY3AVf6zssTK4t7jPQQ",
+    "tg_msg": 2062
+  },
+  {
+    "id": "743f01052806",
+    "status": "approved",
+    "created": "2027-01-01T16:00:45.384154+05:30",
+    "image": "output/2027-01-01_1600/743f01052806.jpg",
+    "caption": "🎬 Jr NTR की 'ड्रैगन' का पोस्टर रिलीज, खूंखार लुक!\n📍 हैदराबाद, तेलंगाना\n\nजूनियर एनटीआर की फिल्म 'ड्रैगन' का पहला पोस्टर रिलीज हुआ, प्रशांत नील निर्देशक हैं।\nJr NTR movie Dragon first look poster released directed by Prashanth Neel.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: pinkvilla.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DragonMovie #JrNTR #PrashanthNeel #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNeGNnT09ma2gyUHMzS0FISm5zMjctMzFpVjJQXzNfeHhhb3ZJYTcyZTQybmhXNjE3aV9lMVFacTdmSUo2ZUl4WG1OQl95d1V5bG1wa0Q0VkMyVGNmNlEzQmtuS3pySnd5a1lDaHJpdVpOTkhhWDRnRVRKTnRjNm9rN1BzZUt0N0tKY0JadEJMSjhlUTUwY1lGVlg3ZDBDX1VDdVB1eXVOZGpsMUEzSG9FSVd6REoyYzNhYjZnWkh2ZWpRVkhtUUdDZDBvdEhnVWhmVC1FVFo3bXEwUjZRem9rLWFSV1JVMWVKT2lHcENEcUVnQS1US2EtMFFhNlfSAYICQVVfeXFMUDhYdE1DNzhsa0x4bWFSMi05R0FpWDVmakpuODJLN0dSUDlrNHZuRjVEQUdjLThyckViVm1KSWMxZWJZdDJfS2ZSdFBGQ1MzdzZ2UHUwbFBIQVJabG5md1FTU0xSX3NINzRTLWtNQVZKZFEySEJORkJydW9sZlg4NkdWRC1EVGpOVzhoN1dQaHdtY3ZORWhQSDRkbDBZalA4dFJYTlF2MHowczdnUko4QkZXRVg0QkZGRDdfWDdTUkVsV0N1WWNEbHlHeTVrWGlNOTdqRU1SazJ6LW9RWDZlRDg3dWZGN0t3WVlld25nOUltVFFYVmtZVUpfOUMwaWloY1BB?oc=5",
+    "category": "entertainment",
+    "headline": "Jr NTR की 'ड्रैगन' का पोस्टर रिलीज, खूंखार लुक!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "Jr NTR और प्रशांत नील का बड़ा एक्शन प्रोजेक्ट",
+    "gemini_calls": 6,
+    "photo": "og_image: pinkvilla.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "url": "https://www.pinkvilla.com/entertainment/south/dragon-first-look-out-jr-ntr-is-all-set-to-be-seen-in-an-intense-avatar-in-prashanth-neels-action-drama-1407228",
+        "credit": "फोटो: pinkvilla.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "pinkvilla.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Anil Kapoor, Prashanth Neel"
+    ],
+    "first_comment": "📌 फिल्म 'ड्रैगन' का निर्माण माइथ्री मूवी मेकर्स कर रहे हैं। क्या आप Jr NTR और अनिल कपूर की टक्कर देखने के लिए उत्साहित हैं?",
+    "format": "reel",
+    "video": "output/2027-01-01_1600/743f01052806.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या आपने Jr NTR का खूंखार नया लुक देखा? | फिल्म 'ड्रैगन' का पहला पोस्टर सामने आया, | जिसमें चेहरे पर खून और हाथ में अंगूठी दिखी। | प्रशांत नील निर्देशित इस फिल्म में | अनिल कपूर से भिड़ंत होगी, | जो ग्यारह जून दो हज़ार सत्ताईस को रिलीज होगी।",
+    "reel_secs": 18.5,
+    "hook_style": "question",
+    "fame": 8020762,
+    "known": 8,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.197123,
+    "tg_file": "BAACAgUAAxkDAAIID2s3gU2jVSGIzmIwGoIV3X50y4OxAAKUJAACBY3AVb47P3qWGJpmPQQ"
   }
 ]
