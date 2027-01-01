@@ -28592,5 +28592,70 @@
     "cost_usd": 0.047491,
     "tg_file": "BAACAgUAAxkDAAIIBWs3Tx0lVouviU3cmfxbpQrY_E4yAAIwJwACBY24VU_zFXCggpOsPQQ",
     "tg_msg": 2053
+  },
+  {
+    "id": "e890383e9f1b",
+    "status": "pending",
+    "created": "2027-01-01T12:36:42.021325+05:30",
+    "image": "output/2027-01-01_1236/e890383e9f1b.jpg",
+    "caption": "🏛️ पीएम मोदी और प्रियंका गांधी ने दी नए साल की बधाई!\n📍 भारत\n\nप्रधानमंत्री नरेंद्र मोदी और प्रियंका गांधी समेत कई नेताओं ने देशवासियों को नए साल 2027 की शुभकामनाएं दीं।\nPM Modi and Priyanka Gandhi along with other leaders extended New Year 2027 wishes to citizens.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: patrika.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NarendraModi #PriyankaGandhi #NewYear2027 #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQml1Mm52eHZ4R09GcE1Bd19DdlVDLVZnN2hyT1p2NlZmdGZvT0NlY210QzBMbnFTbEtxRTh5NUpEZDJzQ0VZdHJVTXBwN080RWRNWkpJRlRqeTlEbTBVZ2hOTGZwclJGZTJ2YU1xRDZ5b21PQVRORUt0ZkVjMkswdjhTa1hpZFY1YjROOGRJSlZNSE95U0Z0NTZEWXJDYlVoVk5HbTl2QkRHXzVhNlZpQV9DY0pUZDFlNktOWnZiYmJhemVVeFJ4MGUtQjVKU3NzRkgtdXJ1aVJ4ZmEw0gHiAUFVX3lxTE1nX3VtV1lvVDJ6cldqMHpuX3Z5aTU5Zk1YN01SMUF6WVhFSG5jTm92V2xxcDctS0hTNmp2azM3N0FWRzBlRUFncUE0RktkcjlZeHhFRXNqQThoWlJFYWRXeTFjeEo1Uk5COU9pUWlSU2hRZWkyMTJzYTlNS2dXbGVwODh6VXlTV2tLdzEyYTdqUjFweHpLZEJUeWJSbkRKZGRNbkZLUDhqci1kZC15WkpuNWlpTmNGM0xXanN4M0dPQ1d2MU5WNkRPQkRnTF8ybGlPYVUwbEJzSDRWSnR6TDJweXc?oc=5",
+    "category": "politics",
+    "headline": "पीएम मोदी और प्रियंका गांधी ने दी नए साल की बधाई!",
+    "score": 15,
+    "rank": 6,
+    "rank_why": "शीर्ष नेताओं द्वारा नए साल की शुभकामनाओं से जुड़ी आम जनता की ख़बर।",
+    "gemini_calls": 5,
+    "photo": "og_image: patrika.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "patrika.com",
+        "url": "https://www.patrika.com/national-news/pm-modi-new-year-wishes-2027-kharge-priyanka-gandhi-message-21391006",
+        "credit": "फोटो: patrika.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "patrika.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "patrika.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "patrika.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Mallikarjun Kharge"
+    ],
+    "first_comment": "📌 नए साल 2027 के मौके पर प्रधानमंत्री नरेंद्र मोदी ने संस्कृत श्लोक साझा कर देशवासियों के अच्छे स्वास्थ्य की कामना की। क्या आपने आज किसी को नए साल की बधाई दी?",
+    "format": "reel",
+    "video": "output/2027-01-01_1236/e890383e9f1b.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "नए साल दो हज़ार सत्ताईस पर नेताओं ने क्या संदेश दिया? | प्रधानमंत्री नरेंद्र मोदी | और प्रियंका गांधी ने | देशवासियों को बधाई दी। | पीएम मोदी ने | सोशल मीडिया पर | संस्कृत श्लोक साझा किया, | वहीं मल्लिकार्जुन खड़गे ने | लोकतंत्र की रक्षा का | संकल्प लिया।",
+    "reel_secs": 18.9,
+    "hook_style": "question",
+    "flags": [
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "cost_usd": 0.054446,
+    "tg_file": "BAACAgUAAxkDAAIIB2s3UPuOZhLztMi6hbOOG5wOnmjUAAIxJwACBY24VRzSBxX7gs6iPQQ",
+    "tg_msg": 2055
   }
 ]
