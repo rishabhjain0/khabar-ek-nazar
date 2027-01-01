@@ -1,32 +1,4 @@
 {
-  "f646222dfd0d": {
-    "photos": [
-      "https://images.jansatta.com/2026/12/Mashrafe-Mortaza.jpg",
-      "https://img.naidunia.com/naidunia/ndnimg/28122026/28_12_2026-musarfa_murtaza_img.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-28T23:32:11.090398+05:30",
-    "focus": "Mashrafe Mortaza former Bangladesh cricket captain"
-  },
-  "85f220f168b4": {
-    "photos": [
-      "https://akm-img-a-in.tosshub.com/aajtak/images/story/202612/6b3274dea026d-hdfc-bank-clarified-that-there-was-no-cyber-incident-involving-its-systems-284029572-16x9.jpg",
-      "https://im.rediff.com/news/2023/mar/31security.jpg?fr=money"
-    ],
-    "videos": [],
-    "at": "2026-12-28T23:34:22.255857+05:30",
-    "focus": "HDFC Bank logo and digital banking services"
-  },
-  "10d12bfd1ae0": {
-    "photos": [
-      "https://www.livehindustan.com/lh-img/smart/img/2026/08/11/1600x900/default-image256x144_1786437165393_45965a82-1a63-464f-86d1-543d9b8d64bf.jpg"
-    ],
-    "videos": [
-      "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm/500px-Team_India_Victory_Parade_-_Rohit_Sharma_-_Virat_Kohli_-_Mumbai_-_Wankhede_Stadium.webm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo"
-    ],
-    "at": "2026-12-29T07:02:17.771799+05:30",
-    "focus": "Virat Kohli and Anushka Sharma in a car"
-  },
   "0171f6f6a18a": {
     "photos": [
       "https://www.instagram.com/p/DhIwwEHgJcD/"
@@ -622,5 +594,18 @@
     "videos": [],
     "at": "2026-12-31T22:05:46.417976+05:30",
     "focus": "Saif Ali Khan in his Instagram video montage"
+  },
+  "549bb45a4ab5": {
+    "photos": [
+      "https://a57.foxnews.com/static.foxbusiness.com/foxbusiness.com/content/uploads/2026/10/0/0/trump-carney-white-house.png?ve=1&amp;tl=1",
+      "https://api.openverse.org/v1/images/45071dae-2c9a-4f95-9977-d429c73cf7a7/thumb/",
+      "https://api.openverse.org/v1/images/b3a339cb-9aff-4111-bad4-bad6af3c5b10/thumb/",
+      "https://api.openverse.org/v1/images/45071dae-2c9a-4f95-9977-d429c73cf7a7/thumb/",
+      "https://api.openverse.org/v1/images/b3a339cb-9aff-4111-bad4-bad6af3c5b10/thumb/",
+      "https://api.openverse.org/v1/images/2880eadf-9565-4a2b-9b66-d476e9a0cd0d/thumb/"
+    ],
+    "videos": [],
+    "at": "2027-01-01T09:31:41.194214+05:30",
+    "focus": "Donald Trump speaking at a podium"
   }
 }

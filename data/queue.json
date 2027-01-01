@@ -28185,5 +28185,104 @@
     "own_comments": [
       "17934135120436192"
     ]
+  },
+  {
+    "id": "549bb45a4ab5",
+    "status": "pending",
+    "created": "2027-01-01T09:30:44.460352+05:30",
+    "image": "output/2027-01-01_0930/549bb45a4ab5.jpg",
+    "caption": "🏛️ ट्रंप ने कनाडा पर बढ़ाया टैरिफ, ट्रेड वॉर तेज़!\n📍 वॉशिंगटन, अमेरिका\n\nअमेरिका के राष्ट्रपति डोनाल्ड ट्रंप ने कनाडा से आयात होने वाली कारों पर टैरिफ 35% किया।\nUS President Donald Trump increased tariffs on cars imported from Canada to 35 percent.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: foxbusiness.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#DonaldTrump #Canada #TradeWar #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbnF4WWFqRVpUUWdDZ2h3Z1k1UjVURTRwM3RRQ1dVQnJiS2lYRGpkNEJDZ05kOUczOWhNbVAtb2d2aDlCOUJfVi1PdkRXS0U4ZWRGY3lnVHBXV3UxQlJIWWtMV2pPak5rQzR6aGthNXFxbmpkYXNiQklycDV0SFNGRGl3WDR3QVk5dm8zMWJhRDhlRjVFVk5TZkpBQnJHUzcxMURaR2xQdU4yb0hyNFZ6aHdjOS0tdHdMaE5nUEp30gHDAUFVX3lxTE5Ob2RpV1Z6TEpmUzlWelp3dXo4TWdySUp2WDNyYmE0RWRDNXNtOHg0Zm5YVEF2elZBWnZlT2dmVWlBRnRUWWJKVVV0czZRckpRWVp3cUpDbm5nMXljcXIyTWRuaDd0SE1qQTVkMGNBZk5WVUMzS09ZVjVuUk5DdmhoWTJCT0g3Z2ZHbW1OSkE2SW9zTWNpV0wyTVd4Vm5EdzV3X1VfOWRkNW1rSGprWjgzT2pFeWdnTl9LZC00a0t3SU9VOA?oc=5",
+    "category": "politics",
+    "headline": "ट्रंप ने कनाडा पर बढ़ाया टैरिफ, ट्रेड वॉर तेज़!",
+    "score": 24,
+    "rank": 8,
+    "rank_why": "वैश्विक व्यापार और अमेरिका-कनाडा के बीच बड़े ट्रेड वॉर का मामला।",
+    "gemini_calls": 6,
+    "photo": "og_image: foxbusiness.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "foxbusiness.com",
+        "url": "https://www.foxbusiness.com/economy/trump-hikes-tariffs-canadian-cars-auto-parts-35-retaliation-against-ottawa",
+        "credit": "फोटो: foxbusiness.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/80038275@N00/20958127669",
+        "credit": "📷 Michael Vadon / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/80038275@N00/21134663472",
+        "credit": "📷 Michael Vadon / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/80038275@N00/20958127669",
+        "credit": "📷 Michael Vadon / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/80038275@N00/21134663472",
+        "credit": "📷 Michael Vadon / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/80038275@N00/20958712179",
+        "credit": "📷 Michael Vadon / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 47 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "👤 इनकी फ़ोटो नहीं मिली: Mark Carney"
+    ],
+    "first_comment": "📌 यह नया टैरिफ कॉमर्स डिपार्टमेंट के फेडरल रजिस्टर में नोटिस छपने के एक हफ्ते के भीतर लागू होगा। क्या इस ट्रेड वॉर से वैश्विक अर्थव्यवस्था प्रभावित होगी?",
+    "format": "reel",
+    "video": "output/2027-01-01_0930/549bb45a4ab5.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "डोनाल्ड ट्रंप ने कनाडा पर टैरिफ क्यों बढ़ाया? अमेरिकी राष्ट्रपति ने आयातित कारों और ऑटो पार्ट्स पर टैरिफ पच्चीस से बढ़ाकर पैंतीस प्रतिशत कर दिया है। कनाडा के प्रधानमंत्री ने इस फैसले को अनुचित बताया।",
+    "reel_secs": 16.2,
+    "hook_style": "question",
+    "cost_usd": 0.06211,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIH_ms3JXaZSTX1zeTzy_i5ba2Qrto5AALPJgACBY24VaUB8ZAgqUlWPQQ",
+    "tg_msg": 2046
   }
 ]
