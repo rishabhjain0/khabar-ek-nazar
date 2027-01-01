@@ -28359,6 +28359,79 @@
     ],
     "story_at": "2027-01-01T10:06:12.109047+05:30",
     "story_fb": "",
-    "story_ig": "17937358041161561"
+    "story_ig": "17937358041161561",
+    "yt_id": "fsj-iPH1qGE",
+    "yt_at": "2027-01-01T11:30:44.336420+05:30"
+  },
+  {
+    "id": "2a5211f61055",
+    "status": "pending",
+    "created": "2027-01-01T11:30:44.336420+05:30",
+    "image": "output/2027-01-01_1130/2a5211f61055.jpg",
+    "caption": "💰 PPF और सुकन्या समृद्धि पर ब्याज दरें तय, क्या बदला?\n📍 नई दिल्ली, भारत\n\nवित्त मंत्रालय ने पीपीएफ और सुकन्या समृद्धि समेत स्मॉल सेविंग्स स्कीमों की ब्याज दरों का ऐलान किया।\nFinance ministry announced interest rates for PPF, Sukanya Samriddhi and other small savings schemes.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SmallSavings #PPF #SukanyaSamriddhi",
+    "source_link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVXVRaHJpMHdRWWxDTExkT1RjZEZ3RUN5VFZMcTR0WGpPakVYR1VyTloyY01QdzI1YTQ3Z1pHaUN6S29QblJDR3RNdjJXT0hOWThwczlWZmRUOVJuRC1YYWJrdThQY2hCRlJoRU5Gd0tXYnhoWURRckFJaWNjbTV3V3ZOLWJfc2xwbEpMY3FSU2dYbkNseHhuRHdzMjNsRWVUZEhHMlJ3aXdTa09IVVpFMHI2SmpoSldYbUtnR0dtMTBDV3lUQlg3TjQ4U082d0M4dzFLaWRPeUpHR25vUkRlcG03a9IB6AFBVV95cUxNXzBfT0tLYkhWRUJuRXZXT0RkWnB6RkR2ZmE2aHJ6WnFVamlNek9hd3NXLW0yVG1aNUFPcHNBekR6YV9yci1rNHpMWVpOb2N1UC01MWJVS3ZmeDJmZENPUUFTN1NkQ0JBMkZGb0tfdzBQNWZ1VjV2SVMtZU5qSHpvNmdLZVhaSklMNDAySEtBQ3d1Z09sazZMQjRiYTFmbk9wa3AtZWZTQzZoXzdUbGRkU0RHYXlvNnRsZWI5RVNfVnlFNW1FYzI4aGZEM2Q5dmgtQ29VamFOZDVTUEZpRFJINHZBNlltUy1V?oc=5",
+    "category": "business",
+    "headline": "PPF और सुकन्या समृद्धि पर ब्याज दरें तय, क्या बदला?",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "आम निवेशकों और बचतकर्ताओं से जुड़ी सीधी आर्थिक ख़बर।",
+    "gemini_calls": 6,
+    "photo": "Pixabay video + money_rupee",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-138317/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-46922/",
+        "credit": "padrinan",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-138317/",
+        "credit": "NickyPe",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 59 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 पीपीएफ की ब्याज दर 7.1% और सुकन्या समृद्धि योजना की दर 8.2% पर बरकरार रखी गई है। क्या आपको लगता है कि इन दरों में बढ़ोतरी होनी चाहिए थी?",
+    "format": "reel",
+    "video": "output/2027-01-01_1130/2a5211f61055.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "अगर आप पीपीएफ या सुकन्या समृद्धि योजना में निवेश करते हैं तो आपके लिए एक बेहद अहम ख़बर है। सरकार ने अगली तिमाही की ब्याज दरों का ऐलान कर दिया है और इस बार इनमें कोई बदलाव नहीं किया गया।",
+    "reel_secs": 15.6,
+    "hook_style": "you",
+    "cost_usd": 0.061194,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIAms3QatLGFR9yX8vlUaCmhY2uTTKAAIWJwACBY24VXa2JNlhKzA3PQQ",
+    "tg_msg": 2050
   }
 ]

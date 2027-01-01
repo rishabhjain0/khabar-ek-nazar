@@ -1,456 +1,4 @@
 {
-  "2b4cdfe20abd": {
-    "at": "2026-12-28T10:01:24.996614+05:30",
-    "post": {
-      "headline": "शेख हसीना की वापसी से पहले बांग्लादेश में हिंसा, एक की मौत",
-      "highlight": "एक की मौत",
-      "points": [
-        "गोलीबारी में अवामी लीग समर्थक की मौत",
-        "जेसोर में झड़प में पुलिस अफसर की जान गई",
-        "शेख हसीना की वापसी से पहले तनाव बढ़ा"
-      ],
-      "subline": "",
-      "description": "बांग्लादेश में शेख हसीना की वापसी से पहले हिंसा में एक की मौत और कई घायल। Violence in Bangladesh before Sheikh Hasina's return.",
-      "photo_topic": "politics_govt",
-      "hashtags": [
-        "#SheikhHasina",
-        "#Bangladesh",
-        "#AwamiLeague",
-        "#BreakingNews"
-      ],
-      "location": "जेसोर, बांग्लादेश",
-      "photo_search": "Sheikh Hasina",
-      "photo_person": "Sheikh Hasina",
-      "visual_queries": [
-        "Bangladesh protest",
-        "Sheikh Hasina",
-        "Jessore Bangladesh"
-      ],
-      "instagram": [],
-      "cta": {
-        "type": "comment",
-        "say": "बांग्लादेश के हालात पर क्या है आपकी राय? कमेंट करें।"
-      },
-      "first_comment": "📌 जेसोर में प्रदर्शनकारियों द्वारा 'जुलाई मेमोरियल' को आग के हवाले कर दिया गया। क्या सीमावर्ती इलाकों में सुरक्षा बढ़ाई जानी चाहिए?",
-      "reel_format": "plain",
-      "reel_format_2": "question",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "बांग्लादेश में हिंसा, एक की मौत",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "breaking",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "पूर्व प्रधानमंत्री शेख हसीना की स्वदेश वापसी से पहले बांग्लादेश में भारी हिंसा हुई।",
-        "सुरक्षा बलों की गोलीबारी और झड़प में एक समर्थक और एक पुलिस अधिकारी की मौत हुई।",
-        "घटना के बाद भारत-बांग्लादेश सीमा के पास सुरक्षा कड़ी कर दी गई है।"
-      ],
-      "broll": "protest riot crowd bangladesh",
-      "rank": 6,
-      "rank_why": "पड़ोसी देश में हिंसा और राजनीतिक तनाव की बड़ी घटना।",
-      "value": {
-        "what": "हिंसा और झड़प में मौत",
-        "who": "शेख हसीना के समर्थक और पुलिस अधिकारी",
-        "when_where": "जेसोर, बांग्लादेश",
-        "number": "एक मौत",
-        "why": "सीमावर्ती भारतीय क्षेत्रों की सुरक्षा पर असर"
-      },
-      "fact_tags": [
-        "📍 जेसोर, बांग्लादेश",
-        "⚠️ एक की मौत",
-        "🚨 भारी हिंसा"
-      ],
-      "voice": "बांग्लादेश में शेख हसीना की वापसी से पहले हिंसा भड़क गई है | सुरक्षा बलों की गोलीबारी में एक समर्थक और जेसोर में पुलिसकर्मी की मौत हुई | सीमावर्ती इलाकों में अब सुरक्षा कड़ी कर दी गई है",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "📷 Scottish Government / flickr (BY)",
-      "_facts": {
-        "what_happened": "बांग्लादेश में पूर्व प्रधानमंत्री शेख हसीना की संभावित स्वदेश वापसी से पहले विभिन्न जगहों पर भारी हिंसा और झड़पें हुईं। अवामी लीग ने दावा किया है कि सुरक्षा बलों और बॉर्डर गार्ड बांग्लादेश (BGB) की गोलीबारी में एक समर्थक की मौत हो गई और कई लोग घायल हो गए। जेसोर जिले में हुई हिंसा के दौरान एक पुलिस अधिकारी (डिटेक्टिव ब्रांच के सब-इंस्पेक्टर) की भी गोली लगने से मौत की पुष्टि हुई है।",
-        "key_facts": [
-          "अवामी लीग का दावा है कि सुरक्षा बलों की गोलीबारी में एक समर्थक की मौत हुई और सैकड़ों घायल हुए",
-          "जेसोर में झड़प के दौरान एक पुलिस अधिकारी (सब-इंस्पेक्टर बाबला) की मौत हुई",
-          "पूर्व पीएम शेख हसीना भारत से पेट्रापोल-बेनापोल सीमा के रास्ते बांग्लादेश लौटने की तैयारी में हैं",
-          "जेसोर में प्रदर्शनकारियों द्वारा 'जुलाई मेमोरियल' को आग के हवाले कर दिया गया",
-          "बांग्लादेश में बढ़ते तनाव के मद्देनजर अंतरिम सरकार और प्रशासन द्वारा सुरक्षा कड़ी कर दी गई है"
-        ],
-        "why_it_matters": "चूंकि यह घटना भारत-बांग्लादेश सीमा के पास और पड़ोसी देश में हो रही है, इसलिए सीमावर्ती भारतीय क्षेत्रों की सुरक्षा और क्षेत्रीय स्थिरता पर इसका असर पड़ सकता है।",
-        "what_next": "शेख हसीना की सीमा के जरिए बांग्लादेश में प्रवेश और वापसी के प्रयासों पर नजर रहेगी।",
-        "location": "जेसोर, बांग्लादेश",
-        "main_source": "India TV Hindi",
-        "instagram": [],
-        "people": [
-          "Sheikh Hasina",
-          "Tarique Rahman"
-        ],
-        "sensitive": false,
-        "politics": true,
-        "crime": true,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdpgI3qOC8A5Fl274ycIhTnMs2o3-4Ff9MNKQruBkfGKxuv2GaNgR0yOHygXvVjj-btjrNnOGFUoCZ85G3ffiPsC2LqhNpkDfk3M6kJjqJ86m-16J40Mrc6Dt1uIGju9djjN2GM0rvVEh8aR4MeYzo4A00BeIKeM90tBwcSE4pA4R-5Kvjb6por8puSuZNfn38eJ14bxmHxXVurf952MES_MvPGAXtwV5vbqzd4zDjo5mEtsI1IA=="
-        ]
-      }
-    },
-    "item": {
-      "id": "2b4cdfe20abd",
-      "category": "india",
-      "title": "LIVE: शेख हसीना के समर्थकों पर बांग्लादेश में फायरिंग, एक की मौत और सैकड़ों घायल, आज अपने वतन लौटेंगी पूर्व",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVk9YaHc3QnlSdlNaV201M25LQVJmTTB0b2lwbjlMVTBZWVhZSzNUcVgxSldkSm1sb21iYUkwUkdEUlVfZzdzOXlNbWtmUUJ6S1E5ZDFyMk9xUi1xaXFoVUtkV3VRMjdxNVJqcS12SnlvU1Z2dDJ3RVBUNGt4NGtqWE5LVTFIWG1rMTE3cVFXVzktYjEyRkxRVkRDdHc5eEhlSmstS2ZaQmcxOVpRSmJybS1ScVhILXRzRGZpOEhnLTVoSEdPTEt2UlozRHdhVkNvS2dmbC04OHI1UmhaLWJBU3R5UkNuT0tZb0dQeVBB?oc=5",
-      "source": "India TV Hindi",
-      "score": 18
-    }
-  },
-  "1f2c0ea0cb1d": {
-    "at": "2026-12-28T10:33:54.096291+05:30",
-    "post": {
-      "headline": "कुरनूल में भीषण सड़क हादसा, 6 युवा क्रिकेटरों की मौत",
-      "highlight": "6 युवा क्रिकेटरों की मौत",
-      "points": [
-        "लॉरी की टक्कर से छह क्रिकेटरों की मौत",
-        "दस अन्य घायल, अस्पताल में भर्ती",
-        "टूर्नामेंट से लौटते समय हुआ हादसा"
-      ],
-      "subline": "",
-      "description": "आंध्र प्रदेश के कुरनूल जिले में लॉरी की टक्कर से छह युवा क्रिकेटरों की मौत।\nSix young cricketers died after a lorry hit their vehicle in Kurnool, Andhra Pradesh.",
-      "photo_topic": "road_traffic",
-      "hashtags": [
-        "#Kurnool",
-        "#AndhraPradesh",
-        "#RoadAccident",
-        "#BreakingNews"
-      ],
-      "location": "कुरनूल, आंध्र प्रदेश",
-      "photo_search": "Kurnool highway road",
-      "photo_person": "",
-      "visual_queries": [
-        "Kurnool highway",
-        "accident aftermath road India"
-      ],
-      "instagram": [],
-      "cta": {
-        "type": "share",
-        "say": "सड़क सुरक्षा के लिए पोस्ट शेयर करें।"
-      },
-      "first_comment": "📌 यह हादसा 28 दिसंबर 2026 को तड़के करीब 3 बजे हुआ। क्या हाईवे पर तेज रफ्तार वाहनों पर लगाम लगनी चाहिए?",
-      "reel_format": "plain",
-      "reel_format_2": "question",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "कुरनूल में बड़ा सड़क हादसा",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "breaking",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "आंध्र प्रदेश के कुरनूल जिले में एक तेज रफ्तार लॉरी ने गाड़ी को टक्कर मारी।",
-        "इस भीषण सड़क हादसे में छह युवा क्रिकेटरों की मौत हो गई और दस घायल हुए।",
-        "खिलाड़ी टूर्नामेंट खेलकर अपने गांव लौट रहे थे जब यह हादसा हुआ।"
-      ],
-      "broll": "traffic jam highway",
-      "rank": 6,
-      "rank_why": "बड़ी दुर्घटना और छह युवाओं की मौत की दुखद खबर।",
-      "value": {
-        "what": "लॉरी की टक्कर से छह क्रिकेटरों की मौत",
-        "who": "युवा क्रिकेटर",
-        "when_where": "कुरनूल, आंध्र प्रदेश",
-        "number": "छह मौत, दस घायल",
-        "why": "सड़क सुरक्षा और हाईवे के खतरों को बयां करता है"
-      },
-      "fact_tags": [
-        "📍 कुरनूल, आंध्र प्रदेश",
-        "⚰️ 6 क्रिकेटरों की मौत",
-        "🏥 10 घायल"
-      ],
-      "voice": "आंध्र प्रदेश के कुरनूल में | भीषण सड़क हादसा हुआ। | तेज रफ्तार लॉरी की टक्कर से | छह युवा क्रिकेटरों की मौत हो गई | और दस घायल हो गए। | सभी खिलाड़ी टूर्नामेंट खेलकर | अपने गांव लौट रहे थे।",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "फोटो: Jagran",
-      "_facts": {
-        "what_happened": "आंध्र प्रदेश के कुरनूल जिले में एक तेज रफ्तार लॉरी ने युवा क्रिकेटरों को ले जा रही 'तूफान' गाड़ी को जोरदार टक्कर मार दी। इस भीषण सड़क हादसे में 6 युवा क्रिकेटरों की मौत हो गई, जबकि 10 अन्य लोग घायल हो गए। यह हादसा तब हुआ जब सभी खिलाड़ी क्रिकेट टूर्नामेंट में हिस्सा लेने के बाद अपने गांव लौट रहे थे।",
-        "key_facts": [
-          "6 युवा क्रिकेटरों की मौत",
-          "10 अन्य घायल",
-          "घटना 28 दिसंबर 2026 को तड़के करीब 3 बजे हुई",
-          "हादसा बेल्लारी-कुरनूल नेशनल हाईवे (अस्पारी मंडल / कुरनूल जिला) पर हुआ",
-          "खिलाड़ी कांपली में टूर्नामेंट खेलकर नंद्याल जिले के नंदिकोटकुर गांव लौट रहे थे",
-          "घायलों को स्थानीय अस्पताल में भर्ती कराया गया है।"
-        ],
-        "why_it_matters": "यह सड़क सुरक्षा और हाईवे पर खड़े या तेज रफ्तार वाहनों के खतरों को बयां करता है, जिससे कई परिवारों ने अपने युवा बच्चों को खो दिया।",
-        "what_next": "",
-        "location": "कुरनूल, आंध्र प्रदेश",
-        "main_source": "Dainik Jagran",
-        "instagram": [],
-        "people": [
-          "Sugali Ashok",
-          "Sugali Krishna",
-          "Shikari Vijay"
-        ],
-        "sensitive": false,
-        "politics": false,
-        "crime": true,
-        "breaking": true,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeNJjONj23-aJzQkBxb7BVwYEbADF_n549j07nOUOtIM4y8QlKmnPqNuq6aPk9ThWT8gWEOISQZ_O3V0TgPR9H9fZTu_celuFh9kYxPIwl5esHKN7TiO76weS_2IK3zqjFlCFdfuDTl5p0Bmrbl4qzdjAxRsaHKEQofZw4gBkM7-3-6Mk4MaOX8XJBjITj769mYObJtMEAcU44eWyWg_Qba6xfH57UNMNaTBOE4uYlsDLY1XC2z1gdnew53_4cEJ5utfFgTILf3gUYSw==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETEVtZEI829xDj6wIfLBLcZ7SRH6fJsOLxqj3oOR8FT9bhPFKFjcEoeIJTTBly95xJ9sOgL1eQQscyYPp4eVz6iBs79Ut3kAMdEpg0nRbngrxwV3kN4RrN-fd_Jon_J2LRqW_RxXxT8ELVF3GV_zv6RSXHKA6YSyGaidVnOFMCLncOYAf70FTclvEnIfT_KvriniXhMQmY_HQUzx2VcFnIPCCG4nYgAE_y1wwBQrqMiUG5BF8ZfbmQUOlkO87oKsd2Mz0FJ2gDlu38_V7MzZymko4P9iIOQh1HqaPh4OD48qE3ArS2WxVj6V5CoWneBmI=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGPKCR8eV3WvF1uGSQT-7WeDME1H2m7GYQ2iG3HwpRN_628Gdb1qSxZwhN74MLBpgl6obrOYQyzSZKdW_s9E1qqbxXKNC78r1qzhpCefKeccrFhp7eCy2k8f2FY9dllLGXCBDBli_0lajDK0fWELwE5cXcOfhIbaSq8_9QUWwEIwUxyAJ7hTrR3mAA3m_1z8bmQs2yytikq4mYAnVfRi-icVBAtGB9NmXaKYtYhZTSePSm_08MuNWoXd3NzyAlHaMvvcNSizqk4tDZaBO_CJcyvl8BnT-d1cnfq3TaAz4bqIPnPsMMn",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWesgy4pOxJ2tibjiwI9hEZFqhkH03kqNsD4uN_gZj718qzda1F7FSmv1FguU1JC2tVXM3-JkCLVV5pZlSTb-1l83TSUS9UbQCI3Klh1lKAfQswGGyEf71_Yu3GTxaenniCjck0gcP-koZJTN80FYvzsxZTcCT9k0nCvlUbF1i1OMgnefQoI-SDXeOcZ4Mr8cpnS7uNoTcGoIi6KKTxxeQopxyrFJePU03hfjhg1Sv6RCPEy2MtzwoZ7pz-c6xcw4UpBPTK3d17yYXn1zNhhVoxULwQ1RlMtuMO0ynw4aTU6NsE3Swp8ci1mOFPQ==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyZz_2jUsm2DhakZdjhMMTms0cNJP41wpvWWOgMHOSyhospIoQ3NXryRmhRGR0-biEkKn-WB7EEhjpOB17eLryoNcCDeIPtyR3sw95ybJVMn9Pbn7wgg7nTu5axqts9w3THWHyLAEyLJwMDP7vv2AQOuOPJoZeaX_nddiK96gYarTQGuLzCbZG5vHl6DJbYeqGPs15g3638uOa1l1Su8D5N8hJiaZ9z-ixJyNQB6biez0AOoFGQ5vC",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHw7SHzFigPdRCc9SvmTwerQ13fXqZWQg30Vjuht2xmkQnX9jO7ss0TNG9hGa0Q2euKNh1n__INL6t7cfWtBtwnz431qDOB2A6szrNckJ5ZlR9hipk5gaBJ0KFjH0duoC49tnhmOKuTI7JJCspb-Ft1nZthPhJQA4olKMsALeTfpYxWdhyiLBmT9_9ZKT1M1rJvoUgBWiH05ldCTDVMK7G7M6kUqBL4XPOdF79DYFql4fCS1ic9VDtmbGcfwFkF6kMiYsPYSgqGFIKnus8W6S-3FaLy"
-        ]
-      }
-    },
-    "item": {
-      "id": "1f2c0ea0cb1d",
-      "category": "india",
-      "title": "आंध्र प्रदेश में लॉरी ने तूफान गाड़ी को मारी टक्कर, 6 युवा क्रिकेटरों की मौत; 10 घायल",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNTEo1Nnh5TnhuamVBOGFNWW05Vzc4Y1NVYmFWamNsa1ZzdVFYLXU2SGIyN1JoMzI0bjNkY0xva00teEs2VHVLenJ6QVhyXzNZX0VLd08xUVF5b1dCeWl1Y2l6cEZlcHY2ZlloU3ZWeDhfNmJZdFQwVmoxTmExQXdXaHNnRDl5RmJ2ME9VNU0tYXVkNXFDSG5zc3AxcVpydW9MTzNlYXBDN2pRbUZETDR6VjhMUmJIWUlhb0h4Q21ERjZ6aEdObUpOcGtJWXo3NnNnTW5OYXBhNzUwd1pzRXBYRm5n?oc=5",
-      "source": "Jagran",
-      "score": 23
-    }
-  },
-  "d0f91dbf8e1e": {
-    "at": "2026-12-28T10:37:41.333825+05:30",
-    "post": {
-      "headline": "पुणे में गौतम गंभीर और फैन्स के बीच तनातनी!",
-      "highlight": "गौतम गंभीर",
-      "points": [
-        "ड्रेसिंग रूम के बाहर 'कोहली-कोहली' के नारे",
-        "गंभीर ने फैन को अंदर आकर बात करने को कहा",
-        "भारत ने सीरीज 3-0 से जीती"
-      ],
-      "subline": "",
-      "description": "पुणे में भारत-श्रीलंका तीसरे टी20 मैच के दौरान गौतम गंभीर और फैंस के बीच नोकझोंक। Gautam Gambhir angry reaction viral during India Sri Lanka T20.",
-      "photo_topic": "cricket",
-      "hashtags": [
-        "#GautamGambhir",
-        "#ViratKohli",
-        "#TeamIndia",
-        "#ViralNews"
-      ],
-      "location": "पुणे, महाराष्ट्र",
-      "photo_search": "Gautam Gambhir",
-      "photo_person": "Gautam Gambhir",
-      "visual_queries": [
-        "Gautam Gambhir",
-        "MCA Stadium Pune",
-        "Indian cricket team"
-      ],
-      "instagram": [
-        "gautamgambhir",
-        "virat.kohli"
-      ],
-      "cta": {
-        "type": "comment",
-        "say": "कोच और फैंस की नोकझोंक पर क्या कहेंगे? कमेंट करें।"
-      },
-      "first_comment": "📌 पुणे में भारत और श्रीलंका के बीच तीसरे टी20 मैच के दौरान यह घटना हुई। क्या स्टेडियम में इस तरह की नारेबाजी सही है?",
-      "reel_format": "question",
-      "reel_format_2": "plain",
-      "three_title": "",
-      "three": [],
-      "reel_hook": "गंभीर को क्यों आया गुस्सा?",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "question",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "पुणे में भारत और श्रीलंका के मैच के दौरान तनाव।",
-        "फैंस के 'कोहली-कोहली' नारे पर गंभीर का गुस्सा।",
-        "फैन को ड्रेसिंग रूम में आकर बात करने की चुनौती।"
-      ],
-      "broll": "cricket stadium crowd match",
-      "rank": 7,
-      "rank_why": "कोच और फैंस के बीच विवाद का वीडियो वायरल।",
-      "value": {
-        "what": "गंभीर और फैंस के बीच नोकझोंक",
-        "who": "गौतम गंभीर",
-        "when_where": "पुणे, सत्ताईस दिसंबर दो हज़ार छब्बीस",
-        "number": "तीसरा टी20",
-        "why": "खेल भावना पर सवाल"
-      },
-      "fact_tags": [
-        "🏏 पुणे टी20",
-        "🇮🇳 भारत-श्रीलंका"
-      ],
-      "voice": "पुणे में क्यों भड़के गौतम गंभीर? | मैच के दौरान फैंस ने लगाए नारे। | ड्रेसिंग रूम के बाहर 'कोहली-कोहली' के नारे सुनकर | गंभीर ने फैन को अंदर बुलाया। | इस घटना का वीडियो सोशल मीडिया पर वायरल है।",
-      "voice_tone": "serious, concerned and calm",
-      "sensitive": false,
-      "_photo_credit": "फोटो: navbharatlive.com",
-      "_facts": {
-        "what_happened": "पुणे के एमसीए स्टेडियम में भारत और श्रीलंका के बीच तीसरे टी20 मैच के दौरान भारतीय टीम के हेड कोच गौतम गंभीर और प्रशंसकों के बीच तनावपूर्ण माहौल देखने को मिला. मैच के दौरान जब गंभीर ड्रेसिंग रूम में फोन पर बात कर रहे थे, तब कुछ फैंस ने उनके सामने 'कोहली-कोहली' के नारे लगाने शुरू कर दिए. इस पर नाराज होकर गंभीर ने एक फैन को हाथ से इशारा कर ड्रेसिंग रूम के अंदर आकर सीधे बात करने की चुनौती दी, जिसका वीडियो सोशल मीडिया पर वायरल हो गया.",
-        "key_facts": [
-          "27 दिसंबर 2026 को पुणे के महाराष्ट्र क्रिकेट एसोसिएशन स्टेडियम में खेला गया भारत-श्रीलंका तीसरा टी20 मैच",
-          "भारत ने श्रीलंका को 17 रनों से हराकर सीरीज 3-0 से जीती",
-          "ड्रेसिंग रूम के बाहर प्रशंसकों के एक वर्ग ने मुख्य कोच गौतम गंभीर के सामने 'कोहली-कोहली' के नारे लगाए",
-          "गंभीर ने इशारा कर एक प्रशंसक को आमने-सामने बात करने के लिए ड्रेसिंग रूम के अंदर बुलाया",
-          "इससे पहले अहमदाबाद में खेले गए तीसरे वनडे मुकाबले के बाद भी गंभीर के सामने इसी तरह की नारेबाजी हुई थी"
-        ],
-        "why_it_matters": "क्रिकेट प्रशंसकों और खिलाड़ियों या कोच के बीच स्टेडियम में बढ़ती तीखी नोकझोंक खेल भावना और दर्शकों के आचरण पर गंभीर सवाल खड़े करती है।",
-        "what_next": "",
-        "location": "पुणे, महाराष्ट्र",
-        "main_source": "AajTak",
-        "instagram": [
-          "gautamgambhir",
-          "virat.kohli"
-        ],
-        "people": [
-          "Gautam Gambhir",
-          "Virat Kohli"
-        ],
-        "sensitive": false,
-        "politics": false,
-        "crime": false,
-        "breaking": false,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkJHT_NtfqGGUFV4a4mhNaTUQE4i-O_0ICdJ_4L6lCfil4oGmyFHyW1muot0P4Wky53_qvhH6_at4sL7r3foLAnZgs4baOPA_cBSTY8BbFQ0-mwBlU0TC61wdvySUbANvb2cYPvKxKeDXMtd4V_ynu-y0iI6TMnkzgLiBMTSaxw3D20jyuUZ54tuMJszA-VHf0lBhk-MTvniaA480A0NUklTCR5g==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1U8M5NjUZwaDLK_5zMt5JYsPDkgOpV2CKUKxDcz_JPHbk8woXI37CA-9CegMdxW8pGs6uiY1izVWi3GKUiUYyUQoxdASyU5-7QNOm6_FngeizzgKzOuTJEnRHIxNHvEyct8HdLw6mde0GtaWrwhxz5KR8okNGne5Et6034Ath9IOpkqtL76ovgW3lMrXL7oMhWwOvCi0zSXecCIu2rkbBn9KYWyWSnPiaojhAJH3h1okcAKlRKS9dBwDDYWbqV7aZv1aBGBk=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEkB9xtq0-AxOtlplSIUGDKe-oRRMf1fFG1n-NhpzS_7xANvA0oBNIocyjXI-Srv4wxKXZZkqZ5dmNSxLR_kgXskOQBHLoEsqjd8-BL1SUWmp_EC01jaToF37GpAQYpc4ZCuwUWwKOJNl4-1c6jz8mD8Pc-AHaSeeaiM5lTV6AibcOM3YK_i-XpW2LDtoKyk7wpA53_mRNr2S4WCIrTIxa0JOA3r5YCsq6pfK99nLYW7ckanUFvPFWEIOtgKxgkMP4=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmdkQrbxookjIrVKdD7-zS8qb_BZU6F62NcVKaantXieYytH9PmmY1dyCY_2Gwa750sksd0SCYl755MTMoyJcok9FbXPc7jejQvYfr7e3U0MMTkPN3YMAAxweL7lkO-XBpTS0fDhKqu6I8BiCAkaY1LgUA2T3juUB1MaEi9tXS_f6wU3oREDCnxBzS5uLuDIfJIu9JGi4Dd0OIiumd7vI0LUwsa-xZrQNQqcZyWVStOXHfI8L6Qllz9wH63dlF4aHP1F9K6QiuCXq2vgp8v6jyvSbHCadiPGqw6jcwIHbE-dj7",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-1gO6FBW1v38u8KeqJvu-4ngLZkEY5wbytbLVfM_Cp1sRKB5ZyEHaSh2ZXBQfOyRN6uLtaujopBMnZQGbt137x76yeVFLGVjGgeqGcIeds6exGON7fbYjxe_wgJbIHYNNY6IGNZlRTJMKxg-si9zYGbHbiBiUtuCEu_LjlQ2p_fTgCL_jR1iknjmM-jF5yF-p--06LWQvaQLiLPR8WNeeESmlqZPHWhcTstsDFlQIcYmdVtg=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo0IcAZyia2djcfZVg-BZ5a55b-gBht5EsunlVBUp4fLwiWLb5XpbqzXjdLpiIdfQBfDv27GPdbPEo3IYLa4oOz7thnx6gI7Va9qQrgDk6nynL-woOojRm-kHnHfqlPUzhY4byZ2epMU9GFyiei2dNePqv05lQsX4kHp2ATvOI8j3BcnituEqAIRV1jL-RGJMAE6fixV3wE5jJ-y3JIO5bLqgugQuVMHEx0LU-nzrsaRdMssbaYlaCqLnOam2M7x7MUbHNxtjGl9JF-Nb7Xv__Gj4tPsYwxdx0mM4Xhj29pA==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbb185MbSTs_M5tBhaNGg1OZyzCl6nwcXAYI3jWXWUUwxf2AatY7uCn0jI6WzBHIyYjmKeO7u3bj4SCsIIh8AYXOloAK-_-_pa0bv1F0TDqkswM56GGJfJWCZPvfOuIhke8aJoq3wt5q7i9CUZRxwBFvSvkNN8eIx8zzQ5F9ybtjEE3q_QNy_nc-anqnVFMeOS3joGnlrFU--vNJC_K5QN8wjxbD-_3bT0rbMVRkLSAcEMgZ31BTo4ndPzcRSpZU9KWOIZapEUhoKn",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEo0IcAZyia2djcfZVg-BZ5a55b-gBht5EsunlVBUp4fLwiWLb5XpbqzXjdLpiIdfQBfDv27GPdbPEo3IYLa4oOz7thnx6gI7Va9qQrgDk6nynL-woOojRm-kHnHfqlPUzhY4byZ2epMU9GFyiei2dNePqv05lQsX4kHp2ATvOI8j3BcnituEqAIRV1jL-RGJMAE6fixV3wE5jJ-y3JIO5bLqgugQuVMHEx0LU-nzrsaRdMssbaYlaCqLnOam2M7x7MUbHNxtjGl9JF-Nb7Xv__Gj4tPsYwxdx0mM4Xhj29pA=="
-        ]
-      }
-    },
-    "item": {
-      "id": "d0f91dbf8e1e",
-      "category": "sports",
-      "title": "पुणे में आमने-सामने आए गौतम गंभीर और फैन्स, 'कोहली-कोहली' की नारेबाजी से गरमाया माहौल, हेड कोच का एंग्री रिएक्शन Viral",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSTFGU1RrUnBmcFp3U1N5eHJCcXc3M0hmel80YnkyOTl1Q28zLTh1TlFycVNkR0hCbnVVZERDeXZob1ZCR0t0ZXVmZU50SGJXM3lxV2lRb2lXS1lwU3lmOXhGLUpZSzJkVU5OdEpRaHdqUVhWcFlxM05BQ3FaSm96enB5YW5qUzJCWTJIbk1qczR5ZERGelZaN0pRanpUTVJPaklRbWV4dGVaaFF4N2lrZjFWZ2I2RkFqemVUTEk4RmtrY3NnbTNTX1ZsQUxlVHBKeHgtLU1iWGNVV1FjdVlVbmROWjVkakh4Wjl6Y3ZWSk1NazQ4dGUyWEs4bHV0d9IBgwJBVV95cUxQaDdVSHRiLVVNT2JEdmQ0UWVtMGJTSVFJNmVNcVNIWms1TTNWbTU4TkVXTXIzSENtR0VjZTdPRmNIX0RPa1hLVHBKM1pTeE9kVEN2TkxPRnNYNWJBc1VURXdjWkxIZnZNdU5jSVk1a01wQmp6Uk9ZR0JmQWNoS29tUlVKeG16RkpwRFZfckNaTHNCWThNbkpvclBuV2tsVThYN0V1ak00eU8tZHk5MUlVaTlxeG9CczlyYWxYLWl0TnZjeG5SQ3VmUTJma29JM2tvdWpYRUlFZkEyZEllNE8ydmo2RXFTZmRFVDVBOEt6bUdXX2xPdmNyRHNwMEFvUkYtc0Z3?oc=5",
-      "source": "AajTak",
-      "score": 19
-    }
-  },
-  "d345fd09df06": {
-    "at": "2026-12-28T10:37:41.333825+05:30",
-    "post": {
-      "headline": "ओरी की पार्टी फोटो में हॉलीवुड सितारे!",
-      "highlight": "हॉलीवुड सितारे",
-      "points": [
-        "अनन्या पांडे की बर्थडे पार्टी की तस्वीरें वायरल",
-        "ओरी ने शेयर कीं ब्रैड पिट समेत 4 हॉलीवुड सितारों की फोटो",
-        "एआई जनित तस्वीरों से इंटरनेट पर लोग हुए भ्रमित"
-      ],
-      "subline": "",
-      "description": "अनन्या पांडे की बर्थडे पार्टी की एआई तस्वीरें हुईं वायरल। Ananya Panday birthday party AI photos viral.",
-      "photo_topic": "cinema_movie",
-      "hashtags": [
-        "#AnanyaPanday",
-        "#Orry",
-        "#BradPitt",
-        "#TrendingIndia"
-      ],
-      "location": "",
-      "photo_search": "Ananya Panday",
-      "photo_person": "Ananya Panday",
-      "visual_queries": [
-        "Ananya Panday",
-        "Orhan Awatramani",
-        "Brad Pitt"
-      ],
-      "instagram": [
-        "orry"
-      ],
-      "cta": {
-        "type": "share",
-        "say": "दोस्तों के साथ यह शेयर करें।"
-      },
-      "first_comment": "📌 ये तस्वीरें आर्टिफिशियल इंटेलिजेंस (AI) से बनाई गई थीं। क्या आप भी इन्हें असली समझ बैठे थे?",
-      "reel_format": "question",
-      "reel_format_2": "three",
-      "three_title": "एआई पार्टी तस्वीरें",
-      "three": [
-        "अनन्या की बर्थडे पार्टी",
-        "4 हॉलीवुड सितारे दिखे",
-        "एआई से बनी थीं तस्वीरें"
-      ],
-      "reel_hook": "ब्रैड पिट बर्थडे पार्टी में?",
-      "hook_hide": "",
-      "hide_said": "",
-      "hook_type": "question",
-      "hook_number": "",
-      "compare": {},
-      "reel_lines": [
-        "ओरी ने अनन्या पांडे की बर्थडे पार्टी की तस्वीरें शेयर कीं।",
-        "तस्वीरों में ब्रैड पिट समेत 4 हॉलीवुड सितारे दिखाई दिए।",
-        "ये तस्वीरें एआई से बनी थीं, जिसे देख फैंस हैरान रह गए।"
-      ],
-      "broll": "hollywood party celebration",
-      "rank": 5,
-      "rank_why": "सेलिब्रिटी और एआई तस्वीरों से जुड़ा मजेदार वायरल मामला।",
-      "value": {
-        "what": "एआई से बनी पार्टी तस्वीरें",
-        "who": "इन्फ्लुएंसर ओरी और अनन्या पांडे",
-        "when_where": "सोशल मीडिया पर बर्थडे पार्टी",
-        "number": "4 हॉलीवुड सितारे",
-        "why": "इंटरनेट पर लोग हैरान और भ्रमित हो गए"
-      },
-      "fact_tags": [
-        "🎬 अनन्या पांडे",
-        "🤖 एआई तस्वीरें",
-        "🌟 हॉलीवुड सितारे"
-      ],
-      "voice": "ब्रैड पिट बर्थडे पार्टी में? इन्फ्लुएंसर ओरी ने सोशल मीडिया पर अनन्या पांडे की बर्थडे पार्टी की तस्वीरें शेयर कीं। इनमें ब्रैड पिट समेत 4 हॉलीवुड सितारे नजर आए।",
-      "voice_tone": "confident and lively",
-      "sensitive": false,
-      "_photo_credit": "📷 @orry",
-      "_facts": {
-        "what_happened": "सोशल मीडिया इन्फ्लुएंसर ओरहान अवत्रामणि (ओरी) ने अभिनेत्री अनन्या पांडे की जन्मदिन की पार्टी की कुछ तस्वीरें शेयर की हैं, जिनमें ब्रैड पिट और टॉम हॉलैंड जैसे हॉलीवुड सितारे भी नजर आ रहे हैं। इन तस्वीरों को देखकर इंटरनेट पर लोग हैरान और भ्रमित हो गए। बाद में यह स्पष्ट हुआ कि ये तस्वीरें आर्टिफिशियल इंटेलिजेंस (AI) की मदद से बनाई गई थीं।",
-        "key_facts": [
-          "अनन्या पांडे की बर्थडे पार्टी",
-          "ओरहान अवत्रामणि (ओरी) द्वारा शेयर की गई तस्वीरें",
-          "तस्वीरों में ब्रैड पिट, रॉबर्ट पैटिनसन, टॉम हॉलैंड और ज़ैन मलिक नजर आए",
-          "ये तस्वीरें एआई (AI) जनित थीं",
-          "पार्टी में सुहाना खान और करण जौहर जैसे बॉलीवुड सितारे भी शामिल हुए थे"
-        ],
-        "why_it_matters": "यह खबर केवल एक सोशल मीडिया मनोरंजन और एआई तकनीक के मजेदार इस्तेमाल से जुड़ी है, जिसका आम भारतीय परिवारों के दैनिक जीवन पर कोई असर नहीं पड़ता है।",
-        "what_next": "",
-        "location": "",
-        "main_source": "AajTak",
-        "instagram": [
-          "orry"
-        ],
-        "people": [
-          "Ananya Panday",
-          "Orhan Awatramani",
-          "Brad Pitt"
-        ],
-        "sensitive": false,
-        "politics": false,
-        "crime": false,
-        "breaking": false,
-        "verdict": "confirmed",
-        "_links": [
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHlW1lzq_N0dpcpwLb9gWHTUndCWBhmWiBynGSd6HKyAfJizh3dx8iQ54AJ1WTTVR1N6VKyXKKE6pbfc__gjGvDHKzwfiGxhzUTsExx7cYaveoQ7CjWC-2bnvfMMCdYBKpWP4HoI0h8qOzHU25EosX_04VmcQebxpUJssemNmVeiffzcvdcJzKLKOn64ZBMhBITSLQINm73hx8BlI6Z-v1xi6WeuRS1y3lOtsyEk2BWTXhj4zLYpUTlO9uNVDkpZf9xiP6rS009LyIOTa3NDQaxuez-puoF5qo=",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEOUKDoj_NwKTVc8KQpAXIbbO3l_4JF_u3O2ZpU4AidFB9-WsVV-3aySLff7-uXumyeqZGUUgWEAVtKsZvQolLBrC19zkQHJvjvvmnIZQ3uQ-55Ycn-jgmCKPZlEfvCZSQkSaKR7Uyl05DjfobTgu9odkSde8VlR94lVLDKV27tjEU0eiTRhaxmlqlyvuRJc_y7tBbqoOZJjrVfQubuxNwEIFRFL2fK3csPBHZh2ZjLaXMxhM6gbFjKB7J4vAA4MPLATh_-g4ur5q_sHa0cqBZQxVf1oV9zQDu-HLex6VWGz4mnGJuv0bpEQ==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaV8XhXLYjDTR_RG6cep2T5q6p89s9OSEo1Mzzi08gzTiy8INIfSG65T--sCU2shNQsAeEMY6Ec-RYDOCeEtV4GCvE3qqDuGE8ChYnn4oRr2gmBVtbu2RuOUrSJMa3BSbAyt9ntJVFDRgJECfvR14C2573T0WDgquoSJk49oQtzzPcEyC-NpsgYQidEnhQFwRL8Ns-bIOLCZPMrCfzI44_lX1aw1m_hg_5AMUar03Agoloy3ZiWnja1DdSFFC04U06-aeZRIZWuP4jeqmxlkkzDLhU",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN5pKYPTiAEUAQ2Kg7lj1TFmp13_hLMZrUqX1Q0upmcM4vXJC9xR9TRRxxTbeYC-5_eQEdivDEE5_qzDPSNizvqUKxordb3Ffhkw_mzY-7URsyIFtrL5p9kuhvfBvEOdEM_O2z1s3LnX1aX1n3hP3FqaUDj3INf2IQ0Y0aaHjXZlVPyxIreLOXF-stXBUuNWr2VOxCHHUjuDSxVAX0Vc0_oovHxurRgS5JUyszqkJy5fJizaWktPcf7tzL-Pot5aLK4HdjWhcKFlCyEThtVgIIfET7z1t7IaOtF37zw83sRLu-491VboLp",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0EzudpRBufFwpMugBprtYSkCTl-RNs5nhOaZtpSJW7G5wczlHD-haSFkjahyyGDn75GYIUUkt4Dr7txPR7mtAe_knHLHEbepek3UWhgJK-P7hKt6wvpUjBaH8-peXZljEKuGLk1TM9doB5jwSH0pTqiFk1sASoQyfzLCFfGoqbsBZ2ji0I_Uk-HRuw28NVrNWT-w-Rx3t2ic4oYGgQXKOhZAyClfHhY-byPNcRENZ-gMeK9fzKvJ4X1hC96pBbrgNj2GmHtWzqURN7df1JCrwLYurvHw4KsKhJnerkvIX1WtwsVbghQ==",
-          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF3WlwIB4eTO1g4l99bbuzedG-CbnCp5vwGCFkgiZ6zrUmAtFl-9ByCwUWBD_FpwtdmdkSxQMBNvwulmbsNwq4a1P-cj7I3DUuVc0viOqq9hJJxHvQpG5osWoZDm91piZpyuk3SS6N4zcjPu43B5zzZs7l8Gl26tVTYSe73nnBfkB8m5IO7a36lR3cSHIMNytG_kx2QjtCznTz2TxhgBapMf_f85RVlsp_Sd_EYrW6vVuj94irqqKViGt9iFZ805ppWxuHLxY7tp-J7rJMOFluqodA="
-        ]
-      }
-    },
-    "item": {
-      "id": "d345fd09df06",
-      "category": "entertainment",
-      "title": "Ananya Panday birthday Party Photos: अनन्या पांडे की बर्थडे पार्टी में पहुंचे ब्रैड पिट, रॉबर्ट पैटिनसन और टॉम हॉलैंड! ओरी ने शेयर की फोटोज, लोग हुए हैरान",
-      "summary": "",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVHFERnpFZmhieHlkOVUwcmRucUxaTTNWc0U3SXJHR2w2R2xIeUVLSlpoYXl2QzZaN0w2SGhZUlVfQlY3TTM0dGhrVE9ER1FWSVZKbDVxQXVGM1Vib3R5RW1MWGhkT2RmUGQ1SllVbUlrQlBwc05SUGtFbXBoR2Q1TVEzbmg4emlRNFQ2Q2ljeUM2d2d2eXVHdGhtbUZkN0dyMkRSektpLVhrRGVJbVlkdUNMQmJmdHBMME4wV09IS1V1N0JPSUpsZTB6M2JpQ3gzYjF0b1diTnppcjNuU0hIMDBHVEZYTE96aDZJREVkUGxMWG0xLXRXVC1vSWZUR2pSdzFUeEVFNHhOUdIBjwJBVV95cUxPVzNvMFBuOGNsMzR0ZTRkUEFWQmlVc05ESFdDRkMySkEtYmcwRXMxYS00S0xGQjhpbXozNFo4U1lwcEpOb2VCRS1tS1Ryd3lrRHZ5X3VXZG8taU53NklkeGFuS25jMjFHT21KeEJ0WWp6TzFnTHh3dGlLcXktSHYwVXVZbkIyd0pQc0RGWDFyaDA1a09lamU0TXBLbVBqbVRpYUM0RTNGRXRpMGNoRDZuaFZDeGNKQ19wZVhBTTJ3Q0RCR2JsaGFiNkJvR0lvY2toMVhVbjVLcm1TN1AtY1ZXX2xrNFRpbkhrWHM4OGZLQzJHc19Jd1Q0SUp1TVpvWFVaWUZUdFRYWVBTSWtZN1pn?oc=5",
-      "source": "AajTak",
-      "score": 19
-    }
-  },
   "c67d7d5ac0fe": {
     "at": "2026-12-28T11:31:14.601161+05:30",
     "post": {
@@ -10734,6 +10282,129 @@
       "link": "https://hindi.news18.com/news/entertainment/bollywood-spirit-pre-teaser-dhadkan-teri-prabhas-triptii-dimri-no-bloodshed-no-action-romance-new-year-2027-surprise-11099513.html",
       "source": "News18 हिंदी",
       "score": 17
+    }
+  },
+  "2a5211f61055": {
+    "at": "2027-01-01T11:30:44.336420+05:30",
+    "post": {
+      "headline": "PPF और सुकन्या समृद्धि पर ब्याज दरें तय, क्या बदला?",
+      "highlight": "ब्याज दरें तय",
+      "points": [
+        "PPF और सुकन्या योजना की दरें यथावत",
+        "वित्त मंत्रालय ने जारी की नई अधिसूचना",
+        "पुरानी दरों पर ही मिलता रहेगा रिटर्न"
+      ],
+      "subline": "",
+      "description": "वित्त मंत्रालय ने पीपीएफ और सुकन्या समृद्धि समेत स्मॉल सेविंग्स स्कीमों की ब्याज दरों का ऐलान किया।\nFinance ministry announced interest rates for PPF, Sukanya Samriddhi and other small savings schemes.",
+      "photo_topic": "money_rupee",
+      "hashtags": [
+        "#SmallSavings",
+        "#PPF",
+        "#SukanyaSamriddhi"
+      ],
+      "location": "नई दिल्ली, भारत",
+      "photo_search": "Post Office India savings scheme",
+      "photo_person": "",
+      "visual_queries": [
+        "Post Office India small savings scheme",
+        "PPF Sukanya Samriddhi Yojana"
+      ],
+      "instagram": [],
+      "cta": {
+        "type": "share",
+        "say": "स्मॉल सेविंग्स स्कीम में निवेश करने वाले दोस्तों को ज़रूर शेयर करें।"
+      },
+      "must_say": [
+        "नतीजा: स्मॉल सेविंग्स स्कीम की ब्याज दरों में कोई बदलाव नहीं हुआ",
+        "कारण या कैसे हुआ: वित्त मंत्रालय द्वारा जारी अधिसूचना के अनुसार",
+        "सबसे चौंकाने वाली बात: पीपीएफ और सुकन्या समृद्धि की दरों में कोई फेरबदल नहीं",
+        "समझने के लिए ज़रूरी संदर्भ: जनवरी से मार्च 2027 तिमाही के लिए",
+        "ख़बर से जुड़े बाक़ी बड़े नाम: पीपीएफ, सुकन्या समृद्धि योजना, सीनियर सिटीजन्स सेविंग्स स्कीम"
+      ],
+      "hook_style": "you",
+      "category": "business",
+      "visual_focus": {
+        "what": "object",
+        "show": "Post Office savings passbook and schemes documents",
+        "keywords": [
+          "post office",
+          "savings",
+          "passbook",
+          "scheme"
+        ]
+      },
+      "known": 5,
+      "first_comment": "📌 पीपीएफ की ब्याज दर 7.1% और सुकन्या समृद्धि योजना की दर 8.2% पर बरकरार रखी गई है। क्या आपको लगता है कि इन दरों में बढ़ोतरी होनी चाहिए थी?",
+      "reel_format": "you",
+      "reel_format_2": "three",
+      "three_title": "स्मॉल सेविंग्स स्कीम: 3 बड़ी बातें",
+      "three": [
+        "PPF पर ब्याज दर 7.1%",
+        "सुकन्या समृद्धि योजना पर 8.2%",
+        "1 जनवरी 2027 से लागू"
+      ],
+      "reel_hook": "PPF-सुकन्या योजना में निवेश करते हैं?",
+      "hook_hide": "",
+      "hide_said": "",
+      "hook_type": "you",
+      "hook_number": "",
+      "compare": {},
+      "reel_lines": [
+        "सरकार ने जनवरी से मार्च 2027 के लिए दरों का ऐलान किया।",
+        "पीपीएफ और सुकन्या समृद्धि समेत सभी छोटी बचत योजनाओं की ब्याज दरों में कोई बदलाव नहीं हुआ।",
+        "निवेशकों को पुरानी दरों पर ही आगामी तिमाही में रिटर्न मिलता रहेगा।"
+      ],
+      "broll": "post office savings bank counter",
+      "rank": 6,
+      "rank_why": "आम निवेशकों और बचतकर्ताओं से जुड़ी सीधी आर्थिक ख़बर।",
+      "value": {
+        "what": "स्मॉल सेविंग्स स्कीम की ब्याज दरों का ऐलान",
+        "who": "वित्त मंत्रालय",
+        "when_where": "नई दिल्ली, जनवरी से मार्च 2027 तिमाही",
+        "number": "PPF दर 7.1%",
+        "why": "पुरानी दरों पर ही मिलता रहेगा रिटर्न"
+      },
+      "fact_tags": [
+        "📅 जनवरी-मार्च 2027",
+        "💰 PPF 7.1%",
+        "💰 सुकन्या 8.2%"
+      ],
+      "voice": "अगर आप पीपीएफ या सुकन्या समृद्धि योजना में निवेश करते हैं तो आपके लिए एक बेहद अहम ख़बर है। सरकार ने अगली तिमाही की ब्याज दरों का ऐलान कर दिया है और इस बार इनमें कोई बदलाव नहीं किया गया।",
+      "voice_tone": "confident and informative",
+      "sensitive": false,
+      "_facts": {
+        "what_happened": "सरकार ने वित्त वर्ष 2026-27 की चौथी तिमाही (जनवरी से मार्च 2027) के लिए पीपीएफ और सुकन्या समृद्धि योजना सहित सभी स्मॉल सेविंग्स स्कीमों की ब्याज दरों का ऐलान कर दिया है। वित्त मंत्रालय द्वारा जारी अधिसूचना के अनुसार इन छोटी बचत योजनाओं की ब्याज दरों में कोई बदलाव नहीं किया गया है। इस प्रकार निवेशकों को पुरानी दरों पर ही आगामी तिमाही में रिटर्न मिलता रहेगा।",
+        "key_facts": [
+          "पीपीएफ (PPF) ब्याज दर 7.1%",
+          "सुकन्या समृद्धि योजना ब्याज दर 8.2%",
+          "सीनियर सिटीजन्स सेविंग्स स्कीम (SCSS) ब्याज दर 8.2%",
+          "नेशनल सेविंग्स सर्टिफिकेट (NSC) ब्याज दर 7.7%",
+          "नई दरें 1 जनवरी 2027 से लागू"
+        ],
+        "why_it_matters": "इन योजनाओं के ब्याज दरों में बदलाव न होने से आम निवेशकों, अभिभावकों और वरिष्ठ नागरिकों को अपनी पुरानी बचत योजनाओं पर पहले की तरह ही निश्चित रिटर्न मिलना जारी रहेगा।",
+        "what_next": "31 मार्च 2027 को अगली तिमाही (अप्रैल-जून 2027) के लिए ब्याज दरों की समीक्षा की जाएगी।",
+        "location": "नई दिल्ली, भारत",
+        "main_source": "AajTak",
+        "instagram": [],
+        "people": [],
+        "sensitive": false,
+        "politics": false,
+        "crime": false,
+        "breaking": true,
+        "verdict": "confirmed",
+        "_links": [
+          "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCI7v9a0Q61H32bfH4WDW_O9tHYYTRcJfwSH1d46R2zWf2TVun0khZQDUhCTqO-ZKjC_Qqa1YNOouDHv03bzJDaqfibmsrAzt1aPeOlyNcm1pOgT2negIHnf_o8MqJfn5LcdiYOyQKigKLriOw34LZG-jpKfSiVUGsoG79N_PpFWBslP2zu8u7Xf9wu_0AcLrJv08KJb8ZE2zp2tvSPV2u1ILttNnRLJ4TUauWD1_CMwwYA9-LMBSgOy_yJGHOTA=="
+        ]
+      }
+    },
+    "item": {
+      "id": "2a5211f61055",
+      "category": "business",
+      "title": "Post Office Schemes: PPF से सुकन्या समृद्धि तक... स्मॉल सेविंग्स स्कीम के ब्‍याज का ऐलान",
+      "summary": "",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVXVRaHJpMHdRWWxDTExkT1RjZEZ3RUN5VFZMcTR0WGpPakVYR1VyTloyY01QdzI1YTQ3Z1pHaUN6S29QblJDR3RNdjJXT0hOWThwczlWZmRUOVJuRC1YYWJrdThQY2hCRlJoRU5Gd0tXYnhoWURRckFJaWNjbTV3V3ZOLWJfc2xwbEpMY3FSU2dYbkNseHhuRHdzMjNsRWVUZEhHMlJ3aXdTa09IVVpFMHI2SmpoSldYbUtnR0dtMTBDV3lUQlg3TjQ4U082d0M4dzFLaWRPeUpHR25vUkRlcG03a9IB6AFBVV95cUxNXzBfT0tLYkhWRUJuRXZXT0RkWnB6RkR2ZmE2aHJ6WnFVamlNek9hd3NXLW0yVG1aNUFPcHNBekR6YV9yci1rNHpMWVpOb2N1UC01MWJVS3ZmeDJmZENPUUFTN1NkQ0JBMkZGb0tfdzBQNWZ1VjV2SVMtZU5qSHpvNmdLZVhaSklMNDAySEtBQ3d1Z09sazZMQjRiYTFmbk9wa3AtZWZTQzZoXzdUbGRkU0RHYXlvNnRsZWI5RVNfVnlFNW1FYzI4aGZEM2Q5dmgtQ29VamFOZDVTUEZpRFJINHZBNlltUy1V?oc=5",
+      "source": "AajTak",
+      "score": 20
     }
   }
 }
