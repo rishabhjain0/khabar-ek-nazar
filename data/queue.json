@@ -29021,7 +29021,10 @@
     "commented": true,
     "own_comments": [
       "2134254840596108_2062188491080981"
-    ]
+    ],
+    "story_at": "2027-01-01T17:03:04.424772+05:30",
+    "story_fb": "3281263942074140",
+    "story_ig": ""
   },
   {
     "id": "743f01052806",
@@ -29104,11 +29107,13 @@
     "ig_commented": true,
     "own_comments": [
       "18383540194213119"
-    ]
+    ],
+    "yt_id": "cTs_kkpWLjc",
+    "yt_at": "2027-01-01T17:02:57.625708+05:30"
   },
   {
     "id": "2d7fefdbf639",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-01T17:00:46.686853+05:30",
     "image": "output/2027-01-01_1700/2d7fefdbf639.jpg",
     "caption": "🏏 ईडन गार्डन्स पर 400 रन बनेंगे? क्यूरेटर ने बताया\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के पहले वनडे मैच के लिए ईडन गार्डन्स की पिच तैयार।\nEden Gardens pitch curator shares details ahead of India vs Zimbabwe ODI match.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 Chippu Abraham / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #EdenGardens #IndianCricketTeam #CricketNews",
@@ -29159,9 +29164,160 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.13621,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-01T17:20:46.686853+05:30",
     "tg_file": "BAACAgUAAxkDAAIIEWs3jufMCz-7un4Te2EQsnZ-4jt4AAKyJAACBY3AVfIAAfwjGP3VAT0E",
-    "tg_msg": 2065
+    "tg_msg": 2065,
+    "fb_post_id": "1067128706428761",
+    "posted": "2027-01-01T17:30:46.638981+05:30",
+    "commented": true,
+    "own_comments": [
+      "1067128706428761_1910282370178894"
+    ]
+  },
+  {
+    "id": "8074b5490f1e",
+    "status": "pending",
+    "created": "2027-01-01T17:31:01.889793+05:30",
+    "image": "output/2027-01-01_1731/8074b5490f1e.jpg",
+    "caption": "🎬 एक्ट्रेस माही विज के पिता विनोद विज का निधन\n📍 मुंबई, महाराष्ट्र\n\nटीवी अभिनेत्री माही विज के पिता विनोद विज का हार्ट अटैक से मुंबई में निधन।\nTV actress Mahhi Vij father Vinod Vij passes away in Mumbai due to heart attack.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: india.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MahhiVij #VinodVij #Mumbai #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSERrOFZZUUlNQ3B6aVpQMnBtLVFlcDhjendqaTNEUGN6eUpLWDZWOWFNemdiT3p0Y0prOGhNRGgybnJacC1IZ1lLWWREb2txbDhLX2RhYWhXcnJJOFpTektHY2pDOUFMZVFlTVZrdUlyNXRQd2NMZGdvbDF3VUpNRFlqQlp3UHVLT0U4UnJrZ3YxbWt2a0JzMFBGSURBdFduempvTE9ORUVGZlZkMXlYWTJnM2hvRUFxMmVwS0NIaElZUm5fWnZ1enRjZFVfT3RwQjQ1LWFZcWQzc0NkRk11NUF4WjFFZ0dVYllUYmZ5aXJkeU100gH6AUFVX3lxTFBGQzdYLVczYllpbmRqbzRHTUs2akVJQkZ0WUpXOVEtWF9ENzJ3cExoLUdxN1R6MENtVWstQ2xmYXJSTHZzcWFPRU51TVBabDVMVzRobFhzdlpCclhfTjB3SEVVNjJ4UzVYQkZzeDFXOFBtUmU5QndzRm9NN0lhTzJyMUhNM0JKcEU5RE5YVUFYdnBFbzdVd0ttQXNiMEZON2VqbkZXTkVIR0RESFkzQkI4ekZtSWhEQjZGSXhFOXJ4T0ZoTXhnbUVuRkcwMUx3cTZIWnN5bGFTOUNWVFF5YWRNdnpHUlNNQzhqYlgweDdBTjg4LWV2dnZqTVE?oc=5",
+    "category": "entertainment",
+    "headline": "एक्ट्रेस माही विज के पिता विनोद विज का निधन",
+    "score": 24,
+    "rank": 5,
+    "rank_why": "मशहूर टीवी अभिनेत्री के परिवार से जुड़ी दुखद ख़बर",
+    "gemini_calls": 5,
+    "photo": "og_image: india.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "india.com",
+        "url": "https://www.india.com/entertainment/tv/tv-actress-mahhi-vij-father-vinod-vij-dies-after-suffering-heart-attack-8558768/",
+        "credit": "फोटो: india.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "india.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "india.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "freepressjournal.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "freepressjournal.in",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "india.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "⭐ कम जाना-पहचाना नाम (Mahhi Vij, Vinod Vij: जान-पहचान 6/10, Instagram पर 2,847,596 followers) — अपने-आप Instagram पर नहीं जाएगी",
+      "👤 इनकी फ़ोटो नहीं मिली: Jay Bhanushali"
+    ],
+    "first_comment": "📌 एक जनवरी 2027 को अचानक तबीयत बिगड़ने के बाद उन्हें अस्पताल ले जाया गया था।",
+    "format": "reel",
+    "video": "output/2027-01-01_1731/8074b5490f1e.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "टीवी अभिनेत्री माही विज के पिता | विनोद विज का निधन हो गया है। | एक जनवरी को हार्ट अटैक आने पर | उन्हें अस्पताल ले जाया गया था, | जहाँ उन्होंने अंतिम सांस ली। | उनका पार्थिव शरीर | अंतिम दर्शन के लिए | मुंबई स्थित घर लाया गया है।",
+    "reel_secs": 15.7,
+    "hook_style": "name_suspense",
+    "fame": 2847596,
+    "known": 6,
+    "famous": false,
+    "cost_usd": 0.053618,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIEms3lhRtnJLOrdg85Tv4cHs5TD6VAALHJAACBY3AVTskziOcxfYXPQQ",
+    "tg_msg": 2066
+  },
+  {
+    "id": "f82de7c1ae79",
+    "status": "pending",
+    "created": "2027-01-01T17:31:01.889793+05:30",
+    "image": "output/2027-01-01_1731/f82de7c1ae79.jpg",
+    "caption": "🏏 सैम अयूब ने ठोके 264 रन, रोहित शर्मा की बराबरी!\n📍 कराची, पाकिस्तान\n\nपाकिस्तानी बल्लेबाज सैम अयूब ने 141 गेंदों में नाबाद 264 रन बनाकर इतिहास रचा।\nPakistan batter Saim Ayub scored 264 unbeaten runs in domestic List A cricket.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SaimAyub #RohitSharma #CricketRecord #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSEs0Q1VhZzNwazhraHRuRjlrakVqRlVQNkZFeXVtUE1sT0dWc0lEa2xEdWxIMldoRVpXeXhXTkZTbnZKWXA5UEY0TF9PLW85MGFoOUMxckU4aGlXX3BjZ18zZHQwRm1IWGVOVXAyWS1VVWJlazZsS1pnOVFvMmZOT0twdXktcGdNampCTVJnQlhfUmxKRXVaRTlmNnNmcEJyTWhIT29yTmF0QnkzWklwYmptMTE1emxiYXFQZjRzQXFsMktfYjRNZkNOM09VR193aFVUclIxSUdTZXQxYlZF?oc=5",
+    "category": "sports",
+    "headline": "सैम अयूब ने ठोके 264 रन, रोहित शर्मा की बराबरी!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "रोहित शर्मा के 264 रन के रिकॉर्ड की बराबरी",
+    "gemini_calls": 6,
+    "photo": "og_image: amarujala.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "url": "https://www.amarujala.com/cricket/cricket-news/saim-ayub-smashes-264-joins-rohit-sharma-in-list-a-records-2027-01-01",
+        "credit": "फोटो: amarujala.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "news9live.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"264 रन की तूफानी पारी!\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "👤 इनकी फ़ोटो नहीं मिली: Rohit Sharma, Fakhar Zaman"
+    ],
+    "first_comment": "📌 सैम अयूब ने 141 गेंदों में 20 छक्के और 18 चौके जड़े। क्या अंतरराष्ट्रीय क्रिकेट में भी ऐसा दोहरा शतक देखने को मिलेगा?",
+    "format": "reel",
+    "video": "output/2027-01-01_1731/f82de7c1ae79.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "कराची में लिस्ट-ए घरेलू मैच के दौरान | सैम अयूब ने नाबाद दो सौ चौंसठ रन बनाए। | उन्होंने सिर्फ एक सौ एकतालीस गेंदों में | बीस छक्के और अठारह चौके मारे | और रोहित शर्मा के दो सौ चौंसठ रन के रिकॉर्ड की बराबरी की।",
+    "reel_secs": 18.2,
+    "hook_style": "shock_number",
+    "cost_usd": 0.106292,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIE2s3lqlBJPtGmgQ8HTMoSi8-xyknAALJJAACBY3AVbXyLFurr4xzPQQ",
+    "tg_msg": 2067
   }
 ]

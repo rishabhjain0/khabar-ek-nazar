@@ -5318,5 +5318,16 @@
     "story_at": "2027-01-01T17:03:04.424772+05:30",
     "story_fb": "3281263942074140",
     "story_ig": ""
+  },
+  "2d7fefdbf639": {
+    "status": "posted",
+    "fb_post_id": "1067128706428761",
+    "posted": "2027-01-01T17:30:46.638981+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1067128706428761_1910282370178894"
+    ],
+    "auto_wait": false
   }
 }
