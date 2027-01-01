@@ -1,15 +1,4 @@
 {
-  "dd397e2346de": {
-    "photos": [
-      "https://imgs.etvbharat.com/etvbharat/prod-images/29-12-2026/28459605_gurugramneelamsuccessstory4_aspera.jpg",
-      "https://imgs.etvbharat.com/etvbharat/prod-images/29-12-2026/28459605_gurugramneelamsuccessstory3_aspera.jpg"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2017/01/12/7269-199224765_medium.jpg"
-    ],
-    "at": "2026-12-29T13:02:06.305500+05:30",
-    "focus": "an inspiring Indian woman working"
-  },
   "78790e3482c7": {
     "photos": [
       "https://cdn.dnaindia.com/sites/default/files/2026/12/18/7250026-vaibhav-10.jpg",
@@ -634,5 +623,14 @@
     "videos": [],
     "at": "2027-01-01T12:37:21.827523+05:30",
     "focus": "Narendra Modi"
+  },
+  "f1c045cfc4cc": {
+    "photos": [
+      "https://staticimg.amarujala.com/assets/images/2024/10/23/sakathara-raja_1a69ae6218e6ce70655683af1fa24ec3.jpeg?w=1200&amp;dpr=1.0",
+      "https://dy3rma73kowlp.cloudfront.net/uploads/2026/07/21/1784620061732/whatsapp-image-2026-07-21-at-1-e8826d.jpeg"
+    ],
+    "videos": [],
+    "at": "2027-01-01T14:02:17.156819+05:30",
+    "focus": "Zimbabwe cricket team practicing at Eden Gardens Kolkata"
   }
 }

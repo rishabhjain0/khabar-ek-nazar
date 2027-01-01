@@ -28665,5 +28665,56 @@
     "cost_usd": 0.054446,
     "tg_file": "BAACAgUAAxkDAAIIB2s3UPuOZhLztMi6hbOOG5wOnmjUAAIxJwACBY24VRzSBxX7gs6iPQQ",
     "tg_msg": 2055
+  },
+  {
+    "id": "f1c045cfc4cc",
+    "status": "approved",
+    "created": "2027-01-01T14:01:03.108556+05:30",
+    "image": "output/2027-01-01_1401/f1c045cfc4cc.jpg",
+    "caption": "🏏 जिम्बाब्वे 24 साल बाद भारत में वनडे खेलेगा!\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के बीच पहला वनडे 3 जनवरी को कोलकाता में होगा।\nIndia vs Zimbabwe first ODI match will be played in Kolkata on January 3.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #EdenGardens #CricketNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbUtLNS1aYk1oX2pzT2JURGlfMWpCNG1mMkoxeHlnSURkTEJIUzF6eGZPVWtDTlA4d3g1OFFBa3cxdmFwVWFmUXN1WUJsR1ZVOURCR2VLTEt4V3ZZX25uLTdVYjVScGxRWWh0OVRkNmV0TEVGUk5mYllLZHN6TFQ3d2lkaGZ3ZkJ6Xzh2azlPa3JFdFltNVg0SEUzYmhDQnJjRFIyNnNJVk1HWjJpcks1S2tmRGU3YUFWZW53SnVJZ0w4MlBNTkx4Yl9Xck14U2xrXzZueEhNNjkzQl9kT0d4SG1PTm02U0VKRXpYSFc4QkhHMjJEZlUzNtIB_gFBVV95cUxOODZlZVBpcjZXMWlsQ0YzMjhSRzFwVW9sTWtYS29xZ1FRQjVFd2dzRVY4cElZUy1qdVppZWxNbHoxTmdlQXBLdTdHM1hXaWlRN09pclBPMDlKWjQwT1g5aHRxOWUwaExpN2dtTlRRejVPcU53T2VPS0JWd0h6Yk0yRExTQTVibTUzQVlCWGdwRm5nNFlGZ3lrVkJ1M3JmUmt5VWZqZnNndVJpdzRDdk1BYm1nYS0zaGUxVVFFWGNaMVlMcFZTSVVLQzFFbWpUMmxZTFRKMVRfUEhxZHRGdHZsZ0drd3c4bjVQTzVjRDRVV0RCOVBNSnFFZ3dlYXBMZw?oc=5",
+    "category": "sports",
+    "headline": "जिम्बाब्वे 24 साल बाद भारत में वनडे खेलेगा!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "24 साल बाद भारत में द्विपक्षीय वनडे दौरा।",
+    "gemini_calls": 4,
+    "photo": "og_image: amarujala.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "amarujala.com",
+        "url": "https://www.amarujala.com/cricket/cricket-news/zimbabwe-cricket-team-held-their-practice-session-at-eden-gardens-ahead-of-odi-series-against-india-2026-12-31",
+        "credit": "फोटो: amarujala.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "prabhatkhabar.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 ऐतिहासिक ईडन गार्डन्स का यह 99वां पुरुष अंतरराष्ट्रीय मुकाबला होगा। क्या जिम्बाब्वे टीम इंडिया को टक्कर दे पाएगी?",
+    "format": "reel",
+    "video": "output/2027-01-01_1401/f1c045cfc4cc.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "चौबीस साल बाद! | जिम्बाब्वे की क्रिकेट टीम | भारत में द्विपक्षीय वनडे सीरीज | खेलने कोलकाता पहुंच चुकी है। | तीन जनवरी को | ईडन गार्डन्स के मैदान पर | पहला मुकाबला खेला जाएगा। | कप्तान सिकंदर रजा के साथ | मेहमान टीम ने अभ्यास शुरू कर दिया है।",
+    "reel_secs": 18.0,
+    "hook_style": "contrast",
+    "auto": true,
+    "cost_usd": 0.128013,
+    "auto_wait": false,
+    "auto_deadline": "2027-01-01T14:21:03.108556+05:30"
   }
 ]
