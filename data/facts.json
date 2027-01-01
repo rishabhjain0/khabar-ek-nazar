@@ -572,10 +572,11 @@
     "claim_en": "On 15 February 2017, ISRO's PSLV-C37 mission successfully launched a record 104 satellites into orbit in a single flight.",
     "source_url2": "https://pib.gov.in/PressReleasePage.aspx?PRID=1484402",
     "id": "zb1c286c266a",
-    "status": "approved",
+    "status": "posted",
     "offered": "2026-12-25T08:31:34.959226+05:30",
     "approved": "2026-12-31T00:00:03+05:30",
-    "rank": 4
+    "rank": 4,
+    "posted": "2027-01-01T19:30:45.539589+05:30"
   },
   {
     "hook_hi": "क्या आप जानते हैं कि हीलियम गैस की खोज धरती से पहले सूरज पर हुई थी?",

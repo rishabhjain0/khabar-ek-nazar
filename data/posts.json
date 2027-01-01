@@ -10843,5 +10843,69 @@
       "score": 20,
       "fact": true
     }
+  },
+  "zb1c286c266a": {
+    "at": "2027-01-01T19:30:45.539589+05:30",
+    "post": {
+      "headline": "इसरो का वो रॉकेट जिसने रचा अनोखा इतिहास",
+      "highlight": "अनोखा इतिहास",
+      "points": [
+        "एक रॉकेट से 104 उपग्रह प्रक्षेपित",
+        "छह विदेशी देशों के सैटेलाइट शामिल",
+        "इसरो ने बनाया ऐतिहासिक विश्व रिकॉर्ड"
+      ],
+      "description": "15 फरवरी 2017 को इसरो ने एक ही उड़ान में 104 उपग्रह अंतरिक्ष में स्थापित किए थे। इसमें भारत के मुख्य कार्टोसैट-2D के साथ छह अन्य देशों के उपग्रह भी शामिल थे। ISRO created a historic world record with the PSLV-C37 mission.",
+      "photo_topic": "space_rocket",
+      "photo_search": "ISRO PSLV rocket launch",
+      "broll": "space rocket launch orbit",
+      "visual_queries": [
+        "PSLV C37 launch",
+        "ISRO rocket launch Sriharikota"
+      ],
+      "cta": {
+        "type": "share",
+        "say": "यह गर्व भरा वीडियो ज़रूर शेयर करें।"
+      },
+      "hashtags": [
+        "#ISRO",
+        "#PSLV",
+        "#SpaceRecord",
+        "#Bharat"
+      ],
+      "first_comment": "📌 इसरो ने एक ही उड़ान में 104 उपग्रह भेजकर इतिहास रचा था। क्या आपको भारत के इस मिशन की जानकारी थी?",
+      "reel_format": "question",
+      "reel_format_2": "plain",
+      "hook_type": "question",
+      "hook_number": "",
+      "reel_hook": "एक रॉकेट से कितने उपग्रह?",
+      "value": {
+        "what": "104 उपग्रहों का सफल प्रक्षेपण",
+        "who": "इसरो (ISRO)",
+        "when_where": "15 फरवरी 2017, श्रीहरिकोटा",
+        "number": "104 उपग्रह",
+        "why": "एकल मिशन में सर्वाधिक उपग्रह भेजने का रिकॉर्ड"
+      },
+      "fact_tags": [
+        "🚀 इसरो की उड़ान",
+        "🛰️ 104 सैटेलाइट",
+        "📚 Press Information Bureau (PIB)"
+      ],
+      "voice": "क्या आप सोच सकते हैं कि इसरो ने एक ही रॉकेट से कितने उपग्रह भेज दिए थे? पीएसएलवी रॉकेट ने एक साथ पूरे एक सौ चार उपग्रह छोड़कर विश्व रिकॉर्ड बना दिया था।",
+      "voice_tone": "warm, curious and lively",
+      "rank": 7,
+      "rank_why": "इसरो का ऐतिहासिक और गर्व से भरा अंतरिक्ष रिकॉर्ड",
+      "sensitive": false,
+      "_photo_credit": "📷 NASA",
+      "_facts": {}
+    },
+    "item": {
+      "id": "zb1c286c266a",
+      "category": "india",
+      "title": "क्या आप जानते हैं कि इसरो ने एक रॉकेट से 104 उपग्रह छोड़कर रिकॉर्ड बनाया था?",
+      "link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1484402",
+      "source": "Press Information Bureau (PIB)",
+      "score": 20,
+      "fact": true
+    }
   }
 }

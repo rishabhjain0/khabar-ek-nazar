@@ -29468,7 +29468,7 @@
   },
   {
     "id": "z440a5bb1391",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T18:30:47.373818+05:30",
     "image": "output/2027-01-01_1830/z440a5bb1391.jpg",
     "caption": "🚀 पेड़ों से भी पुरानी हैं शार्क?\n\nधरती पर शार्क पेड़ों से भी बहुत पहले आ चुकी थीं। शार्क क़रीब 45 करोड़ साल पुरानी हैं जबकि पेड़ 38.5 करोड़ साल पहले आए। Sharks existed on Earth long before trees appeared.\n\nस्रोत: Google-verified\n📷 फ़ाइल फोटो: फोटो: Google-verified\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#sharkfacts #naturewonders #didyouknow #sciencefacts",
@@ -29543,6 +29543,89 @@
     "reel_secs": 15.0,
     "fact": true,
     "cost_usd": 0.018949,
-    "tg_file": "BAACAgUAAxkDAAIIGGs3pGryiQG0jmnOzslHUmfnxIdvAAIGJQACBY3AVR-hSM44s0MAAT0E"
+    "tg_file": "BAACAgUAAxkDAAIIGGs3pGryiQG0jmnOzslHUmfnxIdvAAIGJQACBY3AVR-hSM44s0MAAT0E",
+    "fb_post_id": "1445625714042107",
+    "posted": "2027-01-01T18:30:47.373818+05:30",
+    "commented": true,
+    "own_comments": [
+      "1445625714042107_1656776642292716"
+    ]
+  },
+  {
+    "id": "zb1c286c266a",
+    "status": "approved",
+    "created": "2027-01-01T19:30:45.539589+05:30",
+    "image": "output/2027-01-01_1930/zb1c286c266a.jpg",
+    "caption": "🗞️ इसरो का वो रॉकेट जिसने रचा अनोखा इतिहास\n\n15 फरवरी 2017 को इसरो ने एक ही उड़ान में 104 उपग्रह अंतरिक्ष में स्थापित किए थे। इसमें भारत के मुख्य कार्टोसैट-2D के साथ छह अन्य देशों के उपग्रह भी शामिल थे। ISRO created a historic world record with the PSLV-C37 mission.\n\nस्रोत: Press Information Bureau (PIB)\n📷 फ़ाइल फोटो: 📷 NASA\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ISRO #PSLV #SpaceRecord #Bharat",
+    "source_link": "https://pib.gov.in/PressReleasePage.aspx?PRID=1484402",
+    "category": "india",
+    "headline": "इसरो का वो रॉकेट जिसने रचा अनोखा इतिहास",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "इसरो का ऐतिहासिक और गर्व से भरा अंतरिक्ष रिकॉर्ड",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + NASA",
+    "media": [
+      {
+        "type": "photo",
+        "source": "NASA",
+        "url": "https://images.nasa.gov/details/KSC-08pd3405",
+        "credit": "📷 NASA",
+        "license": "NASA public domain",
+        "representative": false
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-224/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-224/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-232/",
+        "credit": "NASA-Imagery",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 80,
+      "issues": [
+        "तस्वीरें बहुत अँधेरी",
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 60 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "📰 voice का पहला वाक्य reel_hook (\"एक रॉकेट से कितने उपग्रह?\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 इसरो ने एक ही उड़ान में 104 उपग्रह भेजकर इतिहास रचा था। क्या आपको भारत के इस मिशन की जानकारी थी?",
+    "format": "reel",
+    "video": "output/2027-01-01_1930/zb1c286c266a.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप सोच सकते हैं कि इसरो ने एक ही रॉकेट से कितने उपग्रह भेज दिए थे? पीएसएलवी रॉकेट ने एक साथ पूरे एक सौ चार उपग्रह छोड़कर विश्व रिकॉर्ड बना दिया था।",
+    "reel_secs": 12.9,
+    "fact": true,
+    "cost_usd": 0.053935,
+    "tg_file": "BAACAgUAAxkDAAIIGms3sgKm7xhYnBCButgxNbWZB98zAAIiJQACBY3AVWrs_dQSoAqLPQQ"
   }
 ]
