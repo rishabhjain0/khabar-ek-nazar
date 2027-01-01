@@ -28528,11 +28528,13 @@
     ],
     "story_at": "2027-01-01T12:04:14.141782+05:30",
     "story_fb": "",
-    "story_ig": "18137913067689600"
+    "story_ig": "18137913067689600",
+    "yt_id": "tnyalCBwu1U",
+    "yt_at": "2027-01-01T13:01:05.523732+05:30"
   },
   {
     "id": "5d56f1d4a44d",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-01T12:28:31.338686+05:30",
     "image": "output/2027-01-01_1228/5d56f1d4a44d.jpg",
     "caption": "🗞️ काशी विश्वनाथ मंदिर में नए साल की मंगला आरती!\n📍 वाराणसी, उत्तर प्रदेश\n\nवाराणसी के श्री काशी विश्वनाथ मंदिर में नए साल 2027 की पहली सुबह मंगला आरती हुई।\nKashi Vishwanath temple in Varanasi held special mangala aarti on the first morning of new year 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: prabhatkhabar.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#KashiVishwanath #Varanasi #HappyNewYear2027 #ViralNews",
@@ -28591,7 +28593,13 @@
     "hook_style": "question",
     "cost_usd": 0.047491,
     "tg_file": "BAACAgUAAxkDAAIIBWs3Tx0lVouviU3cmfxbpQrY_E4yAAIwJwACBY24VU_zFXCggpOsPQQ",
-    "tg_msg": 2053
+    "tg_msg": 2053,
+    "fb_post_id": "2294026048196814",
+    "posted": "2027-01-01T13:00:48.260336+05:30",
+    "commented": true,
+    "own_comments": [
+      "2294026048196814_2642791382900130"
+    ]
   },
   {
     "id": "e890383e9f1b",

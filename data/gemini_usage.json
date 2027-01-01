@@ -1357,17 +1357,17 @@
       "thoughts": 0
     },
     "research": {
-      "calls": 33,
-      "in": 31231,
-      "out": 17294,
-      "searches": 41,
-      "usd": 0.091266,
-      "cached": 4318,
-      "thoughts": 4961
+      "calls": 36,
+      "in": 34242,
+      "out": 19487,
+      "searches": 42,
+      "usd": 0.106314,
+      "cached": 4702,
+      "thoughts": 6044
     },
     "_skipped": {
-      "n": 12,
-      "usd": 0.064495
+      "n": 13,
+      "usd": 0.079543
     },
     "write": {
       "calls": 17,
@@ -1410,13 +1410,13 @@
       "usd": 0.536334
     },
     "celeb_pick": {
-      "calls": 1,
-      "in": 1699,
-      "out": 1065,
+      "calls": 2,
+      "in": 4526,
+      "out": 1618,
       "searches": 0,
-      "usd": 0.010536,
+      "usd": 0.018924,
       "cached": 0,
-      "thoughts": 886
+      "thoughts": 1434
     }
   }
 }
