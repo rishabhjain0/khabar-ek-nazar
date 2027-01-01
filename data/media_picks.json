@@ -1,14 +1,4 @@
 {
-  "78790e3482c7": {
-    "photos": [
-      "https://cdn.dnaindia.com/sites/default/files/2026/12/18/7250026-vaibhav-10.jpg",
-      "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/29/7250891-dhanyog-2026.jpg",
-      "https://cdn.dnaindia.com/sites/default/files/styles/full/public/2026/12/29/7250888-yashasvi-jaiswal-1.jpg"
-    ],
-    "videos": [],
-    "at": "2026-12-29T14:03:10.143448+05:30",
-    "focus": "Vaibhav Sooryavanshi batting for Bihar in domestic cricket"
-  },
   "f5bd36b5ecc5": {
     "photos": [
       "https://api.openverse.org/v1/images/b11db59a-8e04-4cdf-8c3e-ba660f9a8660/thumb/",
@@ -632,5 +622,17 @@
     "videos": [],
     "at": "2027-01-01T14:02:17.156819+05:30",
     "focus": "Zimbabwe cricket team practicing at Eden Gardens Kolkata"
+  },
+  "5a663a663cd4": {
+    "photos": [
+      "https://www.instagram.com/p/DhnVuKuEYGX/",
+      "https://www.instagram.com/p/DhnVuKuEYGX/",
+      "https://www.instagram.com/p/DhnVuKuEYGX/"
+    ],
+    "videos": [
+      "https://scontent-ord5-1.cdninstagram.com/v/t51.71878-15/958141791_1705955364269179_1857695384104629523_n.jpg?stp=dst-jpg_e35_tt6&_nc_cat=110&_nc_map=urlgen_bucketless&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=pWqCyZhLVdEQ7kNvwHdFjMQ&_nc_oc=AdqXk5ha6ljdMvscg972ewDqLvTUnwrTr2aplRTN0hwRBB2itw-OnYLAGLvhUP_9SdQ&_nc_zt=23&_nc_ht=scontent-ord5-1.cdninstagram.com&edm=AJ-jyNUEAAAA&_nc_gid=9T2R4MyBujuPWJ_Qbh_rBw&_nc_tpa=Q5bMBQLOxglfPc2aQoVt2j0Ibi6tn3H6T3bFzLhf2d4ukqhCz7Ay1AauZ4kxqkTnz_yTkPZVhIRiuYwJqg&_nc_ct=FQQlBhUKLDwVChUKAAAA&oh=00_AQYMFyGjo0OBrSPqfthCd-Q1B8RRBKsFlUEDCd_CUb6nbQ&oe=6B3D5737"
+    ],
+    "at": "2027-01-01T14:31:43.144427+05:30",
+    "focus": "snow avalanche aftermath in Gurez valley with rescue teams"
   }
 }

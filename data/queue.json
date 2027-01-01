@@ -28668,7 +28668,7 @@
   },
   {
     "id": "f1c045cfc4cc",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-01T14:01:03.108556+05:30",
     "image": "output/2027-01-01_1401/f1c045cfc4cc.jpg",
     "caption": "🏏 जिम्बाब्वे 24 साल बाद भारत में वनडे खेलेगा!\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के बीच पहला वनडे 3 जनवरी को कोलकाता में होगा।\nIndia vs Zimbabwe first ODI match will be played in Kolkata on January 3.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: amarujala.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #EdenGardens #CricketNews #TrendingIndia",
@@ -28715,6 +28715,87 @@
     "auto": true,
     "cost_usd": 0.128013,
     "auto_wait": false,
-    "auto_deadline": "2027-01-01T14:21:03.108556+05:30"
+    "auto_deadline": "2027-01-01T14:21:03.108556+05:30",
+    "fb_post_id": "1932057417952785",
+    "posted": "2027-01-01T14:01:03.108556+05:30",
+    "commented": true,
+    "own_comments": [
+      "1932057417952785_1006724715580154"
+    ],
+    "story_at": "2027-01-01T14:04:40.992810+05:30",
+    "story_fb": "1543751830943347",
+    "story_ig": ""
+  },
+  {
+    "id": "5a663a663cd4",
+    "status": "pending",
+    "created": "2027-01-01T14:30:45.012905+05:30",
+    "image": "output/2027-01-01_1430/5a663a663cd4.jpg",
+    "caption": "🗞️ गुरेज घाटी में हिमस्खलन से 31 शव बरामद!\n📍 बांदीपोरा, जम्मू-कश्मीर\n\nबांदीपोरा के गुरेज में हिमस्खलन से इकतीस शव बरामद हुए।\nThirty-one bodies recovered after Gurez avalanche in Bandipora.\n\nस्रोत: BBC\n📷 फ़ाइल फोटो: 📷 @mygovindia\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GurezAvalanche #Bandipora #KashmirWeather #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Vk03RFNBaXJfRFVzemo3ZDZrU0kxWTBrT092VDdlVUpFOXNYWDNRRVJsTC1kM3V1Zkd4NlRkR1VsN3RXakl6Nk5KSGxYZjFEMVpsc3F2d29aTTNF0gFiQVVfeXFMTjlDWjB6RWtvN3gtYnpWdEdhcXZwWWhHV1ZBTzBjY0JrRFRzeVhlOW5BUFZad2RUMTBXZ3pfYkRBN3BuY3NzQ2doWGNfWVNkMHpXRklxbFl1M0tWQU9XVjgzVlE?oc=5",
+    "category": "india",
+    "headline": "गुरेज घाटी में हिमस्खलन से 31 शव बरामद!",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "बड़ी प्राकृतिक आपदा और भारी जनहानि की ख़बर।",
+    "gemini_calls": 7,
+    "photo": "Instagram @mygovindia",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @mygovindia",
+        "url": "https://www.instagram.com/p/DhnVuKuEYGX/",
+        "credit": "📷 @mygovindia",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @mygovindia",
+        "url": "https://www.instagram.com/p/DhnVuKuEYGX/",
+        "credit": "📷 @mygovindia",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @mygovindia",
+        "url": "https://www.instagram.com/p/DhnVuKuEYGX/",
+        "credit": "📷 @mygovindia",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 53 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 मुख्यमंत्री उमर अब्दुल्ला ने बताया कि भारी बर्फबारी और संपर्क कट जाने के कारण इस आपदा की जानकारी देरी से मिली।",
+    "format": "reel",
+    "video": "output/2027-01-01_1430/5a663a663cd4.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "बांदीपोरा की गुरेज घाटी में भीषण हिमस्खलन से इकतीस शव बरामद हुए हैं। मुख्यमंत्री उमर अब्दुल्ला ने बताया कि उन्नीस सौ नब्बे के बाद से यह सबसे भारी बर्फबारी है।",
+    "reel_secs": 13.5,
+    "hook_style": "number",
+    "cost_usd": 0.066785,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी",
+      "🚨 अपराध/हादसा — तथ्य और नाम जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIICWs3a6fg25mXp6tBUAl7k_qU3DYhAAI_JAACBY3AVTkOG-GoDRcaPQQ",
+    "tg_msg": 2057
   }
 ]
