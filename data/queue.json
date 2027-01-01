@@ -29105,5 +29105,63 @@
     "own_comments": [
       "18383540194213119"
     ]
+  },
+  {
+    "id": "2d7fefdbf639",
+    "status": "pending",
+    "created": "2027-01-01T17:00:46.686853+05:30",
+    "image": "output/2027-01-01_1700/2d7fefdbf639.jpg",
+    "caption": "🏏 ईडन गार्डन्स पर 400 रन बनेंगे? क्यूरेटर ने बताया\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के पहले वनडे मैच के लिए ईडन गार्डन्स की पिच तैयार।\nEden Gardens pitch curator shares details ahead of India vs Zimbabwe ODI match.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 Chippu Abraham / flickr (BY-SA)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #EdenGardens #IndianCricketTeam #CricketNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTZha3RfQlphSERzV3cxWUFtMGVpVVhQdkRMSU9DR2prVWgyRDZIWUxwbUpwSzhldlVrV1BVb1Q3NFpWLXBvaFhkTzhOQm44blFkMXJkNWE5MVkydHk1REV0anVIWUJKMzdxWkFzaWRGTXY2OFhJMTFaaGlyVHRFZ25QSnFhdV9jZXpYREZmd09Ock5BeTJOd054akwwZW1CaEp6aUJmQUJNMHFvSURHRWZKc1VSeUtEenZGSFRqdG90YmRueFV2a2g3Y1BJdjM2WUVoWmtQekpYcnluNjR0NG530gHnAUFVX3lxTE1fTGpseHctemhLclFhNkRsTk1tc1h0SGJJY1RJYlU2TXpZeHdvWXJtOTBrbWtCV3NDVDBzUk55NkhqVVpmOHl6Nk1HMVVITDZOWDJrWnNDNDNfOHpjbF9HQTF2c2M0dUhHS0hlcFcxNTNuZV9BRXFWRS1LcUJRb2lFYmt3WWE1ZTVEaXA4bWFhM1VSU1l5czltQVM3aWh3ckx6X18yVHNNbkZzeXF5bkJEV2dpZ29KdTVEVy1obWhZcmdScmhsRTZydkVydTFEQnItR1ZiSWpEVkg5cjBXMWhhS2N3WkUwOA?oc=5",
+    "category": "sports",
+    "headline": "ईडन गार्डन्स पर 400 रन बनेंगे? क्यूरेटर ने बताया",
+    "score": 21,
+    "rank": 6,
+    "rank_why": "भारत-जिम्बाब्वे वनडे मैच और ईडन गार्डन्स पिच को लेकर क्रिकेट प्रेमियों में उत्सु",
+    "gemini_calls": 5,
+    "photo": "Openverse/flickr",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/60209096@N00/478696015",
+        "credit": "📷 Chippu Abraham / flickr (BY-SA)",
+        "license": "by-sa 2.0",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Openverse/flickr",
+        "url": "https://www.flickr.com/photos/144410977@N03/37156905422",
+        "credit": "📷 MashrikFaiyaz / flickr (BY-ND)",
+        "license": "by-nd 2.0",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 भारत और जिम्बाब्वे के बीच 25 साल बाद भारत में यह वनडे सीरीज़ हो रही है। क्या टीम इंडिया पहले मैच में 350 से ज़्यादा रन बना पाएगी?",
+    "format": "reel",
+    "video": "output/2027-01-01_1700/2d7fefdbf639.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या ईडन गार्डन्स में चार सौ रन बनेंगे? | भारत और जिम्बाब्वे के | पहले वनडे से पहले | क्यूरेटर सुजान मुखर्जी ने | पिच की सच्चाई बताई। | यह पिच बल्ले और गेंद | दोनों के लिए मददगार होगी। | डे-नाइट मुकाबला होने से | शाम को ओस बड़ा असर दिखाएगी।",
+    "reel_secs": 18.8,
+    "hook_style": "question",
+    "auto": true,
+    "cost_usd": 0.13621,
+    "auto_wait": true,
+    "auto_deadline": "2027-01-01T17:20:46.686853+05:30",
+    "tg_file": "BAACAgUAAxkDAAIIEWs3jufMCz-7un4Te2EQsnZ-4jt4AAKyJAACBY3AVfIAAfwjGP3VAT0E",
+    "tg_msg": 2065
   }
 ]
