@@ -28284,5 +28284,71 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIH_ms3JXaZSTX1zeTzy_i5ba2Qrto5AALPJgACBY24VaUB8ZAgqUlWPQQ",
     "tg_msg": 2046
+  },
+  {
+    "id": "de61e253a95c",
+    "status": "approved",
+    "created": "2027-01-01T10:00:47.405758+05:30",
+    "image": "output/2027-01-01_1000/de61e253a95c.jpg",
+    "caption": "🎬 प्रभास की 'स्पिरिट' का प्री-टीज़र रिलीज़, दिखा रोमांस!\n\nसंदीप रेड्डी वांगा की फिल्म स्पिरिट का प्री-टीज़र रिलीज़, प्रभास और तृप्ति दिखे साथ।\nSandeep Reddy Vanga releases Spirit pre-teaser starring Prabhas and Triptii Dimri.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: फोटो: wionews.com\n🎥 वीडियो सौजन्य: 📷 @actorprabhas\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#Spirit #Prabhas #TriptiiDimri #TrendingIndia",
+    "source_link": "https://hindi.news18.com/news/entertainment/bollywood-spirit-pre-teaser-dhadkan-teri-prabhas-triptii-dimri-no-bloodshed-no-action-romance-new-year-2027-surprise-11099513.html",
+    "category": "entertainment",
+    "headline": "प्रभास की 'स्पिरिट' का प्री-टीज़र रिलीज़, दिखा रोमांस!",
+    "score": 17,
+    "rank": 7,
+    "rank_why": "प्रभास और वांगा की बड़ी फिल्म का पहला वीडियो अपडेट।",
+    "gemini_calls": 6,
+    "photo": "Instagram @actorprabhas video + og_image: wionews.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "wionews.com",
+        "url": "https://www.wionews.com/entertainment/south-cinema/spirit-prabhas-sandeep-reddy-vanga-s-film-set-for-pre-teaser-release-on-new-year-s-day-report-1798618668032",
+        "credit": "फोटो: wionews.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "video",
+        "source": "Instagram @actorprabhas",
+        "url": "https://www.instagram.com/reel/DeoEuwYSxY7/",
+        "credit": "📷 @actorprabhas",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @actorprabhas",
+        "url": "https://www.instagram.com/p/DS8BzzskoTp/",
+        "credit": "📷 @actorprabhas",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 एक्शन फिल्मों के लिए मशहूर वांगा ने इस बार टीज़र में सिर्फ रोमांस दिखाया। आपको यह नया अंदाज़ कैसा लगा?",
+    "format": "reel",
+    "video": "output/2027-01-01_1000/de61e253a95c.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या प्रभास की फिल्म में सिर्फ रोमांस दिखेगा? | संदीप रेड्डी वांगा ने | न्यू ईयर पर | स्पिरिट का प्री-टीज़र रिलीज़ कर | सरप्राइज दिया। | बिना एक्शन | प्रभास और तृप्ति डिमरी का | सिर्फ रोमांस दिखा। | यह फिल्म उनतीस अक्टूबर | दो हज़ार सत्ताईस दिवाली को आएगी।",
+    "reel_secs": 16.5,
+    "hook_style": "question",
+    "fame": 0,
+    "known": 9,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.198874,
+    "tg_file": "BAACAgUAAxkDAAIIAAFrNy0THtcpyNBJvcfL0b3yeFOg1gAC6iYAAgWNuFWhrgSDTh1OdD0E"
   }
 ]
