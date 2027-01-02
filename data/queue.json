@@ -31029,5 +31029,54 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIIRGs5Ek5g4howEMMEdTvCDWn8Ckm4AAJ8KAACkcjJVVKL5ko4f9uEPQQ",
     "tg_msg": 2116
+  },
+  {
+    "id": "0c27504a9233",
+    "status": "approved",
+    "created": "2027-01-02T22:01:33.277296+05:30",
+    "image": "output/2027-01-02_2201/0c27504a9233.jpg",
+    "caption": "🎬 बांद्रा में कैमरे में कैद हुईं फातिमा सना शेख!\n📍 बांद्रा, महाराष्ट्र\n\nफातिमा सना शेख मुंबई के बांद्रा में पैपराजी के कैमरे में कैद हुईं।\nFatima Sana Shaikh spotted by paparazzi in Bandra Mumbai today.\n\nस्रोत: Bollywood Hungama\n📷 फ़ाइल फोटो: फोटो: bollywoodhungama.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#FatimaSanaShaikh #Bandra #Bollywood #TrendingIndia",
+    "source_link": "https://www.bollywoodhungama.com/news/parties-and-events/photos-fatima-sana-shaikh-snapped-in-bandra/",
+    "category": "entertainment",
+    "headline": "बांद्रा में कैमरे में कैद हुईं फातिमा सना शेख!",
+    "score": 14,
+    "rank": 3,
+    "rank_why": "रूटीन सेलिब्रिटी स्पॉटिंग, आम लोगों पर कोई सीधा असर नहीं।",
+    "gemini_calls": 5,
+    "photo": "og_image: bollywoodhungama.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "bollywoodhungama.com",
+        "url": "https://www.bollywoodhungama.com/news/parties-and-events/photos-fatima-sana-shaikh-snapped-bandra-2/",
+        "credit": "फोटो: bollywoodhungama.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 फातिमा सना शेख बांद्रा में नज़र आईं। उनकी कौन सी फ़िल्म आपको सबसे पसंद है?",
+    "format": "reel",
+    "video": "output/2027-01-02_2201/0c27504a9233.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "पैपराजी के कैमरों के सामने | आज बांद्रा में कौन दिखा? | यहाँ बॉलीवुड अभिनेत्री | फातिमा सना शेख नज़र आईं। | फोटोग्राफरों ने तुरंत | उनकी तस्वीरें कैमरे में कैद कीं। | बॉलीवुड हंगामा पोर्टल पर | उनकी यह नई तस्वीरें | जारी की गई हैं।",
+    "reel_secs": 16.4,
+    "hook_style": "question",
+    "fame": 3423901,
+    "known": 7,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.146626,
+    "tg_file": "BAACAgUAAxkDAAIIR2s5J5QF8Aj0SU3-sNA2n663QtasAAKcKAACkcjJVZzb-Oq-CXu9PQQ"
   }
 ]
