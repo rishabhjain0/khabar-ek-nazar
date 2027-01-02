@@ -1421,11 +1421,11 @@
   },
   "2027-01-02": {
     "research": {
-      "calls": 53,
-      "in": 51152,
-      "out": 29521,
-      "searches": 77,
-      "usd": 0.167576,
+      "calls": 54,
+      "in": 52019,
+      "out": 29876,
+      "searches": 78,
+      "usd": 0.168724,
       "cached": 7558,
       "thoughts": 9384
     },
@@ -1434,53 +1434,53 @@
       "usd": 0.085762
     },
     "write": {
-      "calls": 48,
-      "in": 237445,
-      "out": 96346,
+      "calls": 50,
+      "in": 248884,
+      "out": 100196,
       "searches": 0,
-      "usd": 0.967264,
+      "usd": 1.013297,
       "cached": 6961,
-      "thoughts": 53933
+      "thoughts": 56140
     },
     "check": {
-      "calls": 18,
-      "in": 23926,
-      "out": 1243,
+      "calls": 19,
+      "in": 25284,
+      "out": 1295,
       "searches": 0,
-      "usd": 0.010285,
+      "usd": 0.010822,
       "cached": 0,
       "thoughts": 0
     },
     "photo_check": {
-      "calls": 19,
-      "in": 195088,
-      "out": 2767,
+      "calls": 20,
+      "in": 209484,
+      "out": 2929,
       "searches": 0,
-      "usd": 0.065445,
+      "usd": 0.070169,
       "cached": 0,
       "thoughts": 0
     },
     "voice": {
-      "calls": 36,
-      "in": 15519,
-      "out": 15330,
+      "calls": 38,
+      "in": 16413,
+      "out": 17056,
       "searches": 0,
-      "usd": 0.176058,
+      "usd": 0.188351,
       "cached": 0,
       "thoughts": 0
     },
     "_previews": {
-      "n": 14,
-      "usd": 1.745622
+      "n": 15,
+      "usd": 1.810357
     },
     "celeb_pick": {
-      "calls": 3,
-      "in": 13205,
-      "out": 2226,
+      "calls": 4,
+      "in": 19850,
+      "out": 3421,
       "searches": 0,
-      "usd": 0.036503,
+      "usd": 0.055433,
       "cached": 0,
-      "thoughts": 1876
+      "thoughts": 2697
     }
   }
 }

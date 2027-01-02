@@ -1,13 +1,4 @@
 {
-  "5f6df604d573": {
-    "photos": [
-      "https://static.independent.co.uk/2026/12/30/09/2298648090..?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
-      "https://e0.365dm.com/26/12/1600x900/skysports-diogenes-santos_7444427.jpg?20261230141832&amp;outputformat&#x3D;webp"
-    ],
-    "videos": [],
-    "at": "2026-12-30T20:32:44.751102+05:30",
-    "focus": "Santos FC goalkeeper Diogenes Vinicius"
-  },
   "zbe1dbea2472": {
     "photos": [
       "https://images-assets.nasa.gov/image/GSFC_20171208_Archive_e002082/GSFC_20171208_Archive_e002082~small.jpg",
@@ -632,5 +623,14 @@
     "videos": [],
     "at": "2027-01-02T20:03:13.859249+05:30",
     "focus": "Shruti Haasan doing MMA training and punching"
+  },
+  "2fe82d468bdd": {
+    "photos": [
+      "https://www.instagram.com/p/DhqOzjahV3i/",
+      "https://www.instagram.com/p/DhqOzjahV3i/"
+    ],
+    "videos": [],
+    "at": "2027-01-02T20:34:12.978766+05:30",
+    "focus": "Salman Khan showing eye injury on face"
   }
 }

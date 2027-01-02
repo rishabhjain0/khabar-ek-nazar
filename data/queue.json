@@ -30376,7 +30376,12 @@
     "commented": true,
     "own_comments": [
       "2373005893268075_3109776292698536"
-    ]
+    ],
+    "yt_id": "WxrgUGU6MXY",
+    "yt_at": "2027-01-02T20:06:07.899729+05:30",
+    "story_at": "2027-01-02T20:06:19.618775+05:30",
+    "story_fb": "3670487149780384",
+    "story_ig": ""
   },
   {
     "id": "ecc920343f70",
@@ -30894,7 +30899,7 @@
   },
   {
     "id": "fcfe3aae7992",
-    "status": "approved",
+    "status": "failed",
     "created": "2027-01-02T20:02:00.047149+05:30",
     "image": "output/2027-01-02_2002/fcfe3aae7992.jpg",
     "caption": "🎬 श्रुति हासन का MMA अवतार, बोलीं: 'पंच मारने बनी हूँ!'\n📍 मुंबई, महाराष्ट्र\n\nअभिनेत्री श्रुति हासन ने 10 साल की MMA ट्रेनिंग का वीडियो शेयर किया।\nShruti Haasan shared video of her 10 years MMA training.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: फोटो: bhaskarhindi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShrutiHaasan #MMA #FitnessMotivation #TrendingIndia",
@@ -30954,6 +30959,73 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.12873600000000002,
-    "tg_file": "BAACAgUAAxkDAAIIQ2s5CwZHzoEYPIq1sFQyueFb7RCgAAJtKAACkcjJVWnwf7VrVvM6PQQ"
+    "tg_file": "BAACAgUAAxkDAAIIQ2s5CwZHzoEYPIq1sFQyueFb7RCgAAJtKAACkcjJVWnwf7VrVvM6PQQ",
+    "ig_id": "18136085017844770",
+    "ig_only": true,
+    "posted": "2027-01-02T20:02:00.047149+05:30",
+    "error": "HTTPSConnectionPool(host='khabar-ek-nazar-bot.khabar-ek-nazar.workers.dev', port=443): Read timed out. (read timeout=30)"
+  },
+  {
+    "id": "2fe82d468bdd",
+    "status": "pending",
+    "created": "2027-01-02T20:32:42.463017+05:30",
+    "image": "output/2027-01-02_2032/2fe82d468bdd.jpg",
+    "caption": "🎬 सलमान खान की आंख पर चोट, सामने आई वजह!\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान फिल्म 'मॉन्स्टर' के स्टंट सीन रिहर्सल के दौरान चोटिल हुए।\nSalman Khan injured his eye during stunt rehearsal for movie Monster.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #MonsterMovie #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUZYREhVWGtMQnpsb183cEpMUzlRRFFraE1CQ0l0UnBWcWJFZk80YjlELTZaem9YRWdJNEM1NzZUN0JpV0VFZ2ZmZC1Md1YyNTQxdTZzNXI3YmFDOV9LdUlLMVFMbkl3MXFyTGVFWDhNdUQ5c01kWnBNVXVsbDFFWkRpVF9WMVFGWDdBZm96QW9HWkNFYzQ5ZElaZldsOW9BcTFUck9MejlfODRwUzdfR2pCVzhnSWFkT2pZbUlUN00yM3VucF82TzlWbGs0Y1h1M2RRSWVKU3FRT1Q3MHhMOEpiSGpkMTFLVm5Wa3Z3X1VsbTY4cHNheVVZZmpHVlRxYVFCMm9lNTlVZ9IBjwJBVV95cUxQTkVXcGw4R2lKQThlMEZScmUzVzg3RDFzdEJrN1E1QWlud3A2QlhQS2JGdnJUYjNpU1ptcEhJckUyOHFjTjlDcnM4SlNmdEQ2RGlBcmZkQ0o1U1g5eHZFQ3ZLTFB3STYtZzlTWTU1Q1UxYTJjS1BDNlppTkJQOUNzQm1WMW5WUHlyNmFqei1QbENUOFFHdzVydmFnNTVOWGZfMFNkQllOTVk5b1JIN1k3c3JfNTEwUU50Z2MwRTVaN0VyY3FQMERJMUxBa0lvYy1wc3VpejQxbndXVWJQZXpGVl9ZNlFsRFBnNkR2QkRrWXVEOWNxTTgzZXkwWnl3NUloY3lKX3hDb0JLcHFXSm5z?oc=5",
+    "category": "entertainment",
+    "headline": "सलमान खान की आंख पर चोट, सामने आई वजह!",
+    "score": 23,
+    "rank": 7,
+    "rank_why": "सलमान खान बॉलीवुड के बहुत बड़े स्टार हैं, चोट की ख़बर पर फ़ैन्स तुरंत रुकते हैं।",
+    "gemini_calls": 5,
+    "photo": "Instagram @beingsalmankhan",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhqOzjahV3i/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhqOzjahV3i/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Salman Khan, Vamshi Paidipally"
+    ],
+    "first_comment": "📌 सलमान खान ने 1 जनवरी को खुद यह तस्वीर साझा की थी। क्या सुपरस्टार्स को ऐसे ख़तरनाक स्टंट खुद करने चाहिए?",
+    "format": "reel",
+    "video": "output/2027-01-02_2032/2fe82d468bdd.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "सलमान खान की आंख पर गहरी चोट लगी है। | एक जनवरी को उन्होंने खुद यह तस्वीर शेयर की। | निर्देशक वामशी पैडिपल्ली की फिल्म मॉन्स्टर के | भारी स्टंट रिहर्सल के दौरान यह हादसा हुआ। | फैंस उनके जल्द ठीक होने की दुआ कर रहे हैं।",
+    "reel_secs": 17.4,
+    "hook_style": "name_suspense",
+    "fame": 72883747,
+    "known": 10,
+    "famous": true,
+    "cost_usd": 0.064735,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIRGs5Ek5g4howEMMEdTvCDWn8Ckm4AAJ8KAACkcjJVVKL5ko4f9uEPQQ",
+    "tg_msg": 2116
   }
 ]
