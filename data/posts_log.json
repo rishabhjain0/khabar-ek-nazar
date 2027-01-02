@@ -5474,6 +5474,20 @@
     "own_comments": [
       "2188560515085819_1717658556573182"
     ],
-    "auto_wait": false
+    "auto_wait": false,
+    "story_at": "2027-01-02T16:08:51.802948+05:30",
+    "story_fb": "2298268514453880",
+    "story_ig": ""
+  },
+  "ecc920343f70": {
+    "status": "posted",
+    "ig_id": "17937539610166111",
+    "ig_only": true,
+    "posted": "2027-01-02T16:01:26.708729+05:30",
+    "format": "reel",
+    "ig_commented": true,
+    "own_comments": [
+      "17975773974214449"
+    ]
   }
 }
