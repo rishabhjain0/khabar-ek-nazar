@@ -1193,6 +1193,30 @@
       "ok": true,
       "detail": "",
       "id": "ecc920343f70"
+    },
+    {
+      "t": "16:33",
+      "kind": "post",
+      "platform": "Facebook",
+      "ok": false,
+      "detail": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security r",
+      "id": "0e1e133d08b1"
+    },
+    {
+      "t": "16:33",
+      "kind": "error",
+      "platform": "Facebook",
+      "ok": false,
+      "detail": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security r",
+      "id": "0e1e133d08b1"
+    },
+    {
+      "t": "16:33",
+      "kind": "alert",
+      "platform": "",
+      "ok": false,
+      "detail": "Facebook/Instagram की चाबी (token) बंद हो गई — पोस्ट नहीं जा रहीं। नई चाबी बनानी होगी (Claude से कहें)।\n(Facebook)",
+      "id": ""
     }
   ]
 }

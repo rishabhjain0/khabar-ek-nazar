@@ -1,8 +1,11 @@
 {
   "fails": {
-    "Facebook": 0,
+    "Facebook": 1,
     "Instagram": 0,
     "YouTube": 0,
     "Comment replies": 0
+  },
+  "alerted": {
+    "fb_token": "2027-01-02T16:33:06.158923+05:30"
   }
 }

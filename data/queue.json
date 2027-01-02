@@ -30253,7 +30253,10 @@
     "commented": true,
     "own_comments": [
       "2188560515085819_1717658556573182"
-    ]
+    ],
+    "story_at": "2027-01-02T16:08:51.802948+05:30",
+    "story_fb": "2298268514453880",
+    "story_ig": ""
   },
   {
     "id": "13beed914f48",
@@ -30320,7 +30323,7 @@
   },
   {
     "id": "0e1e133d08b1",
-    "status": "pending",
+    "status": "failed",
     "created": "2027-01-02T16:01:26.708729+05:30",
     "image": "output/2027-01-02_1601/0e1e133d08b1.jpg",
     "caption": "🗞️ ईरान तनाव: तेल, गैस और हवाई सफर पर बड़ा संकट\n📍 पश्चिम एशिया\n\nईरान संघर्ष के कारण होर्मुज में तनाव, तेल-गैस और हवाई सफर पर संकट।\nIran conflict tension in Hormuz, crisis on oil, gas and air travel.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IranConflict #HormuzStrait #AirIndia #BreakingNews",
@@ -30363,14 +30366,15 @@
     "hook_style": "you",
     "auto": true,
     "cost_usd": 0.139544,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-02T16:21:26.708729+05:30",
     "tg_file": "BAACAgUAAxkDAAIIM2s40tpbqFooZeNij0izp7wH9f47AALtJwACkcjJVfa4NUwUqvn_PQQ",
-    "tg_msg": 2099
+    "tg_msg": 2099,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApsIRQYt0TTjQWTg5633xrw\"}}"
   },
   {
     "id": "ecc920343f70",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T16:01:26.708729+05:30",
     "image": "output/2027-01-02_1601/ecc920343f70.jpg",
     "caption": "🎬 सलमान खान ने यूलिया को लगाया गले, फोटो वायरल!\n\nसलमान खान ने रोमानियाई गायिका यूलिया वंतूर के साथ तस्वीर शेयर कर चर्चा बढ़ाई।\nSalman Khan shares a picture with Romanian singer Iulia Vantur sparking relationship rumors.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #IuliaVantur #BollywoodNews #TrendingIndia",
@@ -30425,6 +30429,13 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.165965,
-    "tg_file": "BAACAgUAAxkDAAIINGs403D0fXEZMTyKPvKkQ8yHmKjmAALuJwACkcjJVZZKV2TZPN-kPQQ"
+    "tg_file": "BAACAgUAAxkDAAIINGs403D0fXEZMTyKPvKkQ8yHmKjmAALuJwACkcjJVZZKV2TZPN-kPQQ",
+    "ig_id": "17937539610166111",
+    "ig_only": true,
+    "posted": "2027-01-02T16:01:26.708729+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "17975773974214449"
+    ]
   }
 ]
