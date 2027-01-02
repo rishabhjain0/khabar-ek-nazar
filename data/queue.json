@@ -30094,11 +30094,14 @@
       "1247312764296435_2015424519430955"
     ],
     "yt_id": "S0ufoLxc61M",
-    "yt_at": "2027-01-02T13:31:28.906527+05:30"
+    "yt_at": "2027-01-02T13:31:28.906527+05:30",
+    "story_at": "2027-01-02T14:04:11.754648+05:30",
+    "story_fb": "1879141239797625",
+    "story_ig": ""
   },
   {
     "id": "70d7eed647c5",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-02T14:01:53.203153+05:30",
     "image": "output/2027-01-02_1401/70d7eed647c5.jpg",
     "caption": "💰 नए साल के दूसरे दिन सोना-चांदी स्थिर, जानिए आज के भाव\n📍 भारत\n\n2 जनवरी 2027 को घरेलू बाजार में सोने और चांदी के दाम स्थिर बने हुए हैं।\nGold and silver prices remained stable in the domestic market on January 2, 2027.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: LAAePSts Lusnsaz WHA / Wikimedia Commons (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverRate #GoldSilverPrice #TrendingIndia",
@@ -30153,9 +30156,15 @@
     "hook_style": "you",
     "auto": true,
     "cost_usd": 0.130717,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-02T14:21:53.203153+05:30",
     "tg_file": "BAACAgUAAxkDAAIILms4tn9bHGg3L1z5PCp1zRV070vlAAKwJwACkcjJVb9G1LpzPbhFPQQ",
-    "tg_msg": 2094
+    "tg_msg": 2094,
+    "fb_post_id": "1249336357424186",
+    "posted": "2027-01-02T14:31:22.514851+05:30",
+    "commented": true,
+    "own_comments": [
+      "1249336357424186_1555434893180563"
+    ]
   }
 ]

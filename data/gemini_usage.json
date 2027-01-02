@@ -1472,6 +1472,15 @@
     "_previews": {
       "n": 4,
       "usd": 0.606243
+    },
+    "celeb_pick": {
+      "calls": 1,
+      "in": 1612,
+      "out": 448,
+      "searches": 0,
+      "usd": 0.005778,
+      "cached": 0,
+      "thoughts": 439
     }
   }
 }
