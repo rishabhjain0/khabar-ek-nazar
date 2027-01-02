@@ -1474,13 +1474,13 @@
       "usd": 2.044329
     },
     "celeb_pick": {
-      "calls": 5,
-      "in": 23806,
-      "out": 3936,
+      "calls": 6,
+      "in": 25460,
+      "out": 4349,
       "searches": 0,
-      "usd": 0.065229,
+      "usd": 0.070807,
       "cached": 0,
-      "thoughts": 3203
+      "thoughts": 3607
     },
     "reply": {
       "calls": 1,
