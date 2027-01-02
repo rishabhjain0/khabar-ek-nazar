@@ -1421,17 +1421,17 @@
   },
   "2027-01-02": {
     "research": {
-      "calls": 8,
-      "in": 8685,
-      "out": 5739,
-      "searches": 18,
-      "usd": 0.036413,
+      "calls": 10,
+      "in": 10450,
+      "out": 6461,
+      "searches": 20,
+      "usd": 0.038748,
       "cached": 2332,
       "thoughts": 2428
     },
     "_skipped": {
-      "n": 3,
-      "usd": 0.01526
+      "n": 4,
+      "usd": 0.017595
     },
     "write": {
       "calls": 3,
