@@ -30897,7 +30897,10 @@
     "commented": true,
     "own_comments": [
       "1512848914295248_1525878262785657"
-    ]
+    ],
+    "story_at": "2027-01-02T22:07:19.533966+05:30",
+    "story_fb": "1735968414565509",
+    "story_ig": ""
   },
   {
     "id": "fcfe3aae7992",
@@ -31032,7 +31035,7 @@
   },
   {
     "id": "0c27504a9233",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T22:01:33.277296+05:30",
     "image": "output/2027-01-02_2201/0c27504a9233.jpg",
     "caption": "🎬 बांद्रा में कैमरे में कैद हुईं फातिमा सना शेख!\n📍 बांद्रा, महाराष्ट्र\n\nफातिमा सना शेख मुंबई के बांद्रा में पैपराजी के कैमरे में कैद हुईं।\nFatima Sana Shaikh spotted by paparazzi in Bandra Mumbai today.\n\nस्रोत: Bollywood Hungama\n📷 फ़ाइल फोटो: फोटो: bollywoodhungama.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#FatimaSanaShaikh #Bandra #Bollywood #TrendingIndia",
@@ -31077,6 +31080,69 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.146626,
-    "tg_file": "BAACAgUAAxkDAAIIR2s5J5QF8Aj0SU3-sNA2n663QtasAAKcKAACkcjJVZzb-Oq-CXu9PQQ"
+    "tg_file": "BAACAgUAAxkDAAIIR2s5J5QF8Aj0SU3-sNA2n663QtasAAKcKAACkcjJVZzb-Oq-CXu9PQQ",
+    "ig_id": "18008538606043563",
+    "ig_only": true,
+    "posted": "2027-01-02T22:01:33.277296+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18148484236620681"
+    ]
+  },
+  {
+    "id": "d1ff4f5317aa",
+    "status": "pending",
+    "created": "2027-01-02T22:31:49.427260+05:30",
+    "image": "output/2027-01-02_2231/d1ff4f5317aa.jpg",
+    "caption": "🎬 अभिनेता असरानी की पत्नी मंजू बंसल का निधन\n📍 मुंबई, महाराष्ट्र\n\nमंजू बंसल के निधन की दुखद खबर, मुंबई में हुआ अंतिम संस्कार।\nVeteran actress Manju Bansal passes away in Mumbai.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: kiddaan.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ManjuBansal #Asrani #BollywoodNews #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQLXkycmJoS3AxTEJpVk5WYzFpNmt5YXBab1NrdUZmYzNPNkE4TTE2MXpoOXpRZkJqRXkzQ3dDNkJzMzhkN3h3cmtMU3g2ZTlvdHVNaldkQWxfNEM0V0cxVkk1d1RJZ2xQZTh5ZDEyNzRPN0lweW1oXzE4WjhQc2ZqN21iWjNfY3oyd3d0Q3hsSkFIQzFNNmQ1cGRLVEh0Yk44N29RSVAyQlU3b2lvN0tFN1R4cFZDNm1jYmNFT2JGbGFIbExYSVlkYldpLTVsVm1ERDVpbXQ1UzA2WmY3QTBuU056MEptdFJGRGZSa1pleFVDRkkzWVBxaGtR0gH_AUFVX3lxTE96SmlsUkNicjJMMzE0cEhPZkVPRHk3UWJveTlRYTlEa3FqX0hFMUNMUVJDLVBSUUdlc2N2aWQtWnkzU1NwckhtTEwtSVVlOG8zR3lUYlgtbnF2VjZhWVh1a2s4a2k0ZVZxVzdGeFdndmFFdDd6VUdQX2F6N2oyOHEtRlE4WEhNUTBzS1ZJTW5FVTF3d2JiU2hfU25hc1J6UTh3RU9qa3MtOHFoMjVEVnZqMW96RXAwRng4S2VDc09wNUVkdV9SZHRJcGFaV2dwRmlManlzbUxlcXNTZ2I5SUZVWXFSNmI5NmtEYkpENlFNclQxdmh5TS02NzNRb3pDZw?oc=5",
+    "category": "entertainment",
+    "headline": "अभिनेता असरानी की पत्नी मंजू बंसल का निधन",
+    "score": 26,
+    "rank": 6,
+    "rank_why": "बॉलीवुड के दिग्गज कलाकार असरानी के परिवार से जुड़ी दुखद खबर",
+    "gemini_calls": 6,
+    "photo": "og_image: kiddaan.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "kiddaan.com",
+        "url": "https://kiddaan.com/manju-asrani-passes-away-veteran-actor-wife/",
+        "credit": "फोटो: kiddaan.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice का पहला टुकड़ा अधूरा है (\"मशहूर अभिनेता गोवर्धन असरानी की पत्नी मंजू बंसल का\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो",
+      "⭐ कम जाना-पहचाना नाम (Manju Asrani, Govardhan Asrani: जान-पहचान 6/10, Instagram पर 0 followers) — अपने-आप Instagram पर नहीं जाएगी"
+    ],
+    "first_comment": "📌 मंजू बंसल ने 'नमक हराम' और 'आज की ताजा खबर' जैसी लोकप्रिय फिल्मों में अभिनय किया था। क्या आपने उनकी फिल्में देखी हैं?",
+    "format": "reel",
+    "video": "output/2027-01-02_2231/d1ff4f5317aa.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "मशहूर अभिनेता गोवर्धन असरानी की पत्नी मंजू बंसल का | मुंबई में निधन हो गया है। | 'नमक हराम' जैसी फिल्मों में काम कर चुकीं मंजू | किडनी बीमारी के चलते डायलिसिस पर थीं। | पति असरानी के निधन के चौदह महीने बाद | उन्होंने अंतिम सांस ली।",
+    "reel_secs": 16.9,
+    "hook_style": "name_suspense",
+    "fame": 0,
+    "known": 6,
+    "famous": false,
+    "cost_usd": 0.087346,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIISWs5LkloGr-y5oSyNjVtUlZfXShRAAKhKAACkcjJVa0yBFn6ooFXPQQ",
+    "tg_msg": 2121
   }
 ]
