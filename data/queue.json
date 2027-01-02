@@ -29915,11 +29915,14 @@
       "18485327470184944"
     ],
     "yt_id": "hVnguondaBg",
-    "yt_at": "2027-01-02T11:30:44.030671+05:30"
+    "yt_at": "2027-01-02T11:30:44.030671+05:30",
+    "story_at": "2027-01-02T12:10:55.052762+05:30",
+    "story_fb": "",
+    "story_ig": "18020024007002807"
   },
   {
     "id": "2dda170f6bef",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T12:00:44.466345+05:30",
     "image": "output/2027-01-02_1200/2dda170f6bef.jpg",
     "caption": "🎬 नाना पाटेकर की 76वीं जयंती: अनिल-जैकी हुए भावुक\n📍 मुंबई, महाराष्ट्र\n\n1 जनवरी को नाना पाटेकर की 76वीं जयंती पर अनिल कपूर और जैकी श्रॉफ ने भावुक श्रद्धांजलि दी।\nBollywood stars Anil Kapoor and Jackie Shroff remember Nana Patekar on birth anniversary.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: joegoaukiffi3 / Wikimedia Commons (CC BY-SA 2.0)\n🎥 वीडियो सौजन्य: 📷 @anilskapoor\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#NanaPatekar #AnilKapoor #JackieShroff #BollywoodNews",
@@ -29996,6 +29999,92 @@
     "famous": true,
     "auto": true,
     "ig_auto": true,
-    "cost_usd": 0.18989899999999998
+    "cost_usd": 0.18989899999999998,
+    "ig_id": "18070337921549913",
+    "ig_only": true,
+    "posted": "2027-01-02T12:00:44.466345+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18615076264064638"
+    ]
+  },
+  {
+    "id": "fc7fecf75b68",
+    "status": "approved",
+    "created": "2027-01-02T12:32:34.386234+05:30",
+    "image": "output/2027-01-02_1232/fc7fecf75b68.jpg",
+    "caption": "🎓 71,000 युवाओं को सरकारी नौकरी, ₹3,900 करोड़ जारी!\n📍 नई दिल्ली, भारत\n\nपीएम मोदी ने 21वें रोजगार मेले में 71,000 नियुक्ति पत्र और ₹3,900 करोड़ प्रोत्साहन राशि बांटी।\nPM Modi distributed 71,000 appointment letters and Rs 3,900 crore incentive at Rozgar Mela.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 @narendramodi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RozgarMela #NarendraModi #SarkariNaukri #HindiNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeXhGSnQ1bGE3SFc5cmo2UEg1MjlXaTNqSVRjZ0o4R1I4cmVfdUk5QVVad2wyTENnQUp0TmRwXzBwNVZDTkVpSDdiSE9zQU1qRG96MHpCVi1xY0FZeGYzQXhTZ2ZSVWR6WFZKSWxmbjZ0bjlTUnJ2QzVYZ0FJMlQyQUtOdElrNDlzVWZDYjZoenJCYkNVYjQ5aFJzaW9nbTZRdWo2QkFNWk9Ua3NNWExpR0Rqc3JTNWdBZUswSzhCdm0tazg2bGllZjljVVN1Q1ZuREZ0OGVlN3o1VGxFOEtOeHdmZWJaeWFvajJJQlVhQmJtZ9IB9wFBVV95cUxQY29Bd0FjaXVZUTRmXzBoT2VCbXN4VWtXeEQ2SF8zRHoxZEktOUFjQ216cTRIaEJrWGpfcThyeHVSaDF3ZTlpNk03ekZXUFJwSnJFdmRDVV9rckp1VjFMN2NWYzB5MWpITUZjNW1VMmI1MTdrdGk5SUJ3dUxPa3pNSjRFQkpmMDgtVGVSU0JnUzZITDh3Z1Y2UkhhN1JQTE9oRWdYVHlFeTNLenBXMFFhTXpZelJXRlprVENvOVVZbUhiUmp0Zk9kUjN0RW5xVmFYNFlXR0lUeFV5aUlFXzBNUjR1clkyOE96YjZvTW00bnNZdWt1aWQ4?oc=5",
+    "category": "jobs",
+    "headline": "71,000 युवाओं को सरकारी नौकरी, ₹3,900 करोड़ जारी!",
+    "score": 19,
+    "rank": 8,
+    "rank_why": "71,000 नौकरियां और बड़ा रोजगार मेला सीधे असर डालता है",
+    "gemini_calls": 5,
+    "photo": "Instagram @narendramodi",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @narendramodi",
+        "url": "https://www.instagram.com/p/DhpZSW6oJ31/",
+        "credit": "📷 @narendramodi",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @narendramodi",
+        "url": "https://www.instagram.com/p/DhpZSW6oJ31/",
+        "credit": "📷 @narendramodi",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @narendramodi",
+        "url": "https://www.instagram.com/p/DhpZSW6oJ31/",
+        "credit": "📷 @narendramodi",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @narendramodi",
+        "url": "https://www.instagram.com/p/DhozCTgJo5E/",
+        "credit": "📷 @narendramodi",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 इस 21वें रोजगार मेले के तहत डाक, रेल, गृह और रक्षा मंत्रालय सहित विभिन्न विभागों में युवाओं को नौकरियां मिली हैं। क्या आपके घर में भी किसी युवा को सरकारी नौकरी मिली है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1232/fc7fecf75b68.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "देश के इक्यात्तर हज़ार युवाओं को मिली सरकारी नौकरी! | प्रधानमंत्री नरेंद्र मोदी ने | वीडियो कॉन्फ्रेंसिंग से ये नियुक्ति पत्र बांटे। | साथ ही विकसित भारत रोजगार योजना के तहत | उनतालीस सौ करोड़ रुपये जारी किए, | जिससे सोलह लाख से ज्यादा नए कर्मचारियों को फायदा होगा।",
+    "reel_secs": 19.1,
+    "hook_style": "number",
+    "cost_usd": 0.049494,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप 13:00 बजे पोस्ट होगी (रोकना हो तो ❌)",
+      "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIKms4obaBz_yiBzo6B2y1uhDhNLKGAAIrJwACkcjJVSrBOTeco7dWPQQ",
+    "tg_msg": 2090
   }
 ]
