@@ -30169,7 +30169,7 @@
   },
   {
     "id": "a711e202e967",
-    "status": "pending",
+    "status": "posted",
     "created": "2027-01-02T15:02:46.683707+05:30",
     "image": "output/2027-01-02_1502/a711e202e967.jpg",
     "caption": "🏏 जिम्बाब्वे से पहला वनडे: रोहित का 300वां मैच!\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के बीच पहला वनडे कोलकाता के ईडन गार्डन्स में खेला जाएगा।\nIndia faces Zimbabwe in first ODI at Eden Gardens Kolkata under Shreyas Iyer.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: 📷 @rohitsharma45\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #RohitSharma #ShreyasIyer #TrendingIndia",
@@ -30244,14 +30244,20 @@
     "hook_style": "question",
     "auto": true,
     "cost_usd": 0.211586,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-02T15:22:46.683707+05:30",
     "tg_file": "BAACAgUAAxkDAAIIMGs4xRidiYxuBbC9hRB7imsMi0q3AALHJwACkcjJVaFGQNCke7pnPQQ",
-    "tg_msg": 2096
+    "tg_msg": 2096,
+    "fb_post_id": "2188560515085819",
+    "posted": "2027-01-02T15:31:53.460730+05:30",
+    "commented": true,
+    "own_comments": [
+      "2188560515085819_1717658556573182"
+    ]
   },
   {
     "id": "13beed914f48",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T15:02:46.683707+05:30",
     "image": "output/2027-01-02_1502/13beed914f48.jpg",
     "caption": "🎬 शिमला में बुजुर्ग बनकर गाने लगे हार्डी संधू!\n📍 शिमला, हिमाचल प्रदेश\n\nपंजाबी सिंगर हार्डी संधू ने शिमला में बुजुर्ग बनकर फैंस को चौंकाया।\nPunjabi singer Harrdy Sandhu disguised as old street performer in Shimla.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @varindertchawla\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HarrdySandhu #Shimla #MallRoad #ViralNews",
@@ -30301,6 +30307,15 @@
     "auto": true,
     "ig_auto": true,
     "cost_usd": 0.15699999999999997,
-    "tg_file": "BAACAgUAAxkDAAIIMWs4xZ0jgYg6gteccN2hhkxpg5fjAALIJwACkcjJVS_GZdhjG2UhPQQ"
+    "tg_file": "BAACAgUAAxkDAAIIMWs4xZ0jgYg6gteccN2hhkxpg5fjAALIJwACkcjJVS_GZdhjG2UhPQQ",
+    "ig_id": "17973052572229070",
+    "ig_only": true,
+    "posted": "2027-01-02T15:02:46.683707+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18197785846404297"
+    ],
+    "yt_id": "EwilT85NJ4E",
+    "yt_at": "2027-01-02T15:14:43.054363+05:30"
   }
 ]

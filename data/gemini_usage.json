@@ -1421,17 +1421,17 @@
   },
   "2027-01-02": {
     "research": {
-      "calls": 32,
-      "in": 31396,
-      "out": 17781,
-      "searches": 47,
-      "usd": 0.102907,
+      "calls": 36,
+      "in": 35028,
+      "out": 20249,
+      "searches": 52,
+      "usd": 0.118367,
       "cached": 5525,
-      "thoughts": 5681
+      "thoughts": 6399
     },
     "_skipped": {
-      "n": 8,
-      "usd": 0.049413
+      "n": 10,
+      "usd": 0.064873
     },
     "write": {
       "calls": 24,
@@ -1474,13 +1474,13 @@
       "usd": 0.974829
     },
     "celeb_pick": {
-      "calls": 1,
-      "in": 1612,
-      "out": 448,
+      "calls": 2,
+      "in": 6934,
+      "out": 1193,
       "searches": 0,
-      "usd": 0.005778,
+      "usd": 0.019349,
       "cached": 0,
-      "thoughts": 439
+      "thoughts": 1175
     }
   }
 }
