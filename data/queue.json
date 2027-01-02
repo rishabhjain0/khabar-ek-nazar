@@ -29830,5 +29830,82 @@
     "story_at": "2027-01-02T07:02:36.970631+05:30",
     "story_fb": "",
     "story_ig": "18123222353164177"
+  },
+  {
+    "id": "9529fcd8f9c7",
+    "status": "approved",
+    "created": "2027-01-02T10:00:47.206581+05:30",
+    "image": "output/2027-01-02_1000/9529fcd8f9c7.jpg",
+    "caption": "🎬 2027 में साउथ की 5 बड़ी पौराणिक फिल्में!\n\nवर्ष 2027 में साउथ सिनेमा की पांच बड़ी पौराणिक फिल्में सिनेमाघरों में रिलीज होंगी।\nSouth Indian cinema to release five major mythological movies in year 2027.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @ssrajamouli\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MythologicalMovies #SouthCinema #JaiHanuman #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTndaRGdESjhXc0doVFhDelVYa2t6XzZneVBNUklUcm9XRjVwUFZSYUlSc21PRjJtNHN3SlpMckdaZVBTWDhPallyVnRxZDBtMlJPRjJtZThFV2JsMFdsRE9BLUxjNHdsRm82bTFzd2t6V1pOZVM2d3hYUlhON214bTNVWHpkVlpKY2FNYklxLU5hSUJ0X2FYS2xnTlJlR3JDQkJucGhOWkw5YnBQSlB5WjZSVVZTODlNNmxlUXpmNkhJaVpkR1c4R1p5VzZvRWdNYjQxbnJVbEdfNEdY0gHiAUFVX3lxTE9CSjZRM3V6Tzg1SFRpZWQxdmFkUFhkYXgtQ1NWRWpLU1hXc2g3d3ZzTVNTU0hRR3Rzb3JPNTRmUXFtN0pzd0ZDQXp0eVRuMHNhNGZvYkoyOHR0SE1iSDUzUXhycG9ZX1hYMkowNzBwZXh2X0NBZUZSWlhZT1ZUZ3pGWTBveVp2c19RS1BwcGk2d1ZBM2phbklQVGkzZXZ0bUFyclJmWTBKdV9sbEhZRUhmOUg2M3hHZ2hyZldrNWZ5UUo4Q1hGUXhRcXFHWGl1aHAtYzJINUF1NXhHLUlVSHZ6UlE?oc=5",
+    "category": "entertainment",
+    "headline": "2027 में साउथ की 5 बड़ी पौराणिक फिल्में!",
+    "score": 19,
+    "rank": 7,
+    "rank_why": "राजामौली और साउथ की बड़ी फिल्मों पर दर्शकों में भारी उत्सुकता।",
+    "gemini_calls": 6,
+    "photo": "Instagram @ssrajamouli",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @ssrajamouli",
+        "url": "https://www.instagram.com/p/DbzQdvkEpji/",
+        "credit": "📷 @ssrajamouli",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @ssrajamouli",
+        "url": "https://www.instagram.com/p/DbzQdvkEpji/",
+        "credit": "📷 @ssrajamouli",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @ssrajamouli",
+        "url": "https://www.instagram.com/p/Da6zwLXkjBZ/",
+        "credit": "📷 @ssrajamouli",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @ssrajamouli",
+        "url": "https://www.instagram.com/p/Da6zwLXkjBZ/",
+        "credit": "📷 @ssrajamouli",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 इन 5 फिल्मों में 'महाकाली' और 'बाहुबली: द इटरनल वॉर' भी कतार में हैं। आप इनमें से किस फिल्म को सबसे पहले देखना चाहेंगे?",
+    "format": "reel",
+    "video": "output/2027-01-02_1000/9529fcd8f9c7.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "साल दो हज़ार सत्ताईस में साउथ की पाँच बड़ी पौराणिक फ़िल्में रिलीज़ होंगी। | एस.एस. राजामौली की 'वाराणसी' में महेश बाबू दिखेंगे। | प्रशांत वर्मा की 'जय हनुमान' में ऋषभ शेट्टी भगवान हनुमान बनेंगे। | वहीं, होम्बले फ़िल्म्स 'महावतार परशुराम' लेकर आ रही है।।",
+    "reel_secs": 19.0,
+    "hook_style": "name_suspense",
+    "fame": 4260273,
+    "known": 9,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.23613299999999998,
+    "tg_file": "BAACAgUAAxkDAAIIJ2s4fl2YwtPjjes9mnWW1xrFxlKFAALQJgACkcjJVfnuM8eDnq5wPQQ"
   }
 ]
