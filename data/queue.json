@@ -30166,5 +30166,141 @@
     "own_comments": [
       "1249336357424186_1555434893180563"
     ]
+  },
+  {
+    "id": "a711e202e967",
+    "status": "pending",
+    "created": "2027-01-02T15:02:46.683707+05:30",
+    "image": "output/2027-01-02_1502/a711e202e967.jpg",
+    "caption": "🏏 जिम्बाब्वे से पहला वनडे: रोहित का 300वां मैच!\n📍 कोलकाता, पश्चिम बंगाल\n\nभारत और जिम्बाब्वे के बीच पहला वनडे कोलकाता के ईडन गार्डन्स में खेला जाएगा।\nIndia faces Zimbabwe in first ODI at Eden Gardens Kolkata under Shreyas Iyer.\n\nस्रोत: Jagran\n📷 फ़ाइल फोटो: 📷 @rohitsharma45\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#INDvsZIM #RohitSharma #ShreyasIyer #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPdENQUXE1Ml9nZHdLbFgybHphTDlLVnlfc3ppOWh2eGtDM3FGVVJXaGJGei04a0o2S01rSEN1N3hkeVl3VUo2a3dOUEx0MVkzcFdscmZmeElPenItN1dlM2Y4SGlPd0lmV3lOc0RpV092U1VFb1Q4Z0VRWWR6NnZtdjhFZlBrcWU1endvUmdRa0swaFc2bEJ3cEM3d19iZXoyWl9RSm1WbXd6UWRJWElzdk5rYVJPTm9wakhCWDA1MGlHQ2VySHBLR0FtQ2syQW10SV96eVQ1VWJKNWxYcHd1RHhwdzY3X2VlTUV1dG9HbDhPNi1RZWZmTEsyRTJpTmROUUF2a3Fxaw?oc=5",
+    "category": "sports",
+    "headline": "जिम्बाब्वे से पहला वनडे: रोहित का 300वां मैच!",
+    "score": 16,
+    "rank": 8,
+    "rank_why": "रोहित शर्मा का ऐतिहासिक 300वां वनडे और अय्यर की कप्तानी",
+    "gemini_calls": 6,
+    "photo": "Instagram @rohitsharma45",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @rohitsharma45",
+        "url": "https://www.instagram.com/p/DhqNjJwCod1/",
+        "credit": "📷 @rohitsharma45",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @virat.kohli",
+        "url": "https://www.instagram.com/p/DaDJji0DY_x/",
+        "credit": "📷 @virat.kohli",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @shreyasiyer96",
+        "url": "https://www.instagram.com/p/DhdkbkTkgLw/",
+        "credit": "📷 @shreyasiyer96",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @rohitsharma45",
+        "url": "https://www.instagram.com/p/DhqNjJwCod1/",
+        "credit": "📷 @rohitsharma45",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 70,
+      "issues": [
+        "1 जगह असली तस्वीर नहीं (सादा बैकग्राउंड)",
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"रोहित का 300वां मैच? 🏏\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "👤 इनकी फ़ोटो नहीं मिली: Rohit Sharma, Virat Kohli, Shreyas Iyer"
+    ],
+    "first_comment": "📌 मुकाबला 3 जनवरी को दोपहर 2:00 बजे से शुरू होगा, लाइव स्ट्रीमिंग जियो-हॉटस्टार पर। क्या टीम इंडिया 3-0 से जीतेगी?",
+    "format": "reel",
+    "video": "output/2027-01-02_1502/a711e202e967.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "भारत जिम्बाब्वे वनडे सीरीज का पहला मैच | कोलकाता के ईडन गार्डन्स में खेला जाएगा। | शुभमन गिल को आराम मिला है, | इसलिए श्रेयस अय्यर कप्तानी संभालेंगे। | रोहित शर्मा का यह तीन सौवां वनडे मुकाबला होगा | और विराट कोहली भी मैदान में उतरेंगे।",
+    "reel_secs": 17.6,
+    "hook_style": "question",
+    "auto": true,
+    "cost_usd": 0.211586,
+    "auto_wait": true,
+    "auto_deadline": "2027-01-02T15:22:46.683707+05:30",
+    "tg_file": "BAACAgUAAxkDAAIIMGs4xRidiYxuBbC9hRB7imsMi0q3AALHJwACkcjJVaFGQNCke7pnPQQ",
+    "tg_msg": 2096
+  },
+  {
+    "id": "13beed914f48",
+    "status": "approved",
+    "created": "2027-01-02T15:02:46.683707+05:30",
+    "image": "output/2027-01-02_1502/13beed914f48.jpg",
+    "caption": "🎬 शिमला में बुजुर्ग बनकर गाने लगे हार्डी संधू!\n📍 शिमला, हिमाचल प्रदेश\n\nपंजाबी सिंगर हार्डी संधू ने शिमला में बुजुर्ग बनकर फैंस को चौंकाया।\nPunjabi singer Harrdy Sandhu disguised as old street performer in Shimla.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @varindertchawla\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HarrdySandhu #Shimla #MallRoad #ViralNews",
+    "source_link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOOW5nUHZ1RkNDTU42Q3dyRXRNQmdNU0J3SGVuQzE3UWRiTDc3X1pKY21iclJ0a0FUOE9Od0ZyaEZnVGlFM2ptY1dkTmZjSnRsTGw2TFBKTWhmWWRNcU5WSnVBZXdhMGd5dS1hZG1QRVFWWlpnQldfeEMwVVRvQmZHSnRhTm45bFhPT2dsWlFiNDVIVVA4UkkycFdaTHctVVc4SF9jQU95eTJ0LS1ob2k0bWhzV0diQkR3dXpNWlppRmpvZkQ1Sl80eDlpNzNhR0F3NUdEVFhsTGlmdHFBb3dQOWlxN2tBS3EyaTBVVEdlQWFOLS1yWTZPaFNWLXgzbl9KMDFrc3dZb1ZndzTSAZACQVVfeXFMTm5NUkFZZThWTjl6dDU2RnBKZEd6QkdaZ1lydThTdmxraHN0dDFPWDVyUE1NckJWVTFGYVh3YTY2a1BoMzJfYWpUTmNRTXFIc1VSdWxwdzRrREpKcF9GUUZhNDFGWjdKWllFRnVZekJLMVloU3hrR3A5ZXkxVjZUSjUwY3ZXUzRDNDJIRXBUUlE2YXhBbnRKTjA2LU84eTMzYXpKYi1yVTdwUDVSZGx1c2t6Zm1PQzg5TWtSUDBqWDVkVDA5X2dreWRwTXJpXzYxMHlFdTN5YnlnbmxKRXRqejU2LWREWW5ZZXR1MkpKbjk2SElfSEhiNTJDRDlzajdCSjRtSDFQX0VHTTgwZ3pnVWo?oc=5",
+    "category": "entertainment",
+    "headline": "शिमला में बुजुर्ग बनकर गाने लगे हार्डी संधू!",
+    "score": 24,
+    "rank": 7,
+    "rank_why": "मशहूर पंजाबी सिंगर का अनोखा स्ट्रीट प्रैंक।",
+    "gemini_calls": 6,
+    "photo": "Instagram @varindertchawla",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @varindertchawla",
+        "url": "https://www.instagram.com/reel/DhqQ-vmgEnP/",
+        "credit": "📷 @varindertchawla",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice का पहला टुकड़ा अधूरा है (\"सिंगर हार्डी संधू ने नए साल पर\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो"
+    ],
+    "first_comment": "📌 हार्डी संधू ने शिमला के रिज मैदान और मॉल रोड पर गिटार के साथ अपना गाना 'Tuu' गाया था। आपको उनका कौन-सा गाना सबसे पसंद है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1502/13beed914f48.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "सिंगर हार्डी संधू ने नए साल पर | शिमला के मॉल रोड पर सबको चौंका दिया! | फटे कपड़े और दाढ़ी लगाकर | वे बुजुर्ग बनकर पहुँचे | और गिटार बजाकर अपना गाना 'तू' गाया। | पहचान सामने आने पर | वहाँ मौजूद सैलानी हैरान रह गए।",
+    "reel_secs": 15.9,
+    "hook_style": "question",
+    "fame": 7057631,
+    "known": 8,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.15699999999999997,
+    "tg_file": "BAACAgUAAxkDAAIIMWs4xZ0jgYg6gteccN2hhkxpg5fjAALIJwACkcjJVS_GZdhjG2UhPQQ"
   }
 ]
