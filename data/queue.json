@@ -30711,7 +30711,7 @@
   },
   {
     "id": "z91d15dadacf",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T18:32:30.927472+05:30",
     "image": "output/2027-01-02_1832/z91d15dadacf.jpg",
     "caption": "🚀 धरती पर तारों से भी ज़्यादा पेड़?\n\nधरती पर आकाशगंगा के तारों से भी अधिक पेड़ मौजूद हैं। नेचर पत्रिका की रिपोर्ट के अनुसार धरती पर तीन लाख करोड़ पेड़ हैं, जबकि आकाशगंगा में 100 से 400 अरब तारे हैं।\n\nस्रोत: Google-verified\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TreeFacts #MilkyWay #NatureFacts #ScienceFacts",
@@ -30748,6 +30748,142 @@
     "reel_secs": 12.0,
     "fact": true,
     "cost_usd": 0.025825,
-    "tg_file": "BAACAgUAAxkDAAIIP2s4913Meo-OqMxO0HM1JmX77iouAAI5KAACkcjJVS7d5q7R4p89PQQ"
+    "tg_file": "BAACAgUAAxkDAAIIP2s4913Meo-OqMxO0HM1JmX77iouAAI5KAACkcjJVS7d5q7R4p89PQQ",
+    "fb_post_id": "1877712476689658",
+    "posted": "2027-01-02T18:32:30.927472+05:30",
+    "commented": true,
+    "own_comments": [
+      "1877712476689658_1701573371710604"
+    ]
+  },
+  {
+    "id": "dde7473a81b6",
+    "status": "pending",
+    "created": "2027-01-02T19:32:30.393299+05:30",
+    "image": "output/2027-01-02_1932/dde7473a81b6.jpg",
+    "caption": "💰 महिंद्रा ने बेचीं 1,10,940 गाड़ियां, टाटा को पीछे छोड़ा!\n📍 भारत\n\nमहिंद्रा ने दिसंबर 2026 में कुल 1,10,940 गाड़ियां बेचकर टाटा को पछाड़ा।\nMahindra beats Tata by selling 1,10,940 vehicles in December 2026.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: 📷 @mahindra_auto\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MahindraAuto #TataMotors #AutoSales #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUk9UVUhUam9FbDQyakFTeEUtdjRQUDRkbW4xbkVxYVQzYVJJVi0yUEVCV0tXaFo1THBZRXZxQnJjc1hXRkVtTkw4YjE5UjZjcEVqcGVOOU4zY3BYbGpzUVFtb0c3V3hJOXd5eDNySlQ1TWhUZXl3bEIwc05tT01HWWNQTS1YMnJ4bEUxSDBHWENLMlBvQVhZU1V5NlVUUF9YUlRQZF9nWXY5WGoxSllJOW5XR0JVX2l40gG-AUFVX3lxTE9CNTJiWGljNFBCZU93eFRjZ0gyQ2lwOHZnSUZKMjlYVnExekYwYkJEYVZueWphUHN4eE12X3RGQzdNdjV2dng5WGlMZlBfTHFDRXpoMHBuRHlZWVRQMGZPbHpSbVQ3YjM2Zk44RXR5dkhaQ2RmQUtxRjllY3V2OU1ZTXNSWWxINnZMZVdSWTBzUzhJRmlhamtsZFJkSmxIVFF6bGlTaWRjTElrbkd4RFhza0I5QWEyMGZ6YW9GQkE?oc=5",
+    "category": "business",
+    "headline": "महिंद्रा ने बेचीं 1,10,940 गाड़ियां, टाटा को पीछे छोड़ा!",
+    "score": 21,
+    "rank": 7,
+    "rank_why": "ऑटो बाजार के बड़े उलटफेर की अहम और बड़ी खबर।",
+    "gemini_calls": 6,
+    "photo": "Instagram @mahindra_auto",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @mahindra_auto",
+        "url": "https://www.instagram.com/p/Dg-Ppbuxk93/",
+        "credit": "📷 @mahindra_auto",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @mahindra_auto",
+        "url": "https://www.instagram.com/p/DhnT3wdzqlK/",
+        "credit": "📷 @mahindra_auto",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "gate": [
+      "स्क्रिप्ट: 📰 voice में ग़लत तथ्य: तथ्यों में टाटा को पछाड़ने का कोई जिक्र नहीं है, लेकिन वॉइस ओवर में"
+    ],
+    "warnings": [
+      "📰 voice का पहला वाक्य reel_hook (\"1,10,940 गाड़ियां!\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो",
+      "voice का पहला टुकड़ा अधूरा है (\"महिंद्रा ने\") — पहला वाक्य अपने-आप में पूरी, जिज्ञासा जगाने वाली बात हो",
+      "📰 voice में ग़लत तथ्य: तथ्यों में टाटा को पछाड़ने का कोई जिक्र नहीं है, लेकिन वॉइस ओवर में टाटा को पछाड़ने की बात जोड़ी गई है जो गढ़ी गई लगती है।"
+    ],
+    "first_comment": "📌 कैलेंडर वर्ष 2026 में महिंद्रा ने कुल 5,50,516 यूनिट्स की घरेलू बिक्री की है। आपकी पसंदीदा कार कंपनी कौन सी है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1932/dde7473a81b6.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "महिंद्रा ने | एक लाख दस हजार | नौ सौ चालीस गाड़ियां बेचकर | ऐसा क्या कमाल किया | कि सब चौंक गए? | दरअसल कंपनी ने | टाटा को पछाड़ते हुए | उनतीस प्रतिशत की | मजबूत सालाना वृद्धि बनाई। | इसमें रिकॉर्ड | बासठ हजार छह सौ बारह | एसयूवी गाड़ियां शामिल हैं।",
+    "reel_secs": 18.9,
+    "hook_style": "number",
+    "cost_usd": 0.066981,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIQGs5BFkHQpw2dwbX7OtVbSJBJ7zZAAJOKAACkcjJVQizex9dnqUxPQQ",
+    "tg_msg": 2112
+  },
+  {
+    "id": "zfbbb74ab164",
+    "status": "approved",
+    "created": "2027-01-02T19:32:30.393299+05:30",
+    "image": "output/2027-01-02_1932/zfbbb74ab164.jpg",
+    "caption": "🗞️ सांप-सीढ़ी खेल का असली प्राचीन रहस्य\n\nसांप-सीढ़ी का मूल प्राचीन भारतीय खेल मोक्ष पटम है। इसमें सीढ़ियाँ पुण्य और सांप मानवीय अवगुण दर्शाते थे। Snakes and Ladders originated as Moksha Patam in ancient India.\n\nस्रोत: Encyclopaedia Britannica\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MokshaPatam #SnakesAndLadders #IndianHistory #BoardGames",
+    "source_link": "https://www.britannica.com/topic/snakes-and-ladders",
+    "category": "india",
+    "headline": "सांप-सीढ़ी खेल का असली प्राचीन रहस्य",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "सांप-सीढ़ी के प्राचीन भारतीय इतिहास का रोचक सच",
+    "gemini_calls": 4,
+    "photo": "Pixabay video + athletics_olympics",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-32386/",
+        "credit": "Graufilter",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-4852/",
+        "credit": "klimkin",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-32386/",
+        "credit": "Graufilter",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 सांप-सीढ़ी का खेल प्राचीन समय में जीवन के नैतिक मूल्य सिखाने के लिए बना था। क्या आपने बचपन में यह खेल खेला है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1932/zfbbb74ab164.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "क्या आप जानते हैं सांप-सीढ़ी की शुरुआत कहाँ से हुई? | इसका मूल प्राचीन भारतीय खेल मोक्ष पटम या ज्ञान चौपड़ है। | इसे कर्म सिखाने के लिए रचा गया, जहाँ सीढ़ियाँ पुण्य और सांप अवगुण दर्शाते थे।",
+    "reel_secs": 15.1,
+    "fact": true,
+    "cost_usd": 0.042631,
+    "tg_file": "BAACAgUAAxkDAAIIQms5BN4PLqmv9ecEe3jemCzkkNWeAAJPKAACkcjJVVuXlAWKfB_oPQQ"
   }
 ]
