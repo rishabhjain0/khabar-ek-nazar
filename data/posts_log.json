@@ -5423,6 +5423,17 @@
     "ig_commented": true,
     "own_comments": [
       "18615076264064638"
+    ],
+    "yt_error": "video file missing and no Telegram copy: output/2027-01-02_1200/2dda170f6bef.mp4"
+  },
+  "fc7fecf75b68": {
+    "status": "posted",
+    "fb_post_id": "1247312764296435",
+    "posted": "2027-01-02T13:02:42.485718+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "1247312764296435_2015424519430955"
     ]
   }
 }

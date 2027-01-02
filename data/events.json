@@ -1121,6 +1121,30 @@
       "ok": true,
       "detail": "",
       "id": "2dda170f6bef"
+    },
+    {
+      "t": "13:02",
+      "kind": "post",
+      "platform": "Facebook",
+      "ok": true,
+      "detail": "",
+      "id": "fc7fecf75b68"
+    },
+    {
+      "t": "13:03",
+      "kind": "post",
+      "platform": "YouTube",
+      "ok": false,
+      "detail": "video file missing and no Telegram copy: output/2027-01-02_1200/2dda170f6bef.mp4",
+      "id": "2dda170f6bef"
+    },
+    {
+      "t": "13:03",
+      "kind": "error",
+      "platform": "YouTube",
+      "ok": false,
+      "detail": "video file missing and no Telegram copy: output/2027-01-02_1200/2dda170f6bef.mp4",
+      "id": "2dda170f6bef"
     }
   ]
 }
