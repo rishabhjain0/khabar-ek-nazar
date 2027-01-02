@@ -1,17 +1,4 @@
 {
-  "caaaece355ed": {
-    "photos": [
-      "https://www.instagram.com/p/DhkAzTzE6aA/",
-      "https://www.instagram.com/p/DhkAzTzE6aA/",
-      "https://www.instagram.com/p/DhkAzTzE6aA/",
-      "https://www.instagram.com/p/DhkAzTzE6aA/",
-      "https://www.instagram.com/p/DhkAzTzE6aA/",
-      "https://www.instagram.com/p/DhkAzTzE6aA/"
-    ],
-    "videos": [],
-    "at": "2026-12-30T18:03:19.571921+05:30",
-    "focus": "Alia Bhatt in a cabaret dress and feather headpiece"
-  },
   "f222775078c7": {
     "photos": [
       "https://media.assettype.com/navbharatlive%2F2026-12-30%2Fnwdcq174%2FVaibhav-Sooryavanshi-icc-rankings.jpg?w=1200&amp;ar=40%3A21&amp;auto=format%2Ccompress&amp;ogImage=true&amp;mode=crop&amp;enlarge=true&amp;overlay=false&amp;overlay_position=bottom&amp;overlay_width=100"
@@ -633,5 +620,14 @@
     ],
     "at": "2027-01-02T17:36:42.314222+05:30",
     "focus": "oil refinery and petrol pump price board"
+  },
+  "z91d15dadacf": {
+    "photos": [],
+    "videos": [
+      "https://cdn.pixabay.com/video/2022/10/14/134913-760691047_medium.jpg",
+      "https://cdn.pixabay.com/video/2025/06/13/285663_medium.jpg"
+    ],
+    "at": "2027-01-02T18:37:00.960185+05:30",
+    "focus": ""
   }
 }

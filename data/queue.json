@@ -30323,7 +30323,7 @@
   },
   {
     "id": "0e1e133d08b1",
-    "status": "failed",
+    "status": "posted",
     "created": "2027-01-02T16:01:26.708729+05:30",
     "image": "output/2027-01-02_1601/0e1e133d08b1.jpg",
     "caption": "🗞️ ईरान तनाव: तेल, गैस और हवाई सफर पर बड़ा संकट\n📍 पश्चिम एशिया\n\nईरान संघर्ष के कारण होर्मुज में तनाव, तेल-गैस और हवाई सफर पर संकट।\nIran conflict tension in Hormuz, crisis on oil, gas and air travel.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#IranConflict #HormuzStrait #AirIndia #BreakingNews",
@@ -30370,7 +30370,13 @@
     "auto_deadline": "2027-01-02T16:21:26.708729+05:30",
     "tg_file": "BAACAgUAAxkDAAIIM2s40tpbqFooZeNij0izp7wH9f47AALtJwACkcjJVfa4NUwUqvn_PQQ",
     "tg_msg": 2099,
-    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApsIRQYt0TTjQWTg5633xrw\"}}"
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApsIRQYt0TTjQWTg5633xrw\"}}",
+    "fb_post_id": "2373005893268075",
+    "posted": "2027-01-02T17:39:22.895578+05:30",
+    "commented": true,
+    "own_comments": [
+      "2373005893268075_3109776292698536"
+    ]
   },
   {
     "id": "ecc920343f70",
@@ -30493,7 +30499,7 @@
   },
   {
     "id": "be5455589c02",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T17:33:03.242169+05:30",
     "image": "output/2027-01-02_1733/be5455589c02.jpg",
     "caption": "🎬 सलमान खान घायल: 'मॉन्स्टर' की तैयारी में लगी चोट\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान फिल्म मॉन्स्टर की तैयारी के दौरान चोटिल हुए।\nSalman Khan injured while prepping for action scenes in film Monster.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #Monster #BollywoodNews #TrendingIndia",
@@ -30552,7 +30558,19 @@
       "🚨 BREAKING — अपने-आप कल 13:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
     ],
     "tg_file": "BAACAgUAAxkDAAIIOms46AkbNbPmM9nLqu_2NBIZuyckAAIPKAACkcjJVT2aOrFJMhrMPQQ",
-    "tg_msg": 2106
+    "tg_msg": 2106,
+    "ig_id": "17893473237625399",
+    "ig_only": true,
+    "posted": "2027-01-02T18:01:59.132448+05:30",
+    "ig_commented": true,
+    "own_comments": [
+      "18151435735504242"
+    ],
+    "story_at": "2027-01-02T18:03:31.587903+05:30",
+    "story_fb": "",
+    "story_ig": "18177403786463379",
+    "yt_id": "QrrarkefZjU",
+    "yt_at": "2027-01-02T18:32:30.927472+05:30"
   },
   {
     "id": "0a65c3218c9b",
@@ -30629,5 +30647,107 @@
     ],
     "tg_file": "BAACAgUAAxkDAAIIO2s46L64B-HzEcyGW-6iRDe5BODeAAITKAACkcjJVQcBkxNZ1d_1PQQ",
     "tg_msg": 2107
+  },
+  {
+    "id": "0ea6b587ffad",
+    "status": "approved",
+    "created": "2027-01-02T18:32:30.927472+05:30",
+    "image": "output/2027-01-02_1832/0ea6b587ffad.jpg",
+    "caption": "📱 होंडा ने बेचे 61.9 लाख वाहन, एक्टिवा और शाइन की धूम!\n📍 भारत\n\nहोंडा टू-व्हीलर ने साल 2026 में भारत में करीब 61.9 लाख वाहन बेचे। Honda two wheeler sales crossed 69 million units in 2026.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#HondaActiva #HondaShine #BikeSales #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZ3FURFNkUW01TkZTckhXTjNXU2lxakx5WTJmNXUxU0FhTUkzT254dC1XRXpaMjBmRjFadElCY3NMdjlBY0VBT1FMYTN2d0NNY1dPbmtMd1BtNXZPbTMxVHR2aWFKYjZpT3dXQUIxY0VvcHRRT0VnUEVmVkEzX1E1TFJnTHpWYTh6RmdHX2pfVEk2bzhfek83OXd6eXNGNUQ2MW95U3Z2SlIzNHZHOG1jXzVHYnJWbUU4SUc0YzhWM0V0QkHSAcgBQVVfeXFMTzUzYlZ6TGZRUTBuM1lHTnZrMFZYbGc2V0k1ME15RHI4akJTZ1loSEF3aWpUZkhYTUlSZk9ONzA5ZGxUNzhER25fcFg0UVBfLVozRmlVczNZMVlSVGhIamlQaWlsSndCRWhHcDNFWkhDZ3BiYW9yYXZ0cDJranJxRHk5b3JhT2ZULXN2NlM0SmE1alNfWTVDLW1LRnlJd29jcndjcEZXTm9fbTVlcTlvUzl5RDA3X2w4czMza1RtZWJxVFloQ0R4NUw?oc=5",
+    "category": "tech",
+    "headline": "होंडा ने बेचे 61.9 लाख वाहन, एक्टिवा और शाइन की धूम!",
+    "score": 20,
+    "rank": 6,
+    "rank_why": "ऑटोमोबाइल बिक्री के बड़े आंकड़े और लोकप्रिय गाड़ियों से जुड़ी जानकारी।",
+    "gemini_calls": 5,
+    "photo": "car_bike_auto",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-72566/",
+        "credit": "mathieu-echeverri",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-367098/",
+        "credit": "Leolo212",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 होंडा की एक्टिवा और शाइन का जलवा इस साल भी बरक़रार रहा। क्या आपके पास भी इनमें से कोई गाड़ी है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1832/0ea6b587ffad.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "number",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Sulafat",
+    "voice_text": "इकसठ लाख नब्बे हज़ार दोपहिया वाहन बेचकर | होंडा टू-व्हीलर ने सबको हैरान कर दिया है। | साल दो हज़ार छब्बीस में | भारत में इतनी गाड़ियाँ बिकीं | और कुल बिक्री उनहत्तर लाख पार हो गई। | इस रिकॉर्ड में | एक्टिवा और शाइन की मांग सबसे आगे रही।",
+    "reel_secs": 16.1,
+    "hook_style": "number",
+    "cost_usd": 0.041824,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप कल 13:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIPWs49h56GRnrymPVL1y_1XvwT_CfAAI3KAACkcjJVQ51uL7tuiwKPQQ",
+    "tg_msg": 2109
+  },
+  {
+    "id": "z91d15dadacf",
+    "status": "approved",
+    "created": "2027-01-02T18:32:30.927472+05:30",
+    "image": "output/2027-01-02_1832/z91d15dadacf.jpg",
+    "caption": "🚀 धरती पर तारों से भी ज़्यादा पेड़?\n\nधरती पर आकाशगंगा के तारों से भी अधिक पेड़ मौजूद हैं। नेचर पत्रिका की रिपोर्ट के अनुसार धरती पर तीन लाख करोड़ पेड़ हैं, जबकि आकाशगंगा में 100 से 400 अरब तारे हैं।\n\nस्रोत: Google-verified\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#TreeFacts #MilkyWay #NatureFacts #ScienceFacts",
+    "source_link": "https://www.nature.com/articles/nature14967",
+    "category": "science",
+    "headline": "धरती पर तारों से भी ज़्यादा पेड़?",
+    "score": 20,
+    "rank": 7,
+    "rank_why": "रोचक और हैरान कर देने वाला वैज्ञानिक तथ्य",
+    "gemini_calls": 4,
+    "photo": "nature_wildlife",
+    "media": [],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "description में पहले 2 छोटे वाक्य हिंदी में (। से ख़त्म) और फिर 1-2 छोटे वाक्य English में (. से ख़त्म) होने चाहिए",
+      "voice में 53 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 धरती पर पेड़ तारों से भी ज़्यादा हैं। क्या आपको यह अनोखा फ़ैक्ट पहले पता था?",
+    "format": "reel",
+    "video": "output/2027-01-02_1832/z91d15dadacf.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "क्या आप जानते हैं धरती पर पेड़ आकाशगंगा के तारों से भी ज़्यादा हैं?",
+    "reel_secs": 12.0,
+    "fact": true,
+    "cost_usd": 0.025825,
+    "tg_file": "BAACAgUAAxkDAAIIP2s4913Meo-OqMxO0HM1JmX77iouAAI5KAACkcjJVS7d5q7R4p89PQQ"
   }
 ]
