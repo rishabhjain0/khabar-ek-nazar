@@ -5493,9 +5493,16 @@
     "yt_at": "2027-01-02T17:03:41.432038+05:30"
   },
   "0e1e133d08b1": {
-    "status": "failed",
+    "status": "posted",
     "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"ApsIRQYt0TTjQWTg5633xrw\"}}",
-    "auto_wait": false
+    "auto_wait": false,
+    "fb_post_id": "2373005893268075",
+    "posted": "2027-01-02T17:39:22.895578+05:30",
+    "format": "reel",
+    "commented": true,
+    "own_comments": [
+      "2373005893268075_3109776292698536"
+    ]
   },
   "585acfc57ab8": {
     "status": "failed",

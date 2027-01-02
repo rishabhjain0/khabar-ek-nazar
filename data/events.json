@@ -1241,6 +1241,14 @@
       "ok": false,
       "detail": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security r",
       "id": "585acfc57ab8"
+    },
+    {
+      "t": "17:39",
+      "kind": "post",
+      "platform": "Facebook",
+      "ok": true,
+      "detail": "",
+      "id": "0e1e133d08b1"
     }
   ]
 }
