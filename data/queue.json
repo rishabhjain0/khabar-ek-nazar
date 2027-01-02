@@ -30095,5 +30095,67 @@
     ],
     "yt_id": "S0ufoLxc61M",
     "yt_at": "2027-01-02T13:31:28.906527+05:30"
+  },
+  {
+    "id": "70d7eed647c5",
+    "status": "pending",
+    "created": "2027-01-02T14:01:53.203153+05:30",
+    "image": "output/2027-01-02_1401/70d7eed647c5.jpg",
+    "caption": "💰 नए साल के दूसरे दिन सोना-चांदी स्थिर, जानिए आज के भाव\n📍 भारत\n\n2 जनवरी 2027 को घरेलू बाजार में सोने और चांदी के दाम स्थिर बने हुए हैं।\nGold and silver prices remained stable in the domestic market on January 2, 2027.\n\nस्रोत: ABP News\n📷 फ़ाइल फोटो: LAAePSts Lusnsaz WHA / Wikimedia Commons (CC0)\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#GoldPrice #SilverRate #GoldSilverPrice #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNLWUzMmFDbHpkTnFncFhTbU5sR1ZhX1BIVEVDSDlCajAwNW05YzlNQkthb1BvYndKbVRUVDYtN1o2SFRGbHM3QjhSNkdiMENHcVhlSEwzQkRaVXlzRWhXdDZYTmpVTl90M0xoVTR3NUdUZ3ZhOVVKVDRMMU5UcGdxUS1LMzhUYTZxUk1QNHJPcW1XeXVhMC0tUEtxMUFxSXYzQ3pxWUptdUROUks3UGVmOVVxOGtuY05jbVZzZlp30gHDAUFVX3lxTE92Sl9SaDFwYXotd09nLW9EUi1DNnE1SW0wNFhRMnZ0UDlpRHR6bnR2bnRxNGIxQkIxWmplUjg1QjNSTnpQSzc1a2J2NG9pbWd6aThGV0tKWWItUkYtU0hwX0FsTHZMakxSUVllSVloRm0xSkM0aGdXcXc3NnN4a3hONS02Y1B3RmpZc2kzcEVidUdYd3kwWHFpVEQ2VEtjOUlMQjU5TXpRcXQwSEtTMGNzTnltRGlFQm1YUUQxU0pnaEU2Zw?oc=5",
+    "category": "business",
+    "headline": "नए साल के दूसरे दिन सोना-चांदी स्थिर, जानिए आज के भाव",
+    "score": 20,
+    "rank": 5,
+    "rank_why": "सोने-चांदी के स्थिर दामों से जुड़ी आम लोगों के काम की खबर।",
+    "gemini_calls": 6,
+    "photo": "commons: SZ 深圳 Shenzhen 寶安 BaoAn 萬豐大仟里 MaxLand Mall shop Chow Ta",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "url": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3_Shenzhen_%E5%AF%B6%E5%AE%89_BaoAn_%E8%90%AC%E8%B1%90%E5%A4%A7%E4%BB%9F%E9%87%8C_MaxLand_Mall_shop_Chow_Tai_Fook_gold_n_jewellery_February_2025_R12S.jpg",
+        "credit": "LAAePSts Lusnsaz WHA / Wikimedia Commons (CC0)",
+        "license": "CC0"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "Wikimedia Commons",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 51 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो"
+    ],
+    "first_comment": "📌 नए साल के पहले दिन सोने-चांदी के भाव में बढ़त दर्ज की गई थी। क्या आप इस कीमत पर सोना खरीदना सही मानते हैं?",
+    "format": "reel",
+    "video": "output/2027-01-02_1401/70d7eed647c5.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "क्या आप आज सोना या चांदी खरीदने वाले हैं? दो जनवरी को घरेलू बाजार में सोना-चांदी के दाम स्थिर बने हुए हैं। चौबीस कैरेट सोना एक लाख चौबीस हजार नौ सौ साठ रुपये प्रति दस ग्राम है।",
+    "reel_secs": 15.1,
+    "hook_style": "you",
+    "auto": true,
+    "cost_usd": 0.130717,
+    "auto_wait": true,
+    "auto_deadline": "2027-01-02T14:21:53.203153+05:30",
+    "tg_file": "BAACAgUAAxkDAAIILms4tn9bHGg3L1z5PCp1zRV070vlAAKwJwACkcjJVb9G1LpzPbhFPQQ",
+    "tg_msg": 2094
   }
 ]
