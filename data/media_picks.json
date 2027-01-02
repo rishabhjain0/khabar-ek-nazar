@@ -1,24 +1,4 @@
 {
-  "acc148b4c650": {
-    "photos": [
-      "https://www.jagranimages.com/images/2026/12/30/template/image/kashmir_snowfalls-(5)-1798599526074_v.webp"
-    ],
-    "videos": [
-      "https://cdn.pixabay.com/video/2024/03/25/205617-927347876_medium.jpg",
-      "https://cdn.pixabay.com/video/2024/03/25/205614-927347862_medium.jpg"
-    ],
-    "at": "2026-12-30T10:32:09.038434+05:30",
-    "focus": "rescue operation in heavy snow in Kashmir"
-  },
-  "zead603aa3f2": {
-    "photos": [],
-    "videos": [
-      "https://cdn.pixabay.com/video/2019/08/29/26369-357512454_medium.jpg",
-      "https://cdn.pixabay.com/video/2024/07/29/223788_medium.jpg"
-    ],
-    "at": "2026-12-30T11:32:15.354883+05:30",
-    "focus": ""
-  },
   "372557bb6c45": {
     "photos": [
       "https://feeds.abplive.com/onecms/images/uploaded-images/2026/12/30/bacdf87e0af739949e5966a4407009f41798607056885975_original.jpg?impolicy=abp_cdn&imwidth=1200",
@@ -588,5 +568,37 @@
     "videos": [],
     "at": "2027-01-02T10:02:53.475112+05:30",
     "focus": "South Indian mythological film announcements and filmmakers"
+  },
+  "c4347fafba22": {
+    "photos": [],
+    "videos": [
+      "https://www.instagram.com/reel/DhlCTLMopsK/"
+    ],
+    "at": "2027-01-02T12:01:43.953654+05:30",
+    "focus": "Dalljiet Kaur showing her new Mumbai house and interior"
+  },
+  "006cec3cf202": {
+    "photos": [
+      "https://www.instagram.com/p/DhnUWe2k9fb/",
+      "https://www.instagram.com/p/DhnUWe2k9fb/"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/DhqCKJvSxA-/"
+    ],
+    "at": "2027-01-02T12:03:48.195716+05:30",
+    "focus": "Gurpreet Kaur and Harsh Chawla wedding in Gurudwara"
+  },
+  "2dda170f6bef": {
+    "photos": [
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Nana_Patekar_%28Image_2%29%2C_at_IFFI_Goa%2C_2017.jpg/1280px-Nana_Patekar_%28Image_2%29%2C_at_IFFI_Goa%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Nana_Patekar_%28Image_3%29%2C_at_IFFI_Goa%2C_2017.jpg/1280px-Nana_Patekar_%28Image_3%29%2C_at_IFFI_Goa%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Nana_Patekar_with_Sachin_Chatte_%28Image_1%29%2C_at_IFFI_Goa%2C_2017.jpg/1280px-Nana_Patekar_with_Sachin_Chatte_%28Image_1%29%2C_at_IFFI_Goa%2C_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+    ],
+    "videos": [
+      "https://www.instagram.com/reel/DhpkepPJa_x/",
+      "https://www.instagram.com/reel/DhpkepPJa_x/"
+    ],
+    "at": "2027-01-02T12:07:06.384965+05:30",
+    "focus": "Nana Patekar with Anil Kapoor or Jackie Shroff"
   }
 }
