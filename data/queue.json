@@ -30436,11 +30436,13 @@
     "ig_commented": true,
     "own_comments": [
       "17975773974214449"
-    ]
+    ],
+    "yt_id": "HE5pDDJPiUA",
+    "yt_at": "2027-01-02T17:03:41.432038+05:30"
   },
   {
     "id": "585acfc57ab8",
-    "status": "pending",
+    "status": "failed",
     "created": "2027-01-02T17:01:43.457664+05:30",
     "image": "output/2027-01-02_1701/585acfc57ab8.jpg",
     "caption": "🏏 साहिबजादा फरहान के घर गूंजी किलकारी, बेटी का जन्म!\n📍 लाहौर, पाकिस्तान\n\nपाकिस्तानी टी20 कप्तान साहिबजादा फरहान के घर बेटी का जन्म हुआ है।\nPakistan T20 captain Sahibzada Farhan blessed with a baby daughter.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: possible11.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SahibzadaFarhan #PakistanCricket #GoodNews #TrendingIndia",
@@ -30483,9 +30485,149 @@
     "hook_style": "name_suspense",
     "auto": true,
     "cost_usd": 0.089003,
-    "auto_wait": true,
+    "auto_wait": false,
     "auto_deadline": "2027-01-02T17:21:43.457664+05:30",
     "tg_file": "BAACAgUAAxkDAAIIOGs44JGLQ0BNK0jc-7cJOnJGPN7gAAIGKAACkcjJVfpA2p2Eq2IQPQQ",
-    "tg_msg": 2104
+    "tg_msg": 2104,
+    "error": "Reel start failed (400): {\"error\":{\"message\":\"Error validating access token: The session has been invalidated because the user changed their password or Facebook has changed the session for security reasons.\",\"type\":\"OAuthException\",\"code\":190,\"error_subcode\":460,\"fbtrace_id\":\"A1r_WdgEUj6zT8-rqcZvzdk\"}}"
+  },
+  {
+    "id": "be5455589c02",
+    "status": "approved",
+    "created": "2027-01-02T17:33:03.242169+05:30",
+    "image": "output/2027-01-02_1733/be5455589c02.jpg",
+    "caption": "🎬 सलमान खान घायल: 'मॉन्स्टर' की तैयारी में लगी चोट\n📍 मुंबई, महाराष्ट्र\n\nसलमान खान फिल्म मॉन्स्टर की तैयारी के दौरान चोटिल हुए।\nSalman Khan injured while prepping for action scenes in film Monster.\n\nस्रोत: Dainik Bhaskar\n📷 फ़ाइल फोटो: 📷 @beingsalmankhan\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SalmanKhan #Monster #BollywoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX0s0Z3ZZQlluZTZIMEp2WWdTYmZDMnRMYVFEVG1SQkdyY1VrQWxZQlhhZ0duZXdYejA1V1cyYkZrdi1tcDZIajBKZV9Xb2hUZnhqSUt3bUdtbFhQSDR4TzJ6SUh3QmZkOGxkWXhmNGp6c21DS2tOaVVzLXNQZ1loVnhmUllwUlJJdE1jWHVQaHdSRjZnMHRZQzZqUmI0Q0xxM25kMFhGU3dMODFMU0hfTm02U1A5LVpDaW55SHFaTjd2WjDSAcgBQVVfeXFMUHJrTHVCZXI3Z0dFdnlrcEY2TFBHUmJpYTE3YlJhYWh3NjFwY2lLNlNlVUZfLS1BNUpOUmYtZ2YzTEVVM2kzTTBzMmQ2SjZuQjZPbUFmanhyczI3cVFDeFNoM2lRVFFNMU9TX0YwdFdPTlZXRjdSWjJRaUFjYUd3bFAxRUswWFZIMUhXdWlWbXhHRlUwVlhBZ296UWE2S0ZjQllXUmFhUzZ1RnAzeVYyQzNXUVRRR1gtd3RPaTRVTzZWWU5iT2tkQkk?oc=5",
+    "category": "entertainment",
+    "headline": "सलमान खान घायल: 'मॉन्स्टर' की तैयारी में लगी चोट",
+    "score": 24,
+    "rank": 8,
+    "rank_why": "सलमान खान का घायल होना प्रशंसकों के बीच बड़ी चर्चा।",
+    "gemini_calls": 6,
+    "photo": "Instagram @beingsalmankhan",
+    "media": [
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhplPzihAuL/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false
+      },
+      {
+        "type": "photo",
+        "source": "Instagram @beingsalmankhan",
+        "url": "https://www.instagram.com/p/DhqOzjahV3i/",
+        "credit": "📷 @beingsalmankhan",
+        "license": "Instagram post (owner-approved use)",
+        "representative": false,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [],
+    "first_comment": "📌 सलमान खान जल्द ही फिल्म 'मॉन्स्टर' में एक्शन करते दिखेंगे। क्या आप इस फिल्म के लिए उत्सुक हैं?",
+    "format": "reel",
+    "video": "output/2027-01-02_1733/be5455589c02.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "question",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "सलमान खान के चेहरे पर ये चोट कैसे लगी? | बॉलीवुड सुपरस्टार सलमान खान | अपनी फिल्म मॉन्स्टर के एक्शन सीन्स | और स्टंट की तैयारी में | चोटिल हो गए हैं। | उनकी आंख के पास सूजन | और माथे पर चोट के निशान दिखे हैं।",
+    "reel_secs": 16.6,
+    "hook_style": "question",
+    "fame": 72883747,
+    "known": 10,
+    "famous": true,
+    "cost_usd": 0.082443,
+    "breaking": true,
+    "auto": true,
+    "flags": [
+      "🚨 BREAKING — अपने-आप कल 13:00 बजे पोस्ट होगी (रोकना हो तो ❌)"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIOms46AkbNbPmM9nLqu_2NBIZuyckAAIPKAACkcjJVT2aOrFJMhrMPQQ",
+    "tg_msg": 2106
+  },
+  {
+    "id": "0a65c3218c9b",
+    "status": "pending",
+    "created": "2027-01-02T17:33:03.242169+05:30",
+    "image": "output/2027-01-02_1733/0a65c3218c9b.jpg",
+    "caption": "💰 ईरान जंग से महंगा होगा पेट्रोल-डिजल? भारत में टेंशन\n📍 नई दिल्ली, भारत\n\nईरान पर सैन्य हमलों के बाद कच्चे तेल के दाम बढ़ने से भारत में पेट्रोल-डीज़ल महंगे होने की चिंता।\nUS-Israel strikes on Iran push crude oil prices up, raising fuel price concerns in India.\n\nस्रोत: AajTak\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#CrudeOil #PetrolPrice #IranWar #BreakingNews",
+    "source_link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRy1sV2pKaHVPTEg0NmFlNnh6RWVEUW1FdlRvMl9jWk4tT1B5VVhkdTJyTmFBVlJ6aDNJYmJLTVFiM01PMWxjZ2otUWVBUmJqUDgyTk80OHdndFJUZ0pzMy1SdDZjSmdwQk0wRThEMHNFVkg0VjB6QjZHdHRkdmtkWFREWjRpMjU4WThZZV96UVh2bTZubTdmMnBia0p3bDNFZTFQNHZ5eGpCSkthQVc4dHhCQ3pDcEZEUEpiZExWWm1jVVhSSk1wMnF3N2loN083dklCb0dYU1BBRmxOcnZGYU9HZHF6MmZ2Wms00gHwAUFVX3lxTFBOeExGbTJIRE1LVzZCbXNTOXJLRHVxUWJRUmxxZ0VWTXM5c1ZadjZLdm1JZk05YTNjSzVSUzgyX0x1UFJrNTBGeHUyVXdKQUdqdU43UEZSYmhXWVNPRXE4YnRnN0VYdnc5eTdwSVVLc0laT1lCdnBMeTJtTXFpY3M0WTFUM213c3NLTzQ5TDhma21vOHRuSVUteC1YRXZtU3VXSVBIRlhjYmtrR3FEYnFYaEN1TTNTZmJsMW5QNVNNYWNodXNsSUNmRnNoNy1la0JzUGZ5T01sUVVzQjBuS1Mxb1IzSVh3NFpoNlhwazNKbA?oc=5",
+    "category": "business",
+    "headline": "ईरान जंग से महंगा होगा पेट्रोल-डिजल? भारत में टेंशन",
+    "score": 21,
+    "rank": 8,
+    "rank_why": "हर घर के बजट और पेट्रोल-डीज़ल से जुड़ी बड़ी ख़बर।",
+    "gemini_calls": 6,
+    "photo": "Pixabay video + fuel_petrol",
+    "media": [
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-197283/",
+        "credit": "Kanenori",
+        "license": "Pixabay Content License (free use)",
+        "representative": true
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-230054/",
+        "credit": "zephylwer0",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      },
+      {
+        "type": "video",
+        "source": "Pixabay",
+        "url": "https://pixabay.com/videos/id-197283/",
+        "credit": "Kanenori",
+        "license": "Pixabay Content License (free use)",
+        "representative": true,
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "gate": [
+      "सिर्फ़ stock वीडियो — ख़बर वाले व्यक्ति की कोई असली तस्वीर नहीं"
+    ],
+    "warnings": [
+      "🚧 अपने-आप पोस्ट नहीं होगी: सिर्फ़ stock वीडियो — ख़बर वाले व्यक्ति की कोई असली तस्वीर नहीं",
+      "voice में 61 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "📰 voice का पहला वाक्य reel_hook (\"पेट्रोल-डीज़ल और महंगे होंगे?\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 भारत अपनी ज़रूरत का 88% कच्चा तेल आयात करता है। क्या इससे आम आदमी का बजट बिगड़ सकता है?",
+    "format": "reel",
+    "video": "output/2027-01-02_1733/0a65c3218c9b.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "share",
+    "reel_format": "you",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Kore",
+    "voice_text": "ईरान पर हमलों के बाद क्या देश में पेट्रोल और डीज़ल फिर महंगे होने वाले हैं? अंतरराष्ट्रीय बाज़ार में कच्चा तेल तेज़ी से उछलकर नब्बे दशमलव तीन तीन डॉलर प्रति बैरल पहुँच गया है। भारत अपनी ज़रूरत का अठासी प्रतिशत कच्चा तेल आयात करता है।",
+    "reel_secs": 19.1,
+    "hook_style": "you",
+    "cost_usd": 0.056297,
+    "flags": [
+      "🚨 BREAKING — पर जाँच में दिक्कत मिली, इसलिए यह ✅ दबाने पर ही जाएगी"
+    ],
+    "tg_file": "BAACAgUAAxkDAAIIO2s46L64B-HzEcyGW-6iRDe5BODeAAITKAACkcjJVQcBkxNZ1d_1PQQ",
+    "tg_msg": 2107
   }
 ]
