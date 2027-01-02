@@ -1217,6 +1217,14 @@
       "ok": false,
       "detail": "Facebook/Instagram की चाबी (token) बंद हो गई — पोस्ट नहीं जा रहीं। नई चाबी बनानी होगी (Claude से कहें)।\n(Facebook)",
       "id": ""
+    },
+    {
+      "t": "17:03",
+      "kind": "post",
+      "platform": "YouTube",
+      "ok": true,
+      "detail": "",
+      "id": "ecc920343f70"
     }
   ]
 }

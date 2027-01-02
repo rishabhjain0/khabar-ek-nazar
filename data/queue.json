@@ -30437,5 +30437,55 @@
     "own_comments": [
       "17975773974214449"
     ]
+  },
+  {
+    "id": "585acfc57ab8",
+    "status": "pending",
+    "created": "2027-01-02T17:01:43.457664+05:30",
+    "image": "output/2027-01-02_1701/585acfc57ab8.jpg",
+    "caption": "🏏 साहिबजादा फरहान के घर गूंजी किलकारी, बेटी का जन्म!\n📍 लाहौर, पाकिस्तान\n\nपाकिस्तानी टी20 कप्तान साहिबजादा फरहान के घर बेटी का जन्म हुआ है।\nPakistan T20 captain Sahibzada Farhan blessed with a baby daughter.\n\nस्रोत: AajTak\n📷 फ़ाइल फोटो: फोटो: possible11.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#SahibzadaFarhan #PakistanCricket #GoodNews #TrendingIndia",
+    "source_link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQdlBRbWJxbHhsdXZMMFZrSEVPV1VTekgtVU02alJ0MFhocDdiRnRudThLZGk1RmZMdTRKSWhZSHFsa0oxNWtLTmRnWFpPZFZVaGZvczMycGVWbG1WMkhjVkFZNkZlM0JvaDJkUXpjeEhzWV9jZXZvZnRPMGhrbmFKT1NZalhKUEI5R1lLblNKbVg5TVBBNml3dktqOHlIendLd19MNDU2bFFESnQtcmRxZWtFSGMtTGNVSE1xaWZBc1hiZ2IwejYyUHBuVFNSLUoyZHR6aUc4UlVEYmZNWGEzeTlNdHRiVDFTd3cyazhUdEhWNXdfNXNUQTVMZFU0RWVzMUE?oc=5",
+    "category": "sports",
+    "headline": "साहिबजादा फरहान के घर गूंजी किलकारी, बेटी का जन्म!",
+    "score": 17,
+    "rank": 5,
+    "rank_why": "पड़ोसी देश के क्रिकेट कप्तान से जुड़ी निजी और ख़ुशी की ख़बर।",
+    "gemini_calls": 4,
+    "photo": "og_image: possible11.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "possible11.com",
+        "url": "https://possible11.com/news/sahibzada-farhan-becomes-father-shares-baby-girl-first-photo/",
+        "credit": "फोटो: possible11.com",
+        "license": "editorial og:image (no watermark)"
+      }
+    ],
+    "quality": {
+      "score": 100,
+      "issues": []
+    },
+    "warnings": [
+      "👤 इनकी फ़ोटो नहीं मिली: Sahibzada Farhan, Sana"
+    ],
+    "first_comment": "📌 पाकिस्तानी कप्तान साहिबजादा फरहान ने सोशल मीडिया पर अपनी बेटी की पहली झलक दिखाई है। क्या आप फरहान की बल्लेबाज़ी पसंद करते हैं?",
+    "format": "reel",
+    "video": "output/2027-01-02_1701/585acfc57ab8.mp4",
+    "reel_style": "clean_full",
+    "opening": "B",
+    "end_cta": "follow",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "पाकिस्तानी कप्तान साहिबजादा फरहान के घर | कौन आया है? | पाकिस्तान टी20 टीम के कप्तान फरहान | अब पिता बन गए हैं। | उनके घर नन्हीं बेटी ने जन्म लिया है। | फरहान ने सोशल मीडिया पर | बेटी की पहली झलक दिखाते हुए | इसे सबसे अनमोल तोहफ़ा बताया।",
+    "reel_secs": 17.8,
+    "hook_style": "name_suspense",
+    "auto": true,
+    "cost_usd": 0.089003,
+    "auto_wait": true,
+    "auto_deadline": "2027-01-02T17:21:43.457664+05:30",
+    "tg_file": "BAACAgUAAxkDAAIIOGs44JGLQ0BNK0jc-7cJOnJGPN7gAAIGKAACkcjJVfpA2p2Eq2IQPQQ",
+    "tg_msg": 2104
   }
 ]
