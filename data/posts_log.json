@@ -5502,7 +5502,12 @@
     "commented": true,
     "own_comments": [
       "2373005893268075_3109776292698536"
-    ]
+    ],
+    "yt_id": "WxrgUGU6MXY",
+    "yt_at": "2027-01-02T20:06:07.899729+05:30",
+    "story_at": "2027-01-02T20:06:19.618775+05:30",
+    "story_fb": "3670487149780384",
+    "story_ig": ""
   },
   "585acfc57ab8": {
     "status": "failed",
@@ -5544,5 +5549,13 @@
     "own_comments": [
       "1512848914295248_1525878262785657"
     ]
+  },
+  "fcfe3aae7992": {
+    "status": "failed",
+    "ig_id": "18136085017844770",
+    "ig_only": true,
+    "posted": "2027-01-02T20:02:00.047149+05:30",
+    "format": "reel",
+    "error": "HTTPSConnectionPool(host='khabar-ek-nazar-bot.khabar-ek-nazar.workers.dev', port=443): Read timed out. (read timeout=30)"
   }
 }

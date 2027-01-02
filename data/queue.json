@@ -30825,7 +30825,7 @@
   },
   {
     "id": "zfbbb74ab164",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T19:32:30.393299+05:30",
     "image": "output/2027-01-02_1932/zfbbb74ab164.jpg",
     "caption": "🗞️ सांप-सीढ़ी खेल का असली प्राचीन रहस्य\n\nसांप-सीढ़ी का मूल प्राचीन भारतीय खेल मोक्ष पटम है। इसमें सीढ़ियाँ पुण्य और सांप मानवीय अवगुण दर्शाते थे। Snakes and Ladders originated as Moksha Patam in ancient India.\n\nस्रोत: Encyclopaedia Britannica\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#MokshaPatam #SnakesAndLadders #IndianHistory #BoardGames",
@@ -30884,6 +30884,76 @@
     "reel_secs": 15.1,
     "fact": true,
     "cost_usd": 0.042631,
-    "tg_file": "BAACAgUAAxkDAAIIQms5BN4PLqmv9ecEe3jemCzkkNWeAAJPKAACkcjJVVuXlAWKfB_oPQQ"
+    "tg_file": "BAACAgUAAxkDAAIIQms5BN4PLqmv9ecEe3jemCzkkNWeAAJPKAACkcjJVVuXlAWKfB_oPQQ",
+    "fb_post_id": "1512848914295248",
+    "posted": "2027-01-02T19:32:30.393299+05:30",
+    "commented": true,
+    "own_comments": [
+      "1512848914295248_1525878262785657"
+    ]
+  },
+  {
+    "id": "fcfe3aae7992",
+    "status": "approved",
+    "created": "2027-01-02T20:02:00.047149+05:30",
+    "image": "output/2027-01-02_2002/fcfe3aae7992.jpg",
+    "caption": "🎬 श्रुति हासन का MMA अवतार, बोलीं: 'पंच मारने बनी हूँ!'\n📍 मुंबई, महाराष्ट्र\n\nअभिनेत्री श्रुति हासन ने 10 साल की MMA ट्रेनिंग का वीडियो शेयर किया।\nShruti Haasan shared video of her 10 years MMA training.\n\nस्रोत: News18 हिंदी\n📷 फ़ाइल फोटो: फोटो: bhaskarhindi.com\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#ShrutiHaasan #MMA #FitnessMotivation #TrendingIndia",
+    "source_link": "https://hindi.news18.com/news/entertainment/viral-social-shruti-haasan-shared-mma-training-video-on-new-year-says-mai-punch-maarne-k-liye-bani-hun-ws-l-11102965.html",
+    "category": "entertainment",
+    "headline": "श्रुति हासन का MMA अवतार, बोलीं: 'पंच मारने बनी हूँ!'",
+    "score": 14,
+    "rank": 6,
+    "rank_why": "लोकप्रिय अभिनेत्री का फिटनेस और मार्शल आर्ट्स वीडियो चर्चा में।",
+    "gemini_calls": 6,
+    "photo": "og_image: bhaskarhindi.com",
+    "media": [
+      {
+        "type": "photo",
+        "source": "bhaskarhindi.com",
+        "url": "https://www.bhaskarhindi.com/other/2027-poori-raftaar-se-aage-badhengi-shruti-haasan-2027-ke-liye-kiya-khaas-ailaan-1415791",
+        "credit": "फोटो: bhaskarhindi.com",
+        "license": "editorial og:image (no watermark)"
+      },
+      {
+        "type": "photo",
+        "source": "cinemaexpress.com",
+        "role": "extra shot"
+      },
+      {
+        "type": "photo",
+        "source": "cinemaexpress.com",
+        "role": "extra shot"
+      }
+    ],
+    "quality": {
+      "score": 90,
+      "issues": [
+        "स्क्रिप्ट में बची दिक्कत"
+      ]
+    },
+    "warnings": [
+      "voice में 49 शब्द हैं; 38-45 शब्द चाहिए (46 से ज़्यादा नहीं) — भराव हटाओ, must_say के तथ्य रखो",
+      "📰 voice का पहला वाक्य reel_hook (\"'पंच मारने के लिए बनी हूँ' 🥊\") की बात नहीं कहता — पहला वाक्य उसी hook की बात पूरे बोलचाल के वाक्य में कहे (बड़ा नाम + जिज्ञासा, नतीजा छिपा), दूसरे वाक्य में खुलासा; जगह/तारीख़ से शुरू मत करो"
+    ],
+    "first_comment": "📌 अभिनेत्री श्रुति हासन ने बताया कि यह ट्रेनिंग उनके दिमाग और ऊर्जा के संतुलन के लिए बहुत शानदार रही है। क्या आप भी फिटनेस के लिए मार्शल आर्ट्स पसंद करते हैं?",
+    "format": "reel",
+    "video": "output/2027-01-02_2002/fcfe3aae7992.mp4",
+    "reel_style": "clean_glass",
+    "opening": "B",
+    "end_cta": "comment",
+    "reel_format": "plain",
+    "hook_hide": "",
+    "voiced": true,
+    "voice_name": "Achernar",
+    "voice_text": "अभिनेत्री श्रुति हासन ने ऐसा क्यों कहा कि वो तो बस पंच मारने के लिए ही बनी हैं? दरअसल उन्होंने अपने दस साल की एमएमए ट्रेनिंग का एक जबरदस्त वीडियो शेयर किया है।",
+    "reel_secs": 13.0,
+    "hook_style": "quote",
+    "fame": 0,
+    "known": 8,
+    "famous": true,
+    "auto": true,
+    "ig_auto": true,
+    "cost_usd": 0.12873600000000002,
+    "tg_file": "BAACAgUAAxkDAAIIQ2s5CwZHzoEYPIq1sFQyueFb7RCgAAJtKAACkcjJVWnwf7VrVvM6PQQ"
   }
 ]

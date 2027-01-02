@@ -1281,6 +1281,38 @@
       "ok": true,
       "detail": "",
       "id": "zfbbb74ab164"
+    },
+    {
+      "t": "20:05",
+      "kind": "post",
+      "platform": "Instagram",
+      "ok": true,
+      "detail": "",
+      "id": "fcfe3aae7992"
+    },
+    {
+      "t": "20:05",
+      "kind": "post",
+      "platform": "Facebook",
+      "ok": false,
+      "detail": "HTTPSConnectionPool(host='khabar-ek-nazar-bot.khabar-ek-nazar.workers.dev', port=443): Read timed out. (read timeout=30)",
+      "id": "fcfe3aae7992"
+    },
+    {
+      "t": "20:05",
+      "kind": "error",
+      "platform": "Facebook",
+      "ok": false,
+      "detail": "HTTPSConnectionPool(host='khabar-ek-nazar-bot.khabar-ek-nazar.workers.dev', port=443): Read timed out. (read timeout=30)",
+      "id": "fcfe3aae7992"
+    },
+    {
+      "t": "20:06",
+      "kind": "post",
+      "platform": "YouTube",
+      "ok": true,
+      "detail": "",
+      "id": "0e1e133d08b1"
     }
   ]
 }
