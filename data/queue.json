@@ -30006,11 +30006,12 @@
     "ig_commented": true,
     "own_comments": [
       "18615076264064638"
-    ]
+    ],
+    "yt_error": "video file missing and no Telegram copy: output/2027-01-02_1200/2dda170f6bef.mp4"
   },
   {
     "id": "fc7fecf75b68",
-    "status": "approved",
+    "status": "posted",
     "created": "2027-01-02T12:32:34.386234+05:30",
     "image": "output/2027-01-02_1232/fc7fecf75b68.jpg",
     "caption": "🎓 71,000 युवाओं को सरकारी नौकरी, ₹3,900 करोड़ जारी!\n📍 नई दिल्ली, भारत\n\nपीएम मोदी ने 21वें रोजगार मेले में 71,000 नियुक्ति पत्र और ₹3,900 करोड़ प्रोत्साहन राशि बांटी।\nPM Modi distributed 71,000 appointment letters and Rs 3,900 crore incentive at Rozgar Mela.\n\nस्रोत: India TV Hindi\n📷 फ़ाइल फोटो: 📷 @narendramodi\n\nऐसी ही सरल ख़बरों के लिए पेज को Follow करें 🔔\n\n#RozgarMela #NarendraModi #SarkariNaukri #HindiNews",
@@ -30085,6 +30086,14 @@
       "🏛️ राजनीतिक ख़बर — निष्पक्षता जाँचकर approve करें"
     ],
     "tg_file": "BAACAgUAAxkDAAIIKms4obaBz_yiBzo6B2y1uhDhNLKGAAIrJwACkcjJVSrBOTeco7dWPQQ",
-    "tg_msg": 2090
+    "tg_msg": 2090,
+    "fb_post_id": "1247312764296435",
+    "posted": "2027-01-02T13:02:42.485718+05:30",
+    "commented": true,
+    "own_comments": [
+      "1247312764296435_2015424519430955"
+    ],
+    "yt_id": "S0ufoLxc61M",
+    "yt_at": "2027-01-02T13:31:28.906527+05:30"
   }
 ]

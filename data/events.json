@@ -1145,6 +1145,14 @@
       "ok": false,
       "detail": "video file missing and no Telegram copy: output/2027-01-02_1200/2dda170f6bef.mp4",
       "id": "2dda170f6bef"
+    },
+    {
+      "t": "13:31",
+      "kind": "post",
+      "platform": "YouTube",
+      "ok": true,
+      "detail": "",
+      "id": "fc7fecf75b68"
     }
   ]
 }
